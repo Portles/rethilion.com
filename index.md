@@ -16,3 +16,4 @@ Contact me at nizamet005@gmail.com.
 
 - [BDayBook Age Suitability](BDayBookAgeSuitability.html)
 - [BDayBook Accessibility](BDayBookAccessibility.html)
+- [BDayBook User Privacy Choices](BDayBookPrivacyChoices.html)
