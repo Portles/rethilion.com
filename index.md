@@ -14,4 +14,5 @@ Contact me at nizamet005@gmail.com.
 | Punch Strength | [Privacy Policy](PunchStrengthPrivacyPolicy.html) | [Terms of Use](PunchStrengthTermsOfUse.html) |
 | Reflex Wrist Trainer | [Privacy Policy](ReflexPrivacyPolicy.html) | [Terms of Use](ReflexTermsNConditions.html) |
 
-[BDayBook Age Suitability](BDayBookAgeSuitability.html)
+- [BDayBook Age Suitability](BDayBookAgeSuitability.html)
+- [BDayBook Accessibility](BDayBookAccessibility.html)
