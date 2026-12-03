@@ -4,6 +4,7 @@ Contact me at nizamet005@gmail.com.
 
 | App | Privacy Policy | Terms of Use |
 | --- | --- | --- |
+| BDayBook | [Privacy Policy](BDayBookPrivacyPolicy.html) | [Terms of Use](BDayBookTermsOfUse.html) |
 | Baloon Popper | [Privacy Policy](BaloonPopperPrivacyPolicy.html) | [Terms of Use](BaloonPopperTermsNConditions.html) |
 | Clothly | [Privacy Policy](ClothlyPrivacyPolicy.html) | [Terms of Use](ClothlyTermsNConditions.html) |
 | Color Crush | [Privacy Policy](color-crush/ColorCrushPrivacyPolicy.html) | [Terms of Use](color-crush/ColorCrushTermsOfUse.html) |
