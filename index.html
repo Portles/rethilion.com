@@ -1,0 +1,66 @@
+---
+title: App support and policies
+description: Find help, privacy policies, terms of use, and contact information for apps by Nizamet Özkan.
+layout: base
+home: true
+---
+<section class="hero" aria-labelledby="hero-heading">
+  <div class="wrap">
+    <h1 id="hero-heading">How can we help?</h1>
+    <p>Find support, privacy policies, and terms for your apps.</p>
+    <div class="search enhanced" role="search">
+      <svg aria-hidden="true"><use href="#magnify"/></svg>
+      <input id="query" type="search" placeholder="Search apps…" aria-label="Search apps" autocomplete="off" spellcheck="false" aria-controls="catalog" aria-keyshortcuts="/" enterkeyhint="search">
+      <kbd aria-hidden="true">/</kbd>
+    </div>
+  </div>
+</section>
+<section id="apps" class="wrap directory" aria-labelledby="app-heading">
+  <div class="tools">
+    <h2 id="app-heading">All apps <span id="count">{{ site.data.apps.size }}</span></h2>
+    <div class="enhanced controls">
+      <label class="sort">
+        <svg aria-hidden="true"><use href="#sort"/></svg>
+        <span class="sr">Sort apps by</span>
+        <select id="sortby">
+          <option value="default">Featured</option>
+          <option value="asc">A to Z</option>
+          <option value="desc">Z to A</option>
+        </select>
+        <svg aria-hidden="true"><use href="#down"/></svg>
+      </label>
+      <div role="group" aria-label="Directory layout" class="layouts">
+        <button type="button" aria-label="Grid view" title="Grid view" aria-pressed="true" data-view="grid"><svg aria-hidden="true"><use href="#grid"/></svg></button>
+        <button type="button" aria-label="List view" title="List view" aria-pressed="false" data-view="list"><svg aria-hidden="true"><use href="#list"/></svg></button>
+      </div>
+    </div>
+  </div>
+  <span role="status" class="sr" id="results"></span>
+  <ul class="catalog" id="catalog" role="list">
+  {% for app in site.data.apps %}
+    <li class="card">
+      <a class="lead" href="/{{ app.support }}" aria-label="{{ app.name | escape }} support and documents">
+        <img src="/assets/icons/{{ app.icon }}" width="64" height="64" alt="">
+        <div><h3>{{ app.name | escape }}</h3><p>{{ app.summary | escape }}</p></div>
+        <svg aria-hidden="true"><use href="#right"/></svg>
+      </a>
+      <div class="shortcuts">
+        <a href="/{{ app.privacy }}"><svg aria-hidden="true"><use href="#shield"/></svg>Privacy Policy<span class="sr"> for {{ app.name | escape }}</span></a>
+        <a href="/{{ app.terms }}"><svg aria-hidden="true"><use href="#file"/></svg>Terms of Use<span class="sr"> for {{ app.name | escape }}</span></a>
+      </div>
+    </li>
+  {% endfor %}
+  </ul>
+  <div class="empty" id="empty" hidden>
+    <h3>No apps found</h3><p>Try a different name or a shorter search.</p><button type="button" id="reset">Show all apps</button>
+  </div>
+</section>
+<section class="wrap faq" id="faq" aria-labelledby="faq-heading">
+  <div><h2 id="faq-heading">Common questions</h2><p>Need help with something else?</p><a class="textlink" href="mailto:{{ site.email }}">Contact support <svg aria-hidden="true"><use href="#out"/></svg></a></div>
+  <div>
+    <details><summary>How do I get help with an app?</summary><p>Choose an app above and select Contact support. Tell us which device and software version you use, what you tried, and what happened. Leave out passwords, payment details, and any private information in screenshots.</p></details>
+    <details><summary>How do I restore an in-app purchase?</summary><p>Sign in to the App Store with the Apple Account you used to buy the upgrade. If the app offers a restore option, use it on the purchase screen. <a href="https://support.apple.com/en-us/108096">Apple’s guide to restoring purchases</a> explains what to do if an item is missing.</p></details>
+    <details><summary>Where can I manage a subscription?</summary><p>Open <a href="https://support.apple.com/en-us/118428">Apple’s subscription settings</a> to review active subscriptions or cancel a renewal. One-time upgrades such as Meridian Hour Pro have no recurring charge.</p></details>
+    <details><summary>How can I make a privacy request?</summary><p>Open the app’s Privacy Policy for details about data stored on your device. For a request about information you sent us, <a href="mailto:{{ site.email }}?subject=Privacy%20request">email us</a> with the app name and the change you want to make.</p></details>
+  </div>
+</section>

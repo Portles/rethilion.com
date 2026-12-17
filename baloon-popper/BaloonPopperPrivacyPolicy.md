@@ -1,3 +1,8 @@
+---
+layout: document
+app: "Baloon Popper"
+title: "Baloon Popper Privacy Policy"
+---
 # Privacy Policy for Baloon Popper
 
 **Effective Date:** October 10, 2025

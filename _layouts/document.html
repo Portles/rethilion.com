@@ -1,0 +1,14 @@
+---
+layout: base
+---
+{% assign item = site.data.apps | where: 'name', page.app | first %}
+<div class="wrap reader">
+  <nav class="crumb" aria-label="Breadcrumb"><a href="/#apps">All apps</a>{% if item %}<svg aria-hidden="true"><use href="#right"/></svg><a href="/{{ item.support }}">{{ item.name | escape }}</a>{% endif %}</nav>
+  {% if item %}<a class="jump textlink" href="#resources">App resources <svg aria-hidden="true"><use href="#down"/></svg></a>{% endif %}
+  <div class="columns">
+    <article class="prose">
+      {{ content }}
+    </article>
+    {% if item %}{% include resources.html %}{% endif %}
+  </div>
+</div>

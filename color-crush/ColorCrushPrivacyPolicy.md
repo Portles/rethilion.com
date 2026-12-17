@@ -1,3 +1,8 @@
+---
+layout: document
+app: "Color Crush"
+title: "Color Crush Privacy Policy"
+---
 # Privacy Policy for Color Crush
 
 **Effective Date:** November 13, 2025

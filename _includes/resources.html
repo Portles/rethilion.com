@@ -1,0 +1,20 @@
+<aside class="resources" id="resources">
+  <div class="app-name">
+    <img src="/assets/icons/{{ item.icon }}" width="48" height="48" alt="">
+    <h2>{{ item.name | escape }}</h2>
+  </div>
+  <nav aria-label="App resources">
+  {% assign keys = 'support,privacy,terms,choices,age,accessibility' | split: ',' %}
+  {% assign labels = 'Support,Privacy Policy,Terms of Use,Privacy Choices,Age Suitability,Accessibility' | split: ',' %}
+  {% for key in keys %}
+    {% assign target = item[key] %}
+    {% if target %}
+      <a href="/{{ target }}"{% assign url = target | prepend: '/' %}{% if page.url == url %} aria-current="page"{% endif %}>
+        {{ labels[forloop.index0] }} <svg aria-hidden="true"><use href="#right"/></svg>
+      </a>
+    {% endif %}
+  {% endfor %}
+  {% if item.store %}<a href="https://apps.apple.com/app/id{{ item.store }}">App Store <svg aria-hidden="true"><use href="#out"/></svg></a>{% endif %}
+  </nav>
+  <a class="button" href="mailto:{{ site.email }}?subject={{ item.name | append: ' support' | uri_escape }}"><svg aria-hidden="true"><use href="#mail"/></svg>Contact support</a>
+</aside>

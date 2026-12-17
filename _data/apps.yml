@@ -1,0 +1,80 @@
+- name: Meridian Hour
+  icon: meridian-hour.webp
+  summary: World clock & map widgets
+  support: MeridianHourSupport.html
+  privacy: MeridianHourPrivacyPolicy.html
+  terms: MeridianHourTermsOfUse.html
+  choices: MeridianHourPrivacyChoices.html
+  age: MeridianHourAgeSuitability.html
+- name: BDayBook
+  icon: bdaybook.webp
+  summary: Birthday reminders & cards
+  support: BDayBookSupport.html
+  privacy: BDayBookPrivacyPolicy.html
+  terms: BDayBookTermsOfUse.html
+  choices: BDayBookPrivacyChoices.html
+  age: BDayBookAgeSuitability.html
+  accessibility: BDayBookAccessibility.html
+  store: 6842522753
+- name: Open Watch
+  icon: open-watch.webp
+  summary: AI chat for Apple Watch
+  support: OpenWatchSupport.html
+  privacy: OpenWatchPrivacyPolicy.html
+  terms: OpenWatchTermsOfUse.html
+  choices: OpenWatchPrivacyChoices.html
+  age: OpenWatchAgeSuitability.html
+  accessibility: OpenWatchAccessibility.html
+- name: Clothly
+  icon: clothly.webp
+  summary: Personal style & outfit feedback
+  support: ClothlySupport.html
+  privacy: ClothlyPrivacyPolicy.html
+  terms: ClothlyTermsNConditions.html
+  store: 6739208657
+- name: Color Crush
+  icon: color-crush.webp
+  summary: Color matching on Apple Watch
+  support: ColorCrushSupport.html
+  privacy: color-crush/ColorCrushPrivacyPolicy.html
+  terms: color-crush/ColorCrushTermsOfUse.html
+  store: 6755204937
+- name: Punch Strength
+  icon: punch.webp
+  summary: Punch tracking & workouts
+  support: PunchStrengthSupport.html
+  privacy: PunchStrengthPrivacyPolicy.html
+  terms: PunchStrengthTermsOfUse.html
+- name: MyGlass Deck
+  icon: myglass.svg
+  summary: Controls for smart glasses
+  support: MyGlassDeckSupport.html
+  privacy: MyGlassDeckPrivacyPolicy.html
+  terms: MyGlassDeckTermsOfUse.html
+- name: Baloon Popper
+  icon: baloon.webp
+  summary: Balloon popping on Apple Watch
+  support: BaloonPopperSupport.html
+  privacy: BaloonPopperPrivacyPolicy.html
+  terms: BaloonPopperTermsNConditions.html
+  store: 6755075458
+- name: 'PongBu: Menu Pong'
+  icon: pongbu.webp
+  summary: Menu bar ping pong for Mac
+  support: PongBuSupport.html
+  privacy: pongbupp.html
+  terms: pongbutnc.html
+  store: 6746059456
+- name: Reflex Wrist Trainer
+  icon: reflex.webp
+  summary: Reaction time training
+  support: ReflexSupport.html
+  privacy: ReflexPrivacyPolicy.html
+  terms: ReflexTermsNConditions.html
+  store: 6740873001
+- name: Mobile Mouse
+  icon: mouse.svg
+  summary: Remote mouse controls
+  support: MMSupport.html
+  privacy: MMPrivacyPolicy.html
+  terms: MMTermsNConditions.html

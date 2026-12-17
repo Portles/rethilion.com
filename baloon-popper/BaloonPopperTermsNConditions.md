@@ -1,3 +1,8 @@
+---
+layout: document
+app: "Baloon Popper"
+title: "Baloon Popper Terms of Use"
+---
 # Terms of Use for Baloon Popper
 
 **Effective Date:** October 10, 2025
@@ -36,7 +41,7 @@ By downloading, accessing, or using Baloon Popper ("Apple Watch App"), you agree
 The App developer reserves the right to update these Terms at any time. Updates will be effective immediately upon posting the revised Terms within the App. Continued use of the App after updates constitutes acceptance of the revised Terms.
 
 ## 9. Governing Law
-These Terms are governed by the laws of [Insert Country/State], without regard to its conflict of law principles.
+These Terms are governed by the laws of Türkiye, without regard to its conflict of law principles.
 
 ## 10. Contact Information
 If you have any questions or concerns about these Terms, please contact us at:

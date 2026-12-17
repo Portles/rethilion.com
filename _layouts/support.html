@@ -1,0 +1,11 @@
+---
+layout: document
+---
+{% assign product = site.data.apps | where: 'name', page.app | first %}
+<div class="support-name">
+  <img src="/assets/icons/{{ product.icon }}" width="84" height="84" alt="">
+  <div><h1>{{ page.app | escape }}</h1><p>{{ product.summary | escape }}</p></div>
+</div>
+<h2>Contact support</h2>
+<p>Email <a href="mailto:{{ site.email }}?subject={{ page.app | append: ' support' | uri_escape }}">{{ site.email }}</a> with your device model, software version, and the steps that led to the issue. Please remove personal information from any screenshots.</p>
+{{ content }}

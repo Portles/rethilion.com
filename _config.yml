@@ -1,1 +1,8 @@
-theme: jekyll-theme-cayman
+title: Rethilion
+url: https://www.rethilion.com
+email: nizamet005@gmail.com
+lang: en
+# The two published HTML pages are the canonical versions of these older notes.
+exclude:
+  - MyGlassDeckPrivacyPolicy.md
+  - MyGlassDeckTermsOfUse.md
