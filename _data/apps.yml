@@ -6,6 +6,7 @@
   terms: MeridianHourTermsOfUse.html
   choices: MeridianHourPrivacyChoices.html
   age: MeridianHourAgeSuitability.html
+  accessibility: MeridianHourAccessibility.html
 - name: BDayBook
   icon: bdaybook.webp
   summary: Birthday reminders & cards
