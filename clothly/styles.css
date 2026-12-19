@@ -54,12 +54,13 @@ svg { width: 1.35em; height: 1.35em; fill: none; stroke: currentColor; stroke-wi
 .skip:focus { transform: none }
 .wrap { width: min(86%, 75rem); margin-inline: auto }
 .header { background: #fff; position: relative; z-index: 4; border-bottom: 1px solid #15152f0d }
-.navbar, .brand, nav, .guide-link, .eyebrow, .actions, .download, .tour-link, .perks, .perks span, .inline-link, .footer { display: flex; align-items: center }
+.navbar, .brand, .navbar nav, .guide-link, .eyebrow, .actions, .download, .tour-link, .perks, .perks span, .inline-link, .footer { display: flex; align-items: center }
 .navbar { justify-content: space-between; min-height: 5.5rem; gap: 1.4rem }
 .brand { font-size: 1.86rem; font-weight: 820; letter-spacing: -.066em; line-height: 1; width: fit-content; gap: .45rem }
 .brand img { width: 2.9rem; height: 2.9rem; transform: scale(1.43) }
 nav { gap: clamp(1.5rem, 3.3vw, 3rem); font-size: .98rem; font-weight: 560 }
 nav a { padding-block: .6rem }
+.guide aside nav a { display: block }
 @media (min-width: 50.01rem) and (max-width: 68rem) {
   .navbar.wrap { width: 95%; gap: .625rem }
   .navbar nav { gap: 1.55vw; font-size: .89rem }
