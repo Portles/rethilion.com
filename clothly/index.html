@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Try an outfit, get an AI score out of 10 on your device, and keep a personal gallery of your favorite looks.">
+  <title>Clothly · AI outfit scores and style feedback</title>
+  <link rel="canonical" href="https://www.rethilion.com/clothly/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Clothly · How’s my outfit?">
+  <meta property="og:description" content="Score your outfit on your device and keep your favorite looks in one place.">
+  <meta property="og:url" content="https://www.rethilion.com/clothly/">
+  <meta property="og:image" content="https://www.rethilion.com/clothly/assets/jacket.webp">
+  <meta name="apple-itunes-app" content="app-id=6739208657">
+  <link rel="icon" href="assets/clothly.png">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="site.js"></script>
+</head>
+<body id="top">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 6C9.8 4 5.5 3.9 2 5v14c3.5-1.1 7.8-1 10 1 2.2-2 6.5-2.1 10-1V5c-3.5-1.1-7.8-1-10 1Zm0 0v14"/></symbol>
+    <symbol id="spark" viewBox="0 0 24 24"><path d="M10.2 3C9 10 8 11 1.5 12.5c6.5 1.4 7.5 2.6 8.7 9.5 1.4-7 2.3-8 8.8-9.5C12.5 11 11.6 10 10.2 3Z"/><path d="M19 1.5v6M16 4.5h6M20 17.5V22m-2.25-2.25h4.5"/></symbol>
+    <symbol id="apple" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M17.13.8c.13 1.4-.48 2.85-1.32 3.81-.87 1.02-2.29 1.8-3.67 1.69-.16-1.35.51-2.84 1.35-3.75C14.36 1.54 15.86.87 17.13.8Zm4.25 16.49c-.38.94-.58 1.35-1.07 2.18-.69 1.14-1.67 2.87-2.97 3.46-1.33.59-2.24-.54-4.34-.54-2.16 0-3.14 1.05-4.37.58-1.3-.49-2.34-2.07-3.1-3.23C3.41 16.52 2.2 11.07 4.68 8.2c1.15-1.33 2.56-2.04 4.12-2.04 1.53 0 2.68.95 3.95.95 1.23 0 2.25-.96 3.97-.96 1.34 0 3.05.68 4.17 2.02-3.68 2.15-3.09 7.37.49 9.12Z"/>
+    </symbol>
+    <symbol id="camera" viewBox="0 0 24 24"><path d="M3 6h3.7L8.4 3.5h7.2L17.3 6H21a1.5 1.5 0 0 1 1.5 1.5V19a1.5 1.5 0 0 1-1.5 1.5H3A1.5 1.5 0 0 1 1.5 19V7.5A1.5 1.5 0 0 1 3 6Z"/><circle cx="12" cy="13" r="4"/><path d="M19 9h.1"/></symbol>
+    <symbol id="gallery" viewBox="0 0 24 24"><rect x="5.5" y="5.5" width="16.5" height="16.5" rx="3"/><path d="M2 17V5a3 3 0 0 1 3-3h12m-11.5 16 3.6-3.6a2 2 0 0 1 2.8 0l1.8 1.8 3.7-3.7a2 2 0 0 1 2.8 0l1.8 1.8"/><circle cx="11" cy="10.5" r="1"/></symbol>
+    <symbol id="chart" viewBox="0 0 24 24"><path d="M3 21h18"/><rect x="3" y="11" width="4" height="7" rx="1"/><rect x="10" y="3" width="4" height="15" rx="1"/><rect x="17" y="7" width="4" height="11" rx="1"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+  </svg>
+
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="wrap navbar">
+      <a class="brand" href="#top"><img src="assets/clothly.png" alt="" width="48" height="48">Clothly</a>
+      <nav aria-label="Main navigation" id="menu">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#devices">Devices</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="guide-link" href="guide.html"><svg aria-hidden="true"><use href="#book"/></svg>User guide</a>
+      <button class="menu-toggle" aria-controls="menu" aria-expanded="false" aria-label="Menu" hidden>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="headline">
+      <div class="wrap intro">
+        <div class="copy">
+          <p class="eyebrow"><svg aria-hidden="true"><use href="#spark"/></svg>Your AI style assistant</p>
+          <h1 id="headline">How’s my<br><em>outfit?<svg class="underline" viewBox="0 0 300 27" aria-hidden="true"><path fill="currentColor" d="M2 23C63 2 190-8 294 10c6 1 6 5-2 5C207 7 103 12 9 26c-5 1-11-1-7-3Z"/></svg></em></h1>
+          <p class="lede">Try on a look, snap a photo, and get an AI score out of 10. Save your favorites to see what you love wearing.</p>
+          <div class="actions">
+            <a class="download" href="https://apps.apple.com/app/id6739208657" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#apple"/></svg>View on the App Store</a>
+            <a href="#how-it-works" class="tour-link"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="11"/><path stroke="none" fill="currentColor" d="M10.4 8.9a.6.6 0 0 1 .9-.52l6 4.1a.63.63 0 0 1 0 1.04l-6 4.1a.6.6 0 0 1-.9-.52Z"/></svg>How it works</a>
+          </div>
+          <p class="perks"><span><svg aria-hidden="true"><use href="#check"/></svg>On-device scoring</span><span><svg aria-hidden="true"><use href="#check"/></svg>No account needed</span></p>
+        </div>
+
+        <figure class="showcase" aria-label="Sample outfits and illustrative scores">
+          <div class="stack">
+            <div class="photos">
+              <img class="front" src="assets/jacket.webp" alt="Brown leather jacket over a white T-shirt and blue jeans" width="1122" height="1402" fetchpriority="high">
+              <img class="right" src="assets/knit.webp" alt="Green striped knit and cream trousers" width="1122" height="1402" aria-hidden="true">
+              <img class="left" src="assets/blazer.webp" alt="Yellow blazer with black trousers and a red bag" width="1122" height="1402" aria-hidden="true">
+            </div>
+            <svg class="rays" viewBox="0 0 84 76" aria-hidden="true"><path d="M9 37Q13 18 23 5M28 47Q43 27 62 17M40 64Q58 59 78 60"/></svg>
+            <div class="score" aria-live="polite" aria-atomic="true">
+              <span class="score-name"><svg aria-hidden="true"><use href="#spark"/></svg>AI Score</span>
+              <div class="value"><strong>8.7</strong> <span>/ 10</span><span class="fire" aria-hidden="true">🔥</span></div>
+              <div class="meter" aria-hidden="true"></div>
+            </div>
+            <button class="next" aria-label="Show the next outfit" hidden></button>
+          </div>
+          <figcaption>
+            <span>Sample outfits</span>
+            <div class="choices" role="group" aria-label="Choose an example" hidden>
+              <button aria-label="Leather jacket" aria-pressed="true" data-score="8.7"></button>
+              <button aria-label="Striped knit" aria-pressed="false" data-score="8.6"></button>
+              <button aria-label="Yellow blazer" aria-pressed="false" data-score="9.1"></button>
+            </div>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="wrap features" id="features" aria-label="Features in Clothly 1.1.0">
+      <div>
+        <svg aria-hidden="true"><use href="#camera"/></svg>
+        <h2>On-device scoring</h2>
+        <p>Choose a photo or take a new one. Clothly scores the outfit right on your device.</p>
+      </div>
+      <div>
+        <svg aria-hidden="true"><use href="#spark"/></svg>
+        <h2>Style suggestions</h2>
+        <p>Ask Apple Intelligence for a second opinion on colors, layers, and accessories on supported devices.</p>
+      </div>
+      <div>
+        <svg aria-hidden="true"><use href="#gallery"/></svg>
+        <h2>Personal gallery</h2>
+        <p>Find the jacket you wore last week or revisit your highest scores. Sort saved looks by date or rating.</p>
+      </div>
+      <div>
+        <svg aria-hidden="true"><use href="#chart"/></svg>
+        <h2>Your own ratings</h2>
+        <p>Give each outfit your own score. See how your average compares with Clothly’s in Settings.</p>
+      </div>
+    </section>
+
+    <section class="walkthrough" id="how-it-works" aria-labelledby="steps-title">
+      <div class="wrap steps">
+        <div class="steps-copy">
+          <h2 id="steps-title">How it <em>works</em></h2>
+          <details name="tour" open>
+            <summary>Start in Studio</summary>
+            <p>Frame your outfit in the camera or choose a photo. Try the same outfit with two different jackets to see how the score changes.</p>
+          </details>
+          <details name="tour">
+            <summary>See your score</summary>
+            <p>Your AI score appears out of 10. Add your own rating or ask for written feedback where Apple Intelligence supports images.</p>
+          </details>
+          <details name="tour">
+            <summary>Save your favorite looks</summary>
+            <p>Tap Save to keep a look in Gallery. Open it later to share a photo and its AI score. The shared image leaves out your own rating and style notes.</p>
+          </details>
+          <a class="inline-link" href="guide.html"><svg aria-hidden="true"><use href="#book"/></svg>Read the user guide</a>
+        </div>
+        <figure class="preview">
+          <div class="device">
+            <img src="assets/studio.webp" alt="Studio with a leather jacket and a sample score of 8.7" loading="lazy">
+            <img src="assets/result.webp" alt="An outfit in Result with its AI score and rating controls" loading="lazy" hidden>
+            <img src="assets/gallery.webp" alt="Three saved outfits in Gallery" loading="lazy" hidden>
+          </div>
+          <figcaption>Clothly 1.1.0 · Example photos and scores</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="wrap platforms" id="devices" aria-labelledby="platform-title">
+      <h2 id="platform-title">Beyond <em>iPhone</em></h2>
+      <p>Preview the designs for Clothly 1.1.0. Select a device for instructions. Check the App Store for availability.</p>
+      <div class="platform-grid">
+        <a href="guide.html#ipad"><img loading="lazy" src="assets/ipad.webp" alt="Studio in landscape on iPad"><strong>iPad <span aria-hidden="true">↗</span></strong>Frame a full look</a>
+        <a href="guide.html#mac"><img loading="lazy" src="assets/mac.webp" alt="Studio’s file drop area on Mac"><strong>Mac <span aria-hidden="true">↗</span></strong>Drop in a photo</a>
+        <a href="guide.html#vision"><img loading="lazy" src="assets/vision.webp" alt="An outfit and its score side by side"><strong>Vision Pro <span aria-hidden="true">↗</span></strong>Open an image</a>
+        <a class="watch-link" href="guide.html#watch"><img loading="lazy" src="assets/watch.webp" alt="Remote camera shutter and timer"><strong>Apple Watch <span aria-hidden="true">↗</span></strong>Trigger your iPhone</a>
+        <a href="guide.html#tv"><img loading="lazy" src="assets/tv.webp" alt="Connect a camera to Apple TV"><strong>Apple TV <span aria-hidden="true">↗</span></strong>Use Continuity Camera</a>
+      </div>
+    </section>
+
+    <section class="wrap faq" id="faq" aria-labelledby="faq-title">
+      <div>
+        <h2 id="faq-title">Common <em>questions</em></h2>
+        <a class="inline-link" href="/ClothlySupport.html">Get help with Clothly ↗</a>
+      </div>
+      <div>
+        <details><summary>What’s free in Clothly 1.1.0?</summary>
+          <p>Score as many outfits as you like without a Clothly account. Keep up to six photos in your local Gallery at a time. Delete one to make room, or close the Premium screen to keep your current draft in Studio.</p>
+        </details>
+        <details><summary>What does Premium include?</summary>
+          <p>Both the weekly and annual plans let you save unlimited looks, subject to device storage, and remove the Clothly download banner from shared images. The App Store shows the local price and renewal period. <a href="guide.html#premium">Manage your subscription</a>.</p>
+        </details>
+        <details><summary>Where do my photos go?</summary>
+          <p>Scoring runs on your device. Gallery stays local. If you separately choose to contribute a photo and your rating for model training, they go to Apple’s public CloudKit database, where others may have access. Review the confirmation each time. <a href="/ClothlyPrivacyChoices.html">See privacy and deletion options</a>.</p>
+        </details>
+        <details><summary>Do I need Apple Intelligence?</summary>
+          <p>You can get a score without it. Written feedback requires an eligible device, system version 27 or later, an available on-device model with image support, and your permission.</p>
+        </details>
+        <details><summary>Why does my app look different?</summary>
+          <p>This tour shows version 1.1.0. Features, supported devices, and free limits may differ in earlier releases. Check <a href="https://apps.apple.com/app/id6739208657">your App Store listing</a> for the version available in your region.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <a class="brand" href="#top"><img src="assets/clothly.png" alt="" width="48" height="48">Clothly</a>
+    <a href="guide.html">User guide</a>
+    <a href="/ClothlySupport.html">Support</a>
+    <a href="/ClothlyPrivacyPolicy.html">Privacy Policy</a>
+    <a href="/ClothlyTermsNConditions.html">Terms of Use</a>
+    <a href="/ClothlyPrivacyChoices.html">Privacy Choices</a>
+    <a href="/ClothlyAgeSuitability.html">Age Suitability</a>
+    <a href="/ClothlyAccessibility.html">Accessibility</a>
+  </footer>
+</body>
+</html>

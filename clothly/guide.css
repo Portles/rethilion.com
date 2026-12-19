@@ -1,0 +1,47 @@
+.guide { display: grid; grid-template-columns: 27% minmax(0,1fr); gap: 8%; align-items: start; padding-block: 4.5rem }
+.guide aside { position: sticky; top: 2rem }
+aside > p { color: var(--deep); font-size: .94rem; font-weight: 650 }
+aside h1 { font-size: clamp(2.6rem,4.4vw,4.2rem); letter-spacing: -.06em; margin-block: 1rem 2rem }
+aside h1 em { display: block }
+aside nav { display: grid; justify-content: stretch; gap: 0; padding: 0 }
+aside nav a { border-bottom: 1px solid var(--line); padding: .85rem 0 }
+article { font-size: 1.06rem; line-height: 1.68; color: var(--text); max-width: 46rem }
+article section { display: flow-root; border-bottom: 1px solid var(--line); padding-bottom: 3.3rem; margin-bottom: 3.3rem; scroll-margin-top: 2rem }
+article section:last-child { border: 0; margin: 0; padding: 0 }
+article h2, article h3, article strong { color: var(--ink) }
+article h2 { font-size: clamp(2rem, 3.6vw, 3.2rem); letter-spacing: -.055em; line-height: 1.14 }
+article h3 { font-size: 1.3rem; line-height: 1.4; padding-top: 1.6rem; letter-spacing: -.03em }
+article p { margin-top: .6rem; text-wrap: pretty }
+article .lead { margin-top: 1.1rem; font-size: 1.14rem; color: #434153 }
+article figure { float: right; margin: 2rem 0 1rem 2.1rem; width: 30% }
+article figure img { border: 1px solid #d5d3e4; border-radius: 14% / 6.45%; box-shadow: 0 9px 24px #30256c14 }
+article figcaption { margin-top: .75rem }
+.full { clear: both }
+article .note { background: var(--soft); border-radius: 1rem; padding: 1.2rem 1.4rem; margin-top: 1.5rem; color: #393654 }
+article a { color: var(--deep); text-decoration: underline; overflow-wrap: anywhere }
+@media (max-width: 60rem) {
+  .guide { grid-template-columns: 1fr; gap: 3rem; max-width: 42rem; padding-block: 3rem }
+  .guide aside { position: static }
+  aside h1 em { display: inline }
+  aside nav { padding: 0; margin: 0; font-size: 1rem }
+  aside .inline-link { display: none }
+}
+@media (max-width: 34rem) {
+  article figure { float: none; width: min(65%,13rem); margin: 1.75rem auto 0 }
+  article { font-size: 1rem }
+  .guide .lead { font-size: 1.05rem }
+  .guide h1 { font-size: clamp(2.2rem,10vw,3rem) }
+  .guide { gap: 2.2rem; padding-block: 2.2rem }
+}
+@media print {
+  @page { size: A4; margin: 17mm 18mm }
+  .header, .footer, aside, .skip { display: none }
+  .guide { display: block; width: 100%; max-width: none; padding: 0 }
+  article, .guide .lead { font-size: 11pt; line-height: 1.43 }
+  article h2 { font-size: 24pt }
+  article h3 { font-size: 13pt; padding-top: 14pt }
+  article figure { float: right; width: 28%; margin: 18pt 0 12pt 20pt }
+  article section { break-after: page; margin: 0; border: none; padding: 0 }
+  article section::before { display: block; content: 'Clothly  /  Kullanım kılavuzu  /  1.0.6'; color: var(--deep); margin-bottom: 20pt }
+  article section:last-child { break-after: auto }
+}

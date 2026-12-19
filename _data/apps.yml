@@ -32,6 +32,12 @@
   support: ClothlySupport.html
   privacy: ClothlyPrivacyPolicy.html
   terms: ClothlyTermsNConditions.html
+  choices: ClothlyPrivacyChoices.html
+  age: ClothlyAgeSuitability.html
+  accessibility: ClothlyAccessibility.html
+  website: clothly/
+  guide: clothly/guide.html
+  email: info@rethilion.com
   store: 6739208657
 - name: Color Crush
   icon: color-crush.webp

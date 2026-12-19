@@ -14,13 +14,14 @@
 <body{% if page.home %} class="home"{% endif %}>
 {% include icons.html %}
 <a class="skip" href="#main">Skip to content</a>
+{% assign contact_app = site.data.apps | where: 'name', page.app | first %}
 <header class="mast">
   <div class="wrap bar">
     {% include brand.html %}
     <nav aria-label="Main">
       <a href="/#apps">Apps</a>
       <a href="/#faq">FAQ</a>
-      <a class="button" href="mailto:{{ site.email }}"><svg aria-hidden="true"><use href="#mail"/></svg>Contact</a>
+      <a class="button" href="mailto:{{ contact_app.email | default: site.email }}"><svg aria-hidden="true"><use href="#mail"/></svg>Contact</a>
     </nav>
   </div>
 </header>
@@ -29,7 +30,7 @@
   <div class="wrap">
     {% include brand.html %}
     <p>© {{ site.time | date: "%Y" }} Nizamet Özkan</p>
-    <a href="mailto:{{ site.email }}">{{ site.email }} <svg aria-hidden="true"><use href="#out"/></svg></a>
+    <a href="mailto:{{ contact_app.email | default: site.email }}">{{ contact_app.email | default: site.email }} <svg aria-hidden="true"><use href="#out"/></svg></a>
   </div>
 </footer>
 </body>

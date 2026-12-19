@@ -14,7 +14,9 @@
       </a>
     {% endif %}
   {% endfor %}
+  {% if item.website %}<a href="/{{ item.website }}">App website <svg aria-hidden="true"><use href="#right"/></svg></a>{% endif %}
+  {% if item.guide %}<a href="/{{ item.guide }}">User guide <svg aria-hidden="true"><use href="#right"/></svg></a>{% endif %}
   {% if item.store %}<a href="https://apps.apple.com/app/id{{ item.store }}">App Store <svg aria-hidden="true"><use href="#out"/></svg></a>{% endif %}
   </nav>
-  <a class="button" href="mailto:{{ site.email }}?subject={{ item.name | append: ' support' | uri_escape }}"><svg aria-hidden="true"><use href="#mail"/></svg>Contact support</a>
+  <a class="button" href="mailto:{{ item.email | default: site.email }}?subject={{ item.name | append: ' support' | uri_escape }}"><svg aria-hidden="true"><use href="#mail"/></svg>Contact support</a>
 </aside>
