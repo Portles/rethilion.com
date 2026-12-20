@@ -137,6 +137,12 @@ summary::-webkit-details-marker { display: none; }
 .prose .updated, .prose :has(>time) { color: var(--soft); font-size: .94rem; }
 .prose nav { font-size: .94rem; }
 .prose nav[aria-label="Languages"] { margin: 0 0 1.4rem; }
+/* Bilingual documents start in English. Existing #tr links still select Turkish. */
+.prose:has(> article#en) > article#tr:not(:target),
+.prose:has(> article#tr:target) > article#en { display: none; }
+.prose:has(> article#tr:target) > article#tr { margin-top: 0; border-top: 0; }
+.prose:has(> article#en):not(:has(> article#tr:target)) a[href="#en"],
+.prose:has(> article#tr:target) a[href="#tr"] { color: inherit; font-weight: 700; text-decoration: none; }
 .prose article + article { margin-top: 64px; border-top: 1px solid var(--line); padding-top: 2px; }
 .prose :is(h1,h2,h3,article,[id]) { scroll-margin-top: 32px; }
 .prose div + div { margin-top: .8em; }

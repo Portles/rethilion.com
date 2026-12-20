@@ -42,6 +42,6 @@ article a { color: var(--deep); text-decoration: underline; overflow-wrap: anywh
   article h3 { font-size: 13pt; padding-top: 14pt }
   article figure { float: right; width: 28%; margin: 18pt 0 12pt 20pt }
   article section { break-after: page; margin: 0; border: none; padding: 0 }
-  article section::before { display: block; content: 'Clothly  /  Kullanım kılavuzu  /  1.0.6'; color: var(--deep); margin-bottom: 20pt }
+  article section::before { display: block; content: 'Clothly  /  User guide  /  1.1.0'; color: var(--deep); margin-bottom: 20pt }
   article section:last-child { break-after: auto }
 }

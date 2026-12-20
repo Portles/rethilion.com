@@ -29,12 +29,12 @@
 - name: Clothly
   icon: clothly.webp
   summary: Personal style & outfit feedback
-  support: ClothlySupport.html
-  privacy: ClothlyPrivacyPolicy.html
-  terms: ClothlyTermsNConditions.html
-  choices: ClothlyPrivacyChoices.html
-  age: ClothlyAgeSuitability.html
-  accessibility: ClothlyAccessibility.html
+  support: clothly/support.html
+  privacy: clothly/privacy.html
+  terms: clothly/terms.html
+  choices: clothly/privacy-choices.html
+  age: clothly/age-suitability.html
+  accessibility: clothly/accessibility.html
   website: clothly/
   guide: clothly/guide.html
   email: info@rethilion.com

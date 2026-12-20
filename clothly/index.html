@@ -13,8 +13,10 @@
   <meta property="og:image" content="https://www.rethilion.com/clothly/assets/jacket.webp">
   <meta name="apple-itunes-app" content="app-id=6739208657">
   <link rel="icon" href="assets/clothly.png">
-  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="documents.css?v=1">
   <script defer src="site.js"></script>
+  <script defer src="documents.js"></script>
 </head>
 <body id="top">
   <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -38,6 +40,7 @@
         <a href="#how-it-works">How it works</a>
         <a href="#devices">Devices</a>
         <a href="#faq">FAQ</a>
+        <a href="#documents">Documents</a>
       </nav>
       <a class="guide-link" href="guide.html"><svg aria-hidden="true"><use href="#book"/></svg>User guide</a>
       <button class="menu-toggle" aria-controls="menu" aria-expanded="false" aria-label="Menu" hidden>
@@ -154,7 +157,7 @@
     <section class="wrap faq" id="faq" aria-labelledby="faq-title">
       <div>
         <h2 id="faq-title">Common <em>questions</em></h2>
-        <a class="inline-link" href="/ClothlySupport.html">Get help with Clothly ↗</a>
+        <a class="inline-link" href="support.html">Get help with Clothly →</a>
       </div>
       <div>
         <details><summary>What’s free in Clothly 1.1.0?</summary>
@@ -164,7 +167,7 @@
           <p>Both the weekly and annual plans let you save unlimited looks, subject to device storage, and remove the Clothly download banner from shared images. The App Store shows the local price and renewal period. <a href="guide.html#premium">Manage your subscription</a>.</p>
         </details>
         <details><summary>Where do my photos go?</summary>
-          <p>Scoring runs on your device. Gallery stays local. If you separately choose to contribute a photo and your rating for model training, they go to Apple’s public CloudKit database, where others may have access. Review the confirmation each time. <a href="/ClothlyPrivacyChoices.html">See privacy and deletion options</a>.</p>
+          <p>Scoring runs on your device. Your gallery stays on this device. In version 1.1.0 (build 4), sending photos for model training is disabled. You can still request deletion of older submissions. <a href="privacy-choices.html">See privacy and deletion options</a>.</p>
         </details>
         <details><summary>Do I need Apple Intelligence?</summary>
           <p>You can get a score without it. Written feedback requires an eligible device, system version 27 or later, an available on-device model with image support, and your permission.</p>
@@ -174,16 +177,62 @@
         </details>
       </div>
     </section>
+
+    <section id="documents" class="document-directory" aria-labelledby="documents-title">
+      <div class="wrap">
+        <h2 id="documents-title">Help <em>&amp; policies</em></h2>
+        <div class="document-list">
+          <a href="support.html" class="doc-link" data-label="Support">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 14v-3a8 8 0 0 1 16 0v3 M4 12h3v6H5a1 1 0 0 1-1-1z M20 12h-3v6h2a1 1 0 0 0 1-1z M19 18q0 3-6 3"/></svg>
+            <span><strong>Support</strong>Troubleshoot scores, cameras and Premium.</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <a href="privacy.html" class="doc-link" data-label="Privacy Policy">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 4 6v5q0 6 8 10 8-4 8-10V6z M9 12l2 2 4-4"/></svg>
+            <span><strong>Privacy Policy</strong>See what stays on your device.</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <a href="privacy-choices.html" class="doc-link" data-label="Privacy Choices">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h4m4 0h10M3 17h10m4 0h4 M11 7a2 2 0 1 1-4 0 2 2 0 0 1 4 0 M17 17a2 2 0 1 1-4 0 2 2 0 0 1 4 0"/></svg>
+            <span><strong>Privacy Choices</strong>Manage permissions or request deletion.</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <a href="terms.html" class="doc-link" data-label="Terms of Use">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H5V3z M14 3v5h5 M9 12h6m-6 4h5"/></svg>
+            <span><strong>Terms of Use</strong>Review subscriptions and photo rights.</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <a href="age-suitability.html" class="doc-link" data-label="Age Suitability">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 7a3 3 0 1 1-6 0 3 3 0 0 1 6 0 M5 20v-1a7 6 0 0 1 14 0v1 M17 4q6 3 0 7 m2 3 3 4"/></svg>
+            <span><strong>Age Suitability</strong>Find guidance for parents and families.</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <a href="accessibility.html" class="doc-link" data-label="Accessibility">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 4a2 2 0 1 1-4 0 2 2 0 0 1 4 0 M4 8l8 2 8-2 M12 10v4l-4 7 m4-7 4 7"/></svg>
+            <span><strong>Accessibility</strong>Explore ways to read scores and take photos.</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+    <dialog id="reader" aria-labelledby="reader-title">
+      <div class="reader-tools">
+        <span id="reader-title">Clothly</span>
+        <a href="support.html">Full page ↗</a>
+        <button type="button" aria-label="Close document" autofocus>×</button>
+      </div>
+      <iframe title="Clothly document"></iframe>
+    </dialog>
   </main>
   <footer class="wrap footer">
     <a class="brand" href="#top"><img src="assets/clothly.png" alt="" width="48" height="48">Clothly</a>
     <a href="guide.html">User guide</a>
-    <a href="/ClothlySupport.html">Support</a>
-    <a href="/ClothlyPrivacyPolicy.html">Privacy Policy</a>
-    <a href="/ClothlyTermsNConditions.html">Terms of Use</a>
-    <a href="/ClothlyPrivacyChoices.html">Privacy Choices</a>
-    <a href="/ClothlyAgeSuitability.html">Age Suitability</a>
-    <a href="/ClothlyAccessibility.html">Accessibility</a>
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Use</a>
+    <a href="privacy-choices.html">Privacy Choices</a>
+    <a href="age-suitability.html">Age Suitability</a>
+    <a href="accessibility.html">Accessibility</a>
   </footer>
 </body>
 </html>

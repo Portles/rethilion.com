@@ -1,0 +1,67 @@
+/* Keep the document directory and the reader usable without scripts. */
+.document-directory { background: linear-gradient(120deg,#f7f6ff,#f0effd); padding-block: clamp(3.2rem,6vw,6rem) }
+.document-directory h2 { font-size: clamp(2.3rem,4.3vw,4.25rem); line-height: 1.06; letter-spacing: -.062em; margin-bottom: 2rem }
+.document-list { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); column-gap: clamp(1.5rem,5vw,6rem) }
+.doc-link { display: flex; align-items: center; gap: 1.15rem; padding: 1.55rem 0; border-top: 1px solid #d9d7ef; color: var(--text); font-size: .98rem }
+.doc-link svg { color: var(--deep); width: 1.8rem; height: 1.8rem; stroke-width: 1.6 }
+.doc-link strong { display: block; color: var(--ink); font-size: 1.32rem; font-weight: 710; line-height: 1.3; letter-spacing: -.035em; margin-bottom: .24rem }
+.doc-link span:last-child { font-size: 1.45rem; margin-left: auto; color: var(--deep); line-height: 1 }
+.doc-link:hover strong { color: var(--deep) }
+html:has(#reader[open]) { overflow: hidden }
+#reader { position: fixed; padding: 0; width: min(52rem, 93vw); height: min(90dvh,64rem); max-height: 95dvh; border: 0; border-radius: 1.65rem; color: var(--ink); box-shadow: 0 1.5rem 6rem #22194a36; overflow: hidden }
+#reader[open] { display: flex; flex-direction: column }
+#reader::backdrop { background: #19162c70; backdrop-filter: blur(6px) }
+#reader iframe { width: 100%; flex: 1; min-height: 0; border: 0; display: block }
+.reader-tools { display: flex; align-items: center; gap: 1.2rem; font-weight: 620; padding: .8rem 1.6rem; border-bottom: 1px solid var(--line) }
+.reader-tools a { margin-left: auto; color: var(--deep); font-size: .94rem; padding: .55rem 0 }
+.reader-tools button { color: var(--ink); background: var(--soft); border-radius: 50%; width: 2.75rem; height: 2.75rem; font-size: 1.7rem; line-height: 1; flex: none }
+.reader-tools button:hover { color: var(--deep) }
+.reader { display: grid; grid-template-columns: minmax(12rem,15rem) minmax(0,44rem); column-gap: clamp(3rem,9vw,9rem); justify-content: center; align-items: start; padding-block: clamp(3rem,6vw,6rem) 7rem }
+.reader aside { position: sticky; top: 2rem }
+.doc-back,.back-top { display: inline-block; font-size: .95rem; color: var(--deep); font-weight: 650; padding: .75rem 0 }
+.reader aside nav { margin-top: 1.25rem; display: grid; gap: .3rem }
+.reader aside nav a { padding: .75rem .95rem; border-radius: .85rem; color: var(--text); line-height: 1.45 }
+.reader aside nav a:hover,.reader aside nav [aria-current] { color: var(--deep); background: var(--soft) }
+.reader aside nav [aria-current] { font-weight: 710 }
+.paper { min-width: 0; overflow-wrap: anywhere }
+.paper article { scroll-margin-block-start: 7rem; color: #414051; font-size: clamp(1rem,1.36vw,1.1rem); line-height: 1.73 }
+.paper h1 { font-size: clamp(2.6rem,5vw,4.8rem); color: var(--ink); line-height: 1.06; text-wrap: balance; margin: 0 0 1.45rem }
+.paper h2 { margin: 2.3rem 0 .65rem; font-size: clamp(1.45rem,2.6vw,2rem); line-height: 1.2; letter-spacing: -.045em; text-wrap: pretty; scroll-margin-top: 1.4rem }
+.paper h2,.paper strong { color: var(--ink) }
+.paper article a { color: var(--deep); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .17em }
+.paper p { margin-bottom: 1rem; text-wrap: pretty }
+.paper .updated { margin: -.5rem 0 1.7rem; font-size: .925rem; font-weight: 560; color: var(--text) }
+.paper ol,.paper ul { padding-left: 1.4rem }
+.paper li { margin: .64rem 0; padding-left: .35rem }
+.paper li::marker { color: var(--deep); font-weight: 650 }
+.paper code { font-size: .92em }
+.languages { display: flex; gap: .2rem; background: var(--soft); border-radius: 2rem; width: max-content; margin-bottom: 1.65rem; padding: .24rem; font-size: .92rem }
+.languages a { padding: .53rem 1.1rem; border-radius: 2rem; color: var(--deep) }
+.paper:not(:has(#tr:target)) [href="#en"], .paper:has(#tr:target) [href="#tr"] { background: var(--deep); color: white }
+.paper #tr:not(:target), .paper:has(#tr:target) #en { display: none }
+.back-top { margin-top: 1.3rem }
+.embedded :is(.header,.footer,.reader aside,.skip) { display: none }
+.embedded .reader { display: block; padding: clamp(1.4rem,5vw,3rem) 0; width: 86%; max-width: 43rem }
+.embedded .paper h1 { font-size: clamp(2.1rem,6vw,3.4rem) }
+@media(max-width: 50rem) {
+  .document-list { grid-template-columns: 1fr }
+  .doc-link { gap: .9rem; padding-block: 1.2rem }
+  .doc-link strong { font-size: 1.2rem }
+  .reader { display: flex; flex-direction: column-reverse; align-items: stretch; padding-block: 2.6rem 3.6rem }
+  .reader aside { position: static; border-top: 1px solid var(--line); padding-top: 1.5rem; margin-top: 1.5rem }
+  .reader aside nav { margin-top: .25rem }
+  .reader-tools { gap: .7rem; padding: .5rem .85rem; font-size: .9rem }
+  .reader-tools a { font-size: .88rem; white-space: nowrap }
+}
+@media(max-width: 33rem) {
+  #reader { width: 100%; height: 100dvh; max-height: 100dvh; max-width: 100%; margin: 0; border-radius: 0 }
+  .reader-tools { padding-top: max(.5rem,env(safe-area-inset-top)) }
+}
+@media print {
+  .document .header,.document .footer,.document aside,.languages,.back-top,.skip { display: none }
+  .reader,.embedded .reader { display: block; max-width: none; width: 100%; padding: 0 }
+  .paper article { font-size: 11pt; line-height: 1.5 }
+  .paper h1 { font-size: 27pt }
+  .paper h2 { font-size: 16pt; break-after: avoid }
+  .paper p,.paper li { widows: 3; orphans: 3 }
+}
