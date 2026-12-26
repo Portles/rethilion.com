@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1728 1152" preserveAspectRatio="xMidYMid slice">
+<defs>
+<radialGradient id="bg" cx=".4" cy=".38" r=".78"><stop stop-color="#302264"/><stop offset=".5" stop-color="#16112e"/><stop offset="1" stop-color="#070814"/></radialGradient>
+<linearGradient id="light" x1="0" x2="1" y1=".7" y2=".2"><stop stop-color="#68b9ff"/><stop offset=".33" stop-color="#5449fd"/><stop offset=".62" stop-color="#775cff"/><stop offset="1" stop-color="#c594ff"/></linearGradient>
+<linearGradient id="sheen" x1=".3" y1="0" x2=".72" y2="1"><stop stop-color="#7461ff" stop-opacity=".04"/><stop offset=".45" stop-color="#748dff" stop-opacity=".26"/><stop offset=".81" stop-color="#8758ff" stop-opacity=".7"/><stop offset="1" stop-color="#efb4ff"/></linearGradient>
+<filter id="wide" x="-70%" y="-65%" width="240%" height="230%"><feGaussianBlur stdDeviation="86"/></filter>
+<filter id="soft" x="-55%" y="-55%" width="210%" height="210%"><feGaussianBlur stdDeviation="21"/></filter>
+<filter id="b"><feGaussianBlur stdDeviation="4"/></filter>
+<path id="thread" d="M-180 984C250 1010 318 214 953 236C1257 248 1347 391 1588 302Q1816 220 1859-190" />
+<path id="wave" d="M-221 995C440 1167 487 172 1121 271C1453 318 1621 514 1860 60"/>
+</defs>
+<rect width="1728" height="1152" fill="url(#bg)"/>
+<g fill="none" stroke="url(#light)">
+<use href="#thread" stroke-width="237" filter="url(#wide)" opacity=".66"/>
+<use href="#wave" stroke-width="105" filter="url(#soft)" opacity=".32"/>
+<use href="#thread" stroke-width="14" filter="url(#b)" opacity=".26"/>
+<use href="#thread" stroke-width="2" opacity=".6"/>
+</g>
+<path d="M-160 1030C448 1080 385 224 940 250C1305 268 1436 469 1870 115L1959-156Q1678 269 1394 176C847 17 667 89 474 342C238 670 169 909-160 738Z" fill="url(#sheen)" opacity=".64"/>
+<path d="M536 1442C1012 538 1511 1094 1884 533" fill="none" stroke="url(#light)" stroke-width="190" filter="url(#wide)" opacity=".29"/>
+<path d="M933 1285Q1031 1093 1368 1000T1870 593Q1642 1001 1303 1102L1290 1308Z" fill="url(#sheen)" opacity=".24"/>
+</svg>

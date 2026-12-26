@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+ <defs>
+ <linearGradient id="body" x2=".92" y2="1"><stop stop-color="#696c75"/><stop offset=".2" stop-color="#393e46"/><stop offset=".46" stop-color="#24262b"/><stop offset="1" stop-color="#090b0e"/></linearGradient>
+ <linearGradient id="side" x2="0" y2="1"><stop stop-color="#292c38"/><stop offset=".4" stop-color="#090c11"/><stop offset=".88" stop-color="#2e3339"/><stop offset="1" stop-color="#040407"/></linearGradient>
+ <linearGradient id="glass" x2=".86" y2="1"><stop stop-color="#929999" stop-opacity=".45"/><stop offset=".52" stop-color="#b9d6df" stop-opacity=".04"/><stop offset=".56" stop-color="#dff3ff" stop-opacity=".25"/><stop offset="1" stop-color="#c1c0ca" stop-opacity=".04"/></linearGradient>
+ <linearGradient id="white" x2=".92" y2=".28"><stop stop-color="#7f848f"/><stop offset=".14" stop-color="#ccd0d8"/><stop offset=".47" stop-color="white"/><stop offset=".67" stop-color="#f9fafb"/><stop offset="1" stop-color="#c9cdd9"/></linearGradient>
+ <radialGradient id="pod" cx=".31" cy=".28" r=".82"><stop stop-color="#fff"/><stop offset=".4" stop-color="#faf9fa"/><stop offset=".87" stop-color="#c4c7d1"/><stop offset="1" stop-color="#9ca0ac"/></radialGradient>
+ <pattern id="mesh" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#42474d"/><circle cx="2" cy="2" r="1.45" fill="#11151a"/></pattern>
+ <filter id="shadow" x="-60%" y="-50%" width="230%" height="240%"><feDropShadow dx="0" dy="6" stdDeviation="5" flood-opacity=".48"/></filter>
+ </defs><g filter="url(#shadow)"><g transform="rotate(11 60 60)">
+<path d="M19 77C9 6 102-15 100 67" fill="none" stroke="url(#side)" stroke-width="13"/>
+<path d="M17 64C18 5 98-6 102 60" fill="none" stroke="#7f838a" stroke-width="2.8"/>
+<path d="M24 41C37 12 69 3 90 29" fill="none" stroke="url(#body)" stroke-width="14"/>
+<g transform="rotate(-16 30 76)"><rect x="26" y="51" width="25" height="53" rx="12" fill="#12141b" stroke="#4c5259"/><rect x="14" y="52" width="23" height="52" rx="11" fill="url(#body)" stroke="#62666d"/></g>
+<g transform="rotate(16 82 77)"><rect x="53" y="48" width="44" height="63" rx="22" fill="#0d1016"/><rect x="62" y="47" width="43" height="62" rx="22" fill="url(#body)" stroke="#6a6d75"/><rect x="68" y="49" width="37" height="58" rx="19" fill="url(#body)"/><path d="M83 40v19" stroke="#4c4f58" stroke-width="9"/><path d="M83 85h9" stroke="#0a0a0b" stroke-width="2"/></g></g></g></svg>

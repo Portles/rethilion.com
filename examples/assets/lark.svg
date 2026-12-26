@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+ <defs>
+ <linearGradient id="body" x2=".92" y2="1"><stop stop-color="#696c75"/><stop offset=".2" stop-color="#393e46"/><stop offset=".46" stop-color="#24262b"/><stop offset="1" stop-color="#090b0e"/></linearGradient>
+ <linearGradient id="side" x2="0" y2="1"><stop stop-color="#292c38"/><stop offset=".4" stop-color="#090c11"/><stop offset=".88" stop-color="#2e3339"/><stop offset="1" stop-color="#040407"/></linearGradient>
+ <linearGradient id="glass" x2=".86" y2="1"><stop stop-color="#929999" stop-opacity=".45"/><stop offset=".52" stop-color="#b9d6df" stop-opacity=".04"/><stop offset=".56" stop-color="#dff3ff" stop-opacity=".25"/><stop offset="1" stop-color="#c1c0ca" stop-opacity=".04"/></linearGradient>
+ <linearGradient id="white" x2=".92" y2=".28"><stop stop-color="#7f848f"/><stop offset=".14" stop-color="#ccd0d8"/><stop offset=".47" stop-color="white"/><stop offset=".67" stop-color="#f9fafb"/><stop offset="1" stop-color="#c9cdd9"/></linearGradient>
+ <radialGradient id="pod" cx=".31" cy=".28" r=".82"><stop stop-color="#fff"/><stop offset=".4" stop-color="#faf9fa"/><stop offset=".87" stop-color="#c4c7d1"/><stop offset="1" stop-color="#9ca0ac"/></radialGradient>
+ <pattern id="mesh" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#42474d"/><circle cx="2" cy="2" r="1.45" fill="#11151a"/></pattern>
+ <filter id="shadow" x="-60%" y="-50%" width="230%" height="240%"><feDropShadow dx="0" dy="6" stdDeviation="5" flood-opacity=".48"/></filter>
+ </defs><g filter="url(#shadow)"><g transform="rotate(-15 60 60)"><ellipse cx="65" cy="61" rx="45" ry="43" fill="url(#side)" stroke="#595d69" stroke-width="1.5"/>
+<circle cx="58" cy="60" r="43" fill="url(#body)" stroke="#a2a3a9" stroke-width="1.8"/>
+<circle cx="58" cy="60" r="38" fill="#23252a" stroke="#090c10" stroke-width="2"/>
+<circle cx="58" cy="60" r="36" fill="url(#body)" stroke="#606368"/>
+<path d="M40 62l9-18h8l-9 18zm18-3 8-15h8L57 76h-8l7-13zm5 17 9-17h8l-9 17z" fill="#dededc"/>
+<rect x="50" y="22" width="13" height="3" rx="1.5" fill="#7bbfee"/></g></g></svg>

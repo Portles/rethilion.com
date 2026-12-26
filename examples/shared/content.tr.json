@@ -1,0 +1,113 @@
+{
+  "nav": [
+    ["scan", "Tarama", "radar"],
+    ["history", "Geçmiş", "history"],
+    ["guide", "Kılavuz", "book"]
+  ],
+  "methods": [
+    ["bluetooth", "Bluetooth", "bluetooth"],
+    ["audio", "Ses düzeyi", "wave"],
+    ["manual", "Elle ara", "checklist"]
+  ],
+  "labels": {
+    "access": "Erişilebilirlik",
+    "settings": "Ayarlar",
+    "filters": "Cihazları filtrele ve sırala",
+    "close": "Kapat",
+    "found": "Mikrofonu buldum",
+    "pause": "Taramayı duraklat",
+    "resume": "Taramayı sürdür",
+    "again": "Yeniden tara",
+    "stop": "Aramayı bitir",
+    "demo": "Demo"
+  },
+  "scenes": [
+    ["near", "Yakın cihazlar", "Örnek Bluetooth sinyallerini incele."],
+    ["empty", "Cihaz görünmüyor", "Tarama sürüyor, ancak ilan alınmıyor."],
+    ["denied", "Bluetooth izni yok", "İzin olmadan diğer yöntemleri dene."],
+    ["usb", "Alıcı bağlı", "USB alıcısında doğru girişle ölçüm yap."],
+    ["remote", "Uzaktaki alıcı", "Paylaşılan kanal düzeyini karşılaştır."],
+    ["offline", "Alıcıya erişilemiyor", "Ses iletimi hakkında güncel bilgi yok."],
+    ["internal", "Yerel kayıt veya kapalı cihaz", "Radyo sinyali olmadan odanı kontrol et."]
+  ],
+  "devices": [
+    {
+      "id": "dji",
+      "name": "DJI Mic 2",
+      "type": "Yaka mikrofonu",
+      "mic": true,
+      "rssi": -42,
+      "angle": 48,
+      "radius": 68
+    },
+    {
+      "id": "rode",
+      "name": "RØDE Wireless GO II",
+      "type": "Kablosuz mikrofon",
+      "mic": true,
+      "rssi": -57,
+      "angle": 242,
+      "radius": 96
+    },
+    {
+      "id": "pods",
+      "name": "AirPods Pro",
+      "type": "Kulaklık",
+      "mic": false,
+      "rssi": -64,
+      "angle": 138,
+      "radius": 118
+    },
+    {
+      "id": "lark",
+      "name": "Hollyland LARK M2",
+      "type": "Yaka mikrofonu",
+      "mic": true,
+      "rssi": -73,
+      "angle": 318,
+      "radius": 138
+    },
+    {
+      "id": "sony",
+      "name": "Sony WH-1000XM5",
+      "type": "Kulaklık",
+      "mic": false,
+      "rssi": -86,
+      "angle": 83,
+      "radius": 160
+    }
+  ],
+  "zones": [
+    "Kanepe ve minderler",
+    "Masa ve çekmeceler",
+    "Çanta ve kıyafetler",
+    "Yatak ve örtüler",
+    "Şarj kutusu ve kablolar"
+  ],
+  "guide": [
+    {
+      "icon": "radar",
+      "name": "Sinyali bul",
+      "speech": "Bluetooth taramasında kendi cihazını listeden seç.",
+      "description": "Mor halkaların yanında cihaz adları ve sinyal çubukları var. Noktalar yön göstermez."
+    },
+    {
+      "icon": "bars",
+      "name": "Bölgeleri karşılaştır",
+      "speech": "İki farklı noktada dur. Daha güçlü sinyal aldığın yeri tekrar kontrol et.",
+      "description": "Dört dolu çubuk, tek dolu çubuktan daha güçlü sinyali gösteriyor."
+    },
+    {
+      "icon": "wave",
+      "name": "Alıcıyı kullan",
+      "speech": "Alıcın varsa doğru kanalı seç. Her bölgede aynı sesi çıkar ve seviyeyi karşılaştır.",
+      "description": "Seviye göstergesi, seçilen alıcı kanalının sesini yatay çubuklarla gösteriyor."
+    },
+    {
+      "icon": "checklist",
+      "name": "Sessiz cihazı ara",
+      "speech": "Sinyal alamıyorsan elle aramaya geç. Mikrofonu gördüğünde aramayı tamamla.",
+      "description": "Bölge listesindeki onay işaretleri, kontrol ettiğin yerleri gösteriyor."
+    }
+  ]
+}
