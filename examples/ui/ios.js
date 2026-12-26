@@ -1,7 +1,10 @@
 import { btn } from './common.js';
 import { icon } from './icons.js';
 const previews = [
-  ['tarama', 'Bluetooth taraması', 'Radar, cihaz listesi ve taramayı duraklatma düğmesi.'],
+  ['tarama', 'Classic · Bluetooth', 'Radar, cihaz listesi ve taramayı duraklatma düğmesi.'],
+  ['pro', 'Pro · Sinyal grafiği', 'Son 20 örnek, en düşük, ortalama ve en yüksek sinyal düzeyleri ve referans düğmesi.'],
+  ['pro-ses', 'Pro · Bölge karşılaştırması', 'USB alıcısında iki ölçüm arasında 31 dB fark görülüyor.'],
+  ['pro-elle', 'Pro · Kalan bölgeler', 'Yüzde 40 tamamlandı. Filtre ile kalan üç bölge gösterilebilir.'],
   ['cihaz', 'Cihaz ayrıntısı', 'Sinyal düzeyi, ses iletimi ve kayıt durumu birbirinden ayrı gösterilir.'],
   ['ses', 'Ses düzeyi', 'USB alıcısı seçili. İki bölgenin örnek ölçümleri karşılaştırılıyor.'],
   ['elle', 'Elle arama', 'Beş bölgenin ikisi kontrol edilmiş. Yeni bölge eklemek mümkün.'],

@@ -1,6 +1,6 @@
 import { icon, bars } from './icons.js';
 import { slider, btn, ib, field, check, art } from './common.js';
-import { strength, strengthName } from '../domain/model.js';
+import { strength, strengthName } from '../domain/model.js?v=2';
 const actions = (html) => `<div class="actions end">${html}</div>`;
 function sheet(c, title, body) {
   return `<div class="sheethead"><h2 id="sheetTitle">${title}</h2>${ib('close', 'close', c.labels.close)}</div><div class="sheetbody stack">${body}</div>`;
@@ -93,6 +93,7 @@ export function modal(id, s, c) {
  <label class="field" for="rssi">Demo sinyalini değiştir</label>${slider(`<input type="range" id="rssi" value="${s.rssi}" min="-95" max="-30" aria-valuetext="${s.rssi} dBm">`, 'rssi', 'Demo sinyalini')}<div class="ends"><span>Zayıf</span><span>Güçlü</span></div></div>
  <p id="trend">Konumunu değiştirirken aynı cihazın sinyalini karşılaştır. Yön ve mesafe gösterilmez.</p>
  <div class="row"><span>Ses iletimi</span><strong>Bilinmiyor</strong></div><div class="row"><span>Yerel kayıt</span><strong>Bilinmiyor</strong></div>` +
+          (s.pro ? btn('watch', icon('wave') + 'Grafikte izle', 'soft') : '') +
           (d.mic
             ? btn('found', icon('check') + c.labels.found, 'primary')
             : btn('close', 'Listeye dön', 'primary')) +

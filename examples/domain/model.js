@@ -65,3 +65,25 @@ export function addZone(zones, title) {
     return zones;
   return [...zones, { title: text, done: false }];
 }
+
+// Replay the same bounded demo recording as SwiftUI. No sensor access or sample storage.
+export function traceFor(device, elapsed, offsets) {
+  if (!Array.isArray(offsets) || offsets.length < 20 || !offsets.every((v) => Number.isInteger(v) && Math.abs(v) <= 3))
+    return Array(20).fill(device.rssi);
+  const start = (elapsed + Math.abs(device.rssi) * 3) % offsets.length;
+  return Array.from({ length: 20 }, (_, i) => device.rssi + offsets[(start + i) % offsets.length]);
+}
+
+export function stats(values) {
+  if (!values.length) return null;
+  const low = Math.min(...values), high = Math.max(...values);
+  return {
+    low, high, spread: high - low,
+    mean: (values.reduce((sum, n) => sum + n, 0) / values.length).toLocaleString('tr-TR', {
+      maximumFractionDigits: 1,
+    }),
+  };
+}
+export function trackedDevice(s, list) {
+  return list.find((d) => d.id === s.tracked) ?? list[0];
+}

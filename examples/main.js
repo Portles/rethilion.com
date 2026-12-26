@@ -1,8 +1,9 @@
-import { ios } from './ui/ios.js';
+import { ios } from './ui/ios.js?v=2';
 import { btn, ib } from './ui/common.js';
 import { icon, bars } from './ui/icons.js';
-import { scan, history as historyPage, guide } from './ui/pages.js';
-import { modal } from './ui/sheets.js';
+import { readings } from './ui/analysis.js';
+import { signal, scan, history as historyPage, guide } from './ui/pages.js?v=2';
+import { modal } from './ui/sheets.js?v=2';
 import {
   normalizedPrefs,
   duration,
@@ -12,7 +13,10 @@ import {
   sample,
   strength,
   strengthName,
-} from './domain/model.js';
+  devicesFor,
+  trackedDevice,
+  traceFor,
+} from './domain/model.js?v=2';
 
 import { Narrator } from './domain/narrator.js';
 const narrator = new Narrator();
@@ -33,7 +37,7 @@ const write = (key, o) => {
     return false;
   }
 };
-const load = async (path) => (await fetch('./shared/' + path + '.json')).json();
+const load = async (path) => (await fetch('./shared/' + path + '.json?v=2')).json();
 const root = document.documentElement,
   main = $('#main'),
   dialog = $('#sheet');
@@ -45,6 +49,10 @@ const media = {
 };
 const defaults = () => ({
   scenario: 'near',
+  bluetoothScene: 'near',
+  tracked: null,
+  reference: null,
+  onlyPending: false,
   method: 'bluetooth',
   sort: 'signal',
   filter: 'all',
@@ -55,8 +63,10 @@ const defaults = () => ({
   zones: c.zones.map((title) => ({ title, done: false })),
 });
 const cache = read('history', []);
+const modeLink = new URLSearchParams(location.search).get('mode');
 const s = {
   ...defaults(),
+  pro: modeLink === 'pro' || (modeLink !== 'classic' && read('mode') === 'pro'),
   page: 'scan',
   step: 0,
   prefs: normalizedPrefs(read('prefs', {})),
@@ -126,7 +136,7 @@ function followURL() {
   else {
     s.page = 'scan';
     if (s.method !== key)
-      s.scenario = key === 'bluetooth' ? 'near' : key === 'manual' ? 'internal' : s.audio.source;
+      s.scenario = key === 'bluetooth' ? s.bluetoothScene : key === 'manual' ? 'internal' : s.audio.source;
     s.method = key;
   }
   render('top');
@@ -140,8 +150,11 @@ function render(focus) {
     guide: 'Arama kılavuzu',
     ios: 'iOS tasarımları',
   }[s.page];
-  document.title = 'Sona — ' + heading;
-  $('#top').innerHTML = `<div class="navwrap"><div class="brand"><img src="assets/sona.svg" alt="">Sona</div>
+  document.title = 'Sona — ' + heading + (s.page === 'scan' && s.pro ? ' · Pro' : '');
+  const demo = s.page === 'scan'
+    ? btn('demo', icon('flask', 16) + c.labels.demo + icon('down', 14), 'demo', { 'aria-label': 'Demo senaryosu seç', 'aria-haspopup': 'dialog' })
+    : '';
+  $('#top').innerHTML = `<div class="navwrap"><div class="identity"><div class="brand"><img src="assets/sona.svg" alt="">Sona</div>${demo}</div>
  <nav aria-label="Ana menü">${c.nav.map(([id, t, i]) => btn('nav:' + id, icon(i) + t, 'navbtn', { 'aria-current': s.page === id ? 'page' : undefined })).join('')}</nav>
  <div class="tools"><a class="glass-link" title="iOS tasarımları" aria-label="iOS tasarımları" href="#ios">${icon('phone', 19)}<span>iOS</span></a>${ib('access', 'access', c.labels.access)}${ib('settings', 'gear', c.labels.settings)}</div></div>`;
   main.innerHTML = { scan, history: historyPage, guide, ios }[s.page](s, c);
@@ -181,7 +194,7 @@ function method(v) {
   close();
   s.page = 'scan';
   s.method = v;
-  s.scenario = v === 'bluetooth' ? 'near' : v === 'manual' ? 'internal' : s.audio.source;
+  s.scenario = v === 'bluetooth' ? s.bluetoothScene : v === 'manual' ? 'internal' : s.audio.source;
   render('[data-do="method:' + v + '"]');
   announce(c.methods.find((row) => row[0] === v)[1] + ' seçildi.');
 }
@@ -191,8 +204,9 @@ function chooseScene(v) {
   s.method = v === 'internal' ? 'manual' : ['usb', 'remote', 'offline'].includes(v) ? 'audio' : 'bluetooth';
   s.scenario = v;
   if (s.method === 'audio') s.audio = changeSource(s.audio, v);
+  s.tracked = s.reference = null;
   if (s.method === 'bluetooth')
-    Object.assign(s, { running: true, elapsed: 0, filter: 'all', sort: 'signal' });
+    Object.assign(s, { bluetoothScene: v, running: v !== 'denied', elapsed: 0, filter: 'all', sort: 'signal' });
   render('top');
   announce(c.scenes.find((scene) => scene[0] === v)[1]);
 }
@@ -266,6 +280,29 @@ function storePrefs() {
   apply();
   if (!write('prefs', s.prefs)) announce('Tercihler yalnızca bu oturumda etkin.');
 }
+function switchMode(pro) {
+  if (s.pro === pro) return;
+  const draft = $('input[name=place]')?.value;
+  s.pro = pro;
+  const mode = pro ? 'pro' : 'classic';
+  const url = new URL(location.href);
+  if (url.searchParams.has('mode')) {
+    url.searchParams.set('mode', mode);
+    history.replaceState(null, '', url);
+  }
+  const saved = write('mode', mode);
+  render('[data-do="mode:' + mode + '"]');
+  if (draft && $('input[name=place]')) $('input[name=place]').value = draft;
+  announce((pro ? 'Pro' : 'Classic') + ' modu seçildi.' + (saved ? '' : ' Yalnızca bu oturumda etkin.'));
+}
+function watch(id) {
+  if (s.reference?.id !== id) s.reference = null;
+  s.tracked = id;
+  close();
+  render('#track');
+  $('#track')?.scrollIntoView({block: 'nearest'});
+  announce($('#track')?.selectedOptions[0]?.textContent + ' izleniyor.');
+}
 listen('click', (e) => {
   const b = e.target.closest('[data-do]');
   if (!b) return;
@@ -302,6 +339,26 @@ listen('click', (e) => {
       if (v === s.method && s.page === 'scan' && !dialog.open) return;
       method(v);
       break;
+    case 'mode':
+      switchMode(v === 'pro');
+      break;
+    case 'pending':
+      s.onlyPending = !s.onlyPending;
+      render('[data-do=pending]');
+      break;
+    case 'watch':
+      watch(s.target.id);
+      break;
+    case 'reference': {
+      const d = trackedDevice(s, devicesFor(c.devices, s));
+      if (!d) break;
+      s.tracked = d.id;
+      s.reference = s.reference?.id === d.id ? null :
+        { id: d.id, value: traceFor(d, s.elapsed, c.signalOffsets).at(-1) };
+      render('[data-do=reference]');
+      announce(s.reference ? 'Referans alındı. ' + s.reference.value + ' dBm.' : 'Referans silindi.');
+      break;
+    }
     case 'pause':
       s.running = !s.running;
       render('[data-do=pause]');
@@ -309,6 +366,7 @@ listen('click', (e) => {
       break;
     case 'device':
       s.target = c.devices.find((d) => d.id === v);
+      if (s.pro) s.target = { ...s.target, rssi: traceFor(s.target, s.elapsed, c.signalOffsets).at(-1) };
       s.rssi = s.target.rssi;
       open('device');
       break;
@@ -357,6 +415,7 @@ listen('click', (e) => {
 });
 listen('change', (e) => {
   const input = e.target;
+  if (input.id === 'track') return watch(input.value);
   if (input.tagName === 'SELECT')
     input.parentNode.querySelector('.value').textContent = input.selectedOptions[0]?.textContent ?? '';
   if (input.dataset.pref) {
@@ -371,7 +430,7 @@ listen('change', (e) => {
   }
   if (input.dataset.zone !== undefined) {
     s.zones[+input.dataset.zone].done = input.checked;
-    render('[data-zone="' + input.dataset.zone + '"]');
+    render(s.pro && s.onlyPending ? '[data-do=pending]' : '[data-zone="' + input.dataset.zone + '"]');
     announce(s.zones.filter((z) => z.done).length + ' bölge kontrol edildi.');
   }
   if (input.id === 'source') {
@@ -408,6 +467,7 @@ listen('submit', (e) => {
   if (form.id === 'filters') {
     s.sort = $('#sort').value;
     s.filter = $('#filter').value;
+    if (!devicesFor(c.devices, s).some((d) => d.id === s.tracked)) s.tracked = s.reference = null;
     close();
     render('[data-do=filters]');
     announce($('.count').textContent + ' cihaz listelendi.');
@@ -435,8 +495,19 @@ listen('submit', (e) => {
 });
 setInterval(() => {
   const clock = $('#clock');
-  if (!document.hidden && !dialog.open && clock && s.running && s.scenario !== 'denied')
-    clock.textContent = duration(++s.elapsed);
+  if (document.hidden || dialog.open || !clock || !s.running || s.scenario === 'denied') return;
+  clock.textContent = duration(++s.elapsed);
+  const panel = $('#readings');
+  if (!panel) return;
+  const list = devicesFor(c.devices, s);
+  const device = trackedDevice(s, list);
+  if (!device) return;
+  // Retain the picker, button focus and scroll position while updating the demo.
+  panel.innerHTML = readings(s, device, c.signalOffsets);
+  for (const d of list) {
+    const el = $('[data-do="device:' + d.id + '"] .signal');
+    if (el) el.outerHTML = signal({ ...d, rssi: traceFor(d, s.elapsed, c.signalOffsets).at(-1) });
+  }
 }, 1000);
 listen('visibilitychange', () => {
   if (document.hidden) stopSpeech();
