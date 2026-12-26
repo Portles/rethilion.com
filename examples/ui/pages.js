@@ -1,7 +1,6 @@
-import { icon, bars } from './icons.js';
-import { analysis, referenceButton, viewSwitcher, audioStats } from './analysis.js';
+import { icon, bars } from './icons.js?v=3';
 import { radar } from './radar.js';
-import { slider, btn, ib, safe, title, empty, art, field, check } from './common.js';
+import { slider, btn, ib, safe, title, empty, art, field, check } from './common.js?v=3';
 import {
   strength,
   strengthName,
@@ -10,16 +9,14 @@ import {
   sourceName,
   canMeasure,
   strongest,
-  trackedDevice,
-  traceFor,
-} from '../domain/model.js?v=2';
-export const signal = (d) =>
+} from '../domain/model.js?v=3';
+const signal = (d) =>
   `<span class="signal s${strength(d.rssi)}"><span class="sr">${strengthName(d.rssi)} sinyal. </span>${bars(strength(d.rssi))}<span>${d.rssi} <span class="unit">dBm</span></span></span>`;
-const card = (d, watched) =>
+const card = (d) =>
   btn(
     'device:' + d.id,
-    `${art(d)}<span class="item-copy"><strong>${d.name}</strong><small>${watched ? 'İzleniyor · ' : ''}${d.type}</small></span>${signal(d)}${icon('next', 16)}`,
-    watched ? 'device watched' : 'device',
+    `${art(d)}<span class="item-copy"><strong>${d.name}</strong><small>${d.type}</small></span>${signal(d)}${icon('next', 16)}`,
+    'device',
   );
 const otherMethods = () =>
   `<div class="hint"><div class="intro">${icon('bulb', 22)}<span>Mikrofonun listede yok mu?</span></div>${btn('help', 'Diğer yöntemleri gör' + icon('arrow', 18), 'link')}</div>`;
@@ -27,12 +24,8 @@ function bluetooth(s, c) {
   const list = devicesFor(c.devices, s);
   const denied = s.scenario === 'denied',
     running = s.running && !denied;
-  const watched = s.pro && trackedDevice(s, list);
   const inner = list.length
-    ? list.map((d) => card(
-        s.pro ? { ...d, rssi: traceFor(d, s.elapsed, c.signalOffsets).at(-1) } : d,
-        watched?.id === d.id,
-      )).join('')
+    ? list.map(card).join('')
     : denied
       ? empty(
           'bluetooth',
@@ -55,10 +48,10 @@ function bluetooth(s, c) {
           );
   const status = denied ? 'İzin gerekli' : running ? 'Taranıyor' : 'Duraklatıldı';
   return `<div class="scanner grid">
-  <section class="panel scope ${watched ? 'measuring' : ''} ${running ? 'active' : ''}" aria-label="Bluetooth taraması">
+  <section class="panel scope ${running ? 'active' : ''}" aria-label="Bluetooth taraması">
    <div class="scopeHead"><span class="status"><i></i>${status}</span><span class="time" role="timer" aria-label="Tarama süresi">${icon('timer', 17)}<span id="clock">${duration(s.elapsed)}</span></span></div>
-   ${watched ? analysis(s, c, list, watched) : `<div class="plot">${denied ? empty('bluetooth', 'Bluetooth kapalı', 'Bu senaryoda Bluetooth kullanılamıyor.', '', 2) : radar(list, running)}</div>`}
-   <div class="control-row">${watched ? referenceButton(s, watched) : ''}${denied ? btn('method:manual', icon('checklist') + 'Elle ara', 'primary') : btn('pause', icon(running ? 'pause' : 'play', 19) + (running ? c.labels.pause : c.labels.resume), 'primary', { 'aria-controls': 'devices' })}</div>
+   <div class="plot">${denied ? empty('bluetooth', 'Bluetooth kapalı', 'Bu senaryoda Bluetooth kullanılamıyor.', '', 2) : radar(list, running)}</div>
+   <div class="control-row">${denied ? btn('method:manual', icon('checklist') + 'Elle ara', 'primary') : btn('pause', icon(running ? 'pause' : 'play', 19) + (running ? c.labels.pause : c.labels.resume), 'primary', { 'aria-controls': 'devices' })}</div>
   </section>
   <section class="panel results" id="devices" aria-labelledby="list-title">
    <div class="resultsHead"><h2 id="list-title">Bulunan cihazlar <span class="count">${list.length}</span></h2>
@@ -91,7 +84,6 @@ function audio(s, c) {
      : `<div class="warning">${icon('info')}<p>${warn[a.source]}</p></div>${btn('method:manual', 'Elle aramaya geç', 'soft')}`
  }
  </section><section class="panel pad stack"><h2>Ölçümler <span class="count">${a.levels.length}</span></h2>
- ${s.pro && can ? audioStats(a.levels) : ''}
  ${best ? `<p>En güçlü ölçüm <strong>${safe(best.zone)}</strong> bölgesinde. ${a.levels.length < 2 ? 'Başka bir noktayla karşılaştır.' : 'Sonucu ikinci turda kontrol et.'}</p>${a.levels.map((l, i) => `<div class="row"><span>${safe(l.zone)}</span><strong>${l.value} dBFS</strong>${ib('del:' + i, 'close', safeLabel(l.zone, i))}</div>`).join('')}` : empty('wave', 'Henüz ölçüm yok', 'Farklı bölgelerdeki örnek ses düzeylerini burada karşılaştır.', '')}
  ${doneButtons(c)}</section></div>`;
 }
@@ -100,14 +92,9 @@ function safeLabel(zone, i) {
 }
 function manual(s, c) {
   const n = s.zones.filter((z) => z.done).length;
-  const onlyPending = s.pro && s.onlyPending;
-  const left = s.zones.length - n;
   return `<div class="grid plain"><section class="panel pad stack"><h2>Arama bölgeleri <span class="count">${n}/${s.zones.length}</span></h2>
  <progress max="${s.zones.length}" value="${n}" aria-label="Kontrol edilen bölgeler"></progress>
- ${s.pro ? `<div class="levelhead"><strong>%${Math.round(100 * n / s.zones.length)} tamamlandı</strong>
-  ${btn('pending', icon(onlyPending ? 'check' : 'filter', 17) + 'Kalanlar (' + left + ')', 'soft', { 'aria-pressed': onlyPending })}</div>` : ''}
- ${onlyPending && !left ? '<p>Listede kontrol edilmemiş bölge kalmadı.</p>' : ''}
- <div>${s.zones.map((z, i) => onlyPending && z.done ? '' : `<label class="zone"><input type="checkbox" data-zone="${i}" ${z.done ? 'checked' : ''}><span>${safe(z.title)}</span></label>`).join('')}</div>
+ <div>${s.zones.map((z, i) => `<label class="zone"><input type="checkbox" data-zone="${i}" ${z.done ? 'checked' : ''}><span>${safe(z.title)}</span></label>`).join('')}</div>
  <form id="zone" class="stack"><label class="field">Yeni bölge<input name="place" placeholder="Ör. Kitaplık" maxlength="60" required autocomplete="off"></label><button class="soft">${icon('plus')} Bölge ekle</button></form></section>
  <section class="panel pad stack"><span class="emblem">${icon('search', 30)}</span>
  <h2>${n === s.zones.length ? 'Tüm bölgeler kontrol edildi' : 'Sinyal olmadan ara'}</h2>
@@ -117,7 +104,7 @@ function manual(s, c) {
 }
 export function scan(s, c) {
   const seg = `<div role="group" aria-label="Arama yöntemi" class="methods">${c.methods.map(([id, t, i]) => btn('method:' + id, icon(i, 19) + t, '', { 'aria-pressed': s.method === id })).join('')}</div>`;
-  return `<div class="pagehead">${title('Mikrofon ara', viewSwitcher(s.pro))}${seg}</div>${{ bluetooth, audio, manual }[s.method](s, c)}`;
+  return `<div class="pagehead">${title('Mikrofon ara', btn('subscribe', icon('lock', 15) + 'Sona Pro', 'unlock', { 'aria-label': 'Sona Pro’yu incele', 'aria-haspopup': 'dialog' }))}${seg}</div>${{ bluetooth, audio, manual }[s.method](s, c)}`;
 }
 export function history(s, c) {
   const items = s.history;
@@ -152,7 +139,7 @@ export function guide(s, c) {
  ${check('description', 'Sesli betimleme', s.prefs.description)}${check('captions', 'Altyazılar', s.prefs.captions)}
  ${btn('speak', icon('speaker') + 'Adımı dinle', 'soft')}<p id="speechStatus" hidden></p>
  <details><summary>Yazılı anlatım</summary>${c.guide.map((q, i) => `<h3>${i + 1}. ${q.name}</h3><p>${q.speech} ${q.description}</p>`).join('')}</details>
- <details><summary>Pro modunu nasıl kullanırım?</summary><p>Bluetooth’ta cihaz adından bir hedef seç. Grafik son 20 örneği gösterir. Referans al düğmesiyle bir noktadaki sinyali işaretle. Başka bir noktada kaç dB değiştiğini oku. Ses düzeyinde iki ölçümü karşılaştırabilir, elle aramada kalan bölgeleri süzebilirsin. Tüm sinyaller örnektir.</p></details>
+ <details><summary>Sona Pro nasıl açılır?</summary><p>iOS uygulamasında etkin abonelik doğrulandığında Pro otomatik açılır. Bu web demosunda yalnızca örnek ekranları inceleyebilirsin.</p></details>
  <details><summary>Radar neyi gösterir?</summary><p>Her nokta bir demo cihazına karşılık gelir. Yön ve mesafe temsilidir. Sinyalin güçlenmesi görünen cihazın kayıt yaptığı anlamına gelmez.</p></details>
  <details><summary>Gerçek cihaz aranıyor mu?</summary><p>Bu demo örnek veriler kullanır. Telefonun mikrofonuna ve Bluetooth’a erişmez.</p></details>
  </section></div>`;

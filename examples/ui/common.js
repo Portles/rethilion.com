@@ -1,4 +1,4 @@
-import { icon } from './icons.js';
+import { icon } from './icons.js?v=3';
 export const safe = (v) =>
   String(v)
     .replaceAll('&', '&amp;')

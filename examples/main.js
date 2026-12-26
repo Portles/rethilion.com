@@ -1,9 +1,9 @@
-import { ios } from './ui/ios.js?v=2';
-import { btn, ib } from './ui/common.js';
-import { icon, bars } from './ui/icons.js';
-import { readings } from './ui/analysis.js';
-import { signal, scan, history as historyPage, guide } from './ui/pages.js?v=2';
-import { modal } from './ui/sheets.js?v=2';
+import { ios } from './ui/ios.js?v=3';
+import { btn, ib } from './ui/common.js?v=3';
+import { icon, bars } from './ui/icons.js?v=3';
+import { feature, preview } from './ui/preview.js?v=3';
+import { scan, history as historyPage, guide } from './ui/pages.js?v=3';
+import { modal } from './ui/sheets.js?v=3';
 import {
   normalizedPrefs,
   duration,
@@ -13,10 +13,7 @@ import {
   sample,
   strength,
   strengthName,
-  devicesFor,
-  trackedDevice,
-  traceFor,
-} from './domain/model.js?v=2';
+} from './domain/model.js?v=3';
 
 import { Narrator } from './domain/narrator.js';
 const narrator = new Narrator();
@@ -37,7 +34,7 @@ const write = (key, o) => {
     return false;
   }
 };
-const load = async (path) => (await fetch('./shared/' + path + '.json?v=2')).json();
+const load = async (path) => (await fetch('./shared/' + path + '.json')).json();
 const root = document.documentElement,
   main = $('#main'),
   dialog = $('#sheet');
@@ -50,9 +47,6 @@ const media = {
 const defaults = () => ({
   scenario: 'near',
   bluetoothScene: 'near',
-  tracked: null,
-  reference: null,
-  onlyPending: false,
   method: 'bluetooth',
   sort: 'signal',
   filter: 'all',
@@ -63,10 +57,17 @@ const defaults = () => ({
   zones: c.zones.map((title) => ({ title, done: false })),
 });
 const cache = read('history', []);
-const modeLink = new URLSearchParams(location.search).get('mode');
+// Legacy links can present screenshots only. Web storage never grants access.
+const entry = new URL(location.href);
+const previewRequested = entry.searchParams.get('mode') === 'pro' || entry.hash === '#pro';
+if (entry.searchParams.has('mode') || entry.hash === '#pro') {
+  entry.searchParams.delete('mode');
+  if (entry.hash === '#pro') entry.hash = 'tarama';
+  history.replaceState(null, '', entry);
+}
+try { localStorage.removeItem('sona.mode'); } catch { /* Storage can be unavailable. */ }
 const s = {
   ...defaults(),
-  pro: modeLink === 'pro' || (modeLink !== 'classic' && read('mode') === 'pro'),
   page: 'scan',
   step: 0,
   prefs: normalizedPrefs(read('prefs', {})),
@@ -150,7 +151,7 @@ function render(focus) {
     guide: 'Arama kılavuzu',
     ios: 'iOS tasarımları',
   }[s.page];
-  document.title = 'Sona — ' + heading + (s.page === 'scan' && s.pro ? ' · Pro' : '');
+  document.title = 'Sona — ' + heading;
   const demo = s.page === 'scan'
     ? btn('demo', icon('flask', 16) + c.labels.demo + icon('down', 14), 'demo', { 'aria-label': 'Demo senaryosu seç', 'aria-haspopup': 'dialog' })
     : '';
@@ -164,7 +165,8 @@ function render(focus) {
 function open(id) {
   if (!dialog.open) opener = document.activeElement?.closest('button');
   sheet = id;
-  dialog.innerHTML = modal(id, s, c) + '<div id="sheetMessage" role="status" class="sr"></div>';
+  dialog.classList.toggle('showcase', id === 'subscribe');
+  dialog.innerHTML = (id === 'subscribe' ? preview(s.method) : modal(id, s, c)) + '<div id="sheetMessage" role="status" class="sr"></div>';
   if (!dialog.open) dialog.showModal();
   dialog.scrollTop = 0;
   $('#sheetTitle').tabIndex = -1;
@@ -173,6 +175,7 @@ function open(id) {
 function close() {
   if (!dialog.open) return;
   dialog.close();
+  dialog.classList.remove('showcase');
   sheet = '';
   dialog.innerHTML = '';
   if (s.page === 'guide')
@@ -204,7 +207,6 @@ function chooseScene(v) {
   s.method = v === 'internal' ? 'manual' : ['usb', 'remote', 'offline'].includes(v) ? 'audio' : 'bluetooth';
   s.scenario = v;
   if (s.method === 'audio') s.audio = changeSource(s.audio, v);
-  s.tracked = s.reference = null;
   if (s.method === 'bluetooth')
     Object.assign(s, { bluetoothScene: v, running: v !== 'denied', elapsed: 0, filter: 'all', sort: 'signal' });
   render('top');
@@ -280,29 +282,6 @@ function storePrefs() {
   apply();
   if (!write('prefs', s.prefs)) announce('Tercihler yalnızca bu oturumda etkin.');
 }
-function switchMode(pro) {
-  if (s.pro === pro) return;
-  const draft = $('input[name=place]')?.value;
-  s.pro = pro;
-  const mode = pro ? 'pro' : 'classic';
-  const url = new URL(location.href);
-  if (url.searchParams.has('mode')) {
-    url.searchParams.set('mode', mode);
-    history.replaceState(null, '', url);
-  }
-  const saved = write('mode', mode);
-  render('[data-do="mode:' + mode + '"]');
-  if (draft && $('input[name=place]')) $('input[name=place]').value = draft;
-  announce((pro ? 'Pro' : 'Classic') + ' modu seçildi.' + (saved ? '' : ' Yalnızca bu oturumda etkin.'));
-}
-function watch(id) {
-  if (s.reference?.id !== id) s.reference = null;
-  s.tracked = id;
-  close();
-  render('#track');
-  $('#track')?.scrollIntoView({block: 'nearest'});
-  announce($('#track')?.selectedOptions[0]?.textContent + ' izleniyor.');
-}
 listen('click', (e) => {
   const b = e.target.closest('[data-do]');
   if (!b) return;
@@ -339,26 +318,12 @@ listen('click', (e) => {
       if (v === s.method && s.page === 'scan' && !dialog.open) return;
       method(v);
       break;
-    case 'mode':
-      switchMode(v === 'pro');
+    case 'subscribe':
+      open('subscribe');
       break;
-    case 'pending':
-      s.onlyPending = !s.onlyPending;
-      render('[data-do=pending]');
+    case 'preview':
+      if (sheet === 'subscribe') announce(feature(dialog, v));
       break;
-    case 'watch':
-      watch(s.target.id);
-      break;
-    case 'reference': {
-      const d = trackedDevice(s, devicesFor(c.devices, s));
-      if (!d) break;
-      s.tracked = d.id;
-      s.reference = s.reference?.id === d.id ? null :
-        { id: d.id, value: traceFor(d, s.elapsed, c.signalOffsets).at(-1) };
-      render('[data-do=reference]');
-      announce(s.reference ? 'Referans alındı. ' + s.reference.value + ' dBm.' : 'Referans silindi.');
-      break;
-    }
     case 'pause':
       s.running = !s.running;
       render('[data-do=pause]');
@@ -366,7 +331,6 @@ listen('click', (e) => {
       break;
     case 'device':
       s.target = c.devices.find((d) => d.id === v);
-      if (s.pro) s.target = { ...s.target, rssi: traceFor(s.target, s.elapsed, c.signalOffsets).at(-1) };
       s.rssi = s.target.rssi;
       open('device');
       break;
@@ -415,7 +379,6 @@ listen('click', (e) => {
 });
 listen('change', (e) => {
   const input = e.target;
-  if (input.id === 'track') return watch(input.value);
   if (input.tagName === 'SELECT')
     input.parentNode.querySelector('.value').textContent = input.selectedOptions[0]?.textContent ?? '';
   if (input.dataset.pref) {
@@ -430,7 +393,7 @@ listen('change', (e) => {
   }
   if (input.dataset.zone !== undefined) {
     s.zones[+input.dataset.zone].done = input.checked;
-    render(s.pro && s.onlyPending ? '[data-do=pending]' : '[data-zone="' + input.dataset.zone + '"]');
+    render('[data-zone="' + input.dataset.zone + '"]');
     announce(s.zones.filter((z) => z.done).length + ' bölge kontrol edildi.');
   }
   if (input.id === 'source') {
@@ -467,7 +430,6 @@ listen('submit', (e) => {
   if (form.id === 'filters') {
     s.sort = $('#sort').value;
     s.filter = $('#filter').value;
-    if (!devicesFor(c.devices, s).some((d) => d.id === s.tracked)) s.tracked = s.reference = null;
     close();
     render('[data-do=filters]');
     announce($('.count').textContent + ' cihaz listelendi.');
@@ -497,17 +459,6 @@ setInterval(() => {
   const clock = $('#clock');
   if (document.hidden || dialog.open || !clock || !s.running || s.scenario === 'denied') return;
   clock.textContent = duration(++s.elapsed);
-  const panel = $('#readings');
-  if (!panel) return;
-  const list = devicesFor(c.devices, s);
-  const device = trackedDevice(s, list);
-  if (!device) return;
-  // Retain the picker, button focus and scroll position while updating the demo.
-  panel.innerHTML = readings(s, device, c.signalOffsets);
-  for (const d of list) {
-    const el = $('[data-do="device:' + d.id + '"] .signal');
-    if (el) el.outerHTML = signal({ ...d, rssi: traceFor(d, s.elapsed, c.signalOffsets).at(-1) });
-  }
 }, 1000);
 listen('visibilitychange', () => {
   if (document.hidden) stopSpeech();
@@ -516,3 +467,7 @@ window.addEventListener('pagehide', stopSpeech);
 apply();
 if (!location.hash) history.replaceState(null, '', '#tarama');
 followURL();
+if (previewRequested) {
+  $('[data-do=subscribe]')?.focus({ preventScroll: true });
+  open('subscribe');
+}
