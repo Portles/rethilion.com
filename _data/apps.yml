@@ -1,3 +1,4 @@
+# Use public paths relative to the site root. Set website for an app with its own landing page.
 - name: Meridian Hour
   icon: meridian-hour.webp
   summary: World clock & map widgets

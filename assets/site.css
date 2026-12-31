@@ -85,8 +85,11 @@ kbd { color: var(--soft); font: 550 .94rem/1 "DM Sans", sans-serif; background: 
 .layouts svg { width: 19px; height: 19px; stroke-width: 2; }
 .catalog { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .card, .resources { background: white; border: 1px solid var(--line); border-radius: 21px; box-shadow: 0 2px 4px #18233c04; }
-.card { padding: 0 23px; display: flex; flex-direction: column; }
+.card { position: relative; padding: 0 23px; display: flex; flex-direction: column; }
 .lead { flex: 1; gap: 16px; padding: 24px 0 21px; }
+/* Extend the main link to the card edges, keeping its text and shortcuts on top. */
+.lead::before { content: ""; position: absolute; inset: 0; border-radius: 21px; }
+.lead > *, .shortcuts { position: relative; }
 .lead img, .app-name img, .support-name img {
   flex: none; border-radius: 23%; box-shadow: 0 3px 8px #152f4914; background: white;
   outline: 1px solid #203f6114; outline-offset: -1px;
@@ -100,6 +103,8 @@ kbd { color: var(--soft); font: 550 .94rem/1 "DM Sans", sans-serif; background: 
 .shortcuts svg { color: #586f88; }
 .shortcuts::before { order: 1; content: ""; width: 1px; height: 16px; background: var(--line); }
 .shortcuts a:last-child { order: 2; }
+.shortcuts.with-support { flex-wrap: wrap; gap: 0 8px; }
+.shortcuts.with-support::before, .shortcuts.with-support svg { display: none; }
 .catalog.rows { grid-template-columns: 1fr; gap: 12px; }
 .rows .lead { padding: 16px 0; }
 .rows .lead img { width: 48px; height: 48px; }

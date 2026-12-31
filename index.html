@@ -1,13 +1,13 @@
 ---
-title: App support and policies
-description: Find help, privacy policies, terms of use, and contact information for apps by Nizamet Özkan.
+title: Apps and support
+description: Explore apps by Nizamet Özkan, get support, and find privacy policies and terms of use.
 layout: base
 home: true
 ---
 <section class="hero" aria-labelledby="hero-heading">
   <div class="wrap">
     <h1 id="hero-heading">How can we help?</h1>
-    <p>Find support, privacy policies, and terms for your apps.</p>
+    <p>Explore our apps, get support, and find privacy policies and terms.</p>
     <div class="search enhanced" role="search">
       <svg aria-hidden="true"><use href="#magnify"/></svg>
       <input id="query" type="search" placeholder="Search apps…" aria-label="Search apps" autocomplete="off" spellcheck="false" aria-controls="catalog" aria-keyshortcuts="/" enterkeyhint="search">
@@ -38,13 +38,18 @@ home: true
   <span role="status" class="sr" id="results"></span>
   <ul class="catalog" id="catalog" role="list">
   {% for app in site.data.apps %}
+    {% assign website = app.website | strip | default: false %}
     <li class="card">
-      <a class="lead" href="/{{ app.support }}" aria-label="{{ app.name | escape }} support and documents">
+      <a class="lead" href="/{{ website | default: app.support | escape }}"
+         aria-label="{{ app.name | escape }} {% if website %}website{% else %}support and documents{% endif %}">
         <img src="/assets/icons/{{ app.icon }}" width="64" height="64" alt="">
         <div><h3>{{ app.name | escape }}</h3><p>{{ app.summary | escape }}</p></div>
-        <svg aria-hidden="true"><use href="#right"/></svg>
+        <svg aria-hidden="true"><use href="{% if website %}#out{% else %}#right{% endif %}"/></svg>
       </a>
-      <div class="shortcuts">
+      <div class="shortcuts{% if website %} with-support{% endif %}">
+        {% if website %}
+          <a href="/{{ app.support }}">Support<span class="sr"> for {{ app.name | escape }}</span></a>
+        {% endif %}
         <a href="/{{ app.privacy }}"><svg aria-hidden="true"><use href="#shield"/></svg>Privacy Policy<span class="sr"> for {{ app.name | escape }}</span></a>
         <a href="/{{ app.terms }}"><svg aria-hidden="true"><use href="#file"/></svg>Terms of Use<span class="sr"> for {{ app.name | escape }}</span></a>
       </div>
@@ -58,7 +63,7 @@ home: true
 <section class="wrap faq" id="faq" aria-labelledby="faq-heading">
   <div><h2 id="faq-heading">Common questions</h2><p>Need help with something else?</p><a class="textlink" href="mailto:{{ site.email }}">Contact support <svg aria-hidden="true"><use href="#out"/></svg></a></div>
   <div>
-    <details><summary>How do I get help with an app?</summary><p>Choose an app above and select Contact support. Tell us which device and software version you use, what you tried, and what happened. Leave out passwords, payment details, and any private information in screenshots.</p></details>
+    <details><summary>How do I get help with an app?</summary><p>Choose your app above. If it has its own website, use the Support link on its card to go straight to help. Tell us which device and software version you use, what you tried, and what happened. Leave out passwords, payment details, and any private information in screenshots.</p></details>
     <details><summary>How do I restore an in-app purchase?</summary><p>Sign in to the App Store with the Apple Account you used to buy the upgrade. If the app offers a restore option, use it on the purchase screen. <a href="https://support.apple.com/en-us/108096">Apple’s guide to restoring purchases</a> explains what to do if an item is missing.</p></details>
     <details><summary>Where can I manage a subscription?</summary><p>Open <a href="https://support.apple.com/en-us/118428">Apple’s subscription settings</a> to review active subscriptions or cancel a renewal. One-time upgrades such as Meridian Hour Pro have no recurring charge.</p></details>
     <details><summary>How can I make a privacy request?</summary><p>Open the app’s Privacy Policy for details about data stored on your device. For a request about information you sent us, <a href="mailto:{{ site.email }}?subject=Privacy%20request">email us</a> with the app name and the change you want to make.</p></details>
