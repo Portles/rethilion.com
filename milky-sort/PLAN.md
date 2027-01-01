@@ -2,9 +2,9 @@
 
 iPhone için çevrimdışı bir süt sıralama bulmacası. Mili her yeni bölümle büyür. Mandırayı kur, görünümünü tasarla ve kişisel rekorlarını geliştir.
 
-**Sürüm 1.0-plan.3 · 1 Ocak 2027 · Tasarım aşaması.** Bu dosya geliştirmenin başlangıç noktasıdır. Ekranların, içerik verisinin, metinlerin ve kabul senaryolarının tamamı aynı pakettedir. Uygulama, çevrimiçi servis, ücretli ürün ve mağaza kaydı oluşturulmadı.
+**Sürüm 1.0-plan.4 · 1 Ocak 2027 · Tasarım aşaması.** Bu dosya geliştirmenin başlangıç noktasıdır. Ekranların, içerik verisinin, metinlerin ve kabul senaryolarının tamamı aynı pakettedir. Uygulama, çevrimiçi servis, ücretli ürün ve mağaza kaydı oluşturulmadı.
 
-[Mili’yi giydir](mili.html) · [75 ekranı incele](screens.html#S05) · [120 bölümü incele](levels.html) · [Tasarım paketini indir](Milky-Sort.zip)
+[Mili’yi giydir](mili.html) · [30 alanı gez](chapters.html) · [94 ekranı incele](screens.html#S05) · [600 bölümü incele](levels.html) · [Tasarım paketini indir](Milky-Sort.zip)
 
 ## 01 · Kararlar ve kapsam
 
@@ -15,7 +15,7 @@ iPhone için çevrimdışı bir süt sıralama bulmacası. Mili her yeni bölüm
 | Çalışma varsayımı | Şişeler arasında aroma aktarma, hamle sınırı, her beşinci bölümde ek sipariş | Kullanıcı tercihi değişirse ilk olarak pano, bölüm ve öğretici verilerini birlikte sürümle. |
 | Kullanıcının belirlediği | İlk açılış dahil oyun bütünüyle çevrimdışı. Sıralama yalnız Game Center. İnternet isteyen işlevde bağlantı yoksa geri dön. | Özel sunucu, oyun hesabı, eşitleme, takımlar, çevrimiçi etkinlikler ve sohbet kaldırıldı. |
 | Kullanıcının belirlediği | İlerledikçe büyüyen, gelişen ve kişiselleşen inek | Ana ekranda aktif kıyafet görünür. Büyüme, parça ve yetenekler bölüm başarılarıyla açılır. |
-| Önerilen denge | iOS 17+, Türkçe ve İngilizce, 120 bölüm, altı alan, 16 parça, üç büyüme evresi ve üç yetenek | İki tüketilebilir paket isteğe bağlı. Gelişimin tamamı ücretsiz. |
+| Önerilen denge | iOS 17+, Türkçe ve İngilizce, 600 bölüm, 30 alan, 20 görünüm, 8 kaplama, 152 parça, altı büyüme evresi ve üç yetenek | İki tüketilebilir paket isteğe bağlı. Gelişimin tamamı ücretsiz. |
 | Kapsam dışı | Reklam, takip, rastgele ücretli sandık, abonelik, kişisel fotoğraf, konum ve kişiler erişimi | Zorunlu internet çağrısı, indirilecek bölüm paketi veya açılışta kimlik doğrulama yok. |
 
 Ürün hedefi, ilk açılıştan ilk anlaşılır döküşe en çok 20 saniyede ulaşmak, ilk siparişi 90 saniyede tamamlatmak ve ikinci oturumda mandıradaki değişimi oyuncuya hatırlatmaktır. Bunlar kullanıcı testi hedefleridir. Gerçek kullanıcı ölçümü henüz yok. Önce en az 10 katılımcıyla yönlendirmesiz testte sekizinin eğitim bölümünü tamamlayabildiğini ölç. İlk hata, tereddüt edilen düğme ve yanlış renk eşleşmesini kaydet. Üretim sürümüne otomatik izleme ekleme.
@@ -35,7 +35,10 @@ iPhone için çevrimdışı bir süt sıralama bulmacası. Mili her yeni bölüm
 | İlk galibiyet | Papatya, ücretsiz Ustalık tekrarı | S68, S31, S24 |
 | 10, 40 ve 90 farklı zafer | Üç ayrı yardım yeteneği | S58, S62 |
 | 20 ve 60 farklı zafer | Genç ve yetişkin görünümü | S33, S61 |
-| 120 tamamlanınca | Süt tacı, eksik görevler, rekor turları | S27, S57, S24 |
+| 120 ilk zafer | Süt tacı ve Süt Bayramı | S57, S54 |
+| 180, 360 ve 600 farklı zafer | Sürü rehberi, vadi koruyucusu ve mandıra efsanesi | S79, S80, S81 |
+| 600 bölüm sonrasında | Güneş tacı, eksik inşaatlar ve rekor turları | S27, S78, S24 |
+| 150 görev tamamlanınca | Bütün tamamlanmış alanların albümü | S84 |
 
 ## 03 · Döküş sözleşmesi
 
@@ -70,21 +73,54 @@ Kayıtlı çözümü yalnız aynı başlangıç ve aynı hamle öneki için öne
 | 25–52 | 5 | 2 | Üzüm, boş alan planlama |
 | 53–90 | 6 | 2 | Kakao, kısa grupları koruma |
 | 91–120 | 7 | 2 | Portakal, üç satırlı ileri planlama |
+| 121–300 | 7 | 2 | Farklı çıkış sıraları ve yeni siparişler |
+| 301–480 | 7 | 2 | Daha uzun zincirler, boş kapları koruma |
+| 481–600 | 7 | 2 | Usta finallerinde 25–26 döküşe uzanan yollar |
 
-96 normal bölümde temel çözüme 6, 18 zor bölümde 3, 6 usta bölümünde 2 hamle eklenir. Her 20. bölüm usta, diğer 5’in katları zor. Kullanıcı testinde ilk denemede geçiş için normalde %65–85, zorda %40–60, ustada %25–45 hedefle. Ödeme geçmişine göre pano değiştirme. Her yeni pakette başlangıç dizilimlerini şişe sırasından bağımsız denetle. Renk isimleri değişmiş benzer panoları insan testine getir.
+480 normal bölümde temel çözüme 6, 90 zor bölümde 3, 30 usta bölümünde 2 hamle eklenir. Her 20. bölüm usta, diğer 5’in katları zor. Kullanıcı testinde ilk denemede geçiş için normalde %65–85, zorda %40–60, ustada %25–45 hedefle. Ödeme geçmişine göre pano değiştirme. Her yeni pakette başlangıç dizilimlerini şişe sırasından bağımsız denetle. Renk isimleri değişmiş benzer panoları insan testine getir.
 
-Her yirmilik grup bir alanı finanse eder. Görev sırasını bozma. Yıldız biriktirip bölümlere devam etmek mümkün. Sahne, tamamlanan görevlere göre değişir. Alan kapanınca 200 altın ve bir ek şişe aynı işlemde verilir. Son alanda kapanış albümünü göster. 120 yıldızın 120’si görevler için yeterlidir.
+Her yirmilik grup bir alanı finanse eder. Görev sırasını bozma. Yıldız biriktirip bölümlere devam etmek mümkün. Sahne, tamamlanan görevlere göre değişir. Alan kapanınca 200 altın ve bir ek şişe aynı işlemde verilir. Son alanda kapanış albümünü göster. 600 yıldızın tamamı 150 görev için yeterlidir.
 
-| Alan | Görev sırası · 2, 3, 4, 5, 6 yıldız |
-|---|---|
-| Çilek Mandırası | Taş yolu döşe → Kapıyı boya → Tenteyi aç → Çilekleri dik → Şişe kulesini kur |
-| Nane Serası | Saksıları diz → Sulamayı kur → Camları tak → Naneyi dik → Serayı ışıklandır |
-| Vanilya İskelesi | Kazıkları çak → İskeleyi döşe → Feneri yak → Sandalları bağla → Satış tezgâhını aç |
-| Kakao Değirmeni | Dereye set kur → Çarkı tak → Çuvalları getir → Kazanı ısıt → İlk kakaoyu öğüt |
-| Yaban Mersini Yaylası | Patikayı aç → Çitleri kur → Çalıları ek → Sepetleri doldur → Teleferiği çalıştır |
-| Süt Bayramı | Meydanı süpür → Stantları kur → Flamaları as → Sahneyi aç → Işıkları yak |
+| Chapter ve alan | Bölüm | Görev sırası · 2, 3, 4, 5, 6 yıldız |
+|---|---|---|
+| [Chapter 1 · Çilek Mandırası](chapters.html#1) | 1–20 | Taş yolu döşe → Kapıyı boya → Tenteyi aç → Çilekleri dik → Şişe kulesini kur |
+| [Chapter 2 · Nane Serası](chapters.html#2) | 21–40 | Saksıları diz → Sulamayı kur → Camları tak → Naneyi dik → Serayı ışıklandır |
+| [Chapter 3 · Vanilya İskelesi](chapters.html#3) | 41–60 | Kazıkları çak → İskeleyi döşe → Feneri yak → Sandalları bağla → Satış tezgâhını aç |
+| [Chapter 4 · Kakao Değirmeni](chapters.html#4) | 61–80 | Dereye set kur → Çarkı tak → Çuvalları getir → Kazanı ısıt → İlk kakaoyu öğüt |
+| [Chapter 5 · Yaban Mersini Yaylası](chapters.html#5) | 81–100 | Patikayı aç → Çitleri kur → Çalıları ek → Sepetleri doldur → Teleferiği çalıştır |
+| [Chapter 6 · Süt Bayramı](chapters.html#6) | 101–120 | Meydanı süpür → Stantları kur → Flamaları as → Sahneyi aç → Işıkları yak |
+| [Chapter 7 · Bal Bahçesi](chapters.html#7) | 121–140 | Çiçek tarhını kur → Arı evini yap → Petekleri yerleştir → Bal kavanozunu doldur → Arıları getir |
+| [Chapter 8 · Limon Koyu](chapters.html#8) | 141–160 | Kumsalı düzelt → Şemsiyeleri aç → Limon ağacı dik → Limonatayı hazırla → Yelkenliyi indir |
+| [Chapter 9 · Kiraz Yokuşu](chapters.html#9) | 161–180 | Basamakları diz → Kemeri kur → Kiraz ağaçlarını dik → Fenerleri as → Pikniği hazırla |
+| [Chapter 10 · Bulut Gözlemevi](chapters.html#10) | 181–200 | Basalt taşlarını diz → Kuleyi yükselt → Kubbeyi kapat → Merceği tak → Gezegeni gözle |
+| [Chapter 11 · Fındık Ormanı](chapters.html#11) | 201–220 | Patikayı aç → Fidanları dik → Kütük evi kur → Fındıkları topla → Kuş yuvasını as |
+| [Chapter 12 · Karamel İstasyonu](chapters.html#12) | 221–240 | Traversleri diz → Rayları döşe → İstasyonu kur → Saati ayarla → Treni getir |
+| [Chapter 13 · Şeftali Çiftliği](chapters.html#13) | 241–260 | Taş duvarı kur → Ağaçları dik → Sandıkları yerleştir → Meyveleri topla → Pazar arabasını çek |
+| [Chapter 14 · Köpük Limanı](chapters.html#14) | 261–280 | Dalgakıranı kur → İskeleyi uzat → Feneri yükselt → Şamandıraları diz → Gemiyi yanaştır |
+| [Chapter 15 · Papatya Yaylası](chapters.html#15) | 281–300 | Çitleri kur → Papatyaları dik → Yayla evini yap → Rüzgârgülünü kur → Kapıyı süsle |
+| [Chapter 16 · Çikolata Atölyesi](chapters.html#16) | 301–320 | Kaldırımı döşe → Atölyeyi kur → Bacaları yerleştir → Kazanı doldur → Vitrini aç |
+| [Chapter 17 · Mercan Adası](chapters.html#17) | 321–340 | İnce kum ser → Mercanları yerleştir → Palmiyeleri dik → İnciyi bul → Kanoyu getir |
+| [Chapter 18 · Lavanta Vadisi](chapters.html#18) | 341–360 | Tarlayı sür → Lavanta ek → Taş evi kur → Demetleri as → Parfüm şişesini hazırla |
+| [Chapter 19 · Kestane Pazarı](chapters.html#19) | 361–380 | Tezgâhı kur → Tenteyi ger → Sepetleri getir → Ocağı yak → Kestaneleri pişir |
+| [Chapter 20 · Kuzey Işıkları](chapters.html#20) | 381–400 | Kar yolunu aç → İgloyu kur → Çamları dik → Gökyüzüne ışık kat → Kızağı hazırla |
+| [Chapter 21 · Tarçın Fırını](chapters.html#21) | 401–420 | Tuğlaları diz → Fırını kur → Bacayı tak → Ekmekleri çıkar → Ruloyu süsle |
+| [Chapter 22 · Badem Bahçesi](chapters.html#22) | 421–440 | Taşları diz → Badem ağaçlarını dik → Kuyuyu kaz → Çıkrığı tak → Kovayı indir |
+| [Chapter 23 · Çiy Gölü](chapters.html#23) | 441–460 | Kıyıyı düzenle → Nilüferleri koy → Köprüyü kur → Yaprakları aç → Kuğuyu getir |
+| [Chapter 24 · Kır Çadırları](chapters.html#24) | 461–480 | Zemini düzelt → Çadırları kur → Kütükleri diz → Ateşi yak → Teleskobu kur |
+| [Chapter 25 · Elma Tepesi](chapters.html#25) | 481–500 | Kasalara yer aç → Elma ağaçlarını dik → Merdiveni daya → Elmaları topla → Presi kur |
+| [Chapter 26 · Buz Kristali](chapters.html#26) | 501–520 | Buz yolunu döşe → Kuleleri yükselt → Kemerleri kur → Kristalleri büyüt → Kar yıldızını tak |
+| [Chapter 27 · Kurabiye Köyü](chapters.html#27) | 521–540 | Şeker yolunu aç → Bisküvi evleri kur → Çatılara krema sür → Şekerleri dik → Zencefilli kurabiyeyi süsle |
+| [Chapter 28 · Gökkuşağı Parkı](chapters.html#28) | 541–560 | Çiçekleri dik → Atlıkarıncayı kur → Tenteyi aç → Atları yerleştir → Gökkuşağını kur |
+| [Chapter 29 · Saat Meydanı](chapters.html#29) | 561–580 | Meydanı döşe → Kuleyi ör → Kadranı tak → Dişlileri bağla → Çanları as |
+| [Chapter 30 · Güneş Mandırası](chapters.html#30) | 581–600 | Altın yolu ser → Ana binayı kur → İkiz kuleleri dik → Kutlama bayraklarını as → Güneş tacını tak |
 
-İlk alanın çizimi tamamlanmış sahne referansıdır. Üretimde taş yol, kapı boyası, tente, çilekler ve kule ayrı katman olmalı. Diğer alanların arka planı, otuz ara durum, her tarif resmi ve gerçek 3B varlıklar sanat üretimi aşamasında hazırlanacak. Mevcut isim ve görev sırası [alan dosyasında](data/areas.json) sabittir.
+**Alan ilerlemesi.** [Alan gezisinde](chapters.html) her kartın ilk satırı Chapter 1, Chapter 2 … Chapter 30 biçimindedir. İkinci satır yer adını, üçüncü satır bölüm aralığını taşır. Her yeni alanın ilk bölümü, önceki ana bölümün ilk galibiyetiyle oynanabilir. Buna karşılık inşaatların sırası sabittir. Bölüm 21 oynanırken A1.5 eksikse Nane Serası henüz inşa edilemez. Önceki görevi tamamla, sıradaki alanı yıldız harcamadan göster.
+
+**Sahne katmanları.** Her alanda temel ada ve beş ayrı inşa modeli var. [Alan dosyasındaki](data/areas.json) görevlerin ilk n tanesi tamamlanmışsa Site ve 1…n numaralı katmanları birlikte göster. Görev bedelleri 2, 3, 4, 5, 6 yıldızdır. Bir alanın başından itibaren gereken toplamlar 2, 5, 9, 14, 20 olur. Yıldız sayısı, görev ve alan kimliği ile güncel kayıt sürümünü aynı işlemde denetle. Örneğin A1.3 tamamlanınca taş yol, kapı ve tente görünür. Daha ayrıntılı model açılamazsa o aşamanın hazır görselini yükle. Ödül satın alma, tekrar ve bakım davranışını etkilemez.
+
+**Son iki hedef.** S27 bütün bulmacaların bittiğini gösterir. S84 yalnız A30.5 sonrasında açılır. Bölüm 600 kazanılmış olsa bile eksik görevlerin yıldızlarını koru. Son sandık için yeni alan arama. S82’de geçmiş alanı gezmek veya S83’te bir görevin sonucunu görmek ödül vermez.
+
+**İçerik testi.** İlk 120 pano önceki paketle aynı kaldı. 480 yeni panoda çözüm yolları arandı. [Bölüm defteri](levels.html) başlangıç, hamle sınırı ve örnek aktarım dizisini gösterir. Yedi aromalı gruplarda çözüm uzunluğu kademeli artar. Chapter 7’de ortalama 19,3 ve Chapter 30’da 22,75 aktarım bulunur. Bu ölçüm oyuncu başarısını tahmin etmez. İlk deneme geçiş oranlarını cihazlı oyun testinde ayrıca ölç.
 
 ## 05 · Can, ekonomi ve kazanım
 
@@ -94,8 +130,8 @@ Başlangıçta 5 can, 500 altın, 0 yıldız, 2 ek şişe ve 3 kayıtlı ipucu b
 - Oturum içinde tekdüze saat, yeniden açılışta saklı son geçerli zaman kullan. Geri alınan saatte kalan süreyi artırma, ikinci kez can üretme. Yerel saatin ileri alınmasına karşı tam güvence yoktur. Ustalıkta can veya süreye bağlı sıralama avantajı yoktur.
 - İlk normal, zor ve usta geçişler sırasıyla 50, 75, 100 altın ve birer yıldız getirir. Seri **4. bölümde** başlar. Kesintisiz galibiyet sayısını sakla. Sadece bonus basamağını üçte sınırla. Art arda bir, iki ve en az üç zaferde sırasıyla +10, +20, +30 altın ver. Kesin kayıp sıfırlar.
 - Altınla bir ipucu 100, bir devam 300, mevcut canı 5’e tamamlama 500 tutar. Dolum onayında kaç can ekleneceğini yaz. Bakiye yetersizse vazgeç ve paketleri incele seçenekleri çıkabilir. Otomatik ürün seçme.
-- Her 20 bölümlük grubun 5. zaferi bir ipucu, 10. zaferi 100 altın, 20. zaferi ek şişe verir. Hak, ilgili mutlak bölüm numarasıyla S28’de bekler. İnternet ve son kullanım süresi yok. İlk 120 galibiyetin temel getirisi 6.750 altın, altı sandık 1.200, bütün özel siparişler 600, kayıpsız seri 3.480, altı teslimat ödemesi 600. Başlangıç dahil harcamasız üst örnek 13.130 altındır.
-- Tarif defteri her beşinci ilk galibiyette sıradaki tarifi verir. Her alanda köpük, krema, dondurma, smoothie sırası ile altı set ve 24 kart. Her setin çerçevesi sabittir. Şansa bağlı satış yoktur.
+- Her 20 bölümlük grubun 5. zaferi bir ipucu, 10. zaferi 100 altın, 20. zaferi ek şişe verir. Hak, ilgili mutlak bölüm numarasıyla S28’de bekler. İnternet ve son kullanım süresi yok. 600 ilk galibiyetin temel getirisi 33.750 altın, 30 sandık 6.000, bütün özel siparişler 3.000, kayıpsız seri 17.880 ve 30 teslimat ödemesi 3.000. 500 başlangıç altınıyla birlikte satın alımsız ve harcamasız üst örnek 64.130 altındır.
+- Tarif defteri her beşinci ilk galibiyette sıradaki tarifi verir. Her alanda köpük, krema, dondurma, smoothie sırası ile 30 set ve 120 kart. Her setin çerçevesi sabittir. Şansa bağlı satış yoktur.
 
 **Altın harcaması.** S36 → S50 ipucu alımı 100 altın karşılığında stoku bir artırır. S17 → S73 dolumu 500 altına en çok beş cana tamamlar. Onay anında doğal dolum olduysa önce güncel canı göster ve değişen tutar veya fayda için yeniden onay al. Zaten beş can varsa ödeme alma. S14 devamı yalnız bir kez 300 altına beş hamle verir. Bakiye yetersizse S74 eksik tutarı gösterir. İptalde işlem yapılmaz. Dükkândan dönmek otomatik devam veya ödeme başlatmaz. Bakiyeyi ve yararı aynı yerel işlemle değiştir. Her komutun kimliği benzersizdir. Çift dokunuş veya geç yanıt aynı komutu ikinci kez işletemez.
 
@@ -111,18 +147,88 @@ Başlangıçta 5 can, 500 altın, 0 yıldız, 2 ek şişe ve 3 kayıtlı ipucu b
 |---|---|---|
 | 0–19 | Buzağı | Küçük boynuz, iri baş, çıngırak. İlk dokunuşta başını eğer. |
 | 20–59 | Genç inek | Gövde uzar ve boynuzlar büyür. Hasır şapka açılır. Var olan görünümü yeni modele aktar. |
-| 60–120 | Yetişkin inek | Belirgin bukle ve uzun boynuzlar. Piknik sepeti açılır. 120’de süt tacı ve son kutlama. |
+| 60–179 | Yetişkin inek | Belirgin bukleler ve uzun boynuzlar. 60’ta piknik sepeti, 120’de süt tacı açılır. |
+| 180–359 | Sürü rehberi | Daha uzun gövde, ikinci boynuz halkası ve kuyrukta tek boncuk. |
+| 360–599 | Vadi koruyucusu | Altın boynuzlar ve iki kuyruk boncuğu. |
+| 600 | Mandıra efsanesi | Renkli halkalar, üç kuyruk boncuğu ve güneş tacını deneme hakkı. |
 
-**Dolap.** Mandırada Mili’ye ya da alt sekmeye dokun. S30 bahçe → S31 kategori → S57 çoklu önizleme → Kaydet. Her kategoride tek parça veya boş seçim. Aynı parçaya yeniden dokunarak çıkar. Tüm parçalar açıkken dört yuvanın beşer seçeneği 625 görünüm verir. Önizleme, profilin değer kopyasıdır. Kaydet dört seçimi birlikte denetleyip tek yerel işlemle yazar. Vazgeç veya geri kaydır önceki görünümü korur. Kilitli öğede S60 yalnız gereken başarıyı gösterir.
+**Dolap.** S30 → S31 → S57 veya S78 → Kaydet. Her yuvada tek bir parça ya da boş seçim bulunur. Aynı parçaya ikinci kez dokunmak onu çıkarır. Sekiz yuvada 19’ar parça var. Yirmi görünümden seçilen tür, bu sekiz parçadan bağımsızdır. S76’daki tür değişimi Mili’nin yüz desenini, tüylerini, irislerini ve boynuzlarını değiştirir. İlerlemeyi sıfırlamaz. S87’deki 19 hazır kombinin her biri tür ve sekiz parçayı birlikte önerir. Üç kişisel favori bu koleksiyondan ayrıdır.
 
-| Kategori | Açılma sırası, farklı galibiyet sayısına göre |
+**Takı kaplamaları.** Dolapta [Takı kaplaması](screens.html#S91) bölümünü aç. Çıngırağı tek başına döndürerek renkleri karşılaştır. Başlangıçta [altın](mili.html#finish-original), ardından 48. zaferde [gümüş](mili.html#finish-silver), 86’da [gül altın](mili.html#finish-rose), 194’te [bakır](mili.html#finish-copper), 242’de [zümrüt](mili.html#finish-emerald), 333’te [safir](mili.html#finish-sea), 454’te [ametist](mili.html#finish-plum), 555’te [gece](mili.html#finish-night) açılır. Kaplama, üzerinde metal detayı bulunan 115 parçaya ortak uygulanır. Tüyler, boynuzlar, elde taşınan eşyalar ve mağaza ürünleri aynı kalır. Kaplamaların oyuna etkisi yoktur. Hazır kombin seçildiğinde kaplamayı koru. Favori yüklendiğinde kayıtlı kaplamayı geri getir.
+
+S31 ve S77 aynı taslağı paylaşır. Metal detayı bulunmayan bir parçada bu durumu metinle açıkla. Tek parça görünümünde takılı olmayan bir eşyayı kendiliğinden giydirme. S78 kaydında finishID için eşiği yeniden doğrula. Bilinmeyen kimliği original olarak oku. [Mili verisinde](data/mili.json) metal alanı doğru olan şablonların finishMaterialIDs sırasındaki üç malzemesini primary, light ve shade ile değiştir. Renkler sRGB, pürüz ve metalik değerleri 0–1 aralığındadır. Değişikliği sahneye özel malzeme kopyalarına uygula.
+
+**Giydirme ve kilitler.** Başlangıçta yalnız Mili ve çıngırak açıktır. Yeni bir ana bölüm bitince kazanılan farklı bölüm sayısını bir kez artır. İstenen eşiğe eşit veya daha büyükse parça, görünüm veya yetenek açılır. Kombin için türün ve sekiz parçanın en yüksek eşiği gerekir. 17 galibiyette 9 parça, 60’ta 22, 120’de 32 ve 600’de 152 parça açıktır. Önizleme kilit açmaz. S60 üzerinden S77’de kilitli parçayı çevirebilirsin. Giy, Kaydet ve favoriye ekle eylemleri açılana kadar sunulmaz. Oyunda eşiği deneme veya gelişimi ileri sarma yoktur. İnternet, gerçek para ve bakım gerektirmez.
+
+| Yuva | Galibiyet eşiği ve tek parça önizlemesi |
 |---|---|
-| Başlık | 5 Çilek beresi · 20 Hasır şapka · 50 Şef şapkası · 120 Süt tacı |
-| Boyunluk | 0 Çıngırak · 10 Nane papyonu · 40 Puantiyeli fular · 90 Kalpli papyon |
-| Kulak süsü | 1 Papatya · 15 Çilek tokası · 30 Kelebek · 75 Yıldız broş |
-| Yan eşya | 3 Çilekli süt · 25 Sulama kabı · 60 Piknik sepeti · 105 Kutlama pastası |
+| Başlık | [5 Çilek beresi](mili.html#hat1) · [20 Hasır şapka](mili.html#hat2) · [50 Şef şapkası](mili.html#hat3) · [120 Süt tacı](mili.html#hat4) · [128 Meşe palamudu](mili.html#hat5) · [149 Yörünge beresi](mili.html#hat17) · [161 Yağmur şapkası](mili.html#hat6) · [202 Denizci kasketi](mili.html#hat7) · [235 Ahududu kapüşon](mili.html#hat8) · [276 Köpük taç](mili.html#hat9) · [286 Kiraz baharı](mili.html#hat18) · [324 Gökyüzü pilotu](mili.html#hat10) · [370 Kışlık bere](mili.html#hat11) · [401 Lavanta büyücüsü](mili.html#hat12) · [460 Kır kovboyu](mili.html#hat13) · [503 Sirk silindiri](mili.html#hat14) · [539 Usta saatçi](mili.html#hat19) · [557 Vadi çelengi](mili.html#hat15) · [600 Güneş tacı](mili.html#hat16) |
+| Kıyafet | [6 Çiftçi salopeti](mili.html#dress1) · [22 Yağmurluk](mili.html#dress2) · [45 Sütçü önlüğü](mili.html#dress3) · [80 Pötikare elbise](mili.html#dress4) · [122 Arıcı tulumu](mili.html#dress5) · [150 Denizci bluz](mili.html#dress6) · [160 Kozmik tulum](mili.html#dress17) · [183 Nar çiçeği hırka](mili.html#dress7) · [222 Spor forması](mili.html#dress8) · [258 Lavanta elbise](mili.html#dress9) · [298 Bahar eteği](mili.html#dress18) · [299 Çoban yeleği](mili.html#dress10) · [345 Buz pateni kostümü](mili.html#dress11) · [390 Bahçıvan önlüğü](mili.html#dress12) · [430 Ahududu kaban](mili.html#dress13) · [480 Şef ceketi](mili.html#dress14) · [530 Gece elbisesi](mili.html#dress15) · [547 Saatçi yeleği](mili.html#dress19) · [580 Festival kostümü](mili.html#dress16) |
+| Boyunluk | [0 Çıngırak](mili.html#neck1) · [10 Nane papyonu](mili.html#neck2) · [40 Puantiyeli fular](mili.html#neck3) · [90 Kalpli papyon](mili.html#neck4) · [135 İncili madalyon](mili.html#neck5) · [152 Satürn kolye](mili.html#neck17) · [167 Deniz düğümü](mili.html#neck6) · [207 Kristal yıldız](mili.html#neck7) · [240 Kurdele kravat](mili.html#neck8) · [281 Atkı](mili.html#neck9) · [289 Sakura gerdanlığı](mili.html#neck18) · [329 Papatyalı yaka](mili.html#neck10) · [375 İzci fuları](mili.html#neck11) · [409 Buz kolyesi](mili.html#neck12) · [465 Çift sıra inci](mili.html#neck13) · [510 Zümrüt broş](mili.html#neck14) · [541 Cep saati](mili.html#neck19) · [562 Pusula](mili.html#neck15) · [596 Gün doğumu](mili.html#neck16) |
+| Kulak süsü | [1 Papatya](mili.html#ear1) · [15 Çilek tokası](mili.html#ear2) · [30 Kelebek](mili.html#ear3) · [75 Yıldız broş](mili.html#ear4) · [140 Kiraz çifti](mili.html#ear5) · [154 Halkalı gezegen](mili.html#ear17) · [172 İnci damla](mili.html#ear6) · [212 Yonca](mili.html#ear7) · [248 Bal arısı](mili.html#ear8) · [285 Zambak](mili.html#ear9) · [293 Bahar çiçeği](mili.html#ear18) · [334 Deniz yıldızı](mili.html#ear10) · [380 Kırmızı gül](mili.html#ear11) · [415 Ay küpe](mili.html#ear12) · [470 Kar tanesi](mili.html#ear13) · [516 Mor fiyonk](mili.html#ear14) · [543 Bakır çark](mili.html#ear19) · [567 Safir küpe](mili.html#ear15) · [597 Işık perisi](mili.html#ear16) |
+| Gözlük | [18 Bal gözlük](mili.html#spec1) · [39 Deniz mavisi](mili.html#spec2) · [72 Kalpli çerçeve](mili.html#spec3) · [112 Yuvarlak pembe](mili.html#spec4) · [138 Pilot gözlüğü](mili.html#spec5) · [164 Kedi gözü](mili.html#spec6) · [168 Gece gözlüğü](mili.html#spec17) · [196 Yıldız köşeleri](mili.html#spec7) · [241 İnci beyazı](mili.html#spec8) · [272 İnce altın](mili.html#spec9) · [307 Sakura gözlük](mili.html#spec18) · [320 Mor altıgen](mili.html#spec10) · [365 Kayak gözlüğü](mili.html#spec11) · [410 Gül renkli](mili.html#spec12) · [450 Fıstık yeşili](mili.html#spec13) · [495 Çift köprü](mili.html#spec14) · [548 Siyah retro](mili.html#spec15) · [551 Pirincin ışıltısı](mili.html#spec19) · [595 Kutlama gözlüğü](mili.html#spec16) |
+| Bileklik | [8 Çilek boncukları](mili.html#wrist1) · [29 Deri kordon](mili.html#wrist2) · [55 Papatya bilekliği](mili.html#wrist3) · [93 Süt saati](mili.html#wrist4) · [125 Deniz incileri](mili.html#wrist5) · [155 Spor bilekliği](mili.html#wrist6) · [163 Yörünge bilekliği](mili.html#wrist17) · [187 Nane boncukları](mili.html#wrist7) · [225 Kır saati](mili.html#wrist8) · [264 Kiraz bilezik](mili.html#wrist9) · [301 Çiçekli saten](mili.html#wrist18) · [303 Altın zincir](mili.html#wrist10) · [351 Kar kristali](mili.html#wrist11) · [395 Lavanta örgü](mili.html#wrist12) · [438 Çiçek çemberi](mili.html#wrist13) · [485 Kakao saati](mili.html#wrist14) · [535 Gökkuşağı](mili.html#wrist15) · [549 Dişli kordon](mili.html#wrist19) · [585 Kutup yıldızı](mili.html#wrist16) |
+| Kuyruk süsü | [12 Kırmızı fiyonk](mili.html#tail1) · [34 Altın halka](mili.html#tail2) · [68 Kiraz püskül](mili.html#tail3) · [100 Papatya demeti](mili.html#tail4) · [131 Çift zil](mili.html#tail5) · [158 Yelken düğümü](mili.html#tail6) · [166 Kuyruklu yıldız](mili.html#tail17) · [190 Mavi tüy](mili.html#tail7) · [230 Parlak boncuk](mili.html#tail8) · [268 Kır çiçeği](mili.html#tail9) · [305 Pembe dal](mili.html#tail18) · [315 İpek kurdele](mili.html#tail10) · [356 Kış püskülü](mili.html#tail11) · [405 Ay damlası](mili.html#tail12) · [445 Kelebek tokası](mili.html#tail13) · [490 Bal petekleri](mili.html#tail14) · [540 Şeker tüyü](mili.html#tail15) · [550 Çark rozeti](mili.html#tail19) · [590 Güneş mührü](mili.html#tail16) |
+| Yan eşya | [3 Çilekli süt](mili.html#prop1) · [25 Sulama kabı](mili.html#prop2) · [60 Piknik sepeti](mili.html#prop3) · [105 Kutlama pastası](mili.html#prop4) · [146 Çiçek saksısı](mili.html#prop5) · [157 Gözlem roketi](mili.html#prop17) · [177 Fener](mili.html#prop6) · [216 Dondurma](mili.html#prop7) · [252 Kamera](mili.html#prop8) · [291 Deniz topu](mili.html#prop9) · [295 Çiçekli fincan](mili.html#prop18) · [340 Mantar ev](mili.html#prop10) · [385 Kardan adam](mili.html#prop11) · [420 Hediye kutusu](mili.html#prop12) · [475 Kalp balonu](mili.html#prop13) · [522 Kakao kupası](mili.html#prop14) · [545 Masa saati](mili.html#prop19) · [572 Küçük yelkenli](mili.html#prop15) · [598 Altın kupa](mili.html#prop16) |
 
-**Üç favori.** S59’da taslağı boş yuvaya kaydet. Dolu yuvanın üzerine yazarken S63 ile onay al. Favoriyi çağırmak taslağı değiştirir. Etkinleşmesi için Kaydet gerekir. Eşya kaldırılmışsa eksik yuvayı boş bırak, diğerlerini koru. Favoriler evrenin, gelişimin ve yeteneğin anlık görüntüsünü tutmaz. Site denemesinde seçimler yalnız açık sayfada, oyunda cihazda saklanır.
+| Görünüm | Tüy deseni | İlk zafer eşiği |
+|---|---|---|
+| [Mili](mili.html#breed-mili) | Siyah alaca | 0 |
+| [Karamel](mili.html#breed-caramel) | Jersey | 15 |
+| [Fındık](mili.html#breed-hazel) | Kırmızı alaca | 35 |
+| [Leylak](mili.html#breed-lilac) | Lavanta alacası | 65 |
+| [Yulaf](mili.html#breed-oat) | Krem Jersey | 72 |
+| [Trüf](mili.html#breed-cocoa) | İsviçre esmeri | 95 |
+| [Çimen](mili.html#breed-meadow) | Beyaz yüzlü | 104 |
+| [Luna](mili.html#breed-luna) | Gece alacası | 130 |
+| [Yonca](mili.html#breed-clover) | Nane alacası | 170 |
+| [Akçaağaç](mili.html#breed-maple) | Yayla sığırı | 210 |
+| [Biber](mili.html#breed-pepper) | Benekli siyah | 237 |
+| [Şeftali](mili.html#breed-peach) | Şafak alacası | 260 |
+| [Dere](mili.html#breed-brook) | Mavi benekli | 277 |
+| [Kardelen](mili.html#breed-snow) | Kar beyazı | 310 |
+| [Böğürtlen](mili.html#breed-berry) | Orman alacası | 380 |
+| [Kayısı](mili.html#breed-apricot) | Bal sarısı | 413 |
+| [Kozalak](mili.html#breed-forest) | Dağ alacası | 448 |
+| [Güneş](mili.html#breed-sun) | Altın alaca | 470 |
+| [Tan](mili.html#breed-dawn) | Pembe gök | 528 |
+| [Nova](mili.html#breed-nova) | Kutup yıldızı | 570 |
+
+| Kombin | Açılma eşiği | Tüm parçalar |
+|---|---|---|
+| [Çilek sabahı](mili.html#set1) | 18 | Çilek beresi, Çıngırak, Papatya, Çilekli süt, Çiftçi salopeti, Çilek boncukları, Kırmızı fiyonk, Bal gözlük |
+| [Hasat günü](mili.html#set2) | 39 | Hasır şapka, Nane papyonu, Çilek tokası, Sulama kabı, Yağmurluk, Deri kordon, Altın halka, Deniz mavisi |
+| [Tatlı şef](mili.html#set3) | 72 | Şef şapkası, Puantiyeli fular, Kelebek, Piknik sepeti, Sütçü önlüğü, Papatya bilekliği, Kiraz püskül, Kalpli çerçeve |
+| [Süt bayramı](mili.html#set4) | 120 | Süt tacı, Kalpli papyon, Yıldız broş, Kutlama pastası, Pötikare elbise, Süt saati, Papatya demeti, Yuvarlak pembe |
+| [Yıldız gözlemcisi](mili.html#set17) | 168 | Yörünge beresi, Satürn kolye, Halkalı gezegen, Gözlem roketi, Kozmik tulum, Yörünge bilekliği, Kuyruklu yıldız, Gece gözlüğü |
+| [Bal şöleni](mili.html#set5) | 248 | Meşe palamudu, İncili madalyon, Bal arısı, Çiçek saksısı, Arıcı tulumu, Deniz incileri, Çift zil, Pilot gözlüğü |
+| [Kır gezisi](mili.html#set7) | 260 | Yağmur şapkası, Kristal yıldız, Yonca, Dondurma, Nar çiçeği hırka, Nane boncukları, Mavi tüy, Yıldız köşeleri |
+| [Bahar şenliği](mili.html#set18) | 307 | Kiraz baharı, Sakura gerdanlığı, Bahar çiçeği, Çiçekli fincan, Bahar eteği, Çiçekli saten, Pembe dal, Sakura gözlük |
+| [Uçuş günü](mili.html#set8) | 324 | Gökyüzü pilotu, Kurdele kravat, İnci damla, Kamera, Spor forması, Kır saati, Parlak boncuk, İnci beyazı |
+| [Mor vadi](mili.html#set9) | 380 | Ahududu kapüşon, Atkı, Zambak, Deniz topu, Lavanta elbise, Kiraz bilezik, Kır çiçeği, İnce altın |
+| [Yıldızlı gece](mili.html#set12) | 415 | Lavanta büyücüsü, İzci fuları, Ay küpe, Fener, Bahçıvan önlüğü, Lavanta örgü, Ay damlası, Gül renkli |
+| [Yayla](mili.html#set10) | 460 | Kır kovboyu, Papatyalı yaka, Kiraz çifti, Mantar ev, Çoban yeleği, Altın zincir, İpek kurdele, Mor altıgen |
+| [Kış bahçesi](mili.html#set11) | 470 | Kışlık bere, Buz kolyesi, Kar tanesi, Kardan adam, Buz pateni kostümü, Kar kristali, Kış püskülü, Kayak gözlüğü |
+| [Aşk mevsimi](mili.html#set13) | 475 | Köpük taç, Çift sıra inci, Kırmızı gül, Kalp balonu, Ahududu kaban, Çiçek çemberi, Kelebek tokası, Fıstık yeşili |
+| [Kakao molası](mili.html#set14) | 522 | Sirk silindiri, Zümrüt broş, Mor fiyonk, Kakao kupası, Şef ceketi, Kakao saati, Bal petekleri, Çift köprü |
+| [Saat kulesi](mili.html#set19) | 551 | Usta saatçi, Cep saati, Bakır çark, Masa saati, Saatçi yeleği, Dişli kordon, Çark rozeti, Pirincin ışıltısı |
+| [İnci tanesi](mili.html#set15) | 567 | Vadi çelengi, Pusula, Safir küpe, Hediye kutusu, Gece elbisesi, Gökkuşağı, Şeker tüyü, Siyah retro |
+| [Dalgalar](mili.html#set6) | 572 | Denizci kasketi, Deniz düğümü, Deniz yıldızı, Küçük yelkenli, Denizci bluz, Spor bilekliği, Yelken düğümü, Kedi gözü |
+| [Gün ışığı](mili.html#set16) | 600 | Güneş tacı, Gün doğumu, Işık perisi, Altın kupa, Festival kostümü, Kutup yıldızı, Güneş mührü, Kutlama gözlüğü |
+
+**Modeli kullanma.** Parmağı yatay sürüklemek gövde ve takılı eşyaları birlikte çevirir. S77’de tek parçaya, S88’de takı ayrıntısına, S85–S86’da paket modeline geçilir. Tam bir tur için ekran genişliğinin 1,18 katı yol gerekir. Dikey kaydırma listeye aittir. En fazla 5 birim hareketle 650 ms’den kısa bir dokunuş Mili’ye tepki verdirebilir. Hareketi Azalt açıkken salınım veya atalet yoktur. Çevirme okları 45°, klavye ve erişilebilir artırma adımları 15° değişim verir. Önden göster açıyı ve büyütmeyi sıfırlar. Model değişiminde 1× kadraja dön. Kişisel kamerayı 0,71× ile 1,75× aralığında tut. Yarım kalan sürüklemede açıyı koru, hızı iptal et. Eşyayı uygulamak için ayrı onay al.
+
+**Yakından.** [S93](screens.html#S93) ile [takılı küpeyi](mili.html#outfit-orbit) incele. S88’de tek parçanın ayrıntısına geç. S93’te takılı eşyanın bağlantı yerini büyüt. Başlık, küpe, kuyruk, bilek, kıyafet, yan eşya, boyunluk ve gözlük kendi odağına sahip. Seçili yuva boşsa veya İnekler sekmesindeysen yüze odaklan. Kamera hedefini modelin yerel merkezinden al. Mili döndükçe aynı dönüşü hedefe uygula. Kategori değiştirince yeni hedefe geç. Mili düğmesi tüm gövdeyi geri getirir. Tek parça ayrı ve serbestçe döndürülebilen modeldir. Dükkan kapatılırken önceki açı, büyütme ve hedefi koru.
+
+**Hatıra kaidesi.** [S92](screens.html#S92) ile S30–S31’de isteğe bağlı sergileme tercihi varsayılan olarak kapalıdır. Kaideyi açınca güncel evreyi izle. Başlangıçta [İlk çayır](mili.html#base1), 20’de [Çilek tarlası](mili.html#base2), 60’ta [Bal bahçesi](mili.html#base3), 180’de [Deniz kabuğu](mili.html#base4), 360’ta [Ay terası](mili.html#base5), 600’de [Güneş sarayı](mili.html#base6) görünür. Her birinde ayrı kabartma, kenar süsü ve yıldız sayısı bulunur. Kaide ayrı bir yuva veya satın alma değildir. S77, S85 ve S86’da gizle. Evreyi favoriye yazma. Oyunda tercihi cihazda sakla. Web örneğinde yalnız açık sayfada koru. Görüntülenen kaideyi tüm gövdenin dışa aktarımına dahil et.
+
+[S94 vitrin örneği](screens.html#S94) son evrede [Nova, Gün ışığı ve Güneş sarayı](mili.html#outfit-gala) görünümünü birlikte gösterir. Örnek profili değiştirmez. 600 bölüm bitse de 150 alan görevi tamamlanmadan albümü açma.
+
+**Hareket ve tepki.** S90 tek dokunuşta kısa çift göz kapama, göz kırpma veya baş eğme gösterir. Baş, başlık, gözlük ve küpe aynı dönüşü izler. Yaka gövdeye, bileklik ön bacağa, kuyruk süsü değişen kuyruk ucuna bağlı kalır. Prop zeminde ayrı bir nesnedir. Arka planda, sahne kapanırken veya kullanıcı çevirmeye başlarken tepkiyi durdur. Bu hareket hiçbir sayaç veya fiyatı değiştirmez.
+
+**Düzenleme.** Bir değer kopyasında tür, kaplama ve sekiz yuva kimliğini tut. Onayda güncel sürüm, eşikler ve eşya türünü yeniden kontrol et. Hatalı seçimleri yazma. İşlem tamamlanmadan ana profili değiştirme. İptal ve geri sürükleme taslağı bırakır. S89’da yerel görseli etiketle, aynı seçime dönmek için yeniden deneme sun. Web dolabı yalnızca tasarım aracıdır. Kaydetmeler ve deneme eşiği yerel uygulama kaydı oluşturmaz.
+
+**Üç favori.** S59’da taslağı boş yuvaya kaydet. Dolu yuvanın üzerine yazarken S63 ile onay al. Favoriyi çağırmak taslağı değiştirir. Etkinleşmesi için Kaydet gerekir. Eşya kaldırılmışsa eksik yuvayı boş bırak, diğerlerini koru. Favoriler tür, kaplama ve sekiz yuvayı saklar. Evrenin, gelişimin ve yeteneğin anlık görüntüsünü tutmaz. Site denemesinde seçimler yalnız açık sayfada, oyunda cihazda saklanır.
 
 **Yetenekler.** Ana bölüm öncesi S07 → S58. Tümü kapatılabilir. Aynı anda yalnız biri etkin olur. İlk döküşten önce yeni denemeye kopyalanan seçim tur sonuna kadar sabittir. Görünüm parçaları mekanik üstünlük sağlamaz.
 
@@ -132,7 +238,7 @@ Başlangıçta 5 can, 500 altın, 0 yıldız, 2 ek şişe ve 3 kayıtlı ipucu b
 | 40 | İkinci şans | Bir ek geri alma, toplam iki. Yalnız geçerli döküşleri sırayla geri sar. |
 | 90 | Sakin adım | Ana tur başlangıcına iki hamle ekle. Yeniden açınca bir daha ekleme. |
 
-**Kutlama sırası.** Her ilk zafer tek işlemde pano, ödüller ve gelişim kaydını oluşturur. Ekranda önce sonuç, sonra varsa büyüme, parça ve yetenek tek birleşik kartta görünür. Atla kalıcı hakları değiştirmez. Mili’nin arka planı karaktersizdir. Sahneye tek gövde yerleştir, ardından şapka, kulak süsü, boyunluk ve yan eşyayı yerel bağlantı noktalarına tak. Küçük evrede şapka yüze değmez. Yeni gövde yüklenene kadar eskisini göster. Hızlı değişiklikte eski yükleme sonucunu görmezden gel. Her kombin için yeni sahne kurma.
+**Kutlama sırası.** Her ilk zafer tek işlemde pano, ödüller ve gelişim kaydını oluşturur. Ekranda önce sonuç, sonra varsa büyüme, parça ve yetenek tek birleşik kartta görünür. Atla kalıcı hakları değiştirmez. Mili’nin arka planı karaktersizdir. Sahneye tek gövde yerleştir, ardından seçili parçaları sekiz yerel bağlantı noktasına tak. Küçük evrede şapka yüze değmez. Yeni gövde yüklenene kadar eskisini göster. Hızlı değişiklikte eski yükleme sonucunu görmezden gel. Her kombin için yeni sahne kurma.
 
 **Şahsi hedefler.** S23, S25 ve S28’de teslimat, tarif ve büyüme sayacı göster. Diğer oyuncular yerine kişinin kendi geçmişini kullan. Ödül ekranı ağ sorgusu yapmaz. Süresiz hedefleri bölüm sayısından türet.
 
@@ -183,6 +289,26 @@ Aşağıdaki yollar önerilen dosya sınırlarıdır. Uygulama deposu oluştuğu
 | Services/LeaderboardCoordinator.swift | Açık istek → GameKit oturumu, onay ve Apple arayüzü | @MainActor, yerel dönüş noktası ve etkin oyuncu denetimi |
 | Commerce/PurchaseCoordinator.swift | Product ve Transaction.updates → doğrulama ve teslim | Uygulama boyunca tek tüketici, ekran kapansa da bekleyen teslimi koru |
 
+### Mili ve alanların 3B aktarımı
+
+[Model arşivinin](Milky-Models.zip) kökündeki README.txt birim, bağlantı ve dışa aktarma tarifini içerir. Tarayıcı önizlemesi, paket içindeki WebGL 2 çizicisiyle çalışır. Native iPhone uygulaması için SceneKit çizim sınırı korunur. Gerekirse aynı modele MetalKit çizicisi bağlanır. GLB dosyalarını derleme öncesinde isimli düğüm ve dokuları koruyarak uygulamanın seçilen yerel biçimine dönüştür. USDZ tüm görünümü denetlemek içindir. GLB için doğrudan SceneKit yükleyicisi varsayma.
+
+| Sınır | Girdi ve çıktı | Doğrulama |
+|---|---|---|
+| WardrobeViewModel | Profil sürümü, tür, kaplama, kaide tercihi, sekiz yuva ve deneme kimliği → taslak | Ana aktörde tek sahip. Eski yükleme sonucunu ve iptal edilmiş işi at. |
+| MiliRenderer | Evre ve tür → gövde, kafa, takı bağlantıları ve zemin | Sağ elli eksenler. Y yukarı, Z izleyiciye. Dosyalar metre. |
+| stands/base1.glb … base6.glb | Evre sırasındaki sergi kaidesi | Üst yüzeyi y = 0. Yan eşyayı bağlantıdan sonra en alt noktasıyla üst yüzeye yerleştir. Gövdeyi ve diğer yuvaları değiştirme. |
+| mounted/{id}.glb | data/mounts.json içindeki evre ve yuva → parçanın yerel matrisi | Sütun sıralı 4 × 4. Küpe için ek olarak breedID. Ölçeği yalnız bir kere uygula. |
+| cow ve fitted | Altı doğal ve altı giydirilmiş Mili gövdesi | Şapkada perçemi kısalt, kıyafet veya boyunlukta göğüs tüyünü sakla. Karma durumları kaynak modelden üret. |
+| ChapterRenderer | Site, A1_1 … A30_5 düğümleri → görev aşaması | Kayıttaki A1.1 ile sahnedeki A1_1 aynı katmandır. Kullanılmayan adaları bellekte tutma. |
+| Şema 3 → 4 | Önceki dört yuva ve tamamlanmış bölümler → sekiz yuva ve tür | Dört yeni yuvaya boş değer ekle, varsayılan tür Mili, kaplama original (altın). Favorilere de uygula. Puan ve ekonomik anahtarları koru. |
+
+Dönüşümde parametrik yüzeylerin kutup ve dikiş noktalarında alanı sıfır olan üçgenleri ayıkla. UV, yüz normali ve bağlantı merkezlerini koru. Orijinal altın renginde tek ortak metal değeri kullanma. Üç malzemeyi başlangıç değerleriyle geri yükle. Kaide üstündeki ayrı nesnenin alt noktasını y = 0 düzlemine oturt. Kaide kapanınca değişikliği sıfırla.
+
+Bağlantı matrislerini merkezlenmiş vitrin modellerine uygulama. Giydirilmiş GLB içindeki gövde ölçeği korunur. Takı şablonları metre cinsindedir ve aynı üst düğüme bağlanır. Kafanın altına alırsan dünya matrisini önce kafa yereline dönüştür. Kaynak üreticilerden farklı türler için geometri ve doku üretilebilir. Tek parça, giydirilmiş model ve paket indirmeleri web tasarım aracına aittir. Oyun içinde dosya indirmek gerekmeyecek.
+
+Çizim isteğinde yalnız son görüntü değişikliğini işle. Türe özgü eski GPU dokularını bırak. Uzaklık arttıkça küçük bezemelerin üçgen sayısını azalt. Yalnız kullanıcı etkileşimi ve kısa tepki boyunca yeni kare üret. İlk yükleme, dönüş, sekiz eşyalı en ağır görünüm, arka plana geçiş ve 50 açma kapama döngüsünü fiziksel iPhone’da ölç. Yüksek ayrıntılı arşiv modellerinin nihai ikili boyutu ve gerçek zamanlı bütçesi cihaz ölçümünden sonra belirlenir.
+
 **Yaşam döngüsü.** Aktör beklerken yeniden giriş mümkündür. Her bekleyişten sonra hesap, deneme, beklenen sürüm ve iptali yeniden sınayıp yalnız güncel sonucu göster. Değişmez yük kopyalarını taşı. Kalıcı yazım öncesi iptalde etki yok. Yazımdan sonra görsel iptal edilse bile kayıt belirleyici. Aynı turu ikinci kez yaratma. Arka planda ekran yenileme, ses, fizik ve ipucunu durdur. Geri gelince kayıt, sayaç ve teslimleri yeniden oku. Kapatılan görünüme güçlü geri referans bırakma.
 
 ## 09 · Çevrimdışı kayıt ve Game Center
@@ -191,7 +317,7 @@ Aşağıdaki yollar önerilen dosya sınırlarıdır. Uygulama deposu oluştuğu
 
 **Kurtarma.** S04’te önce kayıtların sürümünü ve bütünlüğünü salt okunur denetle. Son sağlam ilerleme kopyası güncel harcama ve teslim defterinin üzerine yazılamaz. Yıldızları kurtarılan dönemin tamamlanan bölümleri ve görev maliyetlerinden türet. Altın, teslimatlar ve stok için ayrı korunan, doğrulanmış en son ekonomik defter esas alınır. Geçerli defter yoksa bozuk kopyayı sakla ve ekonomik yazımları durdur. Kullanıcıya yeniden deneme ve destek sun. Apple işlem geçmişinden harcanmamış bakiyeyi tahmin etme. S41 → Kontrol et yalnız alınmış işlemleri ve bitmemiş teslimleri doğrular. Yeni ürün satın almaz. Çevrimdışı dönüş S41’dir.
 
-**Açılış ve saklama.** İlk kurulumdan 120. bölüme kadar her bölüm, ses, model, doku ve yardım metni imzalı pakette bulunur. Gerekli indirme, uzak ayar, üyelik, özel API ve sunucu yok. Ana ekran yalnız yerel kaydı bekler. Açılışta zorunlu Game Center veya ürün isteği başlatma. Teklif ve skorlar için dış URL ile deneme bağlantısı gönderme.
+**Açılış ve saklama.** İlk kurulumdan 600. bölüme kadar her bölüm, ses, model, doku ve yardım metni imzalı pakette bulunur. Gerekli indirme, uzak ayar, üyelik, özel API ve sunucu yok. Ana ekran yalnız yerel kaydı bekler. Açılışta zorunlu Game Center veya ürün isteği başlatma. Teklif ve skorlar için dış URL ile deneme bağlantısı gönderme.
 
 **Dönüş kuralı.** Her dış işlem başlamadan önce en yakın yerel ekranı, seçimi, kaydırma konumunu, deneme kimliğini ve revizyonu sakla. Ağ açıkça yoksa sistem akışını sunma. Erişim görünse de hizmet başarısız olabilir. Sunum öncesi fiyat ve tablo okuması en çok 8 saniye bekler. Bu süre sistem girişine, açık Game Center veya ödeme ekranına uygulanmaz. Hata, iptal ve erişim kısıtında giriş kilidini kaldırıp saklanan yerel rotaya dön. S48 kısa, erişilebilir ve kendiliğinden kaybolan mesajdır. İkinci bir onay veya çıkış ekranı açma. Sistem ödeme onayı ve bekleyen teslimlere 8 saniyelik iptal uygulama.
 
@@ -204,9 +330,9 @@ Aşağıdaki yollar önerilen dosya sınırlarıdır. Uygulama deposu oluştuğu
 
 **Ustalık.** S24 → S64 → S75 yolunda yardımsız oynanır. İlk veya daha iyi skor S71’e, eşit ya da düşük skor özetle S24’e döner. Geçilmiş her ana bölüm S24’ten tekrar oynanabilir. Giriş ve çıkış ücretsiz, sınırsız, çevrimdışı. Başlangıç dizilimi ile hamle sınırı özgün bölümden gelir. Yetenek, ipucu, geri alma, ek şişe, ücretli devam ve can maliyeti yoktur. Yıldız, seri, tarif, teslimat ve Mili ilerlemez. Başarısızlık eski puanı korur. Aktif ana denemeyi silmeden önce oyuncuyu ona geri yönlendir.
 
-**Hesap.** Bitirilen Ustalık turu için 100 + kalan hamle × 10 + varsa doğru ilk özel sipariş için 25 puan. Her bölümde yalnız en iyi sonuç tutulur. Toplam bu 120 en iyinin toplamıdır. 150 puanlı bölümü 140 ile bitirmek toplamı değiştirmez. 160 ile bitirmek 10 ekler. Doğrulanmış çözümlerle erişilebilir azami toplam 19.020. Bölüm paketi ve puanlama değişirse tablo sürümünü yeniden değerlendir.
+**Hesap.** Bitirilen Ustalık turu için 100 + kalan hamle × 10 + varsa doğru ilk özel sipariş için 25 puan. Her bölümde yalnız en iyi sonuç tutulur. Toplam bu 600 en iyinin toplamıdır. 150 puanlı bölümü 140 ile bitirmek toplamı değiştirmez. 160 ile bitirmek 10 ekler. Doğrulanmış çözümlerle erişilebilir azami toplam 95.100. Bölüm paketi ve puanlama değişirse tablo sürümünü yeniden değerlendir.
 
-**Game Center.** App Store Connect’te önerilen com.rethilion.milkysort.mastery.v1 klasik liderlik tablosu, Ustalık / Mastery, tam sayı, büyük puan üstte, en iyi puan, tüm zamanlar, 0–19.020. Sıfırı gönderme. Game Center yetkisini ve sürümle ilişkisini doğrula. [İlk Game Center bileşenini uygulama sürümüyle aynı inceleme gönderiminde ilişkilendir](https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/submit-game-center-components). Apple tablosu dışında çevrimiçi sıralama veya sahte liste yok. [Apple liderlik tablosu ayarları](https://developer.apple.com/help/app-store-connect/configure-game-center/manage-leaderboards/)
+**Game Center.** App Store Connect’te önerilen com.rethilion.milkysort.mastery.v1 klasik liderlik tablosu, Ustalık / Mastery, tam sayı, büyük puan üstte, en iyi puan, tüm zamanlar, 0–95.100. Sıfırı gönderme. Game Center yetkisini ve sürümle ilişkisini doğrula. [İlk Game Center bileşenini uygulama sürümüyle aynı inceleme gönderiminde ilişkilendir](https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/submit-game-center-components). Apple tablosu dışında çevrimiçi sıralama veya sahte liste yok. [Apple liderlik tablosu ayarları](https://developer.apple.com/help/app-store-connect/configure-game-center/manage-leaderboards/)
 
 1. Bağlantı isteyen açık bir eylemde GKLocalPlayer.local.authenticateHandler kur. Birden fazla geri çağrıya hazır ol. Sistem girişini izinli ve görünür bir ekran üzerinden sun. İptal, kısıt, yetkisiz hesap veya ağ kaybında kaynak görünümü koru. [GameKit oyuncu doğrulaması](https://developer.apple.com/documentation/gamekit/authenticating-a-player)
 2. iOS 18 ve üstünde [GKAccessPoint.trigger](https://developer.apple.com/documentation/gamekit/gkaccesspoint/trigger(leaderboardid:playerscope:timescope:handler:)) ile tabloyu aç. iOS 17’de sınırlı uyumluluk dalı olarak [GKGameCenterViewController](https://developer.apple.com/documentation/gamekit/gkgamecenterviewcontroller) ve kapanış delegesini kullan. Bu denetleyici iOS 26 SDK’sında kullanımdan kaldırılma işareti aldı. iOS 18 ve sonrasında trigger geri çağrısı sunum yapıldığını bildirir. Kapanışı bununla belirleme. [isPresentingGameCenter](https://developer.apple.com/documentation/gamekit/gkaccesspoint/ispresentinggamecenter) değerinin doğru ardından yanlış olması ve sahne yaşam döngüsüyle dönüşü cihazda sına. Ana aktörde tek sunum yap, kaynak görünümü altta koru. Dönüşte gözlemi kaldır. İstek kimliği veya oturum değişirse geç yanıtla gezinme yapma.
@@ -221,7 +347,7 @@ Aşağıdaki yollar önerilen dosya sınırlarıdır. Uygulama deposu oluştuğu
 
 Ücretsiz indirme ve iki isteğe bağlı tüketilebilir ürün önerisi. Ürünler [contract.json](data/contract.json) içinde, kimlikler taslaktır. Paket 1 “600 altın / 600 coins”, paket 2 “1.800 altın / 1,800 coins”. İki dildeki açıklamalar [ürün kayıtlarında](data/contract.json). [Apple alan sınırları](https://developer.apple.com/help/app-store-connect/reference/in-app-purchases-and-subscriptions/in-app-purchase-information/) gereği görünen ad 2–30, açıklama en çok 45 karakterdir. Fiyat noktaları ve ülke kapsamı sahibi tarafından belirlenecek. Fiyatı sabit metinle üretme.
 
-1. S36 yerel dükkândır. İpucu, can ve devam için cihazda altın kullanılabilir. App Store paketlerine geçildiğinde ürünleri yükle, gerçek Product.displayPrice göster. Fiyat bulunmazsa satış açma. Game Center oturumu satın alma koşulu değildir.
+1. S36 yerel dükkândır. İpucu, can ve devam için cihazda altın kullanılabilir. S85 ve S86 modelleri pakettedir. Bir keseyi veya sandığı çevirirken fiyat ya da satın alma isteği başlatma. Açıkça Fiyatı gör seçildiğinde ürünü yükle, S37’de geçerli Product.displayPrice göster. İnternet yoksa S36’ya dön ve para hareketi yapma. Fiyat bulunmazsa satış açma. Game Center oturumu satın alma koşulu değildir.
 2. Kullanıcı onayı öncesi bağlantı yoksa S36’ya dön. Apple sayfası açıldıktan sonra ağ kesilirse sistem sunumunu zorla kapatma. Kontrol geri geldiğinde dükkâna dön. Ödeme gerçekleşmedi sözü verme. Belirsiz sonuçta ikinci satın alma önerme. [Apple’ın Ask to Buy rehberine](https://developer.apple.com/documentation/storekit/testing-ask-to-buy-in-the-sandbox-environment) göre ret bildirimi gelmeyebilir. StoreKit .pending döndürdüğünde S40 ile henüz altın eklenmediğini bir kez bildirip S36’ya dön. Bekleme durumu, borç, kalıcı engel veya S41’de hayalî işlem oluşturma. Daha sonra işlem gelirse doğrulama yolunu kullan.
 3. Yalnız doğrulanmış StoreKit 2 işlemi için uygulama, ortam, ürün kimliği, miktar ve iptal durumunu denetle. Ortam ve işlem kimliği benzersizdir. Kredi ile teslim kaydını aynı yerel veritabanı işleminde yaz. Kalıcı başarıdan sonra finish çağır. Doğrulama veya yazma hatasında kredi ve finish yok. Aynı işlem yeniden gelirse ikinci kredi vermeden teslimi tamamla. [Apple işlem rehberi](https://developer.apple.com/documentation/storekit/finishing-a-transaction)
 4. Açılışta arayüzü bekletmeden bir [Transaction.updates](https://developer.apple.com/documentation/storekit/transaction/updates) dinleyicisi ve [unfinished](https://developer.apple.com/documentation/storekit/transaction/unfinished) taraması ile teslimleri aynı yazıcıya aktar. Ekran iptali doğrulanmış teslimi yutmaz. Geri gelen bağlantıda kendiliğinden yeni ödeme başlatma. Ücretli altının süresi dolmaz. Oyun silinirse tüketilebilir bakiye geri getirilemeyebilir. Satın almadan önce açıkça göster. Sunucu olmadığı için eksiksiz iade bildirimi ve cihazlar arası uzlaşma garantisi yoktur.
@@ -247,8 +373,8 @@ Ağ trafiğini temiz kurulumdan itibaren kayıt altına al. Her veri için amaç
 |---|---|---|
 | A · Ürün ve sanat | Mekanik, hedef cihaz, pazar, isim ve ürün onayı, ilk üç pano, ilk alan katmanları, ses ve lisans kaydı | Eğitimin gözlem testi ve özgünlük incelemesi |
 | B · İlk çalışan akış | S01–S13, saf pano modeli, kayıt ve geri alma, çizim denemesi | İlk bölüm, geçersiz hedef, zorla kapatma ve devam testi |
-| C · İçerik ve ekonomi | 120 pano, altı alan, 30 görev, seri, can ve tarifler | Otomatik çözüm tekrarı, zaman sınırları, çift ödül önleme |
-| D · Mili ve Ustalık | Üç evre, dolap, favoriler, yardımlar, yerel rekor ve Game Center | Uçak modu, iki farklı Apple oyuncusu, oturum değişimi ve iptal |
+| C · İçerik ve ekonomi | 600 pano, 30 alan, 150 görev, seri, can ve tarifler | Otomatik çözüm tekrarı, zaman sınırları, çift ödül önleme |
+| D · Mili ve Ustalık | Altı evre, sekiz yuva, dolap, favoriler, yardımlar, yerel rekor ve Game Center | Uçak modu, iki farklı Apple oyuncusu, oturum değişimi ve iptal |
 | E · Ticaret | StoreKit ürünleri, defter, bildirimler ve destek | Test mağazasında eksiksiz işlem matrisi |
 | F · Dağıtım | Yerelleştirme, erişilebilirlik, TestFlight, gizlilik raporu, gerçek görüntüler ve inceleme bilgisi | Aşağıdaki listede tüm zorunlu maddelerin kanıtı ve sürüm sahibinin onayı |
 
@@ -264,13 +390,13 @@ Ağ trafiğini temiz kurulumdan itibaren kayıt altına al. Her veri için amaç
 Renkli süt şişesi bulmacası
 
 **Tanıtım**<br>
-İnternetsiz oyna, Mili’yi büyüt. İlk papatyadan süt tacına, her yeni başarıda çiftliğini biraz daha kendin gibi yap.
+İnternetsiz oyna, Mili’yi büyüt. İlk papatyadan güneş tacına, her yeni başarıda çiftliğini biraz daha kendin gibi yap.
 
 **Anahtar sözcükler**<br>
 zeka,mantık,sıralama,aroma,çilek,çiftlik,mandıra,dökme,katman,rahatlatıcı
 
 **Açıklama**<br>
-Çilekli sütü vanilyadan ayır, tek aromalı şişeleri tamamla ve yıldızlarınla mandıranı inşa et. 120 bölümü, tarifleri ve kişisel rekor turlarını internet olmadan oyna.
+Çilekli sütü vanilyadan ayır, tek aromalı şişeleri tamamla ve yıldızlarınla mandıranı inşa et. 600 bölümü, tarifleri ve kişisel rekor turlarını internet olmadan oyna.
 
 İlk zaferinde Mili bir papatya kazanır. Onu büyüt, aksesuarları birleştir, üç favori görünüm sakla ve ana turda sana yardımcı olacak yeteneğini seç. Bütün parçalar oynayarak açılır.
 
@@ -291,7 +417,7 @@ Play offline and raise Mili. From her first daisy to a sparkling crown, every ne
 sort,pour,logic,farm,layer,brain,strawberry,dairy,relaxing,flavor,matching
 
 **Açıklama**<br>
-Separate strawberry and vanilla milk, fill single-flavor bottles and use stars to build your dairy. Play all 120 levels, collect recipes and improve personal bests without internet.
+Separate strawberry and vanilla milk, fill single-flavor bottles and use stars to build your dairy. Play all 600 levels, collect recipes and improve personal bests without internet.
 
 Give Mili her first daisy, watch her grow, mix accessories, save three favorite outfits and choose a skill to help you in the main levels. Every item unlocks through play.
 
@@ -329,7 +455,7 @@ Maddeler tamamlanmış iş iddiası taşımaz. Her biri için sürüm, sorumlu, 
 
 ☐ **G06 · SDK** — O gün izin verilen Xcode ve iOS SDK ikilisini Apple’ın Upcoming Requirements sayfasıyla karşılaştır. Yerel 27.2 kurulumu yayıma uygunluğu tek başına kanıtlamaz.
 
-☐ **G07 · İçerik** — 120 bölüm, üç gövde, 16 parça ve bütün sahneleri paketle. İlk açılışı uçak modunda yap, ilk ve son bölümü ağsız doğrula.
+☐ **G07 · İçerik** — 600 bölüm, 30 alan, altı evre, 20 görünüm, 8 kaplama, 6 kaide, 152 parça ve bütün sahneleri paketle. İlk açılışı uçak modunda yap, ilk ve son bölümü ağsız doğrula.
 
 ☐ **G08 · Yerelleştirme** — String Catalog, çoğul kuralları, sayı, fiyat, saat, ses ve ekran okuyucu metinlerini Türkçe ve İngilizceyle kontrol et. Eksik anahtar bırakma.
 
@@ -386,6 +512,8 @@ Son kontrol tamamlandığında dur. Bu görevin sınırı plan ve tasarımdır. 
 Üçüncü taraf oyunların görselleri, karakterleri, yazıları, sesleri veya özgün bölümleri pakete alınmadı. Görsel üretim istemleri [burada](data/art-prompts.txt), Nunito lisansı [burada](assets/OFL.txt). Ödül değerleri ve içerik üretim varsayımları referans oyunlara ait doğrulanmış sayılar olarak kullanılmamalı.
 
 ## 16 · Uygulama devri
+
+[Model arşivi](Milky-Models.zip) · [Yerleşim matrisleri](data/mounts.json) · [Doğrulama raporu](data/fit-report.json) · [Lisanslar](THIRD-PARTY.txt)
 
 [Düzenlenebilir tasarım yüzeyleri](artboards.html) · [24 maddelik yayın kontrolü](data/release.json) · [Dosya doğrulama listesi](manifest.json)
 
@@ -509,7 +637,7 @@ Kazanımı göster ve sıradaki hedefi öner. Örnek normal tur ödülü. İlk z
 
 **İstisna** — Eğitimde seri satırı gizlidir. Kapatmak yazılmış ödülü silmez, yeniden göstermek tekrarlamaz.
 
-[Mandıraya dön → S05](screens.html#S05) · [Görev yap → S19](screens.html#S19) · [Seriyi gör → S22](screens.html#S22) · [Son bölüm → S27](screens.html#S27) · [Mili büyüdü → S33](screens.html#S33) · [Yeni eşya → S32](screens.html#S32)
+[Mandıraya dön → S05](screens.html#S05) · [Görev yap → S19](screens.html#S19) · [Seriyi gör → S22](screens.html#S22) · [Son bölüm → S27](screens.html#S27) · [Mili büyüdü → S33](screens.html#S33) · [Yeni eşya → S32](screens.html#S32) · [180. zafer → S79](screens.html#S79) · [360. zafer → S80](screens.html#S80)
 
 #### [S14 · Hamlen bitti](screens.html#S14)
 
@@ -607,7 +735,7 @@ Son görevle sandığı ve yeni alanı aç. Son görev, sandık ve alan kilidi t
 
 **İstisna** — Altıncı alanda yeni alan vaadi yerine tamamlandı yaz. Atlanan animasyon ödülü engellemez.
 
-[Yeni alanı gör → S54](screens.html#S54) · [Mandıraya dön → S05](screens.html#S05)
+[Yeni alanı gör → S54](screens.html#S54) · [Mandıraya dön → S05](screens.html#S05) · [Son alan → S84](screens.html#S84)
 
 #### [S54 · Alanlar](screens.html#S54)
 
@@ -615,7 +743,7 @@ Tamamlanan alanları ve sıradaki hedefi göster. Aktif alan sırayla açılır.
 
 **İstisna** — Kilitli kart bir önceki alan koşulunu söyler. Önizleme ilerlemeyi değiştirmez.
 
-[Görevleri gör → S19](screens.html#S19) · [Mandıraya dön → S05](screens.html#S05)
+[Görevleri gör → S19](screens.html#S19) · [Mandıraya dön → S05](screens.html#S05) · [Chapter seç → S82](screens.html#S82)
 
 #### [S22 · Köpük serisi](screens.html#S22)
 
@@ -673,13 +801,13 @@ Yazılan hareketi göster. Yalnız başarılı yerel kayıt sonrası kutla.
 
 [Ödüllerim → S28](screens.html#S28) · [Mandıraya dön → S05](screens.html#S05)
 
-#### [S27 · Çiftlik tamamlandı](screens.html#S27)
+#### [S27 · Tüm bölümler bitti](screens.html#S27)
 
-120 galibiyet sonrasında gelişimi sürdür. 120. ilk galibiyet son aksesuarı açar. Alanların son görevleri hâlâ yapılabilir.
+600 galibiyet sonrasında gelişimi sürdür. 600. ilk galibiyet son aksesuarı açar. Alanların son görevleri hâlâ yapılabilir.
 
 **İstisna** — İnternet olmadan dolap, görevler ve tüm tekrarlar çalışır.
 
-[Tacı dene → S57](screens.html#S57) · [Ustalık turu → S24](screens.html#S24) · [Mandıraya dön → S05](screens.html#S05)
+[Son evreyi gör → S81](screens.html#S81) · [Ustalık turu → S24](screens.html#S24) · [Mandıraya dön → S05](screens.html#S05)
 
 #### [S29 · İlerlemem](screens.html#S29)
 
@@ -711,9 +839,9 @@ Harcama öncesi toplamı ve kalanı göster. Yalnız S36 ipucu seçimi. 100 alt�
 
 Yerel eşya ve çevrimiçi ödemeyi ayır. Yerel sekme ağsız çalışır. Apple fiyatları yalnız bağlantı ile ürünler yüklenince görünür. Normal girişte S05, S74 üzerinden girişte S14, S73 üzerinden girişte S17 dükkânın kapanış hedefidir. İçerideki işlem veya bağlantı hatası bu hedefi değiştirmez. Yeni harcama için onay gerekir.
 
-**İstisna** — Bağlantısız paket dokunuşu dükkâna geri döner. Yerel alışveriş açık kalır.
+**İstisna** — Kese ve sandık modelini çevirmek çevrimdışı çalışır. Fiyatı gör eyleminde bağlantı yoksa S36’ya dön.
 
-[İpucu al → S50](screens.html#S50) · [Paketleri incele → S37](screens.html#S37) · [İşlemler → S41](screens.html#S41) · [İnternet yok → S48](screens.html#S48) · [Geri → S05](screens.html#S05) · [Tura geri dön → S14](screens.html#S14) · [Canlara geri dön → S17](screens.html#S17)
+[İpucu al → S50](screens.html#S50) · [Paketleri incele → S37](screens.html#S37) · [İşlemler → S41](screens.html#S41) · [İnternet yok → S48](screens.html#S48) · [Geri → S05](screens.html#S05) · [Keseyi çevir → S85](screens.html#S85) · [Sandığı çevir → S86](screens.html#S86) · [Tura geri dön → S14](screens.html#S14) · [Canlara geri dön → S17](screens.html#S17)
 
 #### [S37 · 600 altın](screens.html#S37)
 
@@ -845,15 +973,15 @@ Bağlantı isteyen işlemi kapatıp geldiği ekrana dön. S48 bir bildirimdir. Y
 
 **İstisna** — Dışarı çıkmak gelişimi azaltmaz. Ağ veya saat gerekmez.
 
-[Dolabı aç → S31](screens.html#S31) · [Yetenekler → S58](screens.html#S58) · [Gelişim → S55](screens.html#S55) · [Mandıraya dön → S05](screens.html#S05) · [Kombinler → S59](screens.html#S59)
+[Dolabı aç → S31](screens.html#S31) · [Yetenekler → S58](screens.html#S58) · [Gelişim → S55](screens.html#S55) · [Mandıraya dön → S05](screens.html#S05) · [Kombinler → S59](screens.html#S59) · [Mili’yi sev → S90](screens.html#S90)
 
 #### [S31 · Mili’nin dolabı](screens.html#S31)
 
-Dört bölgeden birine eşya tak veya çıkar. Takılı görünümden ayrı taslak oluştur. Aynı yuvada yeni seçim eskisinin yerini alır. Seçiliye yeniden dokunmak çıkarır.
+Sekiz yuvadan birine eşya tak veya çıkar. Takılı görünümden ayrı taslak oluştur. Aynı yuvada yeni seçim eskisinin yerini alır. Seçiliye yeniden dokunmak çıkarır.
 
 **İstisna** — Kaydetmeden geri dönmek kalıcı görünüme dokunmaz.
 
-[Üzerinde dene → S57](screens.html#S57) · [Kilitli eşya → S60](screens.html#S60) · [Kombinler → S59](screens.html#S59) · [Vazgeç → S30](screens.html#S30)
+[Üzerinde dene → S57](screens.html#S57) · [Kilitli eşya → S60](screens.html#S60) · [Kombinler → S59](screens.html#S59) · [Vazgeç → S30](screens.html#S30) · [İnekler → S76](screens.html#S76) · [Tek parça → S77](screens.html#S77) · [Kombin önerileri → S87](screens.html#S87) · [Tüm yuvalar → S78](screens.html#S78) · [Kaplamalar → S91](screens.html#S91) · [Kaide → S92](screens.html#S92)
 
 #### [S32 · Yeni aksesuar](screens.html#S32)
 
@@ -877,15 +1005,15 @@ Kalıcı gelişimi sayıyla ve görünümle anlat. En yüksek geçilen eşiği u
 
 **İstisna** — Önizleme aşamayı geri almaz. Tekrar, satın alma ve başarısızlık sayacı değiştirmez.
 
-[Genç Mili → S33](screens.html#S33) · [Yetişkin Mili → S61](screens.html#S61) · [Yetenekler → S58](screens.html#S58) · [Geri → S30](screens.html#S30)
+[Genç Mili → S33](screens.html#S33) · [Yetişkin Mili → S61](screens.html#S61) · [Yetenekler → S58](screens.html#S58) · [Geri → S30](screens.html#S30) · [180 · Sürü rehberi → S79](screens.html#S79) · [360 · Vadi koruyucusu → S80](screens.html#S80) · [600 · Mandıra efsanesi → S81](screens.html#S81)
 
 #### [S57 · Üzerinde dene](screens.html#S57)
 
-Birden fazla parçayı aynı anda karşılaştır. Örnek 120 zaferi gösterir. Kaydet, dört parçayı tek seferde doğrulayıp yazar.
+Birden fazla parçayı aynı anda karşılaştır. Örnek 120 zaferi gösterir. Kaydet, türü, kaplamayı ve sekiz yuvayı tek seferde doğrulayıp yazar.
 
 **İstisna** — Kilitli eşya varken kayıt kapalıdır. Başarısız yazımda taslak kalır.
 
-[Kaydet → S30](screens.html#S30) · [Kombine ekle → S59](screens.html#S59) · [Vazgeç → S31](screens.html#S31)
+[Kaydet → S30](screens.html#S30) · [Kombine ekle → S59](screens.html#S59) · [Vazgeç → S31](screens.html#S31) · [Yakından incele → S78](screens.html#S78)
 
 #### [S58 · Mili’nin yetenekleri](screens.html#S58)
 
@@ -897,7 +1025,7 @@ Turdan önce tek yardımı etkinleştir. Önceden açık bir beceri seçilmişse
 
 #### [S59 · Kombinlerim](screens.html#S59)
 
-Üç favori görünümü cihazda sakla. Yeni yuvaya yalnız açık eşyaların kimliklerini yaz. Kullan komutu taslağa yükler.
+Üç favori görünümü cihazda sakla. Yeni favoriye yalnız açık olan tür, kaplama ve sekiz yuvanın kimliklerini yaz. Kullan komutu taslağa yükler.
 
 **İstisna** — Silinen bir içerik varsa yalnız ilgili alanı boşalt. Kombin yeteneği değiştirmez.
 
@@ -905,11 +1033,11 @@ Turdan önce tek yardımı etkinleştir. Önceden açık bir beceri seçilmişse
 
 #### [S60 · Henüz kilitli](screens.html#S60)
 
-Hedefi göster, fiyat gösterme. Gelecek öğenin tek görselini ve eşiğini göster. Kilidi açma yalnız yeni zaferde değerlendirilir.
+Hedefi göster, fiyat gösterme. Gelecek öğenin tek parça önizlemesini ve eşiğini göster. Kilidi açma yalnız yeni zaferde değerlendirilir.
 
 **İstisna** — Kaydet, satış ve bildirim izni yok. Önceki kombin korunur.
 
-[Bölüm oyna → S07](screens.html#S07) · [Dolaba dön → S31](screens.html#S31)
+[Bölüm oyna → S07](screens.html#S07) · [Dolaba dön → S31](screens.html#S31) · [Tek parçayı incele → S77](screens.html#S77)
 
 #### [S61 · Mili yetişkin oldu](screens.html#S61)
 
@@ -1009,11 +1137,171 @@ GameKit yanıtı ile yerel puanı ayır. İşlem sonucu pozitifse onay ver. Sır
 
 [Yeni rekor → S71](screens.html#S71) · [Eski rekor korundu → S24](screens.html#S24) · [Bırak → S24](screens.html#S24)
 
+### Mili · 3B atölye
+
+#### [S76 · İnekler](screens.html#S76)
+
+Aynı Mili için farklı tüy, yüz ve boynuz seçenekleri sun. 20 görünümü eşik sırasıyla göster. Seçimi taslakta değiştir, aynı kombin ve gelişim evresini yeni beden bağlantılarına taşı.
+
+**İstisna** — Kilitli tür yalnız önizlenebilir. İptal önceki türe döner.
+
+[Üzerinde dene → S78](screens.html#S78) · [Dolaba dön → S31](screens.html#S31)
+
+#### [S77 · Parça incele](screens.html#S77)
+
+Aksesuarı yatay çevir ve yakından incele. Yerel modeli bağımsız bir köke al. Sürükleme açıyı değiştirir. Düğmeler 45 derece çevirir. Tak yalnız doğru yuvayı günceller.
+
+**İstisna** — Kilitliyse Tak görünmez. Sürükleme iptalinde açıyı tut, ataleti sonlandır.
+
+[Mili’ye tak → S78](screens.html#S78) · [Parçalara dön → S31](screens.html#S31) · [Kilit örneği → S60](screens.html#S60)
+
+#### [S78 · Kombini incele](screens.html#S78)
+
+Sekiz yuvayı aynı gövde üzerinde kaydetmeden önce denetle. Önizlemeyi değer kopyası olarak tut. Kaydet sırasında türü, kaplamayı, yuvaları ve güncel kilitleri bir işlemde doğrula. Kamera açısı kayda girmez.
+
+**İstisna** — Çakışmada veya yazma hatasında taslağı koru ve yeniden deneme sun. Geri kaydırma iptaldir.
+
+[Kaydet → S30](screens.html#S30) · [Vazgeç → S31](screens.html#S31) · [Kombine ekle → S59](screens.html#S59) · [Yakından bak → S88](screens.html#S88) · [Model açılamadı → S89](screens.html#S89) · [Üzerinde incele → S93](screens.html#S93)
+
+#### [S79 · Sürü rehberi](screens.html#S79)
+
+180. ilk zaferde üçüncü büyüme eşiğini kutla. Yetenek seçimini koru. Eski kıyafetlerin gövde, baş ve kuyruk matrislerini yeni evreye geçir.
+
+**İstisna** — Tekrar turunda yeni evre açılmaz.
+
+[Gelişime dön → S55](screens.html#S55) · [Dolabı aç → S31](screens.html#S31)
+
+#### [S80 · Vadi koruyucusu](screens.html#S80)
+
+360. ilk zaferde görünür bir değişimi sun. Kostümler yaş ile yeniden oturur. Geçerli türü zorla değiştirme.
+
+**İstisna** — Sahne yüklenmezse ödülü bir daha verme. Yerel önizlemeye dön.
+
+[Gelişime dön → S55](screens.html#S55) · [Kombinleri gör → S87](screens.html#S87)
+
+#### [S81 · Mandıra efsanesi](screens.html#S81)
+
+600. ilk zaferde Mili’nin son evresini göster. Son evreyi, taç hakkını ve ilk galibiyeti aynı kayıt işleminde yaz. Tacı yalnız taslak üzerinden tak.
+
+**İstisna** — Tamamlanmamış alanlar erişilebilir kalır. Yeniden açılış ikinci bir ödül doğurmaz.
+
+[Tacı dene → S78](screens.html#S78) · [Ustalık turu → S24](screens.html#S24) · [Gelişime dön → S55](screens.html#S55) · [Vitrin örneği → S94](screens.html#S94)
+
+#### [S87 · Hazır kombinler](screens.html#S87)
+
+Önceden uyarlanmış 19 görünümü incelet. Bir kombin yalnız tür ve sekiz parça birlikte açıksa tek taslağa uygulanır. Her parça ayrıca değiştirilebilir.
+
+**İstisna** — Eksik öğe varsa en yüksek eşiği göster. Mevcut seçimin bir bölümünü silme.
+
+[Kombini dene → S78](screens.html#S78) · [Dolaba dön → S31](screens.html#S31)
+
+#### [S88 · Takı ayrıntısı](screens.html#S88)
+
+Öne ve arkaya dönen takıda bağlantıyı denetle. Örnekte ayrı kamerayı takıya yönelt. Normal kadraja geçince yakınlaştırmayı sıfırla. Parçayı veya gövdeyi çevirirken montaj sabit kalsın.
+
+**İstisna** — Küçük ekranda geri ve ortala her zaman erişilebilir.
+
+[Bütünü gör → S78](screens.html#S78) · [Dolaba dön → S31](screens.html#S31)
+
+#### [S89 · Görsel yüklenemedi](screens.html#S89)
+
+Sahne açılamazsa dolabı ve seçimi koru. Görsel yükleme hatası cüzdan ve kıyafet kaydını etkilemez. Etkileşimsiz yerel örneği etiketle.
+
+**İstisna** — Geç gelen yanıtın sahne kimliği güncel değilse sonucu bırak. Tüm oluşturma görevleri iptal edilebilir.
+
+[Yeniden dene → S78](screens.html#S78) · [Dolaba dön → S31](screens.html#S31)
+
+#### [S90 · Mili’yi sev](screens.html#S90)
+
+Dokunmaya kısa bir tepkiyle karşılık ver. Hareketsiz dokunma blink veya baş eğme üretir. Yatay sürükleme ve dikey kaydırma sevme sayılmaz. Hiçbir ödül vermez.
+
+**İstisna** — Hareketi Azalt açıkken metin ve sabit durum yeterli. Arka planda veya görünüm değişiminde animasyonu kes.
+
+[Bahçeye dön → S30](screens.html#S30) · [Dolabı aç → S31](screens.html#S31)
+
+### Chapter · Alan gezisi
+
+#### [S82 · Bölüm alanları](screens.html#S82)
+
+30 Chapter boyunca seviye grupları ve alan inşasını ayrı göster. Her kart kendi 20 bölümünü ve beş görevini gösterir. Alan inşası bir önceki alanın beşinci göreviyle açılır. Bulmaca ilerlemesi görev beklemez.
+
+**İstisna** — Kilitli alanda görsel ve hedef görünür. Harcama ve ileri bölüme atlama kapalıdır.
+
+[Alanı incele → S83](screens.html#S83) · [Haritaya dön → S54](screens.html#S54) · [Albümü aç → S84](screens.html#S84)
+
+#### [S83 · Alanı incele](screens.html#S83)
+
+Görev sonrasındaki değişimi yıldız harcamadan göster. Sahneyi tamamlanan görevlerden kur. Gelecek adım gerekiyorsa hayalet önizleme göster. Yıldız yalnız S19’da onayla düşer.
+
+**İstisna** — Kilitli veya bitmiş alanda Görevlere git yerine Alanlara dön. İptal kalıcı durum yazmaz.
+
+[Görevlere git → S19](screens.html#S19) · [Alanlara dön → S82](screens.html#S82)
+
+#### [S84 · Alan albümü](screens.html#S84)
+
+Bütün inşa görevleri bitince sahneleri yeniden gez. Son alandaki son görev de aynı sandığı yalnız bir kez verir. Görev kimliğiyle albümü yeniden kur.
+
+**İstisna** — Son ana bölümde otomatik tamamlanmaz. Eksik görevler varsa S19’u göster.
+
+[Alanları gez → S82](screens.html#S82) · [Mandıraya dön → S05](screens.html#S05)
+
+### Dükkân · 3B ürün
+
+#### [S85 · Altın kesesi](screens.html#S85)
+
+İlk paketin miktarını ve modelini satıştan önce incelet. Kese modelini yerelden yükle. Döndürme ve kapatma StoreKit çağırmaz. Fiyatı gör ile bağlantı ve ürün kimliğini denetle.
+
+**İstisna** — Ağ yoksa S36’ya dön. Tutar değişmez. Yerel harcama açıktır.
+
+[Fiyatı gör → S37](screens.html#S37) · [Dükkâna dön → S36](screens.html#S36) · [Bağlantı yok → S48](screens.html#S48)
+
+#### [S86 · Altın sandığı](screens.html#S86)
+
+Büyük paketi ayrı ürün kimliğiyle incelet. S37 seçili ürün kimliğini ve 1.800 miktarını taşır. S39 miktarı doğrulanmış işlemin ürününden türetir.
+
+**İstisna** — Yanlış ürün, zaman aşımı veya ağ yokluğunda fiyatı ve ödeme düğmesini kaldır. S36’ya dön.
+
+[Fiyatı gör → S37](screens.html#S37) · [Dükkâna dön → S36](screens.html#S36) · [Bağlantı yok → S48](screens.html#S48)
+
+### Mili · Görünüm ayrıntıları
+
+#### [S91 · Takı kaplaması](screens.html#S91)
+
+Metal ayrıntıları olan parçalarda ortak rengi önizlet. Açık kaplamayı taslağa al. Kaydetmeden önce kaplama eşiğini ve profil sürümünü yeniden denetle.
+
+**İstisna** — Uygun metal detayı yoksa çıngırak örneğini öner. İptal önceki kaplamayı korur.
+
+[Üzerinde dene → S78](screens.html#S78) · [Vazgeç → S31](screens.html#S31) · [Kilit örneği → S60](screens.html#S60)
+
+#### [S92 · Hatıra kaidesi](screens.html#S92)
+
+Mili’nin gelişimine göre değişen sergi kaidesini sun. Gösterme tercihini yerelde sakla. Kaideyi evreden türet. Sadece Mili ile birlikte göster.
+
+**İstisna** — Kullanımdan kaldırılan kaide kimliği ilerlemeyi bozmaz. Ödeme ve yıldız harcaması yok.
+
+[Kaideyi göster → S30](screens.html#S30) · [Vazgeç → S31](screens.html#S31)
+
+#### [S93 · Üzerinde incele](screens.html#S93)
+
+Takılı küpe ile kulak arasındaki bağlantıyı görünür kıl. Açıyı bağlı parçanın dünya konumuna göre güncelle. Tür veya evre değişirse yeni kulağı izle.
+
+**İstisna** — Yuva boşalırsa yüzü göster. Geri dönmek hiçbir eşyayı kendiliğinden takmaz.
+
+[Bütünü gör → S78](screens.html#S78) · [Tek parçaya geç → S77](screens.html#S77)
+
+#### [S94 · Mili’nin vitrini](screens.html#S94)
+
+Son zaferden sonra elde edilebilen bir koleksiyon örneği göster. Kaide, görünüm, kombin ve ilerleme ayrı kalır. Vitrin bir önizlemedir, oyuncunun seçimini değiştirmez.
+
+**İstisna** — Alan albümü yalnız 150 görev tamamlanmışsa açılır. Aksi halde S54 üzerinden sıradaki görevi göster.
+
+[Dolaba dön → S31](screens.html#S31) · [Alan albümü → S84](screens.html#S84) · [Sıradaki görev → S54](screens.html#S54)
+
 
 
 ## 18 · Kabul senaryoları
 
-Q40 içerik kontrolü geçti. 120 çözümde 1.992 geçerli döküş ve 24 doğru öncelikli aroma doğrulandı. Diğerleri uygulama üretildikten sonra çalıştırılacak testlerdir. Tasarım galerisini açmak bir cihaz testinin geçtiği anlamına gelmez.
+[3B denetim raporu](data/fit-report.json) görünürlük, temas ve konum testlerini ayırır. İkili parça kapsaması tüm sekizli kombinasyonların denenmesi anlamına gelmez. [Deneme matrisi](data/fit-matrix.json) her yuvadan tek parça seçen 361 satır içerir. Altı evre ve 20 görünümle 43.320 kombin oluşur. Her birini ayrıntılı modelde 72, sadeleştirilmiş önizlemede 12 açıdan taradık. Toplam 3.638.880 görünümde sınır kırpılması görülmedi. Her takılı parça en az bir açıdan seçilebildi. Q40 içerik kontrolü geçti. 600 çözümde 12.063 geçerli döküş ve 120 doğru öncelikli aroma doğrulandı. Diğerleri uygulama üretildikten sonra çalıştırılacak testlerdir. Tasarım galerisini açmak bir cihaz testinin geçtiği anlamına gelmez.
 
 | Test | Koşul | Eylem | Beklenen |
 |---|---|---|---|
@@ -1054,9 +1342,9 @@ Q40 içerik kontrolü geçti. 120 çözümde 1.992 geçerli döküş ve 24 doğr
 | [Q35](screens.html#S33) | 19 farklı zafer | 20. bölümü geç ve tekrar et | Tek büyüme, şapka açık, mevcut kombin yeni gövdeye taşınır |
 | [Q36](screens.html#S61) | 59 zafer, kayıt hatası | 60. zaferi kaydet ve yeniden dene | Başarılı işlemde tek evre ve tek sepet |
 | [Q37](screens.html#S58) | 10, 40 ve 90 farklı zafer | Yeteneği değiştir, ana tur ve ustalık aç | Ana tur tek beceri alır, ustalık hiç almaz |
-| [Q38](screens.html#S59) | 120 zafer, üç dolu yuva | Üzerine yazmayı iptal et | Kombinler ve önceki kıyafet korunur |
+| [Q38](screens.html#S59) | 600 zafer, üç dolu yuva | Üzerine yazmayı iptal et | Kombinler ve önceki kıyafet korunur |
 | [Q39](screens.html#S66) | 8 yıldız, açık tur yok, yerel sıfırlama | İptal ve sonra onay | İptalde değişim yok. Onayda yıldız 8’den 0’a iner, altın, can sayacı, stok ve ödeme defteri korunur |
-| [Q40](screens.html#S08) | Tüm 120 tahta | Çözümleri sırayla uygula | Her biri limit içinde, 24 özel sipariş ve 19.020 azami ustalık puanı |
+| [Q40](screens.html#S08) | Tüm 600 tahta | Çözümleri sırayla uygula | Her biri limit içinde, 120 özel sipariş ve 95.100 azami ustalık puanı |
 | [Q41](screens.html#S40) | Apple isteği iletildi, ret bildirimi yok | Çevrimdışı sıfırla ve yeniden aç | Sıfırlama çalışır. Kalıcı bekleme, hayalî işlem ve kredi yok |
 | [Q42](screens.html#S40) | Aile onayından önce sıfırla | 600 altın onayı sonradan iki kez ulaşır | Tek teslim ve finish, yeni ilerleme değişmez |
 | [Q43](screens.html#S66) | İlk iki bölüm ve A1.1 önceden bitmiş | Sıfırla, iki bölümü geç, A1.1’i yap | Yıldız 0 → 2 → 0. Aynı altın veya başlangıç stoğu tekrar verilmez |
@@ -1067,3 +1355,23 @@ Q40 içerik kontrolü geçti. 120 çözümde 1.992 geçerli döküş ve 24 doğr
 | [Q48](screens.html#S75) | Ustalık 3, 320 puan ve 0 can | İlkinde bırak, tekrar gir ve 10 döküşte bitir | İlkinde 320, başarıda 480. Yardım ve devam yok. Can ve Mili değişmez |
 | [Q49](screens.html#S04) | Eski ilerleme kopyası, sağlam güncel ekonomik defter | Önce iptal et, sonra kurtar | İptalde veri kaybı yok. Güncel bakiye ve teslim anahtarları korunur |
 | [Q50](screens.html#S41) | Kontrol sırasında ağ kaybı | Aynı teslimi iki kez al ve tekrar kontrol et | Geçmişe geri dön. Yeni satın alma ve çift kredi yok |
+| [Q51](screens.html#S76) | Dört favori parça takılı | Türü değiştir ve vazgeç | Yuva kimlikleri, kalıcı tür ve evre korunur |
+| [Q52](screens.html#S77) | Tek parça açık | Yatay sürükle, kes ve dikey kaydır | Açı korunur, atalet kesilir, kaydırma hiçbir parça takmaz |
+| [Q53](screens.html#S78) | En küçük ve en büyük gövde | Her yuvadan birer eşya tak, dört açıya dön | Şapka, gözlük, küpe ve bileklik oturur. Kuyruk süsü yeni uca taşınır |
+| [Q54](screens.html#S79) | 179 ana zafer | 180. ilk zaferden sonra aynı bölümü tekrarla | Tek büyüme ve tek boncuk |
+| [Q55](screens.html#S80) | 359 ana zafer, favori seçili | 360. kayıt yazılırken bağlantıyı kes | Çevrimdışı büyüme tamamlanır. Favori aynı parça kimlikleriyle durur |
+| [Q56](screens.html#S81) | 599 zafer | Son zafer, kapanış, yeniden aç ve Ustalık | 600 hak, tek güneş tacı, yinelenen altın yok |
+| [Q57](screens.html#S82) | 20 zafer, 4 görev | 21. seviyeyi oyna, ilk alanı sonra bitir | Seviye açıktır. İkinci inşa alanı A1.5 sonrasında açılır |
+| [Q58](screens.html#S83) | 3 görev bitti | 4. katmanı önizle, iptal et ve gerçek görevi iki kez onayla | Önizleme bakiyeyi değiştirmez. Onay yalnız 5 yıldız düşer |
+| [Q59](screens.html#S84) | 600 zafer, 149 görev ve 6 yıldız | Son görevi iki kez tamamla ve yeniden aç | Sıfır yıldız, 150 görev ve tek sandık. Albüm 30 alan gösterir |
+| [Q60](screens.html#S85) | 600 paketi, çevrimdışı | Kese modelini çevir, fiyatı iste | Paket önizlemesi ücretsiz. S36’ya dönüş, çağrılmış ödeme ve kredi yok |
+| [Q61](screens.html#S86) | 1800 paketi | Çevir, fiyat değişirse iptal et. Sonra doğrulanmış teslimi tekrarla | İptalde değişim yok. Yeni onay ve doğrulanmış işlemden yalnız 1800 altın |
+| [Q62](screens.html#S87) | 167 ana zafer | Yıldız gözlemcisi setini seç. 168. zaferden sonra yeniden dene | İlkinde taslak değişmez. İkincide sekiz parça ve Çimen birlikte denenir |
+| [Q63](screens.html#S88) | Yakınlaştırılmış takı | Tüm modele dön ve cihazın metin boyutunu artır | Normal kadrajda model görünür. Yatay dönüş ve kapatma ulaşılabilir |
+| [Q64](screens.html#S89) | Sahne yenileniyor | Çizim bağlamını kaybet, seçim değiştir ve kurtar | Yeni seçim durur. Eski sonuç atılır. Çift dinleyici ve ikinci kayıt yok |
+| [Q65](screens.html#S90) | Hareketi Azalt ve VoiceOver açık | Bir kez dokun, sonra arka plana geç | Sabit tepki açıklanır. Açık zamanlayıcı, bakım borcu ve ödül yok |
+| [Q66](screens.html#S31) | 47 zafer ve çıngırak | Gümüşü seç, 48. zaferden sonra tekrar dene | İlkinde renk kaydolmaz. İkincide çıngırağın metali değişir ve yün aynı kalır |
+| [Q67](screens.html#S59) | Gül altın kaplamalı favori | Kombini çağır ve üzerine yazmayı iptal et | Kaplama ve tür geri gelir, ilk favori korunur, evre değişmez |
+| [Q68](screens.html#S88) | Küpe ve kuyruk süsü takılı | Yakından modunda kategoriyi değiştir, döndür ve geri dön | Kamera ilgili bağlantıyı izler. Takılı kimlikler, işlem ve ücret aynı kalır |
+| [Q69](screens.html#S78) | Kaide etkin, 179 zafer | Yeni ana bölüm kazan. Kapalı bağlantıda tekrar aç ve tek parça incele | 180’de Deniz kabuğu görünür. Tek parça ve paket incelerken kaide gizlenir |
+| [Q70](screens.html#S76) | 569 zafer, sekiz yuva dolu | Nova görünümünü dene, 570. bölümden sonra uygula | Kilit önce korur. Açılınca küpe Nova kulağına oturur ve diğer yedi kimlik aynı kalır |

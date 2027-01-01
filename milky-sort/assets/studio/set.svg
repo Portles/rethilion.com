@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 800" preserveAspectRatio="xMidYMax slice">
+ <defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#82d7f9"/><stop offset=".54" stop-color="#cff8fc"/><stop offset=".78" stop-color="#fffaca"/></linearGradient>
+  <linearGradient id="h" x2=".25" y2="1"><stop stop-color="#e0f387"/><stop offset=".5" stop-color="#afe671"/><stop offset="1" stop-color="#79c569"/></linearGradient>
+  <linearGradient id="land" x2="0" y2="1"><stop stop-color="#ccf48e"/><stop offset="1" stop-color="#80c55e"/></linearGradient>
+  <linearGradient id="leaves" x2=".25" y2="1"><stop stop-color="#b9eb6f"/><stop offset="1" stop-color="#5eb964"/></linearGradient>
+  <radialGradient id="light"><stop stop-color="white" stop-opacity=".62"/><stop offset=".98" stop-color="white" stop-opacity="0"/></radialGradient>
+  <g id="cloud" fill="#fff"><rect x="0" y="24" width="184" height="38" rx="22"/><circle cx="39" cy="32" r="27"/><circle cx="74" cy="28" r="32"/><circle cx="121" cy="27" r="24"/><circle cx="149" cy="37" r="20"/></g>
+  <g id="tree"><path d="m-4-55h9l4 60h-17Z" fill="#ba8349"/><ellipse cy="-75" rx="34" ry="59" fill="url(#leaves)"/><ellipse cx="-12" cy="-96" rx="10" ry="22" fill="#d5f584" opacity=".72" transform="rotate(13 -12 -96)"/></g>
+  <g id="flower"><g fill="#ffffee"><ellipse rx="4.5" ry="12"/><ellipse rx="4.5" ry="12" transform="rotate(60)"/><ellipse rx="4.5" ry="12" transform="rotate(-60)"/></g><circle fill="#ffa934" r="4"/></g>
+  <g id="fence" fill="#fff6cf" stroke="#e1bf7a" stroke-width="2"><path d="m-33-28h226v10h-226zm0 17h226v10h-226Z"/><path id="slat" d="M0-34 8-44 16-34 16 8H0Z"/><use href="#slat" x="60"/><use href="#slat" x="120"/><use href="#slat" x="180"/></g>
+ </defs>
+ <path fill="url(#sky)" d="M0 0h760v800H0z"/>
+ <circle fill="url(#light)" cx="385" cy="332" r="377"/>
+ <g opacity=".51"><use href="#cloud" x="-59" y="214"/><use href="#cloud" transform="translate(565 162) scale(1.27)"/><use href="#cloud" transform="translate(563 366) scale(.48)"/><use href="#cloud" transform="translate(175 114) scale(.47)"/></g>
+ <path fill="#bee8b8" d="M0 439Q156 414 346 490T760 419V800H0Z"/>
+ <path fill="url(#h)" d="M0 512Q141 455 368 542C502 573 614 424 760 484V780H0Z"/>
+ <g opacity=".8"><use href="#tree" transform="translate(36 527) scale(1.06)"/><use href="#tree" transform="translate(78 547) scale(.71)"/><use href="#tree" transform="translate(692 499) scale(.53)"/><use href="#tree" transform="translate(726 512) scale(.81)"/></g>
+ <path fill="url(#leaves)" d="M0 501Q289 584 476 574T760 511V800H0Z"/>
+ <use href="#fence" transform="translate(0 554) rotate(9)"/><use href="#fence" transform="translate(632 550) rotate(-9)"/>
+ <path fill="url(#land)" d="M0 566Q150 568 392 595T760 541V800H0Z"/>
+ <g fill="#faf291" opacity=".8"><ellipse cx="65" cy="623" rx="22" ry="4"/><ellipse cx="628" cy="701" rx="30" ry="6"/><ellipse cx="145" cy="774" rx="49" ry="6"/><ellipse cx="21" cy="720" rx="31" ry="7"/></g>
+ <g fill="#9ed168"><ellipse cx="153" cy="642" rx="45" ry="5"/><ellipse cx="580" cy="608" rx="60" ry="4"/><ellipse cx="655" cy="760" rx="30" ry="5"/></g>
+ <use href="#flower" transform="translate(54 674) rotate(17)"/><use href="#flower" transform="translate(34 691) scale(.63)"/><use href="#flower" transform="translate(657 617) scale(.86)"/><use href="#flower" transform="translate(632 732) scale(1.2)"/><use href="#flower" transform="translate(673 741) scale(.64)"/><use href="#flower" transform="translate(110 748) scale(.79)"/>
+</svg>

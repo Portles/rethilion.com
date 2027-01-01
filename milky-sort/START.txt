@@ -1,4 +1,4 @@
-MILKY SORT | Üretim devri | 1.0-plan.3
+MILKY SORT | Üretim devri | 1.0-plan.4
 
 Uygulama çalışmasına ancak kullanıcı geliştirmeye başlamayı istediğinde geç.
 Bu klasörün çevrimdışı girişi index.html. Ana kayıt PLAN.md veya plan.html.
@@ -19,6 +19,12 @@ screens.html — filtrelenebilir geçişler
 artboards.html — düzenlenebilir HTML ve CSS tasarım yüzeyleri
 levels.html — çözüm adımları, statik veri
 guide, support, privacy, privacy-choices, terms, accessibility ve age-suitability — iki dilli oyuncu sayfaları
-assets/ — mandıra, Mili evreleri, 16 aksesuar, ikon, ödül atlasından ayrılmış dokuz parça, Nunito ve OFL
+chapters.html — 30 döndürülebilir alan, 150 görev, bölümler ve Mili bağlantıları
+mili.html — 6 evre, 20 tür görünümü, 8 kaplama, 6 kaide, 152 parça, 19 kombin, 2 altın paketi ve GLB / USDZ indirme
+data/fit-report.json — 3B parça testleri ve sınırları. Sütun sırası için data/fit-matrix.json ile data/mili.json dosyalarını birlikte kullan.
+Milky-Models.zip — montaj modelleri, 30 alan, Mili gövdeleri, düzenlenebilir kaynaklar ve yerleştirme açıklamaları
+data/mounts.json — metre cinsinden yerel parça matrisleri
+assets/ — mandıra, bölüm katmanları, Mili görünümleri, aksesuarlar, ikon ve Nunito yazı tipi
+THIRD-PARTY.txt — model görüntüleyicisinin lisansları
 data/art-prompts.txt — görsel istemleri
 manifest.json — paket kapsamı ve SHA-256 özetleri

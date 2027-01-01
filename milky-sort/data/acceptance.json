@@ -335,7 +335,7 @@
   {
     "id": "Q38",
     "screen": "S59",
-    "given": "120 zafer, üç dolu yuva",
+    "given": "600 zafer, üç dolu yuva",
     "when": "Üzerine yazmayı iptal et",
     "then": "Kombinler ve önceki kıyafet korunur",
     "scope": "implementation",
@@ -353,12 +353,12 @@
   {
     "id": "Q40",
     "screen": "S08",
-    "given": "Tüm 120 tahta",
+    "given": "Tüm 600 tahta",
     "when": "Çözümleri sırayla uygula",
-    "then": "Her biri limit içinde, 24 özel sipariş ve 19.020 azami ustalık puanı",
+    "then": "Her biri limit içinde, 120 özel sipariş ve 95.100 azami ustalık puanı",
     "scope": "content",
     "status": "passed-content-only",
-    "evidence": "All 120 stored solutions replayed, 1992 valid transfers, all 24 requested first flavors matched. Mastery maximum 19020. No iOS build involved."
+    "evidence": "All 600 stored solutions replayed, 12063 valid transfers, all 120 requested first flavors matched. Mastery maximum 95100. No iOS build involved."
   },
   {
     "id": "Q41",
@@ -447,6 +447,186 @@
     "given": "Kontrol sırasında ağ kaybı",
     "when": "Aynı teslimi iki kez al ve tekrar kontrol et",
     "then": "Geçmişe geri dön. Yeni satın alma ve çift kredi yok",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q51",
+    "screen": "S76",
+    "given": "Dört favori parça takılı",
+    "when": "Türü değiştir ve vazgeç",
+    "then": "Yuva kimlikleri, kalıcı tür ve evre korunur",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q52",
+    "screen": "S77",
+    "given": "Tek parça açık",
+    "when": "Yatay sürükle, kes ve dikey kaydır",
+    "then": "Açı korunur, atalet kesilir, kaydırma hiçbir parça takmaz",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q53",
+    "screen": "S78",
+    "given": "En küçük ve en büyük gövde",
+    "when": "Her yuvadan birer eşya tak, dört açıya dön",
+    "then": "Şapka, gözlük, küpe ve bileklik oturur. Kuyruk süsü yeni uca taşınır",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q54",
+    "screen": "S79",
+    "given": "179 ana zafer",
+    "when": "180. ilk zaferden sonra aynı bölümü tekrarla",
+    "then": "Tek büyüme ve tek boncuk",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q55",
+    "screen": "S80",
+    "given": "359 ana zafer, favori seçili",
+    "when": "360. kayıt yazılırken bağlantıyı kes",
+    "then": "Çevrimdışı büyüme tamamlanır. Favori aynı parça kimlikleriyle durur",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q56",
+    "screen": "S81",
+    "given": "599 zafer",
+    "when": "Son zafer, kapanış, yeniden aç ve Ustalık",
+    "then": "600 hak, tek güneş tacı, yinelenen altın yok",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q57",
+    "screen": "S82",
+    "given": "20 zafer, 4 görev",
+    "when": "21. seviyeyi oyna, ilk alanı sonra bitir",
+    "then": "Seviye açıktır. İkinci inşa alanı A1.5 sonrasında açılır",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q58",
+    "screen": "S83",
+    "given": "3 görev bitti",
+    "when": "4. katmanı önizle, iptal et ve gerçek görevi iki kez onayla",
+    "then": "Önizleme bakiyeyi değiştirmez. Onay yalnız 5 yıldız düşer",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q59",
+    "screen": "S84",
+    "given": "600 zafer, 149 görev ve 6 yıldız",
+    "when": "Son görevi iki kez tamamla ve yeniden aç",
+    "then": "Sıfır yıldız, 150 görev ve tek sandık. Albüm 30 alan gösterir",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q60",
+    "screen": "S85",
+    "given": "600 paketi, çevrimdışı",
+    "when": "Kese modelini çevir, fiyatı iste",
+    "then": "Paket önizlemesi ücretsiz. S36’ya dönüş, çağrılmış ödeme ve kredi yok",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q61",
+    "screen": "S86",
+    "given": "1800 paketi",
+    "when": "Çevir, fiyat değişirse iptal et. Sonra doğrulanmış teslimi tekrarla",
+    "then": "İptalde değişim yok. Yeni onay ve doğrulanmış işlemden yalnız 1800 altın",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q62",
+    "screen": "S87",
+    "given": "167 ana zafer",
+    "when": "Yıldız gözlemcisi setini seç. 168. zaferden sonra yeniden dene",
+    "then": "İlkinde taslak değişmez. İkincide sekiz parça ve Çimen birlikte denenir",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q63",
+    "screen": "S88",
+    "given": "Yakınlaştırılmış takı",
+    "when": "Tüm modele dön ve cihazın metin boyutunu artır",
+    "then": "Normal kadrajda model görünür. Yatay dönüş ve kapatma ulaşılabilir",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q64",
+    "screen": "S89",
+    "given": "Sahne yenileniyor",
+    "when": "Çizim bağlamını kaybet, seçim değiştir ve kurtar",
+    "then": "Yeni seçim durur. Eski sonuç atılır. Çift dinleyici ve ikinci kayıt yok",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q65",
+    "screen": "S90",
+    "given": "Hareketi Azalt ve VoiceOver açık",
+    "when": "Bir kez dokun, sonra arka plana geç",
+    "then": "Sabit tepki açıklanır. Açık zamanlayıcı, bakım borcu ve ödül yok",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q66",
+    "screen": "S31",
+    "given": "47 zafer ve çıngırak",
+    "when": "Gümüşü seç, 48. zaferden sonra tekrar dene",
+    "then": "İlkinde renk kaydolmaz. İkincide çıngırağın metali değişir ve yün aynı kalır",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q67",
+    "screen": "S59",
+    "given": "Gül altın kaplamalı favori",
+    "when": "Kombini çağır ve üzerine yazmayı iptal et",
+    "then": "Kaplama ve tür geri gelir, ilk favori korunur, evre değişmez",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q68",
+    "screen": "S88",
+    "given": "Küpe ve kuyruk süsü takılı",
+    "when": "Yakından modunda kategoriyi değiştir, döndür ve geri dön",
+    "then": "Kamera ilgili bağlantıyı izler. Takılı kimlikler, işlem ve ücret aynı kalır",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q69",
+    "screen": "S78",
+    "given": "Kaide etkin, 179 zafer",
+    "when": "Yeni ana bölüm kazan. Kapalı bağlantıda tekrar aç ve tek parça incele",
+    "then": "180’de Deniz kabuğu görünür. Tek parça ve paket incelerken kaide gizlenir",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q70",
+    "screen": "S76",
+    "given": "569 zafer, sekiz yuva dolu",
+    "when": "Nova görünümünü dene, 570. bölümden sonra uygula",
+    "then": "Kilit önce korur. Açılınca küpe Nova kulağına oturur ve diğer yedi kimlik aynı kalır",
     "scope": "implementation",
     "status": "planned"
   }

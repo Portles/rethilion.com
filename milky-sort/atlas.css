@@ -1,0 +1,114 @@
+.atlas{padding:clamp(16px,3vw,41px) 0 60px;max-width:1130px}
+.atlas [hidden],.diorama.static .world-controls,.diorama.static canvas{display:none!important}
+.atlas-top,.go-area,.task-steps,.chest-info,.key,.world-controls{display:flex;align-items:center;gap:12px}
+.atlas-top{justify-content:space-between;margin-bottom:20px}
+.atlas-top a,.atlas a{text-decoration:none;font-weight:900;font-size:16px}
+.atlas h1{font-size:clamp(27px,3.5vw,43px)}
+.atlas h2{font-size:clamp(24px,2.5vw,34px)}
+.atlas-lead{display:grid;grid-template-columns:1.2fr 1fr;align-items:start;gap:clamp(16px,3.74vw,62px)}
+.atlas-lead>div{min-width:0}
+.diorama{position:relative;background:radial-gradient(ellipse at 40% 30%,#ffffff48,transparent 60%),linear-gradient(var(--bg,#c1ecf8) 0%,var(--dawn,#f8edb8) 103%);aspect-ratio:1.105;overflow:hidden;border-radius:34px;isolation:isolate}
+.diorama:after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;box-shadow:inset 0 0 0 1px #22476611}
+.diorama:before{content:"";position:absolute;bottom:9.1%;left:8%;width:84%;height:23%;background:radial-gradient(ellipse,#38214c40,transparent 66%)}
+#land3d,#a-still{width:100%;height:82%;position:absolute;left:0;top:8%;object-fit:contain;touch-action:pan-y pinch-zoom;cursor:grab;outline-offset:-5px}
+#land3d:active{cursor:grabbing}
+.sky-cloud{position:absolute;width:24%;height:5%;color:#fffc;background:currentColor;border-radius:100px;opacity:.72}
+.sky-cloud:before,.sky-cloud:after{content:"";position:absolute;left:20%;width:35%;aspect-ratio:1;bottom:0;border-radius:50%;background:inherit}
+.sky-cloud:after{left:48%;width:24%;bottom:36%}
+.puff1{left:-5%;top:26%}.puff2{right:-8%;top:49%;opacity:.54}
+.chapter-tag,.world-controls button{background:#fffef4ed;border:1px solid #fff6d6;box-shadow:0 3px 9px #1c455811;padding:8px 16px;font-weight:1000;border-radius:32px;line-height:1.25}
+.chapter-tag{position:absolute;left:4%;top:4%;font-size:17px}
+#area-count{left:auto;right:4%;font-size:14px;top:5%;background:none;box-shadow:none;color:#183650;background:#ffffffc9;border:0;padding:5px 11px}
+.world-controls{position:absolute;bottom:4%;left:0;width:100%;justify-content:center;pointer-events:none}
+.atlas .world-controls button{min-width:45px;min-height:45px;padding:4px 12px;pointer-events:auto;font-size:22px;color:var(--ink);background:#fffcf1;border:none}
+.atlas button:hover:not(:disabled),.atlas a:hover{color:#b32847;box-shadow:0 0 0 2px #da5e7866}
+#t-face{font-size:14px;letter-spacing:0;min-width:148px}
+.go-area{gap:8px;margin-top:12px}
+.atlas .go-area button,.go-area select,.atlas .chest-info button,.task-list button,.build-buttons button{border:1px solid #d3e0df;color:var(--ink);background:white;min-width:46px;min-height:46px;border-radius:15px;font-weight:900;box-shadow:none}
+.atlas .go-area button{font-size:21px}
+.go-area select{min-width:0;flex:1;padding:4px 12px;text-overflow:ellipsis;font-size:16px;letter-spacing:-.01em}
+#stage-panel{padding-top:6px}
+#chapter-label{margin:0 0 6px}
+.task-steps{font-size:15px;font-weight:900;color:var(--muted);justify-content:space-between;margin:20px 0 9px}
+.build-buttons{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.atlas .build-buttons button{min-width:0;font-size:15px;padding:0}
+.atlas .build-buttons button[aria-pressed=true]{background:var(--teal);color:white;border-color:var(--teal)}
+.task-list{margin:18px 0;display:grid;gap:7px}
+.atlas .task-list button{display:flex;min-width:0;padding:8px 13px;min-height:48px;text-align:left;font-size:16px;width:100%;line-height:1.16;align-items:center;gap:10px}
+.atlas .task-list button.ready{background:#e9f8ef;border-color:#daebdf;color:#21614e}
+.atlas .task-list button[aria-pressed=true]{border-color:#357c58;box-shadow:0 0 0 .5px #357c58}
+.atlas .task-list span{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#f4f5f5;font-size:14px;flex:none}
+.atlas .task-list .ready span{background:#2b825c;color:white}
+.atlas .task-list small{margin-left:auto;font-weight:1000;background:#fff1c4;color:#885313;white-space:nowrap;padding:5px 9px;border-radius:13px}
+.chest-info{border-radius:18px;padding:9px 14px;background:#fff3ce;font-size:16px}
+.chest-info img{width:48px;flex:none}
+.chest-info p{font-size:14px;line-height:1.3;color:#74502a}
+.atlas .chest-info button{border-color:#eed596;margin-left:auto;white-space:nowrap;padding:7px 12px;font-size:15px}
+.area-note,#world-msg{font-size:15px;line-height:1.5;margin-top:13px}
+#world-msg:empty{display:none}
+.journey{margin-top:44px;border-top:1px solid var(--edge);padding-top:37px}
+#chapter-levels{display:grid;grid-template-columns:repeat(10,1fr);gap:8px}
+.atlas #chapter-levels a,.atlas .key span{display:grid;place-items:center;border-radius:14px;background:#e0f4ef;color:#146259;min-height:48px;font-weight:1000;font-size:19px;box-shadow:inset 0 -3px #31685313}
+.atlas .key span{font-size:14px;min-height:0;box-shadow:none;padding:5px 12px}
+.key{margin-top:17px;gap:8px;flex-wrap:wrap}
+.key small{font-weight:760;color:var(--muted);margin-left:auto}
+.atlas #chapter-levels .hard,.atlas .key .hard{color:#963233;background:#ffdedb}
+.atlas #chapter-levels .expert,.atlas .key .expert{color:#573c90;background:#ece3f9}
+#prizes,#areas-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+#prizes a{background:white;border-radius:18px;border:1px solid var(--edge);display:flex;gap:11px;align-items:center;padding:9px;line-height:1.22}
+#prizes img{width:30%;height:68px;object-fit:contain;filter:drop-shadow(0 3px 1px #45193a27)}
+#prizes b,#areas-grid b{display:block;color:var(--ink);margin-top:4px;overflow-wrap:anywhere;font-size:17px}
+#prizes small{font-size:12px;font-weight:890}
+#areas-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:26px 15px}
+#areas-grid a{color:var(--teal);line-height:1.14;border-radius:18px;padding-bottom:7px}
+#areas-grid div{border-radius:20px;background:var(--sky);aspect-ratio:1.21;overflow:hidden;display:grid;place-items:center;margin-bottom:14px}
+#areas-grid img{width:85%;filter:drop-shadow(0 7px 3px #2433602e)}
+#areas-grid [aria-current=page] div{box-shadow:0 0 0 3px var(--teal)}
+#areas-grid a>*:not(div){margin-inline:7px}
+#areas-grid small{font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+#areas-grid span{display:block;color:var(--muted);font-size:14px;margin-top:6px}
+@media(max-width:1000px){
+ #areas-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+ #prizes{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .atlas-lead{gap:17px;grid-template-columns:1fr 1fr}
+ .diorama{aspect-ratio:.91}
+ .go-area select{padding-inline:5px;font-size:14px}
+ .atlas .task-list button{font-size:15px;padding:7px 10px;gap:7px}
+}
+@media(max-width:750px){
+ .atlas{width:min(92%,520px)}
+ .atlas-lead{display:block}
+ .diorama{aspect-ratio:1.147;border-radius:23px}
+ #land3d,#a-still{height:76%;top:8%}
+ .world-controls{gap:6px;bottom:2.7%}
+ .atlas .world-controls button{min-height:44px}
+ .atlas-top{gap:6px;margin-bottom:14px}
+ .atlas-top a{font-size:13px;white-space:nowrap}
+ .atlas h1{font-size:26px}
+ .atlas h2{font-size:24px}
+ .go-area{margin-top:8px}
+ .go-area select{font-size:15px}
+ #stage-panel{padding-top:21px}
+ .task-steps{margin-top:10px}
+ .task-list{margin:11px 0;gap:5px}
+ .atlas .task-list button{font-size:16px}
+ .chest-info{gap:6px;padding:6px 9px}
+ .chest-info img{width:39px}
+ .chest-info p{font-size:13px}
+ .chapter-tag{font-size:14px;padding:6px 12px}
+ #area-count{font-size:13px}
+ #prizes,#areas-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 9px}
+ #chapter-levels{grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+ .key small{margin-inline:0}
+ #prizes a{display:block;font-size:15px;text-align:center;padding:9px 4px}
+ #prizes img{margin:0 auto 4px;width:74%;height:71px}
+ #prizes b,#areas-grid b{font-size:15px}
+ .journey{padding-top:24px;margin-top:29px}
+}
+@media(max-width:369px){
+ .atlas h1{font-size:23px}.atlas h2{font-size:21px}
+ .atlas .atlas-top a{font-size:12px}
+ .go-area select{font-size:13px}
+ .diorama{aspect-ratio:1.02}
+ .world-controls{bottom:1.4%}
+}

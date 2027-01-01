@@ -1,256 +1,2321 @@
 {
-  "version": 3,
+  "version": 4,
   "progress": "count(distinct levelID in current progressionEpoch campaign first clears)",
   "stages": [
     {
       "id": "calf",
       "name": "Buzağı",
       "wins": 0,
-      "asset": "assets/mili/calf.webp",
-      "anchors": [
-        [
-          50,
-          33,
-          35
-        ],
-        [
-          51,
-          74,
-          23
-        ],
-        [
-          26,
-          43,
-          14
-        ],
-        [
-          77,
-          90,
-          22
-        ]
-      ]
+      "head": 0.885,
+      "width": 0.86,
+      "height": 0.81,
+      "horns": 0.69,
+      "ears": 0.93,
+      "index": 0,
+      "asset": "assets/studio/stage-calf.webp",
+      "bodyGLB": "cow-calf.glb",
+      "fittedBodyGLB": "fitted-calf.glb"
     },
     {
       "id": "young",
       "name": "Genç inek",
       "wins": 20,
-      "asset": "assets/mili/young.webp",
-      "anchors": [
-        [
-          48,
-          19,
-          39
-        ],
-        [
-          48,
-          63,
-          27
-        ],
-        [
-          22,
-          30,
-          15
-        ],
-        [
-          81,
-          88,
-          24
-        ]
-      ]
+      "head": 0.94,
+      "width": 0.95,
+      "height": 0.94,
+      "horns": 0.89,
+      "ears": 1,
+      "index": 1,
+      "asset": "assets/studio/stage-young.webp",
+      "bodyGLB": "cow-young.glb",
+      "fittedBodyGLB": "fitted-young.glb"
     },
     {
       "id": "adult",
       "name": "Yetişkin inek",
       "wins": 60,
-      "asset": "assets/mili/adult.webp",
-      "anchors": [
-        [
-          49,
-          7,
-          44
-        ],
-        [
-          49,
-          56,
-          30
-        ],
-        [
-          20,
-          19,
-          16
-        ],
-        [
-          83,
-          90,
-          26
-        ]
-      ]
+      "head": 1,
+      "width": 1,
+      "height": 1,
+      "horns": 1,
+      "ears": 1,
+      "index": 2,
+      "asset": "assets/studio/stage-adult.webp",
+      "bodyGLB": "cow-adult.glb",
+      "fittedBodyGLB": "fitted-adult.glb"
+    },
+    {
+      "id": "guide",
+      "name": "Sürü rehberi",
+      "wins": 180,
+      "head": 1.018,
+      "width": 1.055,
+      "height": 1.1,
+      "horns": 1.09,
+      "ears": 1.04,
+      "index": 3,
+      "asset": "assets/studio/stage-guide.webp",
+      "bodyGLB": "cow-guide.glb",
+      "fittedBodyGLB": "fitted-guide.glb"
+    },
+    {
+      "id": "keeper",
+      "name": "Vadi koruyucusu",
+      "wins": 360,
+      "head": 1.04,
+      "width": 1.1,
+      "height": 1.16,
+      "horns": 1.15,
+      "ears": 1.08,
+      "index": 4,
+      "asset": "assets/studio/stage-keeper.webp",
+      "bodyGLB": "cow-keeper.glb",
+      "fittedBodyGLB": "fitted-keeper.glb"
+    },
+    {
+      "id": "legend",
+      "name": "Mandıra efsanesi",
+      "wins": 600,
+      "head": 1.065,
+      "width": 1.14,
+      "height": 1.23,
+      "horns": 1.23,
+      "ears": 1.12,
+      "index": 5,
+      "asset": "assets/studio/stage-legend.webp",
+      "bodyGLB": "cow-legend.glb",
+      "fittedBodyGLB": "fitted-legend.glb"
     }
   ],
-  "anchorFormat": "x%, y%, width% of 724x724 sprite. Multiply width by item.scale. Apply translate% of scaled item and rotation around its center as in mili.css.",
-  "anchorOrder": [
-    "hat",
-    "neck",
-    "ear",
-    "prop"
+  "breeds": [
+    {
+      "id": "mili",
+      "name": "Mili",
+      "coat": "Siyah alaca",
+      "wins": 0,
+      "base": "#fff4dd",
+      "spot": "#3c2931",
+      "hair": "#ffdfbd",
+      "nose": "#ffa79e",
+      "iris": "#9a4a1e",
+      "index": 0,
+      "asset": "assets/studio/breed-mili.webp"
+    },
+    {
+      "id": "caramel",
+      "name": "Karamel",
+      "coat": "Jersey",
+      "wins": 15,
+      "base": "#e79a55",
+      "spot": "#804026",
+      "hair": "#ffe0a2",
+      "nose": "#ff9d90",
+      "iris": "#95421d",
+      "index": 1,
+      "asset": "assets/studio/breed-caramel.webp"
+    },
+    {
+      "id": "hazel",
+      "name": "Fındık",
+      "coat": "Kırmızı alaca",
+      "wins": 35,
+      "base": "#fff3dd",
+      "spot": "#ae4826",
+      "hair": "#ffb86d",
+      "nose": "#fc9e8a",
+      "iris": "#63341f",
+      "index": 2,
+      "asset": "assets/studio/breed-hazel.webp"
+    },
+    {
+      "id": "lilac",
+      "name": "Leylak",
+      "coat": "Lavanta alacası",
+      "wins": 65,
+      "base": "#fff0f2",
+      "spot": "#a467b6",
+      "hair": "#f8c0e2",
+      "nose": "#ff9eb2",
+      "iris": "#663e96",
+      "index": 3,
+      "asset": "assets/studio/breed-lilac.webp"
+    },
+    {
+      "id": "cocoa",
+      "name": "Trüf",
+      "coat": "İsviçre esmeri",
+      "wins": 95,
+      "base": "#a8684b",
+      "spot": "#572c26",
+      "hair": "#e5a36d",
+      "nose": "#ef9687",
+      "iris": "#743727",
+      "index": 4,
+      "asset": "assets/studio/breed-cocoa.webp"
+    },
+    {
+      "id": "luna",
+      "name": "Luna",
+      "coat": "Gece alacası",
+      "wins": 130,
+      "base": "#393460",
+      "spot": "#201935",
+      "hair": "#b5b3ff",
+      "nose": "#f1a1b0",
+      "iris": "#598fbd",
+      "index": 5,
+      "asset": "assets/studio/breed-luna.webp"
+    },
+    {
+      "id": "clover",
+      "name": "Yonca",
+      "coat": "Nane alacası",
+      "wins": 170,
+      "base": "#fffde8",
+      "spot": "#338a76",
+      "hair": "#96eeca",
+      "nose": "#ffaba1",
+      "iris": "#439479",
+      "index": 6,
+      "asset": "assets/studio/breed-clover.webp"
+    },
+    {
+      "id": "maple",
+      "name": "Akçaağaç",
+      "coat": "Yayla sığırı",
+      "wins": 210,
+      "base": "#d87338",
+      "spot": "#893519",
+      "hair": "#ff9942",
+      "nose": "#ffc2a2",
+      "iris": "#925017",
+      "index": 7,
+      "asset": "assets/studio/breed-maple.webp"
+    },
+    {
+      "id": "peach",
+      "name": "Şeftali",
+      "coat": "Şafak alacası",
+      "wins": 260,
+      "base": "#ffdcab",
+      "spot": "#ff8775",
+      "hair": "#ffd7d0",
+      "nose": "#ff938c",
+      "iris": "#7d4562",
+      "index": 8,
+      "asset": "assets/studio/breed-peach.webp"
+    },
+    {
+      "id": "snow",
+      "name": "Kardelen",
+      "coat": "Kar beyazı",
+      "wins": 310,
+      "base": "#f7f9ff",
+      "spot": "#8398b6",
+      "hair": "#e1efff",
+      "nose": "#ffb5bc",
+      "iris": "#4787bc",
+      "index": 9,
+      "asset": "assets/studio/breed-snow.webp"
+    },
+    {
+      "id": "berry",
+      "name": "Böğürtlen",
+      "coat": "Orman alacası",
+      "wins": 380,
+      "base": "#faf0fe",
+      "spot": "#5c396c",
+      "hair": "#eb9fc3",
+      "nose": "#fc96b6",
+      "iris": "#674791",
+      "index": 10,
+      "asset": "assets/studio/breed-berry.webp"
+    },
+    {
+      "id": "sun",
+      "name": "Güneş",
+      "coat": "Altın alaca",
+      "wins": 470,
+      "base": "#fff2c8",
+      "spot": "#d68819",
+      "hair": "#ffce55",
+      "nose": "#ff9c77",
+      "iris": "#b1671c",
+      "index": 11,
+      "asset": "assets/studio/breed-sun.webp"
+    },
+    {
+      "id": "meadow",
+      "name": "Çimen",
+      "coat": "Beyaz yüzlü",
+      "wins": 104,
+      "base": "#ffefda",
+      "spot": "#8a3a22",
+      "hair": "#fff6ef",
+      "nose": "#fda49b",
+      "iris": "#739349",
+      "index": 12,
+      "asset": "assets/studio/breed-meadow.webp"
+    },
+    {
+      "id": "pepper",
+      "name": "Biber",
+      "coat": "Benekli siyah",
+      "wins": 237,
+      "base": "#222134",
+      "spot": "#f2ebd4",
+      "hair": "#413848",
+      "nose": "#e09199",
+      "iris": "#994c18",
+      "index": 13,
+      "asset": "assets/studio/breed-pepper.webp"
+    },
+    {
+      "id": "apricot",
+      "name": "Kayısı",
+      "coat": "Bal sarısı",
+      "wins": 413,
+      "base": "#ffcb79",
+      "spot": "#c46920",
+      "hair": "#ffe5a0",
+      "nose": "#ffa38a",
+      "iris": "#975032",
+      "index": 14,
+      "asset": "assets/studio/breed-apricot.webp"
+    },
+    {
+      "id": "dawn",
+      "name": "Tan",
+      "coat": "Pembe gök",
+      "wins": 528,
+      "base": "#ffede3",
+      "spot": "#bd456a",
+      "hair": "#f3abb2",
+      "nose": "#f0998f",
+      "iris": "#396586",
+      "index": 15,
+      "asset": "assets/studio/breed-dawn.webp"
+    },
+    {
+      "id": "oat",
+      "name": "Yulaf",
+      "coat": "Krem Jersey",
+      "wins": 72,
+      "base": "#f7d597",
+      "spot": "#a2754e",
+      "hair": "#ffefa4",
+      "nose": "#e89f91",
+      "iris": "#996738",
+      "index": 16,
+      "asset": "assets/studio/breed-oat.webp"
+    },
+    {
+      "id": "brook",
+      "name": "Dere",
+      "coat": "Mavi benekli",
+      "wins": 277,
+      "base": "#eff7fa",
+      "spot": "#396ca5",
+      "hair": "#5e95d5",
+      "nose": "#ffad9e",
+      "iris": "#248494",
+      "index": 17,
+      "asset": "assets/studio/breed-brook.webp"
+    },
+    {
+      "id": "forest",
+      "name": "Kozalak",
+      "coat": "Dağ alacası",
+      "wins": 448,
+      "base": "#f8efdc",
+      "spot": "#754330",
+      "hair": "#d57638",
+      "nose": "#f2a188",
+      "iris": "#7b632a",
+      "index": 18,
+      "asset": "assets/studio/breed-forest.webp"
+    },
+    {
+      "id": "nova",
+      "name": "Nova",
+      "coat": "Kutup yıldızı",
+      "wins": 570,
+      "base": "#1d284e",
+      "spot": "#5ca9c6",
+      "hair": "#b8eeff",
+      "nose": "#f9a3b8",
+      "iris": "#6f64bd",
+      "index": 19,
+      "asset": "assets/studio/breed-nova.webp"
+    }
   ],
-  "transformBySlot": {
-    "hat": [
-      -50,
-      -100,
-      0
-    ],
-    "neck": [
-      -50,
-      -9,
-      0
-    ],
-    "ear": [
-      -50,
-      -50,
-      -14
-    ],
-    "prop": [
-      -50,
-      -73,
-      0
-    ]
-  },
-  "transformFormat": "translateX%, translateY%, rotate degrees",
+  "sets": [
+    {
+      "id": "set1",
+      "name": "Çilek sabahı",
+      "breed": "mili",
+      "items": [
+        "hat1",
+        "neck1",
+        "ear1",
+        "prop1",
+        "dress1",
+        "wrist1",
+        "tail1",
+        "spec1"
+      ],
+      "wins": 18,
+      "asset": "assets/studio/set1.webp"
+    },
+    {
+      "id": "set2",
+      "name": "Hasat günü",
+      "breed": "caramel",
+      "items": [
+        "hat2",
+        "neck2",
+        "ear2",
+        "prop2",
+        "dress2",
+        "wrist2",
+        "tail2",
+        "spec2"
+      ],
+      "wins": 39,
+      "asset": "assets/studio/set2.webp"
+    },
+    {
+      "id": "set3",
+      "name": "Tatlı şef",
+      "breed": "hazel",
+      "items": [
+        "hat3",
+        "neck3",
+        "ear3",
+        "prop3",
+        "dress3",
+        "wrist3",
+        "tail3",
+        "spec3"
+      ],
+      "wins": 72,
+      "asset": "assets/studio/set3.webp"
+    },
+    {
+      "id": "set4",
+      "name": "Süt bayramı",
+      "breed": "lilac",
+      "items": [
+        "hat4",
+        "neck4",
+        "ear4",
+        "prop4",
+        "dress4",
+        "wrist4",
+        "tail4",
+        "spec4"
+      ],
+      "wins": 120,
+      "asset": "assets/studio/set4.webp"
+    },
+    {
+      "id": "set5",
+      "name": "Bal şöleni",
+      "breed": "cocoa",
+      "items": [
+        "hat5",
+        "neck5",
+        "ear8",
+        "prop5",
+        "dress5",
+        "wrist5",
+        "tail5",
+        "spec5"
+      ],
+      "wins": 248,
+      "asset": "assets/studio/set5.webp"
+    },
+    {
+      "id": "set6",
+      "name": "Dalgalar",
+      "breed": "clover",
+      "items": [
+        "hat7",
+        "neck6",
+        "ear10",
+        "prop15",
+        "dress6",
+        "wrist6",
+        "tail6",
+        "spec6"
+      ],
+      "wins": 572,
+      "asset": "assets/studio/set6.webp"
+    },
+    {
+      "id": "set7",
+      "name": "Kır gezisi",
+      "breed": "peach",
+      "items": [
+        "hat6",
+        "neck7",
+        "ear7",
+        "prop7",
+        "dress7",
+        "wrist7",
+        "tail7",
+        "spec7"
+      ],
+      "wins": 260,
+      "asset": "assets/studio/set7.webp"
+    },
+    {
+      "id": "set8",
+      "name": "Uçuş günü",
+      "breed": "luna",
+      "items": [
+        "hat10",
+        "neck8",
+        "ear6",
+        "prop8",
+        "dress8",
+        "wrist8",
+        "tail8",
+        "spec8"
+      ],
+      "wins": 324,
+      "asset": "assets/studio/set8.webp"
+    },
+    {
+      "id": "set9",
+      "name": "Mor vadi",
+      "breed": "berry",
+      "items": [
+        "hat8",
+        "neck9",
+        "ear9",
+        "prop9",
+        "dress9",
+        "wrist9",
+        "tail9",
+        "spec9"
+      ],
+      "wins": 380,
+      "asset": "assets/studio/set9.webp"
+    },
+    {
+      "id": "set10",
+      "name": "Yayla",
+      "breed": "maple",
+      "items": [
+        "hat13",
+        "neck10",
+        "ear5",
+        "prop10",
+        "dress10",
+        "wrist10",
+        "tail10",
+        "spec10"
+      ],
+      "wins": 460,
+      "asset": "assets/studio/set10.webp"
+    },
+    {
+      "id": "set11",
+      "name": "Kış bahçesi",
+      "breed": "snow",
+      "items": [
+        "hat11",
+        "neck12",
+        "ear13",
+        "prop11",
+        "dress11",
+        "wrist11",
+        "tail11",
+        "spec11"
+      ],
+      "wins": 470,
+      "asset": "assets/studio/set11.webp"
+    },
+    {
+      "id": "set12",
+      "name": "Yıldızlı gece",
+      "breed": "luna",
+      "items": [
+        "hat12",
+        "neck11",
+        "ear12",
+        "prop6",
+        "dress12",
+        "wrist12",
+        "tail12",
+        "spec12"
+      ],
+      "wins": 415,
+      "asset": "assets/studio/set12.webp"
+    },
+    {
+      "id": "set13",
+      "name": "Aşk mevsimi",
+      "breed": "peach",
+      "items": [
+        "hat9",
+        "neck13",
+        "ear11",
+        "prop13",
+        "dress13",
+        "wrist13",
+        "tail13",
+        "spec13"
+      ],
+      "wins": 475,
+      "asset": "assets/studio/set13.webp"
+    },
+    {
+      "id": "set14",
+      "name": "Kakao molası",
+      "breed": "cocoa",
+      "items": [
+        "hat14",
+        "neck14",
+        "ear14",
+        "prop14",
+        "dress14",
+        "wrist14",
+        "tail14",
+        "spec14"
+      ],
+      "wins": 522,
+      "asset": "assets/studio/set14.webp"
+    },
+    {
+      "id": "set15",
+      "name": "İnci tanesi",
+      "breed": "lilac",
+      "items": [
+        "hat15",
+        "neck15",
+        "ear15",
+        "prop12",
+        "dress15",
+        "wrist15",
+        "tail15",
+        "spec15"
+      ],
+      "wins": 567,
+      "asset": "assets/studio/set15.webp"
+    },
+    {
+      "id": "set16",
+      "name": "Gün ışığı",
+      "breed": "sun",
+      "items": [
+        "hat16",
+        "neck16",
+        "ear16",
+        "prop16",
+        "dress16",
+        "wrist16",
+        "tail16",
+        "spec16"
+      ],
+      "wins": 600,
+      "asset": "assets/studio/set16.webp"
+    },
+    {
+      "id": "set17",
+      "name": "Yıldız gözlemcisi",
+      "breed": "meadow",
+      "items": [
+        "hat17",
+        "neck17",
+        "ear17",
+        "prop17",
+        "dress17",
+        "wrist17",
+        "tail17",
+        "spec17"
+      ],
+      "wins": 168,
+      "asset": "assets/studio/set17.webp"
+    },
+    {
+      "id": "set18",
+      "name": "Bahar şenliği",
+      "breed": "pepper",
+      "items": [
+        "hat18",
+        "neck18",
+        "ear18",
+        "prop18",
+        "dress18",
+        "wrist18",
+        "tail18",
+        "spec18"
+      ],
+      "wins": 307,
+      "asset": "assets/studio/set18.webp"
+    },
+    {
+      "id": "set19",
+      "name": "Saat kulesi",
+      "breed": "apricot",
+      "items": [
+        "hat19",
+        "neck19",
+        "ear19",
+        "prop19",
+        "dress19",
+        "wrist19",
+        "tail19",
+        "spec19"
+      ],
+      "wins": 551,
+      "asset": "assets/studio/set19.webp"
+    }
+  ],
   "slots": {
     "hat": "Başlık",
     "neck": "Boyunluk",
     "ear": "Kulak süsü",
-    "prop": "Yan eşya"
+    "prop": "Yan eşya",
+    "dress": "Kıyafet",
+    "wrist": "Bileklik",
+    "tail": "Kuyruk süsü",
+    "spec": "Gözlük"
   },
+  "standChoices": [
+    {
+      "id": "base1",
+      "name": "İlk çayır",
+      "motif": "çayır",
+      "top": "#8dc85e",
+      "band": "#347c69",
+      "rim": "#eaff96",
+      "accent": "#fcfff8",
+      "asset": "assets/studio/base1.webp",
+      "glb": "stands/base1.glb",
+      "stageID": "calf",
+      "wins": 0
+    },
+    {
+      "id": "base2",
+      "name": "Çilek tarlası",
+      "motif": "çilek",
+      "top": "#a8d978",
+      "band": "#b82f51",
+      "rim": "#ffdb80",
+      "accent": "#ff7394",
+      "asset": "assets/studio/base2.webp",
+      "glb": "stands/base2.glb",
+      "stageID": "young",
+      "wins": 20
+    },
+    {
+      "id": "base3",
+      "name": "Bal bahçesi",
+      "motif": "bal",
+      "top": "#ffde76",
+      "band": "#c37525",
+      "rim": "#ffeebe",
+      "accent": "#ffe55c",
+      "asset": "assets/studio/base3.webp",
+      "glb": "stands/base3.glb",
+      "stageID": "adult",
+      "wins": 60
+    },
+    {
+      "id": "base4",
+      "name": "Deniz kabuğu",
+      "motif": "deniz",
+      "top": "#83ddd1",
+      "band": "#1c6da3",
+      "rim": "#c8f8ea",
+      "accent": "#ff9e91",
+      "asset": "assets/studio/base4.webp",
+      "glb": "stands/base4.glb",
+      "stageID": "guide",
+      "wins": 180
+    },
+    {
+      "id": "base5",
+      "name": "Ay terası",
+      "motif": "ay",
+      "top": "#c4c7fb",
+      "band": "#674591",
+      "rim": "#eaf7ff",
+      "accent": "#88dfff",
+      "asset": "assets/studio/base5.webp",
+      "glb": "stands/base5.glb",
+      "stageID": "keeper",
+      "wins": 360
+    },
+    {
+      "id": "base6",
+      "name": "Güneş sarayı",
+      "motif": "güneş",
+      "top": "#fcde9d",
+      "band": "#31498e",
+      "rim": "#ffd452",
+      "accent": "#fd7d63",
+      "asset": "assets/studio/base6.webp",
+      "glb": "stands/base6.glb",
+      "stageID": "legend",
+      "wins": 600
+    }
+  ],
+  "standBehavior": "Optional display preference. Off by default. Match current growth stage automatically. For side props only, subtract the lowest vertex Y after mounting when enabled, then restore the original matrix when disabled. Stand is not part of inventory or favorite data. Do not include on a single item or currency product.",
+  "closeUp": "Rotate around transformed worn item center, or the head in other tabs or with an empty slot. This is a camera state only. See src/inspect.js. Never persist it.",
+  "anchorOrder": [
+    "hat",
+    "neck",
+    "ear",
+    "prop",
+    "dress",
+    "wrist",
+    "tail",
+    "spec"
+  ],
+  "transformBySlot": {
+    "hat": "head",
+    "dress": "body",
+    "spec": "head",
+    "ear": "ear",
+    "neck": "body",
+    "wrist": "body",
+    "tail": "body",
+    "prop": "prop"
+  },
+  "slotDisplayOrder": [
+    "hat",
+    "dress",
+    "neck",
+    "ear",
+    "spec",
+    "wrist",
+    "tail",
+    "prop"
+  ],
   "items": [
     {
       "id": "hat1",
+      "index": 1,
       "slot": "hat",
       "name": "Çilek beresi",
+      "metal": false,
       "wins": 5,
-      "scale": 1,
-      "asset": "assets/mili/hat1.webp"
+      "asset": "assets/studio/hat1.webp",
+      "mountGLB": "mounted/hat1.glb"
     },
     {
       "id": "hat2",
+      "index": 2,
       "slot": "hat",
       "name": "Hasır şapka",
+      "metal": true,
       "wins": 20,
-      "scale": 1.28,
-      "asset": "assets/mili/hat2.webp"
+      "asset": "assets/studio/hat2.webp",
+      "mountGLB": "mounted/hat2.glb"
     },
     {
       "id": "hat3",
+      "index": 3,
       "slot": "hat",
       "name": "Şef şapkası",
+      "metal": true,
       "wins": 50,
-      "scale": 0.95,
-      "asset": "assets/mili/hat3.webp"
+      "asset": "assets/studio/hat3.webp",
+      "mountGLB": "mounted/hat3.glb"
     },
     {
       "id": "hat4",
+      "index": 4,
       "slot": "hat",
       "name": "Süt tacı",
+      "metal": true,
       "wins": 120,
-      "scale": 1.06,
-      "asset": "assets/mili/hat4.webp"
+      "asset": "assets/studio/hat4.webp",
+      "mountGLB": "mounted/hat4.glb"
+    },
+    {
+      "id": "hat5",
+      "index": 5,
+      "slot": "hat",
+      "name": "Meşe palamudu",
+      "metal": false,
+      "wins": 128,
+      "asset": "assets/studio/hat5.webp",
+      "mountGLB": "mounted/hat5.glb"
+    },
+    {
+      "id": "hat6",
+      "index": 6,
+      "slot": "hat",
+      "name": "Yağmur şapkası",
+      "metal": true,
+      "wins": 161,
+      "asset": "assets/studio/hat6.webp",
+      "mountGLB": "mounted/hat6.glb"
+    },
+    {
+      "id": "hat7",
+      "index": 7,
+      "slot": "hat",
+      "name": "Denizci kasketi",
+      "metal": true,
+      "wins": 202,
+      "asset": "assets/studio/hat7.webp",
+      "mountGLB": "mounted/hat7.glb"
+    },
+    {
+      "id": "hat8",
+      "index": 8,
+      "slot": "hat",
+      "name": "Ahududu kapüşon",
+      "metal": true,
+      "wins": 235,
+      "asset": "assets/studio/hat8.webp",
+      "mountGLB": "mounted/hat8.glb"
+    },
+    {
+      "id": "hat9",
+      "index": 9,
+      "slot": "hat",
+      "name": "Köpük taç",
+      "metal": true,
+      "wins": 276,
+      "asset": "assets/studio/hat9.webp",
+      "mountGLB": "mounted/hat9.glb"
+    },
+    {
+      "id": "hat10",
+      "index": 10,
+      "slot": "hat",
+      "name": "Gökyüzü pilotu",
+      "metal": true,
+      "wins": 324,
+      "asset": "assets/studio/hat10.webp",
+      "mountGLB": "mounted/hat10.glb"
+    },
+    {
+      "id": "hat11",
+      "index": 11,
+      "slot": "hat",
+      "name": "Kışlık bere",
+      "metal": true,
+      "wins": 370,
+      "asset": "assets/studio/hat11.webp",
+      "mountGLB": "mounted/hat11.glb"
+    },
+    {
+      "id": "hat12",
+      "index": 12,
+      "slot": "hat",
+      "name": "Lavanta büyücüsü",
+      "metal": true,
+      "wins": 401,
+      "asset": "assets/studio/hat12.webp",
+      "mountGLB": "mounted/hat12.glb"
+    },
+    {
+      "id": "hat13",
+      "index": 13,
+      "slot": "hat",
+      "name": "Kır kovboyu",
+      "metal": true,
+      "wins": 460,
+      "asset": "assets/studio/hat13.webp",
+      "mountGLB": "mounted/hat13.glb"
+    },
+    {
+      "id": "hat14",
+      "index": 14,
+      "slot": "hat",
+      "name": "Sirk silindiri",
+      "metal": true,
+      "wins": 503,
+      "asset": "assets/studio/hat14.webp",
+      "mountGLB": "mounted/hat14.glb"
+    },
+    {
+      "id": "hat15",
+      "index": 15,
+      "slot": "hat",
+      "name": "Vadi çelengi",
+      "metal": true,
+      "wins": 557,
+      "asset": "assets/studio/hat15.webp",
+      "mountGLB": "mounted/hat15.glb"
+    },
+    {
+      "id": "hat16",
+      "index": 16,
+      "slot": "hat",
+      "name": "Güneş tacı",
+      "metal": true,
+      "wins": 600,
+      "asset": "assets/studio/hat16.webp",
+      "mountGLB": "mounted/hat16.glb"
+    },
+    {
+      "id": "hat17",
+      "index": 17,
+      "slot": "hat",
+      "name": "Yörünge beresi",
+      "metal": true,
+      "wins": 149,
+      "asset": "assets/studio/hat17.webp",
+      "mountGLB": "mounted/hat17.glb"
+    },
+    {
+      "id": "hat18",
+      "index": 18,
+      "slot": "hat",
+      "name": "Kiraz baharı",
+      "metal": true,
+      "wins": 286,
+      "asset": "assets/studio/hat18.webp",
+      "mountGLB": "mounted/hat18.glb"
+    },
+    {
+      "id": "hat19",
+      "index": 19,
+      "slot": "hat",
+      "name": "Usta saatçi",
+      "metal": true,
+      "wins": 539,
+      "asset": "assets/studio/hat19.webp",
+      "mountGLB": "mounted/hat19.glb"
     },
     {
       "id": "neck1",
+      "index": 1,
       "slot": "neck",
       "name": "Çıngırak",
+      "metal": true,
       "wins": 0,
-      "scale": 0.62,
-      "asset": "assets/mili/neck1.webp"
+      "asset": "assets/studio/neck1.webp",
+      "mountGLB": "mounted/neck1.glb"
     },
     {
       "id": "neck2",
+      "index": 2,
       "slot": "neck",
       "name": "Nane papyonu",
+      "metal": true,
       "wins": 10,
-      "scale": 1,
-      "asset": "assets/mili/neck2.webp"
+      "asset": "assets/studio/neck2.webp",
+      "mountGLB": "mounted/neck2.glb"
     },
     {
       "id": "neck3",
+      "index": 3,
       "slot": "neck",
       "name": "Puantiyeli fular",
+      "metal": false,
       "wins": 40,
-      "scale": 1,
-      "asset": "assets/mili/neck3.webp"
+      "asset": "assets/studio/neck3.webp",
+      "mountGLB": "mounted/neck3.glb"
     },
     {
       "id": "neck4",
+      "index": 4,
       "slot": "neck",
       "name": "Kalpli papyon",
+      "metal": true,
       "wins": 90,
-      "scale": 1,
-      "asset": "assets/mili/neck4.webp"
+      "asset": "assets/studio/neck4.webp",
+      "mountGLB": "mounted/neck4.glb"
+    },
+    {
+      "id": "neck5",
+      "index": 5,
+      "slot": "neck",
+      "name": "İncili madalyon",
+      "metal": true,
+      "wins": 135,
+      "asset": "assets/studio/neck5.webp",
+      "mountGLB": "mounted/neck5.glb"
+    },
+    {
+      "id": "neck6",
+      "index": 6,
+      "slot": "neck",
+      "name": "Deniz düğümü",
+      "metal": true,
+      "wins": 167,
+      "asset": "assets/studio/neck6.webp",
+      "mountGLB": "mounted/neck6.glb"
+    },
+    {
+      "id": "neck7",
+      "index": 7,
+      "slot": "neck",
+      "name": "Kristal yıldız",
+      "metal": true,
+      "wins": 207,
+      "asset": "assets/studio/neck7.webp",
+      "mountGLB": "mounted/neck7.glb"
+    },
+    {
+      "id": "neck8",
+      "index": 8,
+      "slot": "neck",
+      "name": "Kurdele kravat",
+      "metal": true,
+      "wins": 240,
+      "asset": "assets/studio/neck8.webp",
+      "mountGLB": "mounted/neck8.glb"
+    },
+    {
+      "id": "neck9",
+      "index": 9,
+      "slot": "neck",
+      "name": "Atkı",
+      "metal": false,
+      "wins": 281,
+      "asset": "assets/studio/neck9.webp",
+      "mountGLB": "mounted/neck9.glb"
+    },
+    {
+      "id": "neck10",
+      "index": 10,
+      "slot": "neck",
+      "name": "Papatyalı yaka",
+      "metal": true,
+      "wins": 329,
+      "asset": "assets/studio/neck10.webp",
+      "mountGLB": "mounted/neck10.glb"
+    },
+    {
+      "id": "neck11",
+      "index": 11,
+      "slot": "neck",
+      "name": "İzci fuları",
+      "metal": false,
+      "wins": 375,
+      "asset": "assets/studio/neck11.webp",
+      "mountGLB": "mounted/neck11.glb"
+    },
+    {
+      "id": "neck12",
+      "index": 12,
+      "slot": "neck",
+      "name": "Buz kolyesi",
+      "metal": true,
+      "wins": 409,
+      "asset": "assets/studio/neck12.webp",
+      "mountGLB": "mounted/neck12.glb"
+    },
+    {
+      "id": "neck13",
+      "index": 13,
+      "slot": "neck",
+      "name": "Çift sıra inci",
+      "metal": true,
+      "wins": 465,
+      "asset": "assets/studio/neck13.webp",
+      "mountGLB": "mounted/neck13.glb"
+    },
+    {
+      "id": "neck14",
+      "index": 14,
+      "slot": "neck",
+      "name": "Zümrüt broş",
+      "metal": true,
+      "wins": 510,
+      "asset": "assets/studio/neck14.webp",
+      "mountGLB": "mounted/neck14.glb"
+    },
+    {
+      "id": "neck15",
+      "index": 15,
+      "slot": "neck",
+      "name": "Pusula",
+      "metal": true,
+      "wins": 562,
+      "asset": "assets/studio/neck15.webp",
+      "mountGLB": "mounted/neck15.glb"
+    },
+    {
+      "id": "neck16",
+      "index": 16,
+      "slot": "neck",
+      "name": "Gün doğumu",
+      "metal": true,
+      "wins": 596,
+      "asset": "assets/studio/neck16.webp",
+      "mountGLB": "mounted/neck16.glb"
+    },
+    {
+      "id": "neck17",
+      "index": 17,
+      "slot": "neck",
+      "name": "Satürn kolye",
+      "metal": true,
+      "wins": 152,
+      "asset": "assets/studio/neck17.webp",
+      "mountGLB": "mounted/neck17.glb"
+    },
+    {
+      "id": "neck18",
+      "index": 18,
+      "slot": "neck",
+      "name": "Sakura gerdanlığı",
+      "metal": true,
+      "wins": 289,
+      "asset": "assets/studio/neck18.webp",
+      "mountGLB": "mounted/neck18.glb"
+    },
+    {
+      "id": "neck19",
+      "index": 19,
+      "slot": "neck",
+      "name": "Cep saati",
+      "metal": true,
+      "wins": 541,
+      "asset": "assets/studio/neck19.webp",
+      "mountGLB": "mounted/neck19.glb"
     },
     {
       "id": "ear1",
+      "index": 1,
       "slot": "ear",
       "name": "Papatya",
+      "metal": true,
       "wins": 1,
-      "scale": 1,
-      "asset": "assets/mili/ear1.webp"
+      "asset": "assets/studio/ear1.webp",
+      "mountGLB": "mounted/ear1.glb"
     },
     {
       "id": "ear2",
+      "index": 2,
       "slot": "ear",
       "name": "Çilek tokası",
+      "metal": true,
       "wins": 15,
-      "scale": 0.9,
-      "asset": "assets/mili/ear2.webp"
+      "asset": "assets/studio/ear2.webp",
+      "mountGLB": "mounted/ear2.glb"
     },
     {
       "id": "ear3",
+      "index": 3,
       "slot": "ear",
       "name": "Kelebek",
+      "metal": true,
       "wins": 30,
-      "scale": 1.12,
-      "asset": "assets/mili/ear3.webp"
+      "asset": "assets/studio/ear3.webp",
+      "mountGLB": "mounted/ear3.glb"
     },
     {
       "id": "ear4",
+      "index": 4,
       "slot": "ear",
       "name": "Yıldız broş",
+      "metal": true,
       "wins": 75,
-      "scale": 1,
-      "asset": "assets/mili/ear4.webp"
+      "asset": "assets/studio/ear4.webp",
+      "mountGLB": "mounted/ear4.glb"
+    },
+    {
+      "id": "ear5",
+      "index": 5,
+      "slot": "ear",
+      "name": "Kiraz çifti",
+      "metal": true,
+      "wins": 140,
+      "asset": "assets/studio/ear5.webp",
+      "mountGLB": "mounted/ear5.glb"
+    },
+    {
+      "id": "ear6",
+      "index": 6,
+      "slot": "ear",
+      "name": "İnci damla",
+      "metal": true,
+      "wins": 172,
+      "asset": "assets/studio/ear6.webp",
+      "mountGLB": "mounted/ear6.glb"
+    },
+    {
+      "id": "ear7",
+      "index": 7,
+      "slot": "ear",
+      "name": "Yonca",
+      "metal": true,
+      "wins": 212,
+      "asset": "assets/studio/ear7.webp",
+      "mountGLB": "mounted/ear7.glb"
+    },
+    {
+      "id": "ear8",
+      "index": 8,
+      "slot": "ear",
+      "name": "Bal arısı",
+      "metal": true,
+      "wins": 248,
+      "asset": "assets/studio/ear8.webp",
+      "mountGLB": "mounted/ear8.glb"
+    },
+    {
+      "id": "ear9",
+      "index": 9,
+      "slot": "ear",
+      "name": "Zambak",
+      "metal": true,
+      "wins": 285,
+      "asset": "assets/studio/ear9.webp",
+      "mountGLB": "mounted/ear9.glb"
+    },
+    {
+      "id": "ear10",
+      "index": 10,
+      "slot": "ear",
+      "name": "Deniz yıldızı",
+      "metal": true,
+      "wins": 334,
+      "asset": "assets/studio/ear10.webp",
+      "mountGLB": "mounted/ear10.glb"
+    },
+    {
+      "id": "ear11",
+      "index": 11,
+      "slot": "ear",
+      "name": "Kırmızı gül",
+      "metal": true,
+      "wins": 380,
+      "asset": "assets/studio/ear11.webp",
+      "mountGLB": "mounted/ear11.glb"
+    },
+    {
+      "id": "ear12",
+      "index": 12,
+      "slot": "ear",
+      "name": "Ay küpe",
+      "metal": true,
+      "wins": 415,
+      "asset": "assets/studio/ear12.webp",
+      "mountGLB": "mounted/ear12.glb"
+    },
+    {
+      "id": "ear13",
+      "index": 13,
+      "slot": "ear",
+      "name": "Kar tanesi",
+      "metal": true,
+      "wins": 470,
+      "asset": "assets/studio/ear13.webp",
+      "mountGLB": "mounted/ear13.glb"
+    },
+    {
+      "id": "ear14",
+      "index": 14,
+      "slot": "ear",
+      "name": "Mor fiyonk",
+      "metal": true,
+      "wins": 516,
+      "asset": "assets/studio/ear14.webp",
+      "mountGLB": "mounted/ear14.glb"
+    },
+    {
+      "id": "ear15",
+      "index": 15,
+      "slot": "ear",
+      "name": "Safir küpe",
+      "metal": true,
+      "wins": 567,
+      "asset": "assets/studio/ear15.webp",
+      "mountGLB": "mounted/ear15.glb"
+    },
+    {
+      "id": "ear16",
+      "index": 16,
+      "slot": "ear",
+      "name": "Işık perisi",
+      "metal": true,
+      "wins": 597,
+      "asset": "assets/studio/ear16.webp",
+      "mountGLB": "mounted/ear16.glb"
+    },
+    {
+      "id": "ear17",
+      "index": 17,
+      "slot": "ear",
+      "name": "Halkalı gezegen",
+      "metal": true,
+      "wins": 154,
+      "asset": "assets/studio/ear17.webp",
+      "mountGLB": "mounted/ear17.glb"
+    },
+    {
+      "id": "ear18",
+      "index": 18,
+      "slot": "ear",
+      "name": "Bahar çiçeği",
+      "metal": true,
+      "wins": 293,
+      "asset": "assets/studio/ear18.webp",
+      "mountGLB": "mounted/ear18.glb"
+    },
+    {
+      "id": "ear19",
+      "index": 19,
+      "slot": "ear",
+      "name": "Bakır çark",
+      "metal": true,
+      "wins": 543,
+      "asset": "assets/studio/ear19.webp",
+      "mountGLB": "mounted/ear19.glb"
     },
     {
       "id": "prop1",
+      "index": 1,
       "slot": "prop",
       "name": "Çilekli süt",
+      "metal": false,
       "wins": 3,
-      "scale": 0.75,
-      "asset": "assets/mili/prop1.webp"
+      "asset": "assets/studio/prop1.webp",
+      "mountGLB": "mounted/prop1.glb"
     },
     {
       "id": "prop2",
+      "index": 2,
       "slot": "prop",
       "name": "Sulama kabı",
+      "metal": false,
       "wins": 25,
-      "scale": 1.24,
-      "asset": "assets/mili/prop2.webp"
+      "asset": "assets/studio/prop2.webp",
+      "mountGLB": "mounted/prop2.glb"
     },
     {
       "id": "prop3",
+      "index": 3,
       "slot": "prop",
       "name": "Piknik sepeti",
+      "metal": false,
       "wins": 60,
-      "scale": 1.1,
-      "asset": "assets/mili/prop3.webp"
+      "asset": "assets/studio/prop3.webp",
+      "mountGLB": "mounted/prop3.glb"
     },
     {
       "id": "prop4",
+      "index": 4,
       "slot": "prop",
       "name": "Kutlama pastası",
+      "metal": false,
       "wins": 105,
-      "scale": 1.08,
-      "asset": "assets/mili/prop4.webp"
+      "asset": "assets/studio/prop4.webp",
+      "mountGLB": "mounted/prop4.glb"
+    },
+    {
+      "id": "prop5",
+      "index": 5,
+      "slot": "prop",
+      "name": "Çiçek saksısı",
+      "metal": false,
+      "wins": 146,
+      "asset": "assets/studio/prop5.webp",
+      "mountGLB": "mounted/prop5.glb"
+    },
+    {
+      "id": "prop6",
+      "index": 6,
+      "slot": "prop",
+      "name": "Fener",
+      "metal": false,
+      "wins": 177,
+      "asset": "assets/studio/prop6.webp",
+      "mountGLB": "mounted/prop6.glb"
+    },
+    {
+      "id": "prop7",
+      "index": 7,
+      "slot": "prop",
+      "name": "Dondurma",
+      "metal": false,
+      "wins": 216,
+      "asset": "assets/studio/prop7.webp",
+      "mountGLB": "mounted/prop7.glb"
+    },
+    {
+      "id": "prop8",
+      "index": 8,
+      "slot": "prop",
+      "name": "Kamera",
+      "metal": false,
+      "wins": 252,
+      "asset": "assets/studio/prop8.webp",
+      "mountGLB": "mounted/prop8.glb"
+    },
+    {
+      "id": "prop9",
+      "index": 9,
+      "slot": "prop",
+      "name": "Deniz topu",
+      "metal": false,
+      "wins": 291,
+      "asset": "assets/studio/prop9.webp",
+      "mountGLB": "mounted/prop9.glb"
+    },
+    {
+      "id": "prop10",
+      "index": 10,
+      "slot": "prop",
+      "name": "Mantar ev",
+      "metal": false,
+      "wins": 340,
+      "asset": "assets/studio/prop10.webp",
+      "mountGLB": "mounted/prop10.glb"
+    },
+    {
+      "id": "prop11",
+      "index": 11,
+      "slot": "prop",
+      "name": "Kardan adam",
+      "metal": false,
+      "wins": 385,
+      "asset": "assets/studio/prop11.webp",
+      "mountGLB": "mounted/prop11.glb"
+    },
+    {
+      "id": "prop12",
+      "index": 12,
+      "slot": "prop",
+      "name": "Hediye kutusu",
+      "metal": false,
+      "wins": 420,
+      "asset": "assets/studio/prop12.webp",
+      "mountGLB": "mounted/prop12.glb"
+    },
+    {
+      "id": "prop13",
+      "index": 13,
+      "slot": "prop",
+      "name": "Kalp balonu",
+      "metal": false,
+      "wins": 475,
+      "asset": "assets/studio/prop13.webp",
+      "mountGLB": "mounted/prop13.glb"
+    },
+    {
+      "id": "prop14",
+      "index": 14,
+      "slot": "prop",
+      "name": "Kakao kupası",
+      "metal": false,
+      "wins": 522,
+      "asset": "assets/studio/prop14.webp",
+      "mountGLB": "mounted/prop14.glb"
+    },
+    {
+      "id": "prop15",
+      "index": 15,
+      "slot": "prop",
+      "name": "Küçük yelkenli",
+      "metal": false,
+      "wins": 572,
+      "asset": "assets/studio/prop15.webp",
+      "mountGLB": "mounted/prop15.glb"
+    },
+    {
+      "id": "prop16",
+      "index": 16,
+      "slot": "prop",
+      "name": "Altın kupa",
+      "metal": false,
+      "wins": 598,
+      "asset": "assets/studio/prop16.webp",
+      "mountGLB": "mounted/prop16.glb"
+    },
+    {
+      "id": "prop17",
+      "index": 17,
+      "slot": "prop",
+      "name": "Gözlem roketi",
+      "metal": false,
+      "wins": 157,
+      "asset": "assets/studio/prop17.webp",
+      "mountGLB": "mounted/prop17.glb"
+    },
+    {
+      "id": "prop18",
+      "index": 18,
+      "slot": "prop",
+      "name": "Çiçekli fincan",
+      "metal": false,
+      "wins": 295,
+      "asset": "assets/studio/prop18.webp",
+      "mountGLB": "mounted/prop18.glb"
+    },
+    {
+      "id": "prop19",
+      "index": 19,
+      "slot": "prop",
+      "name": "Masa saati",
+      "metal": false,
+      "wins": 545,
+      "asset": "assets/studio/prop19.webp",
+      "mountGLB": "mounted/prop19.glb"
+    },
+    {
+      "id": "dress1",
+      "index": 1,
+      "slot": "dress",
+      "name": "Çiftçi salopeti",
+      "metal": true,
+      "wins": 6,
+      "asset": "assets/studio/dress1.webp",
+      "mountGLB": "mounted/dress1.glb"
+    },
+    {
+      "id": "dress2",
+      "index": 2,
+      "slot": "dress",
+      "name": "Yağmurluk",
+      "metal": true,
+      "wins": 22,
+      "asset": "assets/studio/dress2.webp",
+      "mountGLB": "mounted/dress2.glb"
+    },
+    {
+      "id": "dress3",
+      "index": 3,
+      "slot": "dress",
+      "name": "Sütçü önlüğü",
+      "metal": true,
+      "wins": 45,
+      "asset": "assets/studio/dress3.webp",
+      "mountGLB": "mounted/dress3.glb"
+    },
+    {
+      "id": "dress4",
+      "index": 4,
+      "slot": "dress",
+      "name": "Pötikare elbise",
+      "metal": true,
+      "wins": 80,
+      "asset": "assets/studio/dress4.webp",
+      "mountGLB": "mounted/dress4.glb"
+    },
+    {
+      "id": "dress5",
+      "index": 5,
+      "slot": "dress",
+      "name": "Arıcı tulumu",
+      "metal": false,
+      "wins": 122,
+      "asset": "assets/studio/dress5.webp",
+      "mountGLB": "mounted/dress5.glb"
+    },
+    {
+      "id": "dress6",
+      "index": 6,
+      "slot": "dress",
+      "name": "Denizci bluz",
+      "metal": false,
+      "wins": 150,
+      "asset": "assets/studio/dress6.webp",
+      "mountGLB": "mounted/dress6.glb"
+    },
+    {
+      "id": "dress7",
+      "index": 7,
+      "slot": "dress",
+      "name": "Nar çiçeği hırka",
+      "metal": true,
+      "wins": 183,
+      "asset": "assets/studio/dress7.webp",
+      "mountGLB": "mounted/dress7.glb"
+    },
+    {
+      "id": "dress8",
+      "index": 8,
+      "slot": "dress",
+      "name": "Spor forması",
+      "metal": true,
+      "wins": 222,
+      "asset": "assets/studio/dress8.webp",
+      "mountGLB": "mounted/dress8.glb"
+    },
+    {
+      "id": "dress9",
+      "index": 9,
+      "slot": "dress",
+      "name": "Lavanta elbise",
+      "metal": true,
+      "wins": 258,
+      "asset": "assets/studio/dress9.webp",
+      "mountGLB": "mounted/dress9.glb"
+    },
+    {
+      "id": "dress10",
+      "index": 10,
+      "slot": "dress",
+      "name": "Çoban yeleği",
+      "metal": true,
+      "wins": 299,
+      "asset": "assets/studio/dress10.webp",
+      "mountGLB": "mounted/dress10.glb"
+    },
+    {
+      "id": "dress11",
+      "index": 11,
+      "slot": "dress",
+      "name": "Buz pateni kostümü",
+      "metal": true,
+      "wins": 345,
+      "asset": "assets/studio/dress11.webp",
+      "mountGLB": "mounted/dress11.glb"
+    },
+    {
+      "id": "dress12",
+      "index": 12,
+      "slot": "dress",
+      "name": "Bahçıvan önlüğü",
+      "metal": true,
+      "wins": 390,
+      "asset": "assets/studio/dress12.webp",
+      "mountGLB": "mounted/dress12.glb"
+    },
+    {
+      "id": "dress13",
+      "index": 13,
+      "slot": "dress",
+      "name": "Ahududu kaban",
+      "metal": true,
+      "wins": 430,
+      "asset": "assets/studio/dress13.webp",
+      "mountGLB": "mounted/dress13.glb"
+    },
+    {
+      "id": "dress14",
+      "index": 14,
+      "slot": "dress",
+      "name": "Şef ceketi",
+      "metal": true,
+      "wins": 480,
+      "asset": "assets/studio/dress14.webp",
+      "mountGLB": "mounted/dress14.glb"
+    },
+    {
+      "id": "dress15",
+      "index": 15,
+      "slot": "dress",
+      "name": "Gece elbisesi",
+      "metal": true,
+      "wins": 530,
+      "asset": "assets/studio/dress15.webp",
+      "mountGLB": "mounted/dress15.glb"
+    },
+    {
+      "id": "dress16",
+      "index": 16,
+      "slot": "dress",
+      "name": "Festival kostümü",
+      "metal": true,
+      "wins": 580,
+      "asset": "assets/studio/dress16.webp",
+      "mountGLB": "mounted/dress16.glb"
+    },
+    {
+      "id": "dress17",
+      "index": 17,
+      "slot": "dress",
+      "name": "Kozmik tulum",
+      "metal": true,
+      "wins": 160,
+      "asset": "assets/studio/dress17.webp",
+      "mountGLB": "mounted/dress17.glb"
+    },
+    {
+      "id": "dress18",
+      "index": 18,
+      "slot": "dress",
+      "name": "Bahar eteği",
+      "metal": true,
+      "wins": 298,
+      "asset": "assets/studio/dress18.webp",
+      "mountGLB": "mounted/dress18.glb"
+    },
+    {
+      "id": "dress19",
+      "index": 19,
+      "slot": "dress",
+      "name": "Saatçi yeleği",
+      "metal": true,
+      "wins": 547,
+      "asset": "assets/studio/dress19.webp",
+      "mountGLB": "mounted/dress19.glb"
+    },
+    {
+      "id": "wrist1",
+      "index": 1,
+      "slot": "wrist",
+      "name": "Çilek boncukları",
+      "metal": true,
+      "wins": 8,
+      "asset": "assets/studio/wrist1.webp",
+      "mountGLB": "mounted/wrist1.glb"
+    },
+    {
+      "id": "wrist2",
+      "index": 2,
+      "slot": "wrist",
+      "name": "Deri kordon",
+      "metal": true,
+      "wins": 29,
+      "asset": "assets/studio/wrist2.webp",
+      "mountGLB": "mounted/wrist2.glb"
+    },
+    {
+      "id": "wrist3",
+      "index": 3,
+      "slot": "wrist",
+      "name": "Papatya bilekliği",
+      "metal": true,
+      "wins": 55,
+      "asset": "assets/studio/wrist3.webp",
+      "mountGLB": "mounted/wrist3.glb"
+    },
+    {
+      "id": "wrist4",
+      "index": 4,
+      "slot": "wrist",
+      "name": "Süt saati",
+      "metal": true,
+      "wins": 93,
+      "asset": "assets/studio/wrist4.webp",
+      "mountGLB": "mounted/wrist4.glb"
+    },
+    {
+      "id": "wrist5",
+      "index": 5,
+      "slot": "wrist",
+      "name": "Deniz incileri",
+      "metal": true,
+      "wins": 125,
+      "asset": "assets/studio/wrist5.webp",
+      "mountGLB": "mounted/wrist5.glb"
+    },
+    {
+      "id": "wrist6",
+      "index": 6,
+      "slot": "wrist",
+      "name": "Spor bilekliği",
+      "metal": true,
+      "wins": 155,
+      "asset": "assets/studio/wrist6.webp",
+      "mountGLB": "mounted/wrist6.glb"
+    },
+    {
+      "id": "wrist7",
+      "index": 7,
+      "slot": "wrist",
+      "name": "Nane boncukları",
+      "metal": true,
+      "wins": 187,
+      "asset": "assets/studio/wrist7.webp",
+      "mountGLB": "mounted/wrist7.glb"
+    },
+    {
+      "id": "wrist8",
+      "index": 8,
+      "slot": "wrist",
+      "name": "Kır saati",
+      "metal": true,
+      "wins": 225,
+      "asset": "assets/studio/wrist8.webp",
+      "mountGLB": "mounted/wrist8.glb"
+    },
+    {
+      "id": "wrist9",
+      "index": 9,
+      "slot": "wrist",
+      "name": "Kiraz bilezik",
+      "metal": true,
+      "wins": 264,
+      "asset": "assets/studio/wrist9.webp",
+      "mountGLB": "mounted/wrist9.glb"
+    },
+    {
+      "id": "wrist10",
+      "index": 10,
+      "slot": "wrist",
+      "name": "Altın zincir",
+      "metal": true,
+      "wins": 303,
+      "asset": "assets/studio/wrist10.webp",
+      "mountGLB": "mounted/wrist10.glb"
+    },
+    {
+      "id": "wrist11",
+      "index": 11,
+      "slot": "wrist",
+      "name": "Kar kristali",
+      "metal": true,
+      "wins": 351,
+      "asset": "assets/studio/wrist11.webp",
+      "mountGLB": "mounted/wrist11.glb"
+    },
+    {
+      "id": "wrist12",
+      "index": 12,
+      "slot": "wrist",
+      "name": "Lavanta örgü",
+      "metal": true,
+      "wins": 395,
+      "asset": "assets/studio/wrist12.webp",
+      "mountGLB": "mounted/wrist12.glb"
+    },
+    {
+      "id": "wrist13",
+      "index": 13,
+      "slot": "wrist",
+      "name": "Çiçek çemberi",
+      "metal": false,
+      "wins": 438,
+      "asset": "assets/studio/wrist13.webp",
+      "mountGLB": "mounted/wrist13.glb"
+    },
+    {
+      "id": "wrist14",
+      "index": 14,
+      "slot": "wrist",
+      "name": "Kakao saati",
+      "metal": true,
+      "wins": 485,
+      "asset": "assets/studio/wrist14.webp",
+      "mountGLB": "mounted/wrist14.glb"
+    },
+    {
+      "id": "wrist15",
+      "index": 15,
+      "slot": "wrist",
+      "name": "Gökkuşağı",
+      "metal": false,
+      "wins": 535,
+      "asset": "assets/studio/wrist15.webp",
+      "mountGLB": "mounted/wrist15.glb"
+    },
+    {
+      "id": "wrist16",
+      "index": 16,
+      "slot": "wrist",
+      "name": "Kutup yıldızı",
+      "metal": true,
+      "wins": 585,
+      "asset": "assets/studio/wrist16.webp",
+      "mountGLB": "mounted/wrist16.glb"
+    },
+    {
+      "id": "wrist17",
+      "index": 17,
+      "slot": "wrist",
+      "name": "Yörünge bilekliği",
+      "metal": true,
+      "wins": 163,
+      "asset": "assets/studio/wrist17.webp",
+      "mountGLB": "mounted/wrist17.glb"
+    },
+    {
+      "id": "wrist18",
+      "index": 18,
+      "slot": "wrist",
+      "name": "Çiçekli saten",
+      "metal": true,
+      "wins": 301,
+      "asset": "assets/studio/wrist18.webp",
+      "mountGLB": "mounted/wrist18.glb"
+    },
+    {
+      "id": "wrist19",
+      "index": 19,
+      "slot": "wrist",
+      "name": "Dişli kordon",
+      "metal": true,
+      "wins": 549,
+      "asset": "assets/studio/wrist19.webp",
+      "mountGLB": "mounted/wrist19.glb"
+    },
+    {
+      "id": "tail1",
+      "index": 1,
+      "slot": "tail",
+      "name": "Kırmızı fiyonk",
+      "metal": true,
+      "wins": 12,
+      "asset": "assets/studio/tail1.webp",
+      "mountGLB": "mounted/tail1.glb"
+    },
+    {
+      "id": "tail2",
+      "index": 2,
+      "slot": "tail",
+      "name": "Altın halka",
+      "metal": true,
+      "wins": 34,
+      "asset": "assets/studio/tail2.webp",
+      "mountGLB": "mounted/tail2.glb"
+    },
+    {
+      "id": "tail3",
+      "index": 3,
+      "slot": "tail",
+      "name": "Kiraz püskül",
+      "metal": false,
+      "wins": 68,
+      "asset": "assets/studio/tail3.webp",
+      "mountGLB": "mounted/tail3.glb"
+    },
+    {
+      "id": "tail4",
+      "index": 4,
+      "slot": "tail",
+      "name": "Papatya demeti",
+      "metal": true,
+      "wins": 100,
+      "asset": "assets/studio/tail4.webp",
+      "mountGLB": "mounted/tail4.glb"
+    },
+    {
+      "id": "tail5",
+      "index": 5,
+      "slot": "tail",
+      "name": "Çift zil",
+      "metal": true,
+      "wins": 131,
+      "asset": "assets/studio/tail5.webp",
+      "mountGLB": "mounted/tail5.glb"
+    },
+    {
+      "id": "tail6",
+      "index": 6,
+      "slot": "tail",
+      "name": "Yelken düğümü",
+      "metal": true,
+      "wins": 158,
+      "asset": "assets/studio/tail6.webp",
+      "mountGLB": "mounted/tail6.glb"
+    },
+    {
+      "id": "tail7",
+      "index": 7,
+      "slot": "tail",
+      "name": "Mavi tüy",
+      "metal": true,
+      "wins": 190,
+      "asset": "assets/studio/tail7.webp",
+      "mountGLB": "mounted/tail7.glb"
+    },
+    {
+      "id": "tail8",
+      "index": 8,
+      "slot": "tail",
+      "name": "Parlak boncuk",
+      "metal": false,
+      "wins": 230,
+      "asset": "assets/studio/tail8.webp",
+      "mountGLB": "mounted/tail8.glb"
+    },
+    {
+      "id": "tail9",
+      "index": 9,
+      "slot": "tail",
+      "name": "Kır çiçeği",
+      "metal": false,
+      "wins": 268,
+      "asset": "assets/studio/tail9.webp",
+      "mountGLB": "mounted/tail9.glb"
+    },
+    {
+      "id": "tail10",
+      "index": 10,
+      "slot": "tail",
+      "name": "İpek kurdele",
+      "metal": false,
+      "wins": 315,
+      "asset": "assets/studio/tail10.webp",
+      "mountGLB": "mounted/tail10.glb"
+    },
+    {
+      "id": "tail11",
+      "index": 11,
+      "slot": "tail",
+      "name": "Kış püskülü",
+      "metal": true,
+      "wins": 356,
+      "asset": "assets/studio/tail11.webp",
+      "mountGLB": "mounted/tail11.glb"
+    },
+    {
+      "id": "tail12",
+      "index": 12,
+      "slot": "tail",
+      "name": "Ay damlası",
+      "metal": true,
+      "wins": 405,
+      "asset": "assets/studio/tail12.webp",
+      "mountGLB": "mounted/tail12.glb"
+    },
+    {
+      "id": "tail13",
+      "index": 13,
+      "slot": "tail",
+      "name": "Kelebek tokası",
+      "metal": true,
+      "wins": 445,
+      "asset": "assets/studio/tail13.webp",
+      "mountGLB": "mounted/tail13.glb"
+    },
+    {
+      "id": "tail14",
+      "index": 14,
+      "slot": "tail",
+      "name": "Bal petekleri",
+      "metal": false,
+      "wins": 490,
+      "asset": "assets/studio/tail14.webp",
+      "mountGLB": "mounted/tail14.glb"
+    },
+    {
+      "id": "tail15",
+      "index": 15,
+      "slot": "tail",
+      "name": "Şeker tüyü",
+      "metal": true,
+      "wins": 540,
+      "asset": "assets/studio/tail15.webp",
+      "mountGLB": "mounted/tail15.glb"
+    },
+    {
+      "id": "tail16",
+      "index": 16,
+      "slot": "tail",
+      "name": "Güneş mührü",
+      "metal": true,
+      "wins": 590,
+      "asset": "assets/studio/tail16.webp",
+      "mountGLB": "mounted/tail16.glb"
+    },
+    {
+      "id": "tail17",
+      "index": 17,
+      "slot": "tail",
+      "name": "Kuyruklu yıldız",
+      "metal": true,
+      "wins": 166,
+      "asset": "assets/studio/tail17.webp",
+      "mountGLB": "mounted/tail17.glb"
+    },
+    {
+      "id": "tail18",
+      "index": 18,
+      "slot": "tail",
+      "name": "Pembe dal",
+      "metal": true,
+      "wins": 305,
+      "asset": "assets/studio/tail18.webp",
+      "mountGLB": "mounted/tail18.glb"
+    },
+    {
+      "id": "tail19",
+      "index": 19,
+      "slot": "tail",
+      "name": "Çark rozeti",
+      "metal": true,
+      "wins": 550,
+      "asset": "assets/studio/tail19.webp",
+      "mountGLB": "mounted/tail19.glb"
+    },
+    {
+      "id": "spec1",
+      "index": 1,
+      "slot": "spec",
+      "name": "Bal gözlük",
+      "metal": true,
+      "wins": 18,
+      "asset": "assets/studio/spec1.webp",
+      "mountGLB": "mounted/spec1.glb"
+    },
+    {
+      "id": "spec2",
+      "index": 2,
+      "slot": "spec",
+      "name": "Deniz mavisi",
+      "metal": true,
+      "wins": 39,
+      "asset": "assets/studio/spec2.webp",
+      "mountGLB": "mounted/spec2.glb"
+    },
+    {
+      "id": "spec3",
+      "index": 3,
+      "slot": "spec",
+      "name": "Kalpli çerçeve",
+      "metal": false,
+      "wins": 72,
+      "asset": "assets/studio/spec3.webp",
+      "mountGLB": "mounted/spec3.glb"
+    },
+    {
+      "id": "spec4",
+      "index": 4,
+      "slot": "spec",
+      "name": "Yuvarlak pembe",
+      "metal": true,
+      "wins": 112,
+      "asset": "assets/studio/spec4.webp",
+      "mountGLB": "mounted/spec4.glb"
+    },
+    {
+      "id": "spec5",
+      "index": 5,
+      "slot": "spec",
+      "name": "Pilot gözlüğü",
+      "metal": true,
+      "wins": 138,
+      "asset": "assets/studio/spec5.webp",
+      "mountGLB": "mounted/spec5.glb"
+    },
+    {
+      "id": "spec6",
+      "index": 6,
+      "slot": "spec",
+      "name": "Kedi gözü",
+      "metal": false,
+      "wins": 164,
+      "asset": "assets/studio/spec6.webp",
+      "mountGLB": "mounted/spec6.glb"
+    },
+    {
+      "id": "spec7",
+      "index": 7,
+      "slot": "spec",
+      "name": "Yıldız köşeleri",
+      "metal": true,
+      "wins": 196,
+      "asset": "assets/studio/spec7.webp",
+      "mountGLB": "mounted/spec7.glb"
+    },
+    {
+      "id": "spec8",
+      "index": 8,
+      "slot": "spec",
+      "name": "İnci beyazı",
+      "metal": false,
+      "wins": 241,
+      "asset": "assets/studio/spec8.webp",
+      "mountGLB": "mounted/spec8.glb"
+    },
+    {
+      "id": "spec9",
+      "index": 9,
+      "slot": "spec",
+      "name": "İnce altın",
+      "metal": true,
+      "wins": 272,
+      "asset": "assets/studio/spec9.webp",
+      "mountGLB": "mounted/spec9.glb"
+    },
+    {
+      "id": "spec10",
+      "index": 10,
+      "slot": "spec",
+      "name": "Mor altıgen",
+      "metal": true,
+      "wins": 320,
+      "asset": "assets/studio/spec10.webp",
+      "mountGLB": "mounted/spec10.glb"
+    },
+    {
+      "id": "spec11",
+      "index": 11,
+      "slot": "spec",
+      "name": "Kayak gözlüğü",
+      "metal": false,
+      "wins": 365,
+      "asset": "assets/studio/spec11.webp",
+      "mountGLB": "mounted/spec11.glb"
+    },
+    {
+      "id": "spec12",
+      "index": 12,
+      "slot": "spec",
+      "name": "Gül renkli",
+      "metal": true,
+      "wins": 410,
+      "asset": "assets/studio/spec12.webp",
+      "mountGLB": "mounted/spec12.glb"
+    },
+    {
+      "id": "spec13",
+      "index": 13,
+      "slot": "spec",
+      "name": "Fıstık yeşili",
+      "metal": true,
+      "wins": 450,
+      "asset": "assets/studio/spec13.webp",
+      "mountGLB": "mounted/spec13.glb"
+    },
+    {
+      "id": "spec14",
+      "index": 14,
+      "slot": "spec",
+      "name": "Çift köprü",
+      "metal": true,
+      "wins": 495,
+      "asset": "assets/studio/spec14.webp",
+      "mountGLB": "mounted/spec14.glb"
+    },
+    {
+      "id": "spec15",
+      "index": 15,
+      "slot": "spec",
+      "name": "Siyah retro",
+      "metal": true,
+      "wins": 548,
+      "asset": "assets/studio/spec15.webp",
+      "mountGLB": "mounted/spec15.glb"
+    },
+    {
+      "id": "spec16",
+      "index": 16,
+      "slot": "spec",
+      "name": "Kutlama gözlüğü",
+      "metal": true,
+      "wins": 595,
+      "asset": "assets/studio/spec16.webp",
+      "mountGLB": "mounted/spec16.glb"
+    },
+    {
+      "id": "spec17",
+      "index": 17,
+      "slot": "spec",
+      "name": "Gece gözlüğü",
+      "metal": true,
+      "wins": 168,
+      "asset": "assets/studio/spec17.webp",
+      "mountGLB": "mounted/spec17.glb"
+    },
+    {
+      "id": "spec18",
+      "index": 18,
+      "slot": "spec",
+      "name": "Sakura gözlük",
+      "metal": true,
+      "wins": 307,
+      "asset": "assets/studio/spec18.webp",
+      "mountGLB": "mounted/spec18.glb"
+    },
+    {
+      "id": "spec19",
+      "index": 19,
+      "slot": "spec",
+      "name": "Pirincin ışıltısı",
+      "metal": true,
+      "wins": 551,
+      "asset": "assets/studio/spec19.webp",
+      "mountGLB": "mounted/spec19.glb"
     }
   ],
   "skills": [
@@ -279,14 +2344,373 @@
       }
     }
   ],
+  "initialBreed": "mili",
+  "initialFinish": "original",
+  "finishes": [
+    {
+      "id": "original",
+      "name": "Altın",
+      "wins": 0,
+      "primary": "#ffb638",
+      "light": "#ffe793",
+      "shade": "#be692e",
+      "roughness": 0.29,
+      "metalness": 0.45,
+      "asset": "assets/studio/finish-original.webp"
+    },
+    {
+      "id": "silver",
+      "name": "Gümüş",
+      "wins": 48,
+      "primary": "#c6d2e3",
+      "light": "#f7fcff",
+      "shade": "#677b91",
+      "roughness": 0.24,
+      "metalness": 0.58,
+      "asset": "assets/studio/finish-silver.webp"
+    },
+    {
+      "id": "rose",
+      "name": "Gül altın",
+      "wins": 86,
+      "primary": "#ef8891",
+      "light": "#ffcdb2",
+      "shade": "#ad4957",
+      "roughness": 0.32,
+      "metalness": 0.45,
+      "asset": "assets/studio/finish-rose.webp"
+    },
+    {
+      "id": "copper",
+      "name": "Bakır",
+      "wins": 194,
+      "primary": "#cb6436",
+      "light": "#fca771",
+      "shade": "#662e25",
+      "roughness": 0.37,
+      "metalness": 0.5,
+      "asset": "assets/studio/finish-copper.webp"
+    },
+    {
+      "id": "emerald",
+      "name": "Zümrüt",
+      "wins": 242,
+      "primary": "#178367",
+      "light": "#6be7a7",
+      "shade": "#16524b",
+      "roughness": 0.26,
+      "metalness": 0.32,
+      "asset": "assets/studio/finish-emerald.webp"
+    },
+    {
+      "id": "sea",
+      "name": "Safir",
+      "wins": 333,
+      "primary": "#2262bc",
+      "light": "#6fdbff",
+      "shade": "#1b3b86",
+      "roughness": 0.218,
+      "metalness": 0.4,
+      "asset": "assets/studio/finish-sea.webp"
+    },
+    {
+      "id": "plum",
+      "name": "Ametist",
+      "wins": 454,
+      "primary": "#8950cb",
+      "light": "#eabdf8",
+      "shade": "#52276b",
+      "roughness": 0.27,
+      "metalness": 0.42,
+      "asset": "assets/studio/finish-plum.webp"
+    },
+    {
+      "id": "night",
+      "name": "Gece",
+      "wins": 555,
+      "primary": "#363351",
+      "light": "#72b9d6",
+      "shade": "#17152b",
+      "roughness": 0.217,
+      "metalness": 0.53,
+      "asset": "assets/studio/finish-night.webp"
+    }
+  ],
+  "finishMaterialIDs": [
+    "Dye_ffb638_29",
+    "Dye_ffe793_29",
+    "Dye_be692e_39"
+  ],
   "initialOutfit": {
     "hat": null,
     "neck": "neck1",
     "ear": null,
-    "prop": null
+    "prop": null,
+    "dress": null,
+    "wrist": null,
+    "tail": null,
+    "spec": null
   },
   "loadoutCount": 3,
   "maxActiveSkills": 1,
   "scoreModeSkills": false,
-  "penaltyForInactivity": false
+  "penaltyForInactivity": false,
+  "entitlementPolicy": "unlocked iff campaign.firstClearCount >= wins. No purchase. Missing IDs are ignored. Zero or one item per slot. Presets apply a breed and eight item IDs and keep the current metal finish. A finish affects only the three material IDs on items tagged metal, never the body, props or store products.",
+  "favorites": "Copy breedID, finishID and item IDs only. Revalidate on apply. No stored transforms, age, stage or abilities. Replace after confirmation.",
+  "pose": "A tap on the cow nods or blinks. Reduce Motion uses text only. Use one transform for Head, hat, spec and ear. Freeze before export.",
+  "geometry": {
+    "source": "Milky-Models.zip",
+    "anchors": "data/mounts.json",
+    "scaleMetres": 0.1,
+    "templateSpace": "mountLocalMetres",
+    "webGL": "2",
+    "ios": "SceneKit, MetalKit fallback",
+    "headSockets": [
+      "hat",
+      "spec",
+      "ear"
+    ],
+    "hideRuffFor": [
+      "neck",
+      "dress"
+    ],
+    "useCompressedForelockFor": [
+      "hat"
+    ],
+    "transfer": "Neutral body and fitted Mili stages included. Rebuild other variants and partial coverage from source or export a complete outfit from mili.html."
+  },
+  "previews": [
+    {
+      "id": "coins600",
+      "product": "com.rethilion.milkysort.coins.600",
+      "quantity": 600,
+      "slot": "pack",
+      "index": 1,
+      "name": "600 altın",
+      "asset": "assets/studio/coins600.webp"
+    },
+    {
+      "id": "coins1800",
+      "product": "com.rethilion.milkysort.coins.1800",
+      "quantity": 1800,
+      "slot": "pack",
+      "index": 2,
+      "name": "1.800 altın",
+      "asset": "assets/studio/coins1800.webp"
+    }
+  ],
+  "gestures": {
+    "turn": "yaw += 2 * pi * dx / (visibleWidth * 1.18)",
+    "degrees": 360,
+    "snapDegrees": 45,
+    "keyboardStep": 15,
+    "zoom": [
+      0.71,
+      1.75
+    ],
+    "inertiaWithReduceMotion": false,
+    "cancel": "keep angle, clear velocity; never commit item selection"
+  },
+  "previewOutfits": {
+    "home": {
+      "st": 0,
+      "items": [
+        "hat1",
+        "neck1",
+        "ear1",
+        "prop1",
+        "dress1",
+        "wrist1",
+        "tail1"
+      ],
+      "wins": 17
+    },
+    "daisy": {
+      "st": 0,
+      "items": [
+        "neck2",
+        "ear1",
+        "prop1",
+        "dress1"
+      ],
+      "wins": 17
+    },
+    "young": {
+      "st": 1,
+      "items": [
+        "hat2",
+        "ear2",
+        "neck2",
+        "dress1",
+        "wrist1",
+        "spec1"
+      ],
+      "wins": 20
+    },
+    "crown": {
+      "st": 2,
+      "items": [
+        "hat4",
+        "ear4",
+        "neck4",
+        "prop4",
+        "dress4",
+        "wrist4",
+        "tail4",
+        "spec4"
+      ],
+      "wins": 120
+    },
+    "saved": {
+      "st": 1,
+      "items": [
+        "hat2",
+        "neck3",
+        "ear3",
+        "prop2",
+        "dress2",
+        "tail2",
+        "wrist2"
+      ],
+      "wins": 40
+    },
+    "cook": {
+      "st": 2,
+      "items": [
+        "hat3",
+        "ear3",
+        "neck2",
+        "prop3",
+        "dress3",
+        "wrist3"
+      ],
+      "wins": 60
+    },
+    "lighthouse": {
+      "st": 3,
+      "b": 6,
+      "items": [
+        "hat6",
+        "ear6",
+        "neck5",
+        "prop6",
+        "dress6",
+        "wrist6",
+        "tail5",
+        "spec6"
+      ],
+      "wins": 180
+    },
+    "highland": {
+      "st": 4,
+      "b": 7,
+      "items": [
+        "hat10",
+        "ear10",
+        "neck10",
+        "prop10",
+        "dress10",
+        "wrist10",
+        "tail9",
+        "spec10"
+      ],
+      "wins": 360
+    },
+    "legend": {
+      "st": 5,
+      "b": 0,
+      "items": [
+        "hat16",
+        "ear16",
+        "neck16",
+        "prop16",
+        "dress16",
+        "wrist16",
+        "tail16",
+        "spec16"
+      ],
+      "wins": 600
+    },
+    "greet": {
+      "wink": true,
+      "st": 2,
+      "b": 0,
+      "items": [
+        "neck1",
+        "ear1",
+        "dress1",
+        "prop1",
+        "hat1",
+        "wrist1",
+        "tail1"
+      ],
+      "wins": 60
+    },
+    "ruby": {
+      "st": 4,
+      "b": 14,
+      "items": [
+        "hat11",
+        "wrist9",
+        "ear10",
+        "tail11",
+        "spec10",
+        "dress10",
+        "prop9",
+        "neck9"
+      ],
+      "wins": 430
+    },
+    "bay": {
+      "st": 3,
+      "b": 16,
+      "items": [
+        "hat4",
+        "neck4",
+        "ear4",
+        "prop4",
+        "dress4",
+        "wrist4",
+        "tail4",
+        "spec4"
+      ],
+      "wins": 180,
+      "stand": true,
+      "inspect": null
+    },
+    "orbit": {
+      "st": 3,
+      "b": 6,
+      "items": [
+        "hat17",
+        "neck17",
+        "ear17",
+        "prop17",
+        "dress17",
+        "wrist17",
+        "tail17",
+        "spec17"
+      ],
+      "wins": 180,
+      "stand": false,
+      "inspect": "ear"
+    },
+    "gala": {
+      "st": 5,
+      "b": 19,
+      "items": [
+        "hat16",
+        "neck16",
+        "ear16",
+        "prop16",
+        "dress16",
+        "wrist16",
+        "tail16",
+        "spec16"
+      ],
+      "wins": 600,
+      "stand": true,
+      "inspect": null
+    }
+  }
 }

@@ -20,3 +20,22 @@ article{max-width:825px;overflow-wrap:anywhere;line-height:1.72}article h1,.page
 @media(max-width:780px){.atelier{grid-template-columns:1fr}.meadow{min-height:0;height:clamp(288px,40vh,410px);border-radius:22px}.meadow #mannequin{width:auto;height:57%;aspect-ratio:1;position:absolute;left:50%;transform:translateX(-50%);bottom:23%;margin:0}.sky{padding:11px}.sky span{font-size:12px;padding:5px 10px}.sign{line-height:1.27;background:#164679d9;border-radius:10px;padding:5px;margin:0 5px 4px;text-shadow:none}.sign b{font-size:11px}.sign span{font-size:12px}.studio{padding-top:22px}.studio .pageheading h1{font-size:27px}.fitting{gap:8px}.categories,.preset,.ward-items,.try-actions{gap:4px}.preset button,.categories button,.ward-items button{font-size:12px}.ward-items img{height:47px}.setting,.setting output{font-size:17px}.head nav{gap:5px}.head nav a{font-size:clamp(11px,3.02vw,14px)}.head nav a[href^="guide.html"]{display:none}#abilities{grid-template-columns:1fr}.talents{margin-top:32px}.talents h2{font-size:26px}}
 .mili-banner{display:grid;grid-template-columns:34% 1fr;align-items:center;gap:6%;background:linear-gradient(110deg,#caf4ec,#fff0cf);border-radius:30px;padding:4% 8%;margin-top:60px}.mili-banner .cow{margin:18% 0 0}.mili-banner h2{margin:10px 0 16px}.mili-banner p{margin-bottom:24px}.mili-banner a{text-decoration:none}
 @media(max-width:720px){.mili-banner{display:flex;flex-direction:column;gap:20px;padding:24px 17px 32px;margin-top:32px;text-align:center}.mili-banner .cow{width:55%;margin:8% 0 0}}
+.head nav{gap:clamp(10px,1.7vw,25px)}
+#chapter-filter{grid-column:1/-1;text-overflow:ellipsis}
+.preview-link,.level-field{display:inline-flex;align-items:center;padding:9px 15px;gap:9px;min-height:44px;margin-top:9px;text-decoration:none;background:#e6f5f0;border-radius:16px;font-size:16px;font-weight:900}
+.level-field{padding:4px 14px 4px 8px;margin-top:0}
+.model-dl{display:inline-flex;padding:12px;align-items:center;margin:3px;font-weight:900}
+.world-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;margin-bottom:24px}
+.world-row a{border-radius:24px;padding:13px 10px 21px;display:flex;flex-direction:column;align-items:center;gap:4px;background:linear-gradient(150deg,#d7f8ff,#e7f7d0);text-align:center;font-weight:950;text-decoration:none;font-size:21px;color:var(--ink);letter-spacing:-.04em;line-height:1.22}
+.world-row a:hover{box-shadow:0 0 0 2px var(--teal)}
+.world-row img{width:97%;filter:drop-shadow(0 6px 4px #2b1e492a)}
+.world-row a small{letter-spacing:0;color:var(--teal);font-size:15px}
+.world-row a:nth-child(2){background:linear-gradient(145deg,#d4dafd,#ffddea)}
+.world-row a:nth-child(3){background:linear-gradient(145deg,#aceaff,#efedff)}
+.world-row a:nth-child(4){background:linear-gradient(145deg,#ffe2c0,#ffedb5)}
+.atlas-card>.outline{text-decoration:none}
+.mili-banner .cow{margin:0}
+@media(max-width:1000px){.head nav a{font-size:14px}.world-row a{font-size:18px}}
+@media(max-width:900px){.head nav{justify-content:space-between;gap:6px}.head nav a{font-size:clamp(11px,3.04vw,15px)}.head nav a[href^="guide.html"]{display:none}}
+@media(max-width:750px){.world-row{grid-template-columns:1fr 1fr;gap:9px}.world-row a{border-radius:16px;font-size:16px}.world-row a small{font-size:12px}}
+@media(max-width:370px){.head nav{gap:4px}.head nav a{font-size:11px}}

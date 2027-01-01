@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "authority": "device",
   "backendRoutes": [],
   "services": [
@@ -45,7 +45,7 @@
     "mastery"
   ],
   "snapshotExample": {
-    "schemaVersion": 3,
+    "schemaVersion": 4,
     "progressionEpoch": 1,
     "revision": 42,
     "completedLevelIDs": [
@@ -82,12 +82,21 @@
       "bottle": 1,
       "hint": 3
     },
+    "preferences": {
+      "showStand": false
+    },
     "mili": {
+      "breedID": "mili",
+      "finishID": "original",
       "outfit": {
         "hat": "hat1",
         "neck": "neck1",
         "ear": "ear1",
-        "prop": "prop1"
+        "prop": "prop1",
+        "dress": "dress1",
+        "wrist": "wrist1",
+        "tail": "tail1",
+        "spec": null
       },
       "favorites": [
         null,
@@ -127,13 +136,13 @@
     }
   },
   "types": {
-    "completedLevelIDs": "Set<Int> 1...120",
+    "completedLevelIDs": "Set<Int> 1...600",
     "regenAt": "Date?",
     "attempt": "Attempt?",
     "firstCapped": "Flavor?",
     "wallet": "nonnegative integer fields, lives <=5",
     "skill": "SkillID?",
-    "favorites": "three optional Outfit values",
+    "favorites": "three optional values carrying breedID, finishID and eight nullable slots",
     "settledPurchases": "unique (environment,Transaction.id)",
     "progressionEpoch": "positive counter, increment on confirmed local reset",
     "boardRevision": "monotonic revision per attempt",
@@ -199,5 +208,31 @@
     "historyCheck": "read only, never purchase",
     "leaderboardDismissal": "observe presentation change on iOS 18+, use dismissal delegate on iOS 17",
     "lateVerifiedDelivery": "economic ledger, independent of progressionEpoch"
+  },
+  "mili": {
+    "owner": "@MainActor WardrobeViewModel holds a draft value, GameRepository actor owns the persisted profile",
+    "begin": "clone breedID, finishID and 8 slots by value",
+    "stage": "derived from count(completedLevelIDs)",
+    "renderRequest": [
+      "showStand",
+      "cameraMode",
+      "requestID",
+      "profileRevision",
+      "breedID",
+      "finishID",
+      "stageID",
+      "outfit",
+      "mode"
+    ],
+    "save": "validate current revision, item-to-slot, finishID and unlocks. Publish after durable commit.",
+    "cancel": "discard draft, cancel obsolete render, no debit",
+    "migration3to4": "Preserve completed IDs and 4 legacy slots, add nullable dress, spec, wrist, tail. Set missing showStand to false. Default breedID to mili and finishID to original for existing and saved looks. Keep higher totals and economic keys. Roll back on failure.",
+    "assetError": "keep local state and show a labeled fallback; retry on demand"
+  },
+  "chapterMapping": {
+    "firstLevel": "20 * (chapter - 1) + 1",
+    "lastLevel": "20 * chapter",
+    "gate": "A(previous).5 for construction only",
+    "onFinalTask": "write task and one-time chest grant atomically, final chapter opens album"
   }
 }

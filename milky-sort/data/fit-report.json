@@ -1,0 +1,6370 @@
+{
+  "version": "1.0-plan.4",
+  "scope": "Özgün 3B geometri, yerleştirme ve dönüş. Tasarım önizlemesinin kalite kontrolüdür.",
+  "breeds": 20,
+  "stages": 6,
+  "slots": [
+    "hat",
+    "neck",
+    "ear",
+    "prop",
+    "dress",
+    "wrist",
+    "tail",
+    "spec"
+  ],
+  "items": 152,
+  "matrix": {
+    "file": "fit-matrix.json",
+    "row": "Bir satır bir tam kombin. Yuva sırasındaki her sayıyı yuva adına ekle. Örneğin sütun 0 için 7, hat7 anlamındadır.",
+    "outfitsPerStageAndBreed": 361,
+    "outfits": 43320,
+    "distinctSlotPairs": 28,
+    "itemPairsPerSlotPair": 361,
+    "completePairCoverage": true
+  },
+  "method": "WebKit, WebGL 2, 196 × 196. Sade renk ve derinlik testi. Gövde ve yuvalara ayrı renk kimliği atanır. Tam dönüşte her parça en az bir açıda 4 pikselden fazla görünmeli. Hiçbir açı dış çerçeveye değmemeli. Boyut ve görünürlük denetiminde ince tüyler hariçtir. Dizi sırası gövde ve ardından slots içindeki yuvalardır.",
+  "fullGeometry": {
+    "angles": 72,
+    "yawStepDegrees": 5,
+    "frames": 3119040,
+    "edgeHits": 0,
+    "invisibleItems": 0,
+    "minimumPeakPixels": {
+      "body": 8864,
+      "hat": 673,
+      "neck": 392,
+      "ear": 70,
+      "prop": 250,
+      "dress": 1125,
+      "wrist": 66,
+      "tail": 27,
+      "spec": 270
+    },
+    "minimumViewsOverFourPixels": {
+      "body": 72,
+      "hat": 72,
+      "neck": 72,
+      "ear": 36,
+      "prop": 59,
+      "dress": 72,
+      "wrist": 47,
+      "tail": 56,
+      "spec": 59
+    },
+    "cases": [
+      {
+        "breed": "mili",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          9015,
+          752,
+          392,
+          72,
+          252,
+          1125,
+          66,
+          27,
+          314
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          39,
+          60,
+          72,
+          48,
+          56,
+          61
+        ]
+      },
+      {
+        "breed": "mili",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8979,
+          720,
+          417,
+          79,
+          254,
+          1217,
+          70,
+          28,
+          291
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          39,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "mili",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          9004,
+          720,
+          413,
+          78,
+          250,
+          1209,
+          69,
+          29,
+          293
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          39,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "mili",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8888,
+          705,
+          433,
+          80,
+          253,
+          1279,
+          73,
+          29,
+          283
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          40,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "mili",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8933,
+          691,
+          446,
+          84,
+          258,
+          1307,
+          76,
+          30,
+          274
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          40,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "mili",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8923,
+          679,
+          455,
+          88,
+          258,
+          1347,
+          77,
+          31,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          41,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "caramel",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          9011,
+          744,
+          392,
+          74,
+          252,
+          1125,
+          66,
+          27,
+          314
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          37,
+          60,
+          72,
+          48,
+          56,
+          61
+        ]
+      },
+      {
+        "breed": "caramel",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8971,
+          715,
+          417,
+          80,
+          254,
+          1217,
+          70,
+          28,
+          291
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          37,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "caramel",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          9001,
+          713,
+          413,
+          80,
+          250,
+          1209,
+          69,
+          29,
+          293
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          37,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "caramel",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8883,
+          699,
+          433,
+          82,
+          253,
+          1279,
+          73,
+          29,
+          283
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          38,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "caramel",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8916,
+          685,
+          446,
+          85,
+          258,
+          1307,
+          76,
+          30,
+          274
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          38,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "caramel",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8911,
+          673,
+          455,
+          90,
+          258,
+          1347,
+          77,
+          31,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          38,
+          59,
+          72,
+          48,
+          57,
+          59
+        ]
+      },
+      {
+        "breed": "hazel",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          9026,
+          757,
+          392,
+          73,
+          252,
+          1125,
+          66,
+          27,
+          314
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          40,
+          60,
+          72,
+          48,
+          56,
+          61
+        ]
+      },
+      {
+        "breed": "hazel",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8982,
+          732,
+          417,
+          78,
+          254,
+          1217,
+          70,
+          28,
+          291
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          41,
+          59,
+          72,
+          48,
+          57,
+          61
+        ]
+      },
+      {
+        "breed": "hazel",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          9014,
+          732,
+          413,
+          78,
+          250,
+          1209,
+          69,
+          29,
+          293
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          41,
+          59,
+          72,
+          48,
+          57,
+          61
+        ]
+      },
+      {
+        "breed": "hazel",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8904,
+          714,
+          433,
+          81,
+          253,
+          1279,
+          73,
+          29,
+          283
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          42,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "hazel",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8933,
+          701,
+          446,
+          84,
+          258,
+          1307,
+          76,
+          30,
+          274
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          42,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "hazel",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8937,
+          690,
+          455,
+          87,
+          258,
+          1347,
+          77,
+          31,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          41,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "lilac",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          9018,
+          760,
+          392,
+          71,
+          252,
+          1125,
+          66,
+          27,
+          314
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          40,
+          60,
+          72,
+          48,
+          56,
+          61
+        ]
+      },
+      {
+        "breed": "lilac",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8982,
+          726,
+          417,
+          78,
+          254,
+          1217,
+          70,
+          28,
+          291
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          41,
+          59,
+          72,
+          48,
+          57,
+          61
+        ]
+      },
+      {
+        "breed": "lilac",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          9016,
+          725,
+          413,
+          79,
+          250,
+          1209,
+          69,
+          29,
+          293
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          41,
+          59,
+          72,
+          48,
+          57,
+          61
+        ]
+      },
+      {
+        "breed": "lilac",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8896,
+          706,
+          433,
+          81,
+          253,
+          1279,
+          73,
+          29,
+          283
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          40,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "lilac",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8940,
+          697,
+          446,
+          84,
+          258,
+          1307,
+          76,
+          30,
+          274
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          41,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "lilac",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8927,
+          686,
+          455,
+          88,
+          258,
+          1347,
+          77,
+          31,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          41,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "cocoa",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          9008,
+          753,
+          392,
+          73,
+          252,
+          1125,
+          66,
+          27,
+          314
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          39,
+          60,
+          72,
+          47,
+          56,
+          61
+        ]
+      },
+      {
+        "breed": "cocoa",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8971,
+          722,
+          417,
+          77,
+          254,
+          1217,
+          70,
+          28,
+          291
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          39,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "cocoa",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          9003,
+          718,
+          413,
+          78,
+          250,
+          1209,
+          69,
+          29,
+          293
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          39,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "cocoa",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8891,
+          704,
+          433,
+          82,
+          253,
+          1279,
+          73,
+          29,
+          283
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          39,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "cocoa",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8924,
+          694,
+          446,
+          85,
+          258,
+          1307,
+          76,
+          30,
+          274
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          39,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "cocoa",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8923,
+          680,
+          455,
+          87,
+          258,
+          1347,
+          77,
+          31,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          40,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "luna",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          9025,
+          758,
+          392,
+          71,
+          252,
+          1125,
+          66,
+          27,
+          314
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          40,
+          60,
+          72,
+          48,
+          56,
+          61
+        ]
+      },
+      {
+        "breed": "luna",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8987,
+          734,
+          417,
+          78,
+          254,
+          1217,
+          70,
+          28,
+          291
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          41,
+          59,
+          72,
+          48,
+          57,
+          61
+        ]
+      },
+      {
+        "breed": "luna",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          9015,
+          733,
+          413,
+          77,
+          250,
+          1209,
+          69,
+          29,
+          293
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          41,
+          59,
+          72,
+          48,
+          57,
+          61
+        ]
+      },
+      {
+        "breed": "luna",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8899,
+          714,
+          433,
+          80,
+          253,
+          1279,
+          73,
+          29,
+          283
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          42,
+          59,
+          72,
+          48,
+          57,
+          61
+        ]
+      },
+      {
+        "breed": "luna",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8935,
+          703,
+          446,
+          83,
+          258,
+          1307,
+          76,
+          30,
+          274
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          42,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "luna",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8936,
+          690,
+          455,
+          88,
+          258,
+          1347,
+          77,
+          31,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          42,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "clover",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          9008,
+          749,
+          392,
+          71,
+          252,
+          1125,
+          66,
+          27,
+          314
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          37,
+          60,
+          72,
+          47,
+          56,
+          60
+        ]
+      },
+      {
+        "breed": "clover",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8974,
+          719,
+          417,
+          77,
+          254,
+          1217,
+          70,
+          28,
+          291
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          38,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "clover",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          8999,
+          716,
+          413,
+          77,
+          250,
+          1209,
+          69,
+          29,
+          293
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          38,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "clover",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8886,
+          703,
+          433,
+          80,
+          253,
+          1279,
+          73,
+          29,
+          283
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          38,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "clover",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8927,
+          690,
+          446,
+          85,
+          258,
+          1307,
+          76,
+          30,
+          274
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          39,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "clover",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8917,
+          678,
+          455,
+          90,
+          258,
+          1347,
+          77,
+          31,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          39,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "maple",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          8980,
+          741,
+          392,
+          71,
+          252,
+          1125,
+          66,
+          27,
+          314
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          36,
+          60,
+          72,
+          48,
+          56,
+          61
+        ]
+      },
+      {
+        "breed": "maple",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8949,
+          716,
+          417,
+          77,
+          254,
+          1217,
+          70,
+          28,
+          291
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          37,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "maple",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          8975,
+          717,
+          413,
+          78,
+          250,
+          1209,
+          69,
+          29,
+          293
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          37,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "maple",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8864,
+          710,
+          433,
+          80,
+          253,
+          1279,
+          73,
+          29,
+          283
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          37,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "maple",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8904,
+          690,
+          446,
+          85,
+          258,
+          1307,
+          76,
+          30,
+          274
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          37,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "maple",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8897,
+          678,
+          455,
+          89,
+          258,
+          1347,
+          77,
+          31,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          38,
+          59,
+          72,
+          48,
+          57,
+          59
+        ]
+      },
+      {
+        "breed": "peach",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          9014,
+          759,
+          392,
+          73,
+          252,
+          1125,
+          66,
+          27,
+          314
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          39,
+          60,
+          72,
+          48,
+          56,
+          61
+        ]
+      },
+      {
+        "breed": "peach",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8979,
+          724,
+          417,
+          78,
+          254,
+          1217,
+          70,
+          28,
+          291
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          40,
+          59,
+          72,
+          48,
+          57,
+          61
+        ]
+      },
+      {
+        "breed": "peach",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          9014,
+          723,
+          413,
+          78,
+          250,
+          1209,
+          69,
+          29,
+          293
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          40,
+          59,
+          72,
+          48,
+          57,
+          61
+        ]
+      },
+      {
+        "breed": "peach",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8895,
+          706,
+          433,
+          82,
+          253,
+          1279,
+          73,
+          29,
+          283
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          40,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "peach",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8934,
+          695,
+          446,
+          85,
+          258,
+          1307,
+          76,
+          30,
+          274
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          41,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "peach",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8929,
+          685,
+          455,
+          89,
+          258,
+          1347,
+          77,
+          31,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          41,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "snow",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          9014,
+          753,
+          392,
+          73,
+          252,
+          1125,
+          66,
+          27,
+          314
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          39,
+          60,
+          72,
+          48,
+          56,
+          61
+        ]
+      },
+      {
+        "breed": "snow",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8969,
+          724,
+          417,
+          78,
+          254,
+          1217,
+          70,
+          28,
+          291
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          39,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "snow",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          9001,
+          720,
+          413,
+          77,
+          250,
+          1209,
+          69,
+          29,
+          293
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          39,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "snow",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8893,
+          705,
+          433,
+          83,
+          253,
+          1279,
+          73,
+          29,
+          283
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          39,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "snow",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8925,
+          693,
+          446,
+          84,
+          258,
+          1307,
+          76,
+          30,
+          274
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          40,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "snow",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8921,
+          681,
+          455,
+          87,
+          258,
+          1347,
+          77,
+          31,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          40,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "berry",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          9009,
+          744,
+          392,
+          74,
+          252,
+          1125,
+          66,
+          27,
+          314
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          37,
+          60,
+          72,
+          48,
+          56,
+          61
+        ]
+      },
+      {
+        "breed": "berry",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8971,
+          715,
+          417,
+          80,
+          254,
+          1217,
+          70,
+          28,
+          291
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          37,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "berry",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          9003,
+          713,
+          413,
+          80,
+          250,
+          1209,
+          69,
+          29,
+          293
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          37,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "berry",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8883,
+          699,
+          433,
+          82,
+          253,
+          1279,
+          73,
+          29,
+          283
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          38,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "berry",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8916,
+          685,
+          446,
+          85,
+          258,
+          1307,
+          76,
+          30,
+          274
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          38,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "berry",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8909,
+          673,
+          455,
+          90,
+          258,
+          1347,
+          77,
+          31,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          38,
+          59,
+          72,
+          48,
+          57,
+          59
+        ]
+      },
+      {
+        "breed": "sun",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          9017,
+          759,
+          392,
+          72,
+          252,
+          1125,
+          66,
+          27,
+          314
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          40,
+          60,
+          72,
+          47,
+          56,
+          61
+        ]
+      },
+      {
+        "breed": "sun",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8980,
+          729,
+          417,
+          79,
+          254,
+          1217,
+          70,
+          28,
+          291
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          41,
+          59,
+          72,
+          48,
+          57,
+          61
+        ]
+      },
+      {
+        "breed": "sun",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          9017,
+          730,
+          413,
+          79,
+          250,
+          1209,
+          69,
+          29,
+          293
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          41,
+          59,
+          72,
+          48,
+          57,
+          61
+        ]
+      },
+      {
+        "breed": "sun",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8895,
+          710,
+          433,
+          79,
+          253,
+          1279,
+          73,
+          29,
+          283
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          41,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "sun",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8935,
+          698,
+          446,
+          84,
+          258,
+          1307,
+          76,
+          30,
+          274
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          41,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "sun",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8927,
+          689,
+          455,
+          89,
+          258,
+          1347,
+          77,
+          31,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          41,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "meadow",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          9004,
+          759,
+          392,
+          73,
+          252,
+          1125,
+          66,
+          27,
+          314
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          40,
+          60,
+          72,
+          47,
+          56,
+          61
+        ]
+      },
+      {
+        "breed": "meadow",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8969,
+          739,
+          417,
+          78,
+          254,
+          1217,
+          70,
+          28,
+          291
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          41,
+          59,
+          72,
+          48,
+          57,
+          61
+        ]
+      },
+      {
+        "breed": "meadow",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          9008,
+          736,
+          413,
+          78,
+          250,
+          1209,
+          69,
+          29,
+          293
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          41,
+          59,
+          72,
+          48,
+          57,
+          61
+        ]
+      },
+      {
+        "breed": "meadow",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8889,
+          720,
+          433,
+          80,
+          253,
+          1279,
+          73,
+          29,
+          283
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          41,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "meadow",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8927,
+          704,
+          446,
+          83,
+          258,
+          1307,
+          76,
+          30,
+          274
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          41,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "meadow",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8925,
+          697,
+          455,
+          89,
+          258,
+          1347,
+          77,
+          31,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          42,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "pepper",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          9012,
+          752,
+          392,
+          72,
+          252,
+          1125,
+          66,
+          27,
+          314
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          39,
+          60,
+          72,
+          47,
+          56,
+          61
+        ]
+      },
+      {
+        "breed": "pepper",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8966,
+          720,
+          417,
+          78,
+          254,
+          1217,
+          70,
+          28,
+          291
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          38,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "pepper",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          8996,
+          717,
+          413,
+          79,
+          250,
+          1209,
+          69,
+          29,
+          293
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          39,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "pepper",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8888,
+          703,
+          433,
+          81,
+          253,
+          1279,
+          73,
+          29,
+          283
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          39,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "pepper",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8918,
+          691,
+          446,
+          84,
+          258,
+          1307,
+          76,
+          30,
+          274
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          39,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "pepper",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8922,
+          678,
+          455,
+          91,
+          258,
+          1347,
+          77,
+          31,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          40,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "apricot",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          9000,
+          756,
+          392,
+          73,
+          252,
+          1125,
+          66,
+          27,
+          314
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          39,
+          60,
+          72,
+          48,
+          56,
+          61
+        ]
+      },
+      {
+        "breed": "apricot",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8965,
+          727,
+          417,
+          78,
+          254,
+          1217,
+          70,
+          28,
+          291
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          39,
+          59,
+          72,
+          48,
+          57,
+          61
+        ]
+      },
+      {
+        "breed": "apricot",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          8996,
+          728,
+          413,
+          78,
+          250,
+          1209,
+          69,
+          29,
+          293
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          39,
+          59,
+          72,
+          48,
+          57,
+          61
+        ]
+      },
+      {
+        "breed": "apricot",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8882,
+          713,
+          433,
+          81,
+          253,
+          1279,
+          73,
+          29,
+          283
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          41,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "apricot",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8924,
+          704,
+          446,
+          83,
+          258,
+          1307,
+          76,
+          30,
+          274
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          41,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "apricot",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8915,
+          687,
+          455,
+          87,
+          258,
+          1347,
+          77,
+          31,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          41,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "dawn",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          9004,
+          747,
+          392,
+          71,
+          252,
+          1125,
+          66,
+          27,
+          314
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          37,
+          60,
+          72,
+          47,
+          56,
+          61
+        ]
+      },
+      {
+        "breed": "dawn",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8970,
+          720,
+          417,
+          77,
+          254,
+          1217,
+          70,
+          28,
+          291
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          38,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "dawn",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          8992,
+          717,
+          413,
+          78,
+          250,
+          1209,
+          69,
+          29,
+          293
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          38,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "dawn",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8880,
+          703,
+          433,
+          82,
+          253,
+          1279,
+          73,
+          29,
+          283
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          38,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "dawn",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8918,
+          692,
+          446,
+          85,
+          258,
+          1307,
+          76,
+          30,
+          274
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          38,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "dawn",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8918,
+          677,
+          455,
+          88,
+          258,
+          1347,
+          77,
+          31,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          38,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "oat",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          9015,
+          752,
+          392,
+          73,
+          252,
+          1125,
+          66,
+          27,
+          314
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          38,
+          60,
+          72,
+          48,
+          56,
+          60
+        ]
+      },
+      {
+        "breed": "oat",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8974,
+          718,
+          417,
+          78,
+          254,
+          1217,
+          70,
+          28,
+          291
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          39,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "oat",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          9005,
+          715,
+          413,
+          78,
+          250,
+          1209,
+          69,
+          29,
+          293
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          39,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "oat",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8891,
+          702,
+          433,
+          78,
+          253,
+          1279,
+          73,
+          29,
+          283
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          39,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "oat",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8929,
+          687,
+          446,
+          84,
+          258,
+          1307,
+          76,
+          30,
+          274
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          39,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "oat",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8920,
+          677,
+          455,
+          90,
+          258,
+          1347,
+          77,
+          31,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          40,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "brook",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          8990,
+          744,
+          392,
+          73,
+          252,
+          1125,
+          66,
+          27,
+          314
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          37,
+          60,
+          72,
+          48,
+          56,
+          61
+        ]
+      },
+      {
+        "breed": "brook",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8963,
+          720,
+          417,
+          81,
+          254,
+          1217,
+          70,
+          28,
+          291
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          38,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "brook",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          8987,
+          721,
+          413,
+          82,
+          250,
+          1209,
+          69,
+          29,
+          293
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          38,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "brook",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8871,
+          708,
+          433,
+          81,
+          253,
+          1279,
+          73,
+          29,
+          283
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          38,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "brook",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8914,
+          691,
+          446,
+          85,
+          258,
+          1307,
+          76,
+          30,
+          274
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          38,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "brook",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8905,
+          680,
+          455,
+          89,
+          258,
+          1347,
+          77,
+          31,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          38,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "forest",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          9003,
+          759,
+          392,
+          70,
+          252,
+          1125,
+          66,
+          27,
+          314
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          40,
+          60,
+          72,
+          48,
+          56,
+          61
+        ]
+      },
+      {
+        "breed": "forest",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8967,
+          739,
+          417,
+          79,
+          254,
+          1217,
+          70,
+          28,
+          291
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          41,
+          59,
+          72,
+          48,
+          57,
+          61
+        ]
+      },
+      {
+        "breed": "forest",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          8994,
+          741,
+          413,
+          78,
+          250,
+          1209,
+          69,
+          29,
+          293
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          41,
+          59,
+          72,
+          48,
+          57,
+          61
+        ]
+      },
+      {
+        "breed": "forest",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8891,
+          728,
+          433,
+          81,
+          253,
+          1279,
+          73,
+          29,
+          283
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          42,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "forest",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8919,
+          709,
+          446,
+          83,
+          258,
+          1307,
+          76,
+          30,
+          274
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          42,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "forest",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8918,
+          702,
+          455,
+          88,
+          258,
+          1347,
+          77,
+          31,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          42,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "nova",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          9013,
+          763,
+          392,
+          72,
+          252,
+          1125,
+          66,
+          27,
+          314
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          40,
+          60,
+          72,
+          47,
+          56,
+          61
+        ]
+      },
+      {
+        "breed": "nova",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8977,
+          733,
+          417,
+          79,
+          254,
+          1217,
+          70,
+          28,
+          291
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          41,
+          59,
+          72,
+          48,
+          57,
+          61
+        ]
+      },
+      {
+        "breed": "nova",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          9010,
+          730,
+          413,
+          79,
+          250,
+          1209,
+          69,
+          29,
+          293
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          41,
+          59,
+          72,
+          48,
+          57,
+          61
+        ]
+      },
+      {
+        "breed": "nova",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8889,
+          712,
+          433,
+          80,
+          253,
+          1279,
+          73,
+          29,
+          283
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          40,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "nova",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8938,
+          698,
+          446,
+          86,
+          258,
+          1307,
+          76,
+          30,
+          274
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          41,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      },
+      {
+        "breed": "nova",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8923,
+          687,
+          455,
+          88,
+          258,
+          1347,
+          77,
+          31,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          72,
+          72,
+          72,
+          41,
+          59,
+          72,
+          48,
+          57,
+          60
+        ]
+      }
+    ]
+  },
+  "previewGeometry": {
+    "angles": 12,
+    "yawStepDegrees": 30,
+    "frames": 519840,
+    "edgeHits": 0,
+    "invisibleItems": 0,
+    "minimumPeakPixels": {
+      "body": 8765,
+      "hat": 663,
+      "neck": 386,
+      "ear": 66,
+      "prop": 248,
+      "dress": 1134,
+      "wrist": 62,
+      "tail": 26,
+      "spec": 254
+    },
+    "minimumViewsOverFourPixels": {
+      "body": 12,
+      "hat": 12,
+      "neck": 12,
+      "ear": 6,
+      "prop": 10,
+      "dress": 12,
+      "wrist": 8,
+      "tail": 9,
+      "spec": 10
+    },
+    "cases": [
+      {
+        "breed": "mili",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          8906,
+          736,
+          386,
+          68,
+          248,
+          1134,
+          62,
+          26,
+          300
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "mili",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8890,
+          709,
+          412,
+          75,
+          253,
+          1218,
+          70,
+          27,
+          282
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "mili",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          8922,
+          709,
+          406,
+          76,
+          249,
+          1208,
+          66,
+          27,
+          276
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "mili",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8813,
+          696,
+          432,
+          73,
+          250,
+          1264,
+          72,
+          27,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "mili",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8833,
+          683,
+          439,
+          79,
+          254,
+          1302,
+          72,
+          29,
+          259
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "mili",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8833,
+          674,
+          448,
+          84,
+          254,
+          1310,
+          77,
+          29,
+          254
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "caramel",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          8894,
+          725,
+          386,
+          69,
+          248,
+          1134,
+          62,
+          26,
+          300
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "caramel",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8890,
+          704,
+          412,
+          73,
+          253,
+          1218,
+          70,
+          27,
+          282
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "caramel",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          8913,
+          704,
+          406,
+          72,
+          249,
+          1208,
+          66,
+          27,
+          276
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "caramel",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8799,
+          694,
+          432,
+          77,
+          250,
+          1264,
+          72,
+          27,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "caramel",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8837,
+          677,
+          439,
+          79,
+          254,
+          1302,
+          72,
+          29,
+          259
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "caramel",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8815,
+          664,
+          448,
+          85,
+          254,
+          1310,
+          77,
+          29,
+          254
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "hazel",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          8900,
+          742,
+          386,
+          67,
+          248,
+          1134,
+          62,
+          26,
+          300
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "hazel",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8900,
+          722,
+          412,
+          73,
+          253,
+          1218,
+          70,
+          27,
+          282
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "hazel",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          8935,
+          723,
+          406,
+          73,
+          249,
+          1208,
+          66,
+          27,
+          276
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "hazel",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8805,
+          705,
+          432,
+          78,
+          250,
+          1264,
+          72,
+          27,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "hazel",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8841,
+          693,
+          439,
+          80,
+          254,
+          1302,
+          72,
+          29,
+          259
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          7,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "hazel",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8829,
+          680,
+          448,
+          83,
+          254,
+          1310,
+          77,
+          29,
+          254
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "lilac",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          8910,
+          742,
+          386,
+          68,
+          248,
+          1134,
+          62,
+          26,
+          300
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "lilac",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8890,
+          711,
+          412,
+          73,
+          253,
+          1218,
+          70,
+          27,
+          282
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "lilac",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          8923,
+          710,
+          406,
+          73,
+          249,
+          1208,
+          66,
+          27,
+          276
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "lilac",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8807,
+          699,
+          432,
+          77,
+          250,
+          1264,
+          72,
+          27,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "lilac",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8837,
+          692,
+          439,
+          81,
+          254,
+          1302,
+          72,
+          29,
+          259
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "lilac",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8831,
+          680,
+          448,
+          82,
+          254,
+          1310,
+          77,
+          29,
+          254
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "cocoa",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          8892,
+          733,
+          386,
+          68,
+          248,
+          1134,
+          62,
+          26,
+          300
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "cocoa",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8886,
+          706,
+          412,
+          74,
+          253,
+          1218,
+          70,
+          27,
+          282
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "cocoa",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          8915,
+          706,
+          406,
+          72,
+          249,
+          1208,
+          66,
+          27,
+          276
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "cocoa",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8791,
+          697,
+          432,
+          78,
+          250,
+          1264,
+          72,
+          27,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "cocoa",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8829,
+          680,
+          439,
+          80,
+          254,
+          1302,
+          72,
+          29,
+          259
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "cocoa",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8817,
+          670,
+          448,
+          83,
+          254,
+          1310,
+          77,
+          29,
+          254
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "luna",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          8914,
+          745,
+          386,
+          68,
+          248,
+          1134,
+          62,
+          26,
+          300
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "luna",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8896,
+          723,
+          412,
+          74,
+          253,
+          1218,
+          70,
+          27,
+          282
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "luna",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          8931,
+          722,
+          406,
+          73,
+          249,
+          1208,
+          66,
+          27,
+          276
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "luna",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8803,
+          706,
+          432,
+          74,
+          250,
+          1264,
+          72,
+          27,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "luna",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8847,
+          692,
+          439,
+          80,
+          254,
+          1302,
+          72,
+          29,
+          259
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          7,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "luna",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8830,
+          681,
+          448,
+          82,
+          254,
+          1310,
+          77,
+          29,
+          254
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          7,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "clover",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          8898,
+          730,
+          386,
+          68,
+          248,
+          1134,
+          62,
+          26,
+          300
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "clover",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8878,
+          707,
+          412,
+          75,
+          253,
+          1218,
+          70,
+          27,
+          282
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "clover",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          8911,
+          706,
+          406,
+          75,
+          249,
+          1208,
+          66,
+          27,
+          276
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "clover",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8789,
+          696,
+          432,
+          75,
+          250,
+          1264,
+          72,
+          27,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "clover",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8835,
+          681,
+          439,
+          81,
+          254,
+          1302,
+          72,
+          29,
+          259
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "clover",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8821,
+          667,
+          448,
+          86,
+          254,
+          1310,
+          77,
+          29,
+          254
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "maple",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          8880,
+          720,
+          386,
+          67,
+          248,
+          1134,
+          62,
+          26,
+          300
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "maple",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8866,
+          703,
+          412,
+          75,
+          253,
+          1218,
+          70,
+          27,
+          282
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "maple",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          8893,
+          702,
+          406,
+          75,
+          249,
+          1208,
+          66,
+          27,
+          276
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "maple",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8765,
+          693,
+          432,
+          75,
+          250,
+          1264,
+          72,
+          27,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "maple",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8801,
+          676,
+          439,
+          82,
+          254,
+          1302,
+          72,
+          29,
+          259
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "maple",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8795,
+          663,
+          448,
+          85,
+          254,
+          1310,
+          77,
+          29,
+          254
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "peach",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          8910,
+          739,
+          386,
+          68,
+          248,
+          1134,
+          62,
+          26,
+          300
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "peach",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8894,
+          710,
+          412,
+          75,
+          253,
+          1218,
+          70,
+          27,
+          282
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "peach",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          8921,
+          709,
+          406,
+          76,
+          249,
+          1208,
+          66,
+          27,
+          276
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "peach",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8809,
+          697,
+          432,
+          78,
+          250,
+          1264,
+          72,
+          27,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "peach",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8837,
+          692,
+          439,
+          81,
+          254,
+          1302,
+          72,
+          29,
+          259
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "peach",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8825,
+          678,
+          448,
+          85,
+          254,
+          1310,
+          77,
+          29,
+          254
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "snow",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          8896,
+          735,
+          386,
+          68,
+          248,
+          1134,
+          62,
+          26,
+          300
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "snow",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8886,
+          707,
+          412,
+          72,
+          253,
+          1218,
+          70,
+          27,
+          282
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "snow",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          8922,
+          707,
+          406,
+          73,
+          249,
+          1208,
+          66,
+          27,
+          276
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "snow",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8795,
+          693,
+          432,
+          76,
+          250,
+          1264,
+          72,
+          27,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "snow",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8833,
+          681,
+          439,
+          82,
+          254,
+          1302,
+          72,
+          29,
+          259
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "snow",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8823,
+          674,
+          448,
+          83,
+          254,
+          1310,
+          77,
+          29,
+          254
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "berry",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          8896,
+          725,
+          386,
+          69,
+          248,
+          1134,
+          62,
+          26,
+          300
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "berry",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8890,
+          704,
+          412,
+          73,
+          253,
+          1218,
+          70,
+          27,
+          282
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "berry",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          8917,
+          704,
+          406,
+          72,
+          249,
+          1208,
+          66,
+          27,
+          276
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "berry",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8801,
+          694,
+          432,
+          77,
+          250,
+          1264,
+          72,
+          27,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "berry",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8827,
+          677,
+          439,
+          79,
+          254,
+          1302,
+          72,
+          29,
+          259
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "berry",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8817,
+          665,
+          448,
+          85,
+          254,
+          1310,
+          77,
+          29,
+          254
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "sun",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          8910,
+          742,
+          386,
+          68,
+          248,
+          1134,
+          62,
+          26,
+          300
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "sun",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8889,
+          714,
+          412,
+          76,
+          253,
+          1218,
+          70,
+          27,
+          282
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "sun",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          8919,
+          716,
+          406,
+          75,
+          249,
+          1208,
+          66,
+          27,
+          276
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "sun",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8807,
+          700,
+          432,
+          75,
+          250,
+          1264,
+          72,
+          27,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "sun",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8847,
+          693,
+          439,
+          80,
+          254,
+          1302,
+          72,
+          29,
+          259
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "sun",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8823,
+          681,
+          448,
+          84,
+          254,
+          1310,
+          77,
+          29,
+          254
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "meadow",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          8892,
+          742,
+          386,
+          67,
+          248,
+          1134,
+          62,
+          26,
+          300
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "meadow",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8886,
+          717,
+          412,
+          75,
+          253,
+          1218,
+          70,
+          27,
+          282
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "meadow",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          8921,
+          718,
+          406,
+          73,
+          249,
+          1208,
+          66,
+          27,
+          276
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "meadow",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8791,
+          703,
+          432,
+          76,
+          250,
+          1264,
+          72,
+          27,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "meadow",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8833,
+          695,
+          439,
+          80,
+          254,
+          1302,
+          72,
+          29,
+          259
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "meadow",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8825,
+          679,
+          448,
+          86,
+          254,
+          1310,
+          77,
+          29,
+          254
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "pepper",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          8898,
+          732,
+          386,
+          68,
+          248,
+          1134,
+          62,
+          26,
+          300
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "pepper",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8884,
+          707,
+          412,
+          75,
+          253,
+          1218,
+          70,
+          27,
+          282
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "pepper",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          8915,
+          705,
+          406,
+          74,
+          249,
+          1208,
+          66,
+          27,
+          276
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "pepper",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8791,
+          696,
+          432,
+          77,
+          250,
+          1264,
+          72,
+          27,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "pepper",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8833,
+          681,
+          439,
+          79,
+          254,
+          1302,
+          72,
+          29,
+          259
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "pepper",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8827,
+          671,
+          448,
+          85,
+          254,
+          1310,
+          77,
+          29,
+          254
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "apricot",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          8892,
+          738,
+          386,
+          68,
+          248,
+          1134,
+          62,
+          26,
+          300
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "apricot",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8878,
+          710,
+          412,
+          72,
+          253,
+          1218,
+          70,
+          27,
+          282
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "apricot",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          8909,
+          711,
+          406,
+          72,
+          249,
+          1208,
+          66,
+          27,
+          276
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "apricot",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8797,
+          698,
+          432,
+          74,
+          250,
+          1264,
+          72,
+          27,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "apricot",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8823,
+          688,
+          439,
+          76,
+          254,
+          1302,
+          72,
+          29,
+          259
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "apricot",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8825,
+          675,
+          448,
+          84,
+          254,
+          1310,
+          77,
+          29,
+          254
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "dawn",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          8902,
+          729,
+          386,
+          69,
+          248,
+          1134,
+          62,
+          26,
+          300
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "dawn",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8872,
+          704,
+          412,
+          75,
+          253,
+          1218,
+          70,
+          27,
+          282
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "dawn",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          8901,
+          706,
+          406,
+          74,
+          249,
+          1208,
+          66,
+          27,
+          276
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "dawn",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8795,
+          695,
+          432,
+          74,
+          250,
+          1264,
+          72,
+          27,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "dawn",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8823,
+          680,
+          439,
+          80,
+          254,
+          1302,
+          72,
+          29,
+          259
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "dawn",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8815,
+          668,
+          448,
+          86,
+          254,
+          1310,
+          77,
+          29,
+          254
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "oat",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          8902,
+          730,
+          386,
+          66,
+          248,
+          1134,
+          62,
+          26,
+          300
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "oat",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8896,
+          707,
+          412,
+          75,
+          253,
+          1218,
+          70,
+          27,
+          282
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "oat",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          8927,
+          706,
+          406,
+          75,
+          249,
+          1208,
+          66,
+          27,
+          276
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "oat",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8797,
+          695,
+          432,
+          76,
+          250,
+          1264,
+          72,
+          27,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "oat",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8833,
+          681,
+          439,
+          79,
+          254,
+          1302,
+          72,
+          29,
+          259
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "oat",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8824,
+          671,
+          448,
+          83,
+          254,
+          1310,
+          77,
+          29,
+          254
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "brook",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          8884,
+          725,
+          386,
+          69,
+          248,
+          1134,
+          62,
+          26,
+          300
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "brook",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8878,
+          705,
+          412,
+          72,
+          253,
+          1218,
+          70,
+          27,
+          282
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "brook",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          8903,
+          702,
+          406,
+          72,
+          249,
+          1208,
+          66,
+          27,
+          276
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "brook",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8793,
+          694,
+          432,
+          78,
+          250,
+          1264,
+          72,
+          27,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "brook",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8825,
+          677,
+          439,
+          80,
+          254,
+          1302,
+          72,
+          29,
+          259
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "brook",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8813,
+          667,
+          448,
+          86,
+          254,
+          1310,
+          77,
+          29,
+          254
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "forest",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          8890,
+          746,
+          386,
+          66,
+          248,
+          1134,
+          62,
+          26,
+          300
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "forest",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8880,
+          725,
+          412,
+          74,
+          253,
+          1218,
+          70,
+          27,
+          282
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "forest",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          8913,
+          724,
+          406,
+          74,
+          249,
+          1208,
+          66,
+          27,
+          276
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "forest",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8789,
+          707,
+          432,
+          74,
+          250,
+          1264,
+          72,
+          27,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "forest",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8833,
+          694,
+          439,
+          80,
+          254,
+          1302,
+          72,
+          29,
+          259
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          7,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "forest",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8817,
+          685,
+          448,
+          82,
+          254,
+          1310,
+          77,
+          29,
+          254
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          7,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "nova",
+        "stage": "calf",
+        "minimumPeakPixels": [
+          8910,
+          745,
+          386,
+          70,
+          248,
+          1134,
+          62,
+          26,
+          300
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "nova",
+        "stage": "young",
+        "minimumPeakPixels": [
+          8892,
+          710,
+          412,
+          75,
+          253,
+          1218,
+          70,
+          27,
+          282
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "nova",
+        "stage": "adult",
+        "minimumPeakPixels": [
+          8925,
+          710,
+          406,
+          75,
+          249,
+          1208,
+          66,
+          27,
+          276
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "nova",
+        "stage": "guide",
+        "minimumPeakPixels": [
+          8797,
+          701,
+          432,
+          76,
+          250,
+          1264,
+          72,
+          27,
+          270
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "nova",
+        "stage": "keeper",
+        "minimumPeakPixels": [
+          8835,
+          694,
+          439,
+          80,
+          254,
+          1302,
+          72,
+          29,
+          259
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "breed": "nova",
+        "stage": "legend",
+        "minimumPeakPixels": [
+          8823,
+          676,
+          448,
+          84,
+          254,
+          1310,
+          77,
+          29,
+          254
+        ],
+        "minimumViewsOverFourPixels": [
+          12,
+          12,
+          12,
+          6,
+          10,
+          12,
+          8,
+          9,
+          10
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "method": "Üçgen kesişim testi ve çevre kutuları. Takılı parça gövdeyle temas etmeli, yerdeki yan eşya ayrı kalmalı. Boyunluk ve kumaş ortak yüzeye oturur ve birbirine değebilir. Ayrı üründe 0,1 mm altındaki bağlantı aralıkları kabul edilir.",
+    "bodyChecks": 18240,
+    "intentionalSlotPair": [
+      "neck",
+      "dress"
+    ],
+    "otherSlotPairsTested": 1169640,
+    "unexpectedContacts": 0,
+    "unexpectedGaps": 0,
+    "singleAssemblyModels": 152,
+    "unconnectedModels": 0
+  },
+  "socketTransforms": {
+    "tests": 3078,
+    "vertices": 11152548,
+    "maxErrorMetres": 1.0270297048035998e-08,
+    "perSlot": {
+      "hat": 114,
+      "neck": 114,
+      "ear": 2280,
+      "prop": 114,
+      "dress": 114,
+      "wrist": 114,
+      "tail": 114,
+      "spec": 114
+    }
+  },
+  "assetValidation": {
+    "glTFValidatorFiles": 231,
+    "archivedGLB": 203,
+    "additionalBreedAndFinishExports": 28,
+    "errors": 0,
+    "warnings": 0,
+    "archivedUSDZChecked": 3
+  },
+  "limits": [
+    "Sekiz yuva için her ikili eşleşme temsil edilir. Tüm olası sekizli seçimler denenmedi.",
+    "Bu testler nötr duruşu ölçer. Kaplama renklerinin estetik uyumunu veya hareket sırasında tüm kumaş kesişmelerini kanıtlamaz.",
+    "Gerçek iPhone, VoiceOver, Reduce Motion, bellek, ısı, SceneKit veya Metal performansı ayrıca doğrulanmalı."
+  ]
+}

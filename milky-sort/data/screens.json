@@ -427,6 +427,16 @@
         "label": "Yeni eşya",
         "target": "S32",
         "exampleOnly": true
+      },
+      {
+        "label": "180. zafer",
+        "target": "S79",
+        "exampleOnly": true
+      },
+      {
+        "label": "360. zafer",
+        "target": "S80",
+        "exampleOnly": true
       }
     ],
     "commit": "Örnek normal tur ödülü. İlk zaferi ve ilgili defter kayıtlarını tek işlemde yaz. Son hamlede zafer önceliklidir.",
@@ -695,6 +705,11 @@
       {
         "label": "Mandıraya dön",
         "target": "S05"
+      },
+      {
+        "label": "Son alan",
+        "target": "S84",
+        "exampleOnly": true
       }
     ],
     "commit": "Son görev, sandık ve alan kilidi tek kalıcı işlem. Ödül sabit ve önceden görünür.",
@@ -708,7 +723,7 @@
     "title": "Alanlar",
     "purpose": "Tamamlanan alanları ve sıradaki hedefi göster.",
     "illustration": "barn",
-    "lead": "2 / 6   ·   Nane Serası",
+    "lead": "Chapter 2 · Nane Serası",
     "rows": [
       "Çilek Mandırası     ✓",
       "Nane Serası     0 / 5",
@@ -722,6 +737,11 @@
       {
         "label": "Mandıraya dön",
         "target": "S05"
+      },
+      {
+        "label": "Chapter seç",
+        "target": "S82",
+        "exampleOnly": false
       }
     ],
     "commit": "Aktif alan sırayla açılır. Geçmiş sahneler salt okunur.",
@@ -1066,18 +1086,18 @@
   {
     "id": "S27",
     "group": "Mandıra",
-    "title": "Çiftlik tamamlandı",
-    "purpose": "120 galibiyet sonrasında gelişimi sürdür.",
-    "illustration": "mili/hat4",
-    "lead": "Süt tacı senin!",
+    "title": "Tüm bölümler bitti",
+    "purpose": "600 galibiyet sonrasında gelişimi sürdür.",
+    "illustration": "studio/hat16",
+    "lead": "Güneş tacı senin!",
     "rows": [
-      "120 / 120 bölüm",
+      "600 / 600 bölüm",
       "Ustalık puanını iyileştirebilirsin."
     ],
     "actions": [
       {
-        "label": "Tacı dene",
-        "target": "S57"
+        "label": "Son evreyi gör",
+        "target": "S81"
       },
       {
         "label": "Ustalık turu",
@@ -1088,7 +1108,7 @@
         "target": "S05"
       }
     ],
-    "commit": "120. ilk galibiyet son aksesuarı açar. Alanların son görevleri hâlâ yapılabilir.",
+    "commit": "600. ilk galibiyet son aksesuarı açar. Alanların son görevleri hâlâ yapılabilir.",
     "edge": "İnternet olmadan dolap, görevler ve tüm tekrarlar çalışır.",
     "layout": "sheet",
     "art": "screens/S27.webp"
@@ -1129,7 +1149,7 @@
     "group": "Mili",
     "title": "Mili’nin bahçesi",
     "purpose": "İneğin büyümesini ve görünümünü birlikte göster.",
-    "illustration": "mili/calf",
+    "illustration": "studio/stage-calf",
     "lead": "Mili    ·    Buzağı",
     "rows": [
       "17 / 20    ·    Genç olmasına 3 bölüm"
@@ -1154,19 +1174,25 @@
       {
         "label": "Kombinler",
         "target": "S59"
+      },
+      {
+        "label": "Mili’yi sev",
+        "target": "S90",
+        "exampleOnly": false
       }
     ],
     "commit": "Kalıcı kıyafeti, etkin yeteneği ve farklı kazanılmış bölüm sayısını yerelden getir.",
     "edge": "Dışarı çıkmak gelişimi azaltmaz. Ağ veya saat gerekmez.",
     "layout": "dressing",
-    "art": "screens/S30.webp"
+    "art": "screens/S30.webp",
+    "preview": "mili.html#outfit-home"
   },
   {
     "id": "S31",
     "group": "Mili",
     "title": "Mili’nin dolabı",
-    "purpose": "Dört bölgeden birine eşya tak veya çıkar.",
-    "illustration": "mili/ear1",
+    "purpose": "Sekiz yuvadan birine eşya tak veya çıkar.",
+    "illustration": "studio/ear1",
     "lead": "Kulak süsü",
     "rows": [
       "Papatya    ·    1 zafer"
@@ -1187,19 +1213,50 @@
       {
         "label": "Vazgeç",
         "target": "S30"
+      },
+      {
+        "label": "İnekler",
+        "target": "S76",
+        "exampleOnly": false
+      },
+      {
+        "label": "Tek parça",
+        "target": "S77",
+        "exampleOnly": false
+      },
+      {
+        "label": "Kombin önerileri",
+        "target": "S87",
+        "exampleOnly": false
+      },
+      {
+        "label": "Tüm yuvalar",
+        "target": "S78",
+        "exampleOnly": false
+      },
+      {
+        "label": "Kaplamalar",
+        "target": "S91",
+        "exampleOnly": false
+      },
+      {
+        "label": "Kaide",
+        "target": "S92",
+        "exampleOnly": false
       }
     ],
     "commit": "Takılı görünümden ayrı taslak oluştur. Aynı yuvada yeni seçim eskisinin yerini alır. Seçiliye yeniden dokunmak çıkarır.",
     "edge": "Kaydetmeden geri dönmek kalıcı görünüme dokunmaz.",
     "layout": "dressing",
-    "art": "screens/S31.webp"
+    "art": "screens/S31.webp",
+    "preview": "mili.html#outfit-daisy"
   },
   {
     "id": "S32",
     "group": "Mili",
     "title": "Yeni aksesuar",
     "purpose": "İlerleme ile yeni açılan kişiselleştirmeyi kutla.",
-    "illustration": "mili/hat1",
+    "illustration": "studio/hat1",
     "lead": "Çilek beresi senin!",
     "rows": [
       "5 farklı bölüm tamamladın.",
@@ -1225,7 +1282,7 @@
     "group": "Mili",
     "title": "Mili büyüdü!",
     "purpose": "20. zaferde görünür büyümeyi göster.",
-    "illustration": "mili/young",
+    "illustration": "studio/stage-young",
     "lead": "Genç inek    ·    20 zafer",
     "rows": [
       "Hasır şapka açıldı."
@@ -1247,19 +1304,20 @@
     "commit": "Mevcut aksesuarları yeni evrenin bağlantı noktalarına taşı. Küçük modeli ve kombini sakla.",
     "edge": "Kapatıp açma ikinci kez ödül vermez. Hareketi azalt açıksa doğrudan son görünüm.",
     "layout": "dressing",
-    "art": "screens/S33.webp"
+    "art": "screens/S33.webp",
+    "preview": "mili.html#outfit-young"
   },
   {
     "id": "S55",
     "group": "Mili",
     "title": "Büyüme yolu",
     "purpose": "Kalıcı gelişimi sayıyla ve görünümle anlat.",
-    "illustration": "mili/young",
+    "illustration": "studio/stage-young",
     "lead": "Her yeni bölüm bir adım.",
     "rows": [
-      "0    Buzağı",
-      "20    Genç inek",
-      "60    Yetişkin inek"
+      "0–59    Buzağı ve genç",
+      "60–359    Yetişkin ve rehber",
+      "360–600    Koruyucu ve efsane"
     ],
     "actions": [
       {
@@ -1277,6 +1335,21 @@
       {
         "label": "Geri",
         "target": "S30"
+      },
+      {
+        "label": "180 · Sürü rehberi",
+        "target": "S79",
+        "exampleOnly": false
+      },
+      {
+        "label": "360 · Vadi koruyucusu",
+        "target": "S80",
+        "exampleOnly": false
+      },
+      {
+        "label": "600 · Mandıra efsanesi",
+        "target": "S81",
+        "exampleOnly": false
       }
     ],
     "commit": "En yüksek geçilen eşiği uygula. Önceki evreleri albümde görüntüleyebilirsin.",
@@ -1289,10 +1362,10 @@
     "group": "Mili",
     "title": "Üzerinde dene",
     "purpose": "Birden fazla parçayı aynı anda karşılaştır.",
-    "illustration": "mili/hat4",
-    "lead": "Süt tacı   ·   Kutlama seti",
+    "illustration": "studio/hat4",
+    "lead": "Süt tacı · Kutlama seti",
     "rows": [
-      "Dört parça seçildi."
+      "Sekiz parça seçildi."
     ],
     "actions": [
       {
@@ -1306,19 +1379,25 @@
       {
         "label": "Vazgeç",
         "target": "S31"
+      },
+      {
+        "label": "Yakından incele",
+        "target": "S78",
+        "exampleOnly": false
       }
     ],
-    "commit": "Örnek 120 zaferi gösterir. Kaydet, dört parçayı tek seferde doğrulayıp yazar.",
+    "commit": "Örnek 120 zaferi gösterir. Kaydet, türü, kaplamayı ve sekiz yuvayı tek seferde doğrulayıp yazar.",
     "edge": "Kilitli eşya varken kayıt kapalıdır. Başarısız yazımda taslak kalır.",
     "layout": "dressing",
-    "art": "screens/S57.webp"
+    "art": "screens/S57.webp",
+    "preview": "mili.html#outfit-crown"
   },
   {
     "id": "S58",
     "group": "Mili",
     "title": "Mili’nin yetenekleri",
     "purpose": "Turdan önce tek yardımı etkinleştir.",
-    "illustration": "mili/ear3",
+    "illustration": "studio/ear3",
     "lead": "Sonraki ana tur için birini seç.",
     "rows": [
       "10    Keskin göz     +1 ipucu",
@@ -1349,7 +1428,7 @@
     "group": "Mili",
     "title": "Kombinlerim",
     "purpose": "Üç favori görünümü cihazda sakla.",
-    "illustration": "mili/neck2",
+    "illustration": "studio/neck2",
     "lead": "Kombin 1    ·    Çayır",
     "rows": [
       "Kombin 2     Boş",
@@ -1369,17 +1448,18 @@
         "target": "S31"
       }
     ],
-    "commit": "Yeni yuvaya yalnız açık eşyaların kimliklerini yaz. Kullan komutu taslağa yükler.",
+    "commit": "Yeni favoriye yalnız açık olan tür, kaplama ve sekiz yuvanın kimliklerini yaz. Kullan komutu taslağa yükler.",
     "edge": "Silinen bir içerik varsa yalnız ilgili alanı boşalt. Kombin yeteneği değiştirmez.",
     "layout": "dressing",
-    "art": "screens/S59.webp"
+    "art": "screens/S59.webp",
+    "preview": "mili.html#outfit-saved"
   },
   {
     "id": "S60",
     "group": "Mili",
     "title": "Henüz kilitli",
     "purpose": "Hedefi göster, fiyat gösterme.",
-    "illustration": "mili/hat2",
+    "illustration": "studio/hat2",
     "lead": "Hasır şapka    ·    20 zafer",
     "rows": [
       "17 / 20    ·    3 bölüm kaldı."
@@ -1392,9 +1472,14 @@
       {
         "label": "Dolaba dön",
         "target": "S31"
+      },
+      {
+        "label": "Tek parçayı incele",
+        "target": "S77",
+        "exampleOnly": false
       }
     ],
-    "commit": "Gelecek öğenin tek görselini ve eşiğini göster. Kilidi açma yalnız yeni zaferde değerlendirilir.",
+    "commit": "Gelecek öğenin tek parça önizlemesini ve eşiğini göster. Kilidi açma yalnız yeni zaferde değerlendirilir.",
     "edge": "Kaydet, satış ve bildirim izni yok. Önceki kombin korunur.",
     "layout": "sheet",
     "art": "screens/S60.webp"
@@ -1404,7 +1489,7 @@
     "group": "Mili",
     "title": "Mili yetişkin oldu",
     "purpose": "60. zaferde yeni vücut ve yeni aksesuar göster.",
-    "illustration": "mili/adult",
+    "illustration": "studio/stage-adult",
     "lead": "Yetişkin inek    ·    60 zafer",
     "rows": [
       "Piknik sepetini dene."
@@ -1426,14 +1511,15 @@
     "commit": "Eski kıyafetler yeni ölçeğe taşınır. Sonraki büyük hedef 90. zaferde Sakin adım.",
     "edge": "Süre geçmesi, kayıp veya uygulamayı kapatma evreyi değiştirmez.",
     "layout": "dressing",
-    "art": "screens/S61.webp"
+    "art": "screens/S61.webp",
+    "preview": "mili.html#outfit-cook"
   },
   {
     "id": "S62",
     "group": "Mili",
     "title": "Keskin göz",
     "purpose": "Yetenek etkisini uygulamadan önce anlat.",
-    "illustration": "mili/ear3",
+    "illustration": "studio/ear3",
     "lead": "Bir ücretsiz ipucu daha",
     "rows": [
       "Ana turda toplam 2 ücretsiz ipucu.",
@@ -1459,7 +1545,7 @@
     "group": "Mili",
     "title": "Kombini değiştir?",
     "purpose": "Mevcut favoriyi koruyarak onay al.",
-    "illustration": "mili/neck3",
+    "illustration": "studio/neck3",
     "lead": "Kombin 1 yeniden yazılacak.",
     "rows": [
       "Dolaptaki parçaların kaybolmaz."
@@ -1797,6 +1883,16 @@
         "target": "S05"
       },
       {
+        "label": "Keseyi çevir",
+        "target": "S85",
+        "exampleOnly": false
+      },
+      {
+        "label": "Sandığı çevir",
+        "target": "S86",
+        "exampleOnly": false
+      },
+      {
         "label": "Tura geri dön",
         "target": "S14",
         "exampleOnly": true
@@ -1808,7 +1904,7 @@
       }
     ],
     "commit": "Yerel sekme ağsız çalışır. Apple fiyatları yalnız bağlantı ile ürünler yüklenince görünür. Normal girişte S05, S74 üzerinden girişte S14, S73 üzerinden girişte S17 dükkânın kapanış hedefidir. İçerideki işlem veya bağlantı hatası bu hedefi değiştirmez. Yeni harcama için onay gerekir.",
-    "edge": "Bağlantısız paket dokunuşu dükkâna geri döner. Yerel alışveriş açık kalır.",
+    "edge": "Kese ve sandık modelini çevirmek çevrimdışı çalışır. Fiyatı gör eyleminde bağlantı yoksa S36’ya dön.",
     "layout": "full",
     "art": "screens/S36.webp",
     "returnTo": {
@@ -2143,7 +2239,7 @@
     "group": "Ayarlar",
     "title": "Yeni başlangıç",
     "purpose": "Başarılı sıfırlama sonrası sonucu açıkla.",
-    "illustration": "mili/calf",
+    "illustration": "studio/stage-calf",
     "lead": "Mili seni bekliyor.",
     "rows": [
       "İlerlemen sıfırlandı.",
@@ -2328,5 +2424,582 @@
     "edge": "Yeniden açılışta aynı tur ve pano. Bırakma ya da kayıp, canı ve kişisel en iyiyi değiştirmez. Yardım, ek hamle ve ücretli devam yok.",
     "layout": "board",
     "art": "screens/S75.webp"
+  },
+  {
+    "id": "S76",
+    "group": "Mili · 3B atölye",
+    "title": "İnekler",
+    "purpose": "Aynı Mili için farklı tüy, yüz ve boynuz seçenekleri sun.",
+    "illustration": "studio/breed-maple",
+    "lead": "Akçaağaç · Yayla sığırı",
+    "rows": [
+      "210. bölümde açılır",
+      "Gelişim ve yetenekler korunur"
+    ],
+    "actions": [
+      {
+        "label": "Üzerinde dene",
+        "target": "S78"
+      },
+      {
+        "label": "Dolaba dön",
+        "target": "S31"
+      }
+    ],
+    "commit": "20 görünümü eşik sırasıyla göster. Seçimi taslakta değiştir, aynı kombin ve gelişim evresini yeni beden bağlantılarına taşı.",
+    "edge": "Kilitli tür yalnız önizlenebilir. İptal önceki türe döner.",
+    "layout": "look",
+    "art": "screens/S76.webp",
+    "preview": "mili.html#breed-maple"
+  },
+  {
+    "id": "S77",
+    "group": "Mili · 3B atölye",
+    "title": "Parça incele",
+    "purpose": "Aksesuarı yatay çevir ve yakından incele.",
+    "illustration": "studio/ear17",
+    "lead": "Halkalı gezegen",
+    "rows": [
+      "Kulak süsü · 154. bölüm",
+      "Bir parmakla yatay çevir"
+    ],
+    "actions": [
+      {
+        "label": "Mili’ye tak",
+        "target": "S78"
+      },
+      {
+        "label": "Parçalara dön",
+        "target": "S31"
+      },
+      {
+        "label": "Kilit örneği",
+        "target": "S60"
+      }
+    ],
+    "commit": "Yerel modeli bağımsız bir köke al. Sürükleme açıyı değiştirir. Düğmeler 45 derece çevirir. Tak yalnız doğru yuvayı günceller.",
+    "edge": "Kilitliyse Tak görünmez. Sürükleme iptalinde açıyı tut, ataleti sonlandır.",
+    "layout": "object",
+    "art": "screens/S77.webp",
+    "preview": "mili.html#ear17"
+  },
+  {
+    "id": "S78",
+    "group": "Mili · 3B atölye",
+    "title": "Kombini incele",
+    "purpose": "Sekiz yuvayı aynı gövde üzerinde kaydetmeden önce denetle.",
+    "illustration": "studio/art-ruby",
+    "lead": "Kayısı · Vadi koruyucusu",
+    "rows": [
+      "8 parça · 430 zafer"
+    ],
+    "actions": [
+      {
+        "label": "Kaydet",
+        "target": "S30"
+      },
+      {
+        "label": "Vazgeç",
+        "target": "S31"
+      },
+      {
+        "label": "Kombine ekle",
+        "target": "S59"
+      },
+      {
+        "label": "Yakından bak",
+        "target": "S88"
+      },
+      {
+        "label": "Model açılamadı",
+        "target": "S89"
+      },
+      {
+        "label": "Üzerinde incele",
+        "target": "S93",
+        "exampleOnly": false
+      }
+    ],
+    "commit": "Önizlemeyi değer kopyası olarak tut. Kaydet sırasında türü, kaplamayı, yuvaları ve güncel kilitleri bir işlemde doğrula. Kamera açısı kayda girmez.",
+    "edge": "Çakışmada veya yazma hatasında taslağı koru ve yeniden deneme sun. Geri kaydırma iptaldir.",
+    "layout": "look",
+    "art": "screens/S78.webp",
+    "preview": "mili.html#outfit-ruby"
+  },
+  {
+    "id": "S79",
+    "group": "Mili · 3B atölye",
+    "title": "Sürü rehberi",
+    "purpose": "180. ilk zaferde üçüncü büyüme eşiğini kutla.",
+    "illustration": "studio/art-lighthouse",
+    "lead": "Mili sürüye rehberlik ediyor",
+    "rows": [
+      "180 / 600 bölüm",
+      "Çift boynuz halkası ve kuyruk boncuğu"
+    ],
+    "actions": [
+      {
+        "label": "Gelişime dön",
+        "target": "S55"
+      },
+      {
+        "label": "Dolabı aç",
+        "target": "S31"
+      }
+    ],
+    "commit": "Yetenek seçimini koru. Eski kıyafetlerin gövde, baş ve kuyruk matrislerini yeni evreye geçir.",
+    "edge": "Tekrar turunda yeni evre açılmaz.",
+    "layout": "growth",
+    "art": "screens/S79.webp",
+    "preview": "mili.html#outfit-lighthouse"
+  },
+  {
+    "id": "S80",
+    "group": "Mili · 3B atölye",
+    "title": "Vadi koruyucusu",
+    "purpose": "360. ilk zaferde görünür bir değişimi sun.",
+    "illustration": "studio/art-highland",
+    "lead": "Altın boynuzlar",
+    "rows": [
+      "360 / 600 bölüm",
+      "İki kuyruk boncuğu"
+    ],
+    "actions": [
+      {
+        "label": "Gelişime dön",
+        "target": "S55"
+      },
+      {
+        "label": "Kombinleri gör",
+        "target": "S87"
+      }
+    ],
+    "commit": "Kostümler yaş ile yeniden oturur. Geçerli türü zorla değiştirme.",
+    "edge": "Sahne yüklenmezse ödülü bir daha verme. Yerel önizlemeye dön.",
+    "layout": "growth",
+    "art": "screens/S80.webp",
+    "preview": "mili.html#outfit-highland"
+  },
+  {
+    "id": "S81",
+    "group": "Mili · 3B atölye",
+    "title": "Mandıra efsanesi",
+    "purpose": "600. ilk zaferde Mili’nin son evresini göster.",
+    "illustration": "studio/art-legend",
+    "lead": "Güneş tacı açıldı",
+    "rows": [
+      "600 / 600 bölüm",
+      "Renkli halkalar ve üç kuyruk boncuğu"
+    ],
+    "actions": [
+      {
+        "label": "Tacı dene",
+        "target": "S78"
+      },
+      {
+        "label": "Ustalık turu",
+        "target": "S24"
+      },
+      {
+        "label": "Gelişime dön",
+        "target": "S55"
+      },
+      {
+        "label": "Vitrin örneği",
+        "target": "S94",
+        "exampleOnly": false
+      }
+    ],
+    "commit": "Son evreyi, taç hakkını ve ilk galibiyeti aynı kayıt işleminde yaz. Tacı yalnız taslak üzerinden tak.",
+    "edge": "Tamamlanmamış alanlar erişilebilir kalır. Yeniden açılış ikinci bir ödül doğurmaz.",
+    "layout": "growth",
+    "art": "screens/S81.webp",
+    "preview": "mili.html#outfit-legend"
+  },
+  {
+    "id": "S82",
+    "group": "Chapter · Alan gezisi",
+    "title": "Bölüm alanları",
+    "purpose": "30 Chapter boyunca seviye grupları ve alan inşasını ayrı göster.",
+    "illustration": "chapters/2-0",
+    "lead": "Chapter 2 · Nane Serası",
+    "rows": [
+      "21 – 40. bölümler",
+      "0 / 5 görev tamamlandı"
+    ],
+    "actions": [
+      {
+        "label": "Alanı incele",
+        "target": "S83"
+      },
+      {
+        "label": "Haritaya dön",
+        "target": "S54"
+      },
+      {
+        "label": "Albümü aç",
+        "target": "S84"
+      }
+    ],
+    "commit": "Her kart kendi 20 bölümünü ve beş görevini gösterir. Alan inşası bir önceki alanın beşinci göreviyle açılır. Bulmaca ilerlemesi görev beklemez.",
+    "edge": "Kilitli alanda görsel ve hedef görünür. Harcama ve ileri bölüme atlama kapalıdır.",
+    "layout": "world",
+    "art": "screens/S82.webp",
+    "preview": "chapters.html#2-0"
+  },
+  {
+    "id": "S83",
+    "group": "Chapter · Alan gezisi",
+    "title": "Alanı incele",
+    "purpose": "Görev sonrasındaki değişimi yıldız harcamadan göster.",
+    "illustration": "chapters/1-3",
+    "lead": "Chapter 1 · Çilek Mandırası",
+    "rows": [
+      "3 / 5 görev tamamlandı",
+      "Çilekleri dik · 5 yıldız"
+    ],
+    "actions": [
+      {
+        "label": "Görevlere git",
+        "target": "S19"
+      },
+      {
+        "label": "Alanlara dön",
+        "target": "S82"
+      }
+    ],
+    "commit": "Sahneyi tamamlanan görevlerden kur. Gelecek adım gerekiyorsa hayalet önizleme göster. Yıldız yalnız S19’da onayla düşer.",
+    "edge": "Kilitli veya bitmiş alanda Görevlere git yerine Alanlara dön. İptal kalıcı durum yazmaz.",
+    "layout": "world",
+    "art": "screens/S83.webp",
+    "preview": "chapters.html#1-3"
+  },
+  {
+    "id": "S84",
+    "group": "Chapter · Alan gezisi",
+    "title": "Alan albümü",
+    "purpose": "Bütün inşa görevleri bitince sahneleri yeniden gez.",
+    "illustration": "chapters/30",
+    "lead": "Chapter 30 · Güneş Mandırası",
+    "rows": [
+      "150 görev · 600 yıldız",
+      "30 / 30 alan tamamlandı"
+    ],
+    "actions": [
+      {
+        "label": "Alanları gez",
+        "target": "S82"
+      },
+      {
+        "label": "Mandıraya dön",
+        "target": "S05"
+      }
+    ],
+    "commit": "Son alandaki son görev de aynı sandığı yalnız bir kez verir. Görev kimliğiyle albümü yeniden kur.",
+    "edge": "Son ana bölümde otomatik tamamlanmaz. Eksik görevler varsa S19’u göster.",
+    "layout": "world",
+    "art": "screens/S84.webp",
+    "preview": "chapters.html#30"
+  },
+  {
+    "id": "S85",
+    "group": "Dükkân · 3B ürün",
+    "title": "Altın kesesi",
+    "purpose": "İlk paketin miktarını ve modelini satıştan önce incelet.",
+    "illustration": "studio/coins600",
+    "lead": "600 altın",
+    "rows": [
+      "Tek seferlik paket",
+      "Fiyat Apple’dan alınır"
+    ],
+    "actions": [
+      {
+        "label": "Fiyatı gör",
+        "target": "S37"
+      },
+      {
+        "label": "Dükkâna dön",
+        "target": "S36"
+      },
+      {
+        "label": "Bağlantı yok",
+        "target": "S48",
+        "exampleOnly": true
+      }
+    ],
+    "commit": "Kese modelini yerelden yükle. Döndürme ve kapatma StoreKit çağırmaz. Fiyatı gör ile bağlantı ve ürün kimliğini denetle.",
+    "edge": "Ağ yoksa S36’ya dön. Tutar değişmez. Yerel harcama açıktır.",
+    "layout": "object",
+    "art": "screens/S85.webp",
+    "returnTo": {
+      "source": "previewOrigin",
+      "allowed": [
+        "S36"
+      ]
+    },
+    "preview": "mili.html#coins600"
+  },
+  {
+    "id": "S86",
+    "group": "Dükkân · 3B ürün",
+    "title": "Altın sandığı",
+    "purpose": "Büyük paketi ayrı ürün kimliğiyle incelet.",
+    "illustration": "studio/coins1800",
+    "lead": "1.800 altın",
+    "rows": [
+      "Tek seferlik paket",
+      "Fiyat Apple’dan alınır"
+    ],
+    "actions": [
+      {
+        "label": "Fiyatı gör",
+        "target": "S37"
+      },
+      {
+        "label": "Dükkâna dön",
+        "target": "S36"
+      },
+      {
+        "label": "Bağlantı yok",
+        "target": "S48",
+        "exampleOnly": true
+      }
+    ],
+    "commit": "S37 seçili ürün kimliğini ve 1.800 miktarını taşır. S39 miktarı doğrulanmış işlemin ürününden türetir.",
+    "edge": "Yanlış ürün, zaman aşımı veya ağ yokluğunda fiyatı ve ödeme düğmesini kaldır. S36’ya dön.",
+    "layout": "object",
+    "art": "screens/S86.webp",
+    "returnTo": {
+      "source": "previewOrigin",
+      "allowed": [
+        "S36"
+      ]
+    },
+    "preview": "mili.html#coins1800"
+  },
+  {
+    "id": "S87",
+    "group": "Mili · 3B atölye",
+    "title": "Hazır kombinler",
+    "purpose": "Önceden uyarlanmış 19 görünümü incelet.",
+    "illustration": "studio/set17",
+    "lead": "Yıldız gözlemcisi",
+    "rows": [
+      "8 parça ve Çimen",
+      "168. bölümde tamamlanır"
+    ],
+    "actions": [
+      {
+        "label": "Kombini dene",
+        "target": "S78"
+      },
+      {
+        "label": "Dolaba dön",
+        "target": "S31"
+      }
+    ],
+    "commit": "Bir kombin yalnız tür ve sekiz parça birlikte açıksa tek taslağa uygulanır. Her parça ayrıca değiştirilebilir.",
+    "edge": "Eksik öğe varsa en yüksek eşiği göster. Mevcut seçimin bir bölümünü silme.",
+    "layout": "look",
+    "art": "screens/S87.webp",
+    "preview": "mili.html#set17"
+  },
+  {
+    "id": "S88",
+    "group": "Mili · 3B atölye",
+    "title": "Takı ayrıntısı",
+    "purpose": "Öne ve arkaya dönen takıda bağlantıyı denetle.",
+    "illustration": "studio/neck19",
+    "lead": "Cep saati",
+    "rows": [
+      "Boyunluk · 541. bölüm",
+      "Kolye ucunu yakından gör"
+    ],
+    "actions": [
+      {
+        "label": "Bütünü gör",
+        "target": "S78"
+      },
+      {
+        "label": "Dolaba dön",
+        "target": "S31"
+      }
+    ],
+    "commit": "Örnekte ayrı kamerayı takıya yönelt. Normal kadraja geçince yakınlaştırmayı sıfırla. Parçayı veya gövdeyi çevirirken montaj sabit kalsın.",
+    "edge": "Küçük ekranda geri ve ortala her zaman erişilebilir.",
+    "layout": "object",
+    "art": "screens/S88.webp",
+    "preview": "mili.html#neck19"
+  },
+  {
+    "id": "S89",
+    "group": "Mili · 3B atölye",
+    "title": "Görsel yüklenemedi",
+    "purpose": "Sahne açılamazsa dolabı ve seçimi koru.",
+    "illustration": "studio/stage-calf",
+    "lead": "Mili’nin seçimi duruyor",
+    "rows": [
+      "Yerel örnek görünüm",
+      "Tekrar deneyebilirsin"
+    ],
+    "actions": [
+      {
+        "label": "Yeniden dene",
+        "target": "S78"
+      },
+      {
+        "label": "Dolaba dön",
+        "target": "S31"
+      }
+    ],
+    "commit": "Görsel yükleme hatası cüzdan ve kıyafet kaydını etkilemez. Etkileşimsiz yerel örneği etiketle.",
+    "edge": "Geç gelen yanıtın sahne kimliği güncel değilse sonucu bırak. Tüm oluşturma görevleri iptal edilebilir.",
+    "layout": "sheet",
+    "art": "screens/S89.webp"
+  },
+  {
+    "id": "S90",
+    "group": "Mili · 3B atölye",
+    "title": "Mili’yi sev",
+    "purpose": "Dokunmaya kısa bir tepkiyle karşılık ver.",
+    "illustration": "studio/art-greet",
+    "lead": "Mili göz kırptı!",
+    "rows": [
+      "Eşiğe göre baş hareketi",
+      "Bekleme ve bakım cezası yok"
+    ],
+    "actions": [
+      {
+        "label": "Bahçeye dön",
+        "target": "S30"
+      },
+      {
+        "label": "Dolabı aç",
+        "target": "S31"
+      }
+    ],
+    "commit": "Hareketsiz dokunma blink veya baş eğme üretir. Yatay sürükleme ve dikey kaydırma sevme sayılmaz. Hiçbir ödül vermez.",
+    "edge": "Hareketi Azalt açıkken metin ve sabit durum yeterli. Arka planda veya görünüm değişiminde animasyonu kes.",
+    "layout": "growth",
+    "art": "screens/S90.webp",
+    "preview": "mili.html#outfit-greet"
+  },
+  {
+    "id": "S91",
+    "group": "Mili · Görünüm ayrıntıları",
+    "title": "Takı kaplaması",
+    "purpose": "Metal ayrıntıları olan parçalarda ortak rengi önizlet.",
+    "illustration": "studio/finish-rose",
+    "lead": "Gül altın",
+    "rows": [
+      "86. zaferde açıldı",
+      "Yalnızca metal detaylar değişir"
+    ],
+    "actions": [
+      {
+        "label": "Üzerinde dene",
+        "target": "S78"
+      },
+      {
+        "label": "Vazgeç",
+        "target": "S31"
+      },
+      {
+        "label": "Kilit örneği",
+        "target": "S60"
+      }
+    ],
+    "commit": "Açık kaplamayı taslağa al. Kaydetmeden önce kaplama eşiğini ve profil sürümünü yeniden denetle.",
+    "edge": "Uygun metal detayı yoksa çıngırak örneğini öner. İptal önceki kaplamayı korur.",
+    "layout": "object",
+    "art": "screens/S91.webp",
+    "preview": "mili.html#finish-rose"
+  },
+  {
+    "id": "S92",
+    "group": "Mili · Görünüm ayrıntıları",
+    "title": "Hatıra kaidesi",
+    "purpose": "Mili’nin gelişimine göre değişen sergi kaidesini sun.",
+    "illustration": "studio/art-bay",
+    "lead": "Deniz kabuğu",
+    "rows": [
+      "180. zafer · Sürü rehberi",
+      "Kaide Mili ile birlikte gelişir"
+    ],
+    "actions": [
+      {
+        "label": "Kaideyi göster",
+        "target": "S30"
+      },
+      {
+        "label": "Vazgeç",
+        "target": "S31"
+      }
+    ],
+    "commit": "Gösterme tercihini yerelde sakla. Kaideyi evreden türet. Sadece Mili ile birlikte göster.",
+    "edge": "Kullanımdan kaldırılan kaide kimliği ilerlemeyi bozmaz. Ödeme ve yıldız harcaması yok.",
+    "layout": "look",
+    "art": "screens/S92.webp",
+    "preview": "mili.html#outfit-bay"
+  },
+  {
+    "id": "S93",
+    "group": "Mili · Görünüm ayrıntıları",
+    "title": "Üzerinde incele",
+    "purpose": "Takılı küpe ile kulak arasındaki bağlantıyı görünür kıl.",
+    "illustration": "studio/art-orbit",
+    "lead": "Halkalı gezegen",
+    "rows": [
+      "Kulak süsü · Yonca",
+      "Yakından incelemek için çevir"
+    ],
+    "actions": [
+      {
+        "label": "Bütünü gör",
+        "target": "S78"
+      },
+      {
+        "label": "Tek parçaya geç",
+        "target": "S77"
+      }
+    ],
+    "commit": "Açıyı bağlı parçanın dünya konumuna göre güncelle. Tür veya evre değişirse yeni kulağı izle.",
+    "edge": "Yuva boşalırsa yüzü göster. Geri dönmek hiçbir eşyayı kendiliğinden takmaz.",
+    "layout": "look",
+    "art": "screens/S93.webp",
+    "preview": "mili.html#outfit-orbit"
+  },
+  {
+    "id": "S94",
+    "group": "Mili · Görünüm ayrıntıları",
+    "title": "Mili’nin vitrini",
+    "purpose": "Son zaferden sonra elde edilebilen bir koleksiyon örneği göster.",
+    "illustration": "studio/art-gala",
+    "lead": "Nova ve güneş tacı",
+    "rows": [
+      "600. zafer · Güneş sarayı",
+      "Gün ışığı kombini"
+    ],
+    "actions": [
+      {
+        "label": "Dolaba dön",
+        "target": "S31"
+      },
+      {
+        "label": "Alan albümü",
+        "target": "S84",
+        "exampleOnly": true
+      },
+      {
+        "label": "Sıradaki görev",
+        "target": "S54",
+        "exampleOnly": true
+      }
+    ],
+    "commit": "Kaide, görünüm, kombin ve ilerleme ayrı kalır. Vitrin bir önizlemedir, oyuncunun seçimini değiştirmez.",
+    "edge": "Alan albümü yalnız 150 görev tamamlanmışsa açılır. Aksi halde S54 üzerinden sıradaki görevi göster.",
+    "layout": "look",
+    "art": "screens/S94.webp",
+    "preview": "mili.html#outfit-gala"
   }
 ]
