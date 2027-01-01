@@ -200,7 +200,7 @@
       "unclaimedDeliveries",
       "settings"
     ],
-    "next": "increment progressionEpoch, apply initial outfit and reopen level 1 with tutorial protection"
+    "next": "increment progressionEpoch, apply initial outfit and reopen level 1 with tutorial protection, override milkContainer to auto and derive locks again"
   },
   "servicePolicy": {
     "prePresentationReadTimeoutSeconds": 8,
@@ -242,7 +242,8 @@
     "owner": "GameRepository actor",
     "observe": "@MainActor, scene active and currentLocaleDidChange",
     "migration": "Missing, null, non-string or unrecognized value -> auto, retain progression",
-    "reset": "retain as a setting",
+    "gate": "completedLevelIDs.contains(1) after committed campaign win, ignore legacy choice until eligible",
+    "reset": "return to auto and lock manual selection",
     "writes": "Serialize changes and publish committed preference only. Do not snapshot the resolved region or mutate the attempt."
   }
 }

@@ -43,7 +43,7 @@ article{max-width:825px;overflow-wrap:anywhere;line-height:1.72}article h1,.page
 /* Ambalaj seçimi ve çözüm panosu */
 .canvas{grid-template-columns:minmax(0,1fr)}
 .milk-controls{width:100%;min-width:0;max-width:430px;font-weight:800;font-size:14px;color:#153952;text-align:center;margin-bottom:12px}
-.milk-modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:4px;background:#fff;border-radius:16px}
+.milk-modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:4px;background:#fff;border-radius:16px}
 .milk-modes button{border:0;font-size:14px;line-height:1.15;padding:4px 2px;min-width:0;letter-spacing:-.25px}
 .milk-modes button[aria-pressed=true]{background:#126460;color:white;box-shadow:0 2px 3px #19395922}
 .milk-controls output,.milk-controls small{display:block;margin:7px 0 0;line-height:1.32}
@@ -61,3 +61,21 @@ article{max-width:825px;overflow-wrap:anywhere;line-height:1.72}article h1,.page
 .milk-error{color:#822b2b}
 .milk-error button{margin-top:8px}
 @media(max-width:899px){.canvas .device{width:min(100%,290px)}}
+.milk-modes button{display:flex;align-items:center;justify-content:center;gap:5px}
+.milk-modes button:disabled{color:#54677c;background:#f1f5f6;opacity:1}
+.start-order{display:block;width:100%;background:#126460;color:white;font-weight:900;margin-top:10px;border:0;border-radius:14px;min-height:46px}
+#milk-lesson{width:min(420px,94vw);background:#fffaf1;color:#153552;border:0;border-radius:26px;box-shadow:0 16px 60px #03152d50;padding:18px;text-align:center;font-family:inherit;max-height:94dvh}
+#milk-lesson::backdrop{background:#071f38bb;backdrop-filter:blur(4px)}
+.lesson-bar{display:flex;align-items:center;justify-content:space-between}
+#milk-lesson h2{margin:0;font-size:26px}
+#lesson-close{font-size:24px;padding:0;border-radius:50%}
+.lesson-counter{text-transform:uppercase;font-weight:950;font-size:14px;color:#126460;letter-spacing:1.5px;margin:12px auto}
+.lesson-rack{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:26px 10px 11px;border-radius:22px;background:radial-gradient(#2779a5,#10315b)}
+.lesson-rack button,.lesson-rack button:hover{background:transparent;border:0;padding:2px;color:white;opacity:1}
+.lesson-rack button[aria-pressed=true]{transform:translateY(-12px)}
+.lesson-rack button:focus-visible{outline:3px dotted #fff}
+.lesson-rack svg{display:block;width:100%;max-width:88px;margin:auto}
+.lesson-rack span{display:block;font-size:17px;margin-top:6px}
+#milk-lesson p{font-size:18px;font-weight:900;margin:18px auto 8px}
+.lesson-result span{display:inline-block;border-radius:18px;margin:3px;padding:5px 11px;background:#dcf2e7;color:#10524b;font-weight:850}
+.lesson-result small{display:block}

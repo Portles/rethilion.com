@@ -642,16 +642,16 @@
   {
     "id": "Q72",
     "screen": "S95",
-    "given": "Otomatik mod ve EN dili",
-    "when": "Listeyi, TR, US ve eksik bölgeyi sırayla dene",
-    "then": "Listedeki her bölgede poşet, diğerlerinde şişe",
+    "given": "Yeni kurulum veya önceki kayıtta tamamlanan bölüm yok",
+    "when": "TR, IN, CA, US, DE ve belirsiz bölgeyi dene",
+    "then": "Sırayla kutu, poşet, poşet, şişe, kutu ve şişe. Elle seçim kapalı",
     "scope": "implementation",
     "status": "planned"
   },
   {
     "id": "Q73",
     "screen": "S95",
-    "given": "CA bölgesi",
+    "given": "Bölüm 1 kazanılmış, CA bölgesi",
     "when": "Şişe seç, kapat, yeniden aç, bölgeyi değiştir ve tekrar CA yap",
     "then": "Elle seçilen şişe kalır. Otomatik seçilince poşet geri gelir",
     "scope": "implementation",
@@ -660,9 +660,9 @@
   {
     "id": "Q74",
     "screen": "S95",
-    "given": "TR bölgesi ve devam eden tur",
-    "when": "Molada poşet seç, dön, sonra otomatiğe dön",
-    "then": "Aynı hamle, seçim geçmişi, envanter ve puan, yalnız görünüm değişir",
+    "given": "TR bölgesi ve bölüm 18 devam ediyor",
+    "when": "Molada poşet ve şişe seç, sonra otomatiğe dön",
+    "then": "Kutu geri gelir. Hamle, seçim geçmişi, envanter ve puan aynı kalır",
     "scope": "implementation",
     "status": "planned"
   },
@@ -678,7 +678,7 @@
   {
     "id": "Q76",
     "screen": "S95",
-    "given": "Eksik veya tanınmayan kayıtlı görünüm",
+    "given": "Bölüm 1 kazanılmış, eksik veya tanınmayan görünüm",
     "when": "Yükle, sonra kaydetmeyi engelle ve görünümü değiştir",
     "then": "Otomatik başlar, hata ile son onaylı tercihe dönülür, ilerleme korunur",
     "scope": "implementation",
@@ -697,8 +697,62 @@
     "id": "Q78",
     "screen": "S95",
     "given": "Ayarlar moladan açıldı",
-    "when": "Değiştirmeden geri dön, sonra ek kapla iki görünümü dene",
-    "then": "Tercih korunur, ek kap aynı stoktan bir kez tüketilir, her iki görünümde 44 pt hedef",
+    "when": "Değiştirmeden geri dön, sonra ek kapla üç görünümü dene",
+    "then": "Tercih korunur, ek kap aynı stoktan bir kez tüketilir, üç görünümde de 44 pt hedef",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q79",
+    "screen": "S03",
+    "given": "Bölüm 1 ilk kez başlıyor",
+    "when": "Yanlış hedef seç, yarıda ayrıl ve örnek sonuç ekranını aç",
+    "then": "Kilitler korunur. Can, stok ve ödül değişmez",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q80",
+    "screen": "S68",
+    "given": "İlk bölümde iki doğru hamle",
+    "when": "Son döküşü tamamla, zafer kaydedildikten sonra yeniden aç",
+    "then": "Diğer iki ambalaj bir kez ücretsiz açıldı. Otomatik görünüm korunuyor",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q81",
+    "screen": "S97",
+    "given": "Kutu örneği",
+    "when": "Boş, kısmi ve dört eş ölçülü kapları kontrol et",
+    "then": "Ön ve yan yüz saydam. Katmanlar net, kapak ve numaranın yanındaki işaret okunuyor. Üç ambalajda etiket yok",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q82",
+    "screen": "S98",
+    "given": "İlk zafer yazımı başarısız",
+    "when": "Hata göster, yazmayı yeniden dene, ardından Ustalık modunda tekrar oyna",
+    "then": "Onaydan önce kilit açılmaz. Tek zafer kaydı ve ödül. Tekrar oynama yeni hak üretmez",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q83",
+    "screen": "S95",
+    "given": "Kutu seçilmiş, ilk bölüm tamamlanmış",
+    "when": "Bölgeyi değiştir, ilerlemeyi sıfırla ve yeniden aç",
+    "then": "Sıfırlamaya kadar kutu korunur. Yeni başlangıçta yalnız güncel bölge ambalajı açık",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q84",
+    "screen": "S95",
+    "given": "Eski kayıtta geçerli poşet tercihi var",
+    "when": "Bölüm 1 tamamlanmış ve tamamlanmamış kayıtları yükselt",
+    "then": "İlk kayıtta poşet ve üç seçenek, ikinci kayıtta yalnız otomatik görünüm. Diğer tercihleri koru",
     "scope": "implementation",
     "status": "planned"
   }

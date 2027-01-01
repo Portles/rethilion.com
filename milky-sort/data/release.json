@@ -128,7 +128,7 @@
   {
     "id": "G19",
     "area": "Kalite",
-    "criterion": "Q01–Q78 matrisinin her satırına yapı, cihaz, işletim sistemi, tarih, sonuç ve kanıt ekle. Kritik sorun kalmadığını doğrula.",
+    "criterion": "Q01–Q84 matrisinin her satırına yapı, cihaz, işletim sistemi, tarih, sonuç ve kanıt ekle. Kritik sorun kalmadığını doğrula.",
     "status": "pending",
     "evidence": null
   },

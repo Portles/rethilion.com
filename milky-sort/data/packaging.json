@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "setting": "preferences.milkContainer",
   "default": "auto",
   "modes": {
@@ -14,34 +14,325 @@
     "pouch": {
       "tr": "Süt poşeti",
       "en": "Milk pouch"
+    },
+    "carton": {
+      "tr": "Kutu süt",
+      "en": "Milk carton"
     }
   },
   "pouchRegions": [
     "AR",
     "BD",
     "BO",
-    "BR",
     "CA",
-    "CN",
     "CO",
     "EC",
-    "EE",
-    "HU",
-    "IL",
     "IN",
     "IR",
     "KE",
+    "NP",
+    "PE",
+    "PY",
+    "UA",
+    "UY"
+  ],
+  "cartonRegions": [
+    "AT",
+    "BE",
+    "BG",
+    "BR",
+    "CH",
+    "CN",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "GR",
+    "HR",
+    "HU",
+    "IL",
+    "IT",
+    "JP",
+    "KR",
     "LT",
     "LV",
     "MX",
-    "NP",
-    "PE",
+    "NL",
+    "NO",
     "PK",
-    "PY",
+    "PL",
+    "PT",
+    "RO",
     "RU",
-    "UA",
-    "UY",
+    "SE",
+    "SI",
+    "SK",
+    "TR",
     "ZA"
+  ],
+  "bottleRegions": [
+    "AU",
+    "FR",
+    "GB",
+    "NZ",
+    "US"
+  ],
+  "markets": [
+    {
+      "regions": [
+        "TR"
+      ],
+      "style": "carton",
+      "basis": "format",
+      "source": "https://arastirma.tarimorman.gov.tr/tepge/Belgeler/PDF%20Durum-Tahmin%20Raporlar%C4%B1/2022%20Durum-Tahmin%20Raporlar%C4%B1/S%C3%BCt%20ve%20S%C3%BCt%20%C3%9Cr%C3%BCnleri%20Durum%20Tahmin%20Raporu-TEPGE-357.pdf#page=33",
+      "note": "TEPGE raporundaki içme sütü üretiminin yaklaşık %88,6’sı UHT kutu süttür."
+    },
+    {
+      "regions": [
+        "IN"
+      ],
+      "style": "pouch",
+      "basis": "format",
+      "source": "https://www.axiscapital.co.in/contents/Hatsun-Agro-Product-Limited-Letter-of-Offer.pdf#page=67",
+      "note": "Hatsun izahnamesindeki araştırmada ambalajlı sütün %80–85’i poşette."
+    },
+    {
+      "regions": [
+        "JP"
+      ],
+      "style": "carton",
+      "basis": "format",
+      "source": "https://www.yokankyo.jp/pack/index2.html",
+      "note": "Japonya süt ambalajı konseyine göre kâğıt kutular yaklaşık onda dokuz paya sahip."
+    },
+    {
+      "regions": [
+        "FR"
+      ],
+      "style": "bottle",
+      "basis": "format",
+      "source": "https://leblogdulait.fr/wp-content/uploads/2025/05/DP_LaitConditionne_Syndilait_MAI25_val.pdf#page=22",
+      "note": "Syndilait 2025 raporunda büyük mağaza satışlarında kutunun payı %47. Şişe önde."
+    },
+    {
+      "regions": [
+        "DE"
+      ],
+      "style": "carton",
+      "basis": "format",
+      "source": "https://openumwelt.de/server/api/core/bitstreams/c48676ab-49b0-4cb1-bac0-43e7659e43f3/content#page=18",
+      "note": "Almanya Çevre Ajansı süt ve sütlü içeceklerde kartonun payını %85 olarak veriyor."
+    },
+    {
+      "regions": [
+        "GB"
+      ],
+      "style": "bottle",
+      "basis": "format",
+      "source": "https://www.dairyuk.org/wp-content/uploads/2018/12/THE-WHITE-PAPER-2017.pdf#page=61",
+      "note": "Dairy UK perakende verisinde plastik kaplar ile cam şişeler önde."
+    },
+    {
+      "regions": [
+        "US"
+      ],
+      "style": "bottle",
+      "basis": "format",
+      "source": "https://www.fmmacentral.com/PDFdata/Container%20Survey%202023.pdf#page=6",
+      "note": "Kasım 2023 FMMO hacminde plastik kaplar önde. Plastik bidonları şişe grubuna dahil ettik."
+    },
+    {
+      "regions": [
+        "CN"
+      ],
+      "style": "carton",
+      "basis": "format",
+      "source": "https://www.marketresearch.com/Euromonitor-International-v746/Dairy-Packaging-China-46615907/",
+      "note": "Euromonitor süt pazarında kartonun önde olduğunu belirtiyor."
+    },
+    {
+      "regions": [
+        "AU"
+      ],
+      "style": "bottle",
+      "basis": "format",
+      "source": "https://www.sciencedirect.com/science/article/pii/S2352550923000404",
+      "note": "Ambalaj çalışmasında süt için tipik ambalaj HDPE şişe."
+    },
+    {
+      "regions": [
+        "KR"
+      ],
+      "style": "carton",
+      "basis": "format",
+      "source": "https://patents.google.com/patent/KR101751322B1/en",
+      "note": "Kore için tarihsel sektör tarifinde katlanır çatılı kutu yaygın."
+    },
+    {
+      "regions": [
+        "CA"
+      ],
+      "style": "pouch",
+      "basis": "estimate",
+      "source": "https://www.eater.com/2019/10/21/20919693/milk-carton-bag-pouch-history",
+      "note": "Kanada içinde farklılık var. Ontario’da poşet önde. Ülke genelinde yaklaşık yarı kullanım tahmini üzerinden poşeti seçtik."
+    },
+    {
+      "regions": [
+        "CO"
+      ],
+      "style": "pouch",
+      "basis": "estimate",
+      "source": "https://www.infobae.com/colombia/2026/06/09/creadora-de-contenido-espanola-conto-lo-incomodo-que-le-resultan-los-empaques-en-bolsa-de-colombia-necesito-tener-jarritas-para-todo/",
+      "note": "Kolombiya’da uzun ömürlü sıvı süt satışlarında poşet önde."
+    },
+    {
+      "regions": [
+        "IL"
+      ],
+      "style": "carton",
+      "basis": "estimate",
+      "source": "https://www.jpost.com/israel-news/article-919577",
+      "note": "Poşetin denetimli fiyatlı süt satışlarındaki payı düştü. Kartona geçişi esas aldık."
+    },
+    {
+      "regions": [
+        "PK"
+      ],
+      "style": "carton",
+      "basis": "estimate",
+      "source": "https://www.dawn.com/news/amp/1856143",
+      "note": "Ambalajlı sütte karton tedarikçisinin yüksek payını gösterge olarak kullandık."
+    },
+    {
+      "regions": [
+        "BR"
+      ],
+      "style": "carton",
+      "basis": "estimate",
+      "source": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1187298/1/Anuario-leite-2026.pdf#page=78",
+      "note": "Embrapa sıvı sütte UHT’nin payını yaklaşık %90 veriyor. Karton seçimi tahmindir."
+    },
+    {
+      "regions": [
+        "ZA"
+      ],
+      "style": "carton",
+      "basis": "estimate",
+      "source": "https://milksa.co.za/sites/default/files/2025-08/2025%20June%20Retail%20sales%20-%20dairy%20%2B%20other%20products.pdf#page=4",
+      "note": "Milk SA verisinde uzun ömürlü süt hacmi daha büyük. Kutu seçimi tahmindir."
+    },
+    {
+      "regions": [
+        "MX"
+      ],
+      "style": "carton",
+      "basis": "estimate",
+      "source": "https://www.opportimes.com/industria/lala-domina-venta-de-envases-de-carton-para-leche/",
+      "note": "Lala’nın karton üretimi ve kullanımı ülke geneli için gösterge olarak alındı."
+    },
+    {
+      "regions": [
+        "HU"
+      ],
+      "style": "carton",
+      "basis": "estimate",
+      "source": "https://www.marketscreener.com/quote/stock/ELOPAK-ASA-123776297/news/Elopak-Tolle-re-launches-fresh-milk-in-Pure-Pak-cartons-47319088/",
+      "note": "Yerel süt üreticisinin karton serisi örnek alındı."
+    },
+    {
+      "regions": [
+        "KE"
+      ],
+      "style": "pouch",
+      "basis": "estimate",
+      "source": "https://manufacturingafrica.org/wp-content/uploads/2025/10/Kenya-Dairy-Market-Assessment.pdf#page=63",
+      "note": "Pazar raporunda poşet ve diğer türler birlikte var. Ülke geneli payı teyitsiz."
+    },
+    {
+      "regions": [
+        "NZ"
+      ],
+      "style": "bottle",
+      "basis": "estimate",
+      "source": "https://environment.govt.nz/assets/publications/Interim-regulatory-impact-statement-A-container-return-scheme-for-Aotearoa-New-Zealand.pdf#page=65",
+      "note": "Yeni Zelanda ambalaj raporunda geçen plastik süt şişeleri esas alındı."
+    },
+    {
+      "regions": [
+        "PL"
+      ],
+      "style": "carton",
+      "basis": "estimate",
+      "source": "https://hurtidetal.pl/article/art_id%2C575-60/polski-rynek-mleka-raport/",
+      "note": "Polonya için tarihsel Nielsen verisinde kutu önde. Güncel pay teyitsiz."
+    },
+    {
+      "regions": [
+        "SE"
+      ],
+      "style": "carton",
+      "basis": "estimate",
+      "source": "https://www.marketresearch.com/Euromonitor-International-v746/Dairy-Packaging-Sweden-46615961/",
+      "note": "İsveç süt ürünleri raporundaki karton örneği esas alındı."
+    },
+    {
+      "regions": [
+        "AT",
+        "BE",
+        "BG",
+        "CH",
+        "CZ",
+        "DK",
+        "EE",
+        "ES",
+        "FI",
+        "GR",
+        "HR",
+        "IT",
+        "LT",
+        "LV",
+        "NL",
+        "NO",
+        "PT",
+        "RO",
+        "SI",
+        "SK"
+      ],
+      "style": "carton",
+      "basis": "estimate",
+      "source": "https://eda.euromilk.org/wp-content/uploads/2025/02/PEFCR-DairyProducts_update_final.pdf#page=171",
+      "note": "Ülke verisi eksik. Avrupa süt sektörü raporundaki temsili bir litrelik süt kutusunu varsaydık."
+    },
+    {
+      "regions": [
+        "AR",
+        "BD",
+        "BO",
+        "EC",
+        "IR",
+        "NP",
+        "PE",
+        "PY",
+        "UA",
+        "UY"
+      ],
+      "style": "pouch",
+      "basis": "estimate",
+      "source": null,
+      "note": "Önceki bölgesel poşet tercihleri korundu. Karşılaştırmalı ülke payı henüz doğrulanmadı."
+    },
+    {
+      "regions": [
+        "RU"
+      ],
+      "style": "carton",
+      "basis": "estimate",
+      "source": "https://uscapital.ru/media/content_files/Lambumiz_prezentation_1_kv_2024.pdf#page=5",
+      "note": "Karton, film ve PET birlikte satılıyor. Kutu tercihi geçici."
+    }
   ],
   "fallback": "bottle",
   "region": "Locale.autoupdatingCurrent.region?.identifier",
@@ -50,13 +341,25 @@
     "openSettings",
     "becameActive",
     "currentLocaleDidChange",
-    "settingChanged"
+    "settingChanged",
+    "level1Committed",
+    "progressReset"
   ],
-  "resolution": "Explicit mode wins. For auto, use pouch for a listed region, otherwise bottle. Missing or unrecognized mode means auto. Never persist the resolved mode.",
+  "unlock": {
+    "requiresCompletedLevelID": 1,
+    "origin": "campaign",
+    "cost": 0,
+    "derivedFrom": "completedLevelIDs",
+    "preClear": "autoOnly",
+    "postClear": "keepCurrentUntilExplicitSelection",
+    "reset": "lockAndReturnToAuto"
+  },
+  "resolution": "Before the first campaign win, resolve auto only. After that win explicit selection wins. Auto uses the regional leader, or a documented provisional default if comparative data is missing. Never persist the resolved region.",
   "dataSources": [
     "deviceRegion",
     "localPreference",
-    "bundledPolicy"
+    "bundledPolicy",
+    "completedLevelIDs"
   ],
   "network": false,
   "location": false,
@@ -77,6 +380,8 @@
       84,
       56
     ],
+    "labelArtwork": false,
+    "confirmation": "besideIndex",
     "bottle": {
       "pourOrigin": [
         50,
@@ -90,6 +395,21 @@
         24.5
       ],
       "closure": "heatSeal"
+    },
+    "carton": {
+      "pourOrigin": [
+        23.3,
+        21.3
+      ],
+      "closure": "screwCap",
+      "window": [
+        10,
+        46,
+        80,
+        126
+      ],
+      "frontOpacity": 0.12,
+      "sideOpacity": 0.26
     }
   },
   "strings": {
@@ -115,6 +435,18 @@
         "Pouch",
         "Extra pouch",
         "Pouch sealed"
+      ]
+    },
+    "carton": {
+      "tr": [
+        "Kutu",
+        "Ek kutu",
+        "Kutu kapandı"
+      ],
+      "en": [
+        "Carton",
+        "Extra carton",
+        "Carton sealed"
       ]
     }
   }

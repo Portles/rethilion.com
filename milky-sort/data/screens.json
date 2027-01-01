@@ -94,6 +94,19 @@
         "Daha sonra"
       ],
       "art": "screens/S03-pouch.webp"
+    },
+    "carton": {
+      "title": "İlk sipariş",
+      "purpose": "Altı dokunuşla iki aromayı öğret.",
+      "lead": "Önce soldaki kutuyu seç. Sonra boş kutuya dokun.",
+      "commit": "Bölüm 1 rotası 1→3, 2→1, 2→3. Her adımda kaynak ve hedef okunur. Yardımı gizlemek hamleyi etkilemez.",
+      "edge": "Hatalı hedefte kaynak seçili kalır. İlk bölümde başarısızlık can harcamaz.",
+      "rows": [],
+      "labels": [
+        "Döküşü göster",
+        "Daha sonra"
+      ],
+      "art": "screens/S03-carton.webp"
     }
   },
   {
@@ -218,6 +231,19 @@
         "Eğitimi tekrarla"
       ],
       "art": "screens/S06-pouch.webp"
+    },
+    "carton": {
+      "title": "İlk döküş",
+      "purpose": "Döküşün sonucunu ve ikinci hamleyi göster.",
+      "lead": "Şimdi ortadaki çileği soldaki kutuya dök.",
+      "commit": "1→3 sonrası kutular [CC,VVCC,VV]. Sekiz hamle kalır. Eğitim son iki hamleyi oyuncuya yaptırır.",
+      "edge": "Bu tasarım bağlantısı iki adımı özetler. Uygulama otomatik çözüm veya atlama vermez.",
+      "rows": [],
+      "labels": [
+        "Son iki hamle",
+        "Eğitimi tekrarla"
+      ],
+      "art": "screens/S06-carton.webp"
     }
   },
   {
@@ -284,6 +310,27 @@
         "Özel sipariş"
       ],
       "art": "screens/S07-pouch.webp"
+    },
+    "carton": {
+      "title": "Bölüm 18",
+      "purpose": "Hedef, zorluk ve tur öncesi tercihi açıkla.",
+      "lead": "Dört aromayı ayrı ayrı kutulara doldur.",
+      "commit": "Başlatırken tek tur kimliği ayır. Seçilen eşyayı ve can yeterliliğini ilk geçerli döküşte tekrar denetle.",
+      "edge": "Tekrar dokunma ikinci tur oluşturmaz. Vazgeçme rezervasyonu serbest bırakır.",
+      "rows": [
+        "Normal · 15 hamle",
+        "Ek kutu   ×1    ·    Seçilmedi",
+        "İlk döküşe kadar vazgeçebilirsin."
+      ],
+      "labels": [
+        "Oyna",
+        "Geri",
+        "Can bitti",
+        "Ek kutu seç",
+        "Yetenek seç",
+        "Özel sipariş"
+      ],
+      "art": "screens/S07-carton.webp"
     }
   },
   {
@@ -340,6 +387,23 @@
         "Sıkışma"
       ],
       "art": "screens/S08-pouch.webp"
+    },
+    "carton": {
+      "title": "Bölüm 18",
+      "purpose": "Aroma işaretleriyle kaynak ve hedef seç.",
+      "lead": "Her kutuda tek aroma",
+      "commit": "Seçim geçicidir. Geçerli döküş, sayaç, varsa ek kutu tüketimi ve geri alma geçmişini birlikte kaydet.",
+      "edge": "Hızlı ikinci komutu reddet. Arka planda işlemi bir kez tamamlayıp kaydedilen kareye dön.",
+      "rows": [],
+      "labels": [
+        "Kutu 3’ü seç",
+        "Duraklat",
+        "İpucu",
+        "Hamle bitti",
+        "Zafer",
+        "Sıkışma"
+      ],
+      "art": "screens/S08-carton.webp"
     }
   },
   {
@@ -381,6 +445,20 @@
         "Hatalı hedef"
       ],
       "art": "screens/S09-pouch.webp"
+    },
+    "carton": {
+      "title": "Kutu seçildi",
+      "purpose": "Uyumlu hedefleri göster.",
+      "lead": "Nane · 2 ölçü. Boş bir kutu seç.",
+      "commit": "3 numara yükselir. 5 ve 6 numara uygundur. Aynı kaynağa dokunmak seçimi kaldırır.",
+      "edge": "Boş kaynağa veya kapalı kutuya dokunulursa açıklama oku, işlem yazma.",
+      "rows": [],
+      "labels": [
+        "5’e dök",
+        "Seçimi kaldır",
+        "Hatalı hedef"
+      ],
+      "art": "screens/S09-carton.webp"
     }
   },
   {
@@ -422,6 +500,20 @@
         "Duraklat"
       ],
       "art": "screens/S10-pouch.webp"
+    },
+    "carton": {
+      "title": "Döküş tamam",
+      "purpose": "İki ölçünün tek hamle olduğunu göster.",
+      "lead": "İki ölçü nane aktarıldı.",
+      "commit": "3→5 sonucunda CM ve NN kalır. 14 hamle. Geri al son döküşü ve hamleyi iade eder, ücretsiz hak turda bir, İkinci şans ile iki.",
+      "edge": "Geçmiş boşalsa da ilk döküş ve kutu tüketimi kalıcıdır. Eşya iadesi veya ikinci ödül üretme. Hak bitince kontrolü devre dışı bırak.",
+      "rows": [],
+      "labels": [
+        "Geri al",
+        "Bölümü bitir",
+        "Duraklat"
+      ],
+      "art": "screens/S10-carton.webp"
     }
   },
   {
@@ -464,6 +556,22 @@
         "Vazgeç"
       ],
       "art": "screens/S11-pouch.webp"
+    },
+    "carton": {
+      "title": "İpucu",
+      "purpose": "Çözülebilir bir hamle göster.",
+      "lead": "Naneleri bir araya getirelim.",
+      "commit": "Geçerli pano sürümüne bağlı çözümün ilk hamlesini göster. İlk hak ücretsiz. Keskin göz etkinse ikinci hak da ücretsiz. Sonra envanterden onayla.",
+      "edge": "Arama süre aşımı, iptal veya eski sürümde ipucu eksilmez. Çıkmaz kesinleşirse S16.",
+      "rows": [
+        "3 → 5    ·    İki ölçü nane",
+        "İlk ipucu ücretsiz."
+      ],
+      "labels": [
+        "Göster",
+        "Vazgeç"
+      ],
+      "art": "screens/S11-carton.webp"
     }
   },
   {
@@ -573,6 +681,29 @@
         "360. zafer"
       ],
       "art": "screens/S13-pouch.webp"
+    },
+    "carton": {
+      "title": "Sipariş hazır!",
+      "purpose": "Kazanımı göster ve sıradaki hedefi öner.",
+      "lead": "Bütün kutular hazır!",
+      "commit": "Örnek normal tur ödülü. İlk zaferi ve ilgili defter kayıtlarını tek işlemde yaz. Son hamlede zafer önceliklidir.",
+      "edge": "Eğitimde seri satırı gizlidir. Kapatmak yazılmış ödülü silmez, yeniden göstermek tekrarlamaz.",
+      "rows": [
+        "+1 yıldız     ·     +50 altın",
+        "Mili     18 / 20",
+        "Seri   3 / 3     ·     +30 altın"
+      ],
+      "labels": [
+        "Mandıraya dön",
+        "Görev yap",
+        "Seriyi gör",
+        "Son bölüm",
+        "Mili büyüdü",
+        "Yeni eşya",
+        "180. zafer",
+        "360. zafer"
+      ],
+      "art": "screens/S13-carton.webp"
     }
   },
   {
@@ -626,6 +757,24 @@
         "Geri alma hakkı"
       ],
       "art": "screens/S14-pouch.webp"
+    },
+    "carton": {
+      "title": "Hamlen bitti",
+      "purpose": "Ücret ve ücretsiz vazgeçme yolunu yan yana sun.",
+      "lead": "Aynı kutularla devam et.",
+      "commit": "Sadece çözülebilir uzatmada ve kullanılmadıysa sun. 300 altın ve +5 hamle aynı işlemde.",
+      "edge": "Yetersiz bakiye otomatik satın alma başlatmaz. İkinci bitiş veya çözümsüzlük S15/S16.",
+      "rows": [
+        "+5 hamle     ·     300 altın",
+        "Bu turda bir kez kullanılabilir."
+      ],
+      "labels": [
+        "300 altın harca",
+        "Vazgeç",
+        "Bakiye eksik",
+        "Geri alma hakkı"
+      ],
+      "art": "screens/S14-carton.webp"
     }
   },
   {
@@ -692,6 +841,21 @@
         "Çıkışı incele"
       ],
       "art": "screens/S16-pouch.webp"
+    },
+    "carton": {
+      "title": "Yol kapandı",
+      "purpose": "Çözümsüz panoda işe yaramayan ek hamle satma.",
+      "lead": "Kutuları bu sırayla ayıramıyoruz.",
+      "commit": "Yasal ilerleme yok veya eksiksiz arama ile çözüm yok. Ücretsiz hak varsa geri alma öner.",
+      "edge": "Süre aşımında çıkmaz ilan etme. Geri alma kullanılamıyorsa sebebini belirt.",
+      "rows": [
+        "Geri alma hakkın varsa son döküşü geri alabilirsin."
+      ],
+      "labels": [
+        "Geri al",
+        "Çıkışı incele"
+      ],
+      "art": "screens/S16-carton.webp"
     }
   },
   {
@@ -734,6 +898,22 @@
         "Mandıraya dön"
       ],
       "art": "screens/S18-pouch.webp"
+    },
+    "carton": {
+      "title": "Yeni deneme",
+      "purpose": "Kayıp sonrasında yerel bakiyeyi açıkla.",
+      "lead": "4 / 5 canın kaldı.",
+      "commit": "Eski denemeyi sonlandır. Yeni denemede yeni kimlik ve ilk pano gerekir.",
+      "edge": "Can yoksa S17. Sonuç yeniden okunursa tekrar can düşmez.",
+      "rows": [
+        "Bölüm 18   ·   Yeni bir başlangıç",
+        "Aynı kutular, 15 hamle."
+      ],
+      "labels": [
+        "Tekrar dene",
+        "Mandıraya dön"
+      ],
+      "art": "screens/S18-carton.webp"
     }
   },
   {
@@ -776,6 +956,22 @@
         "Seçimi kaldır"
       ],
       "art": "screens/S51-pouch.webp"
+    },
+    "carton": {
+      "title": "Ek kutu seçildi",
+      "purpose": "Tur öncesi seçimi harcamadan önizle.",
+      "lead": "Bir boş kutu daha kullan.",
+      "commit": "Stok varsa +1 boş kap ekle. Panoda kap sayısını onla sınırla.",
+      "edge": "İlk döküşe kadar bırakma ücretsiz. Stok değişirse seçimi kaldır ve yeniden onay al.",
+      "rows": [
+        "Bölüm 18    ·    7 kutu",
+        "İlk döküşte 1 adet kullanılır."
+      ],
+      "labels": [
+        "Kutuyla başla",
+        "Seçimi kaldır"
+      ],
+      "art": "screens/S51-carton.webp"
     }
   },
   {
@@ -812,6 +1008,19 @@
         "Seçimi kaldır"
       ],
       "art": "screens/S52-pouch.webp"
+    },
+    "carton": {
+      "title": "Hedef dolu",
+      "purpose": "Geçersiz hedefin nedenini bildir.",
+      "lead": "1 dolu. Boş bir kutu seç.",
+      "commit": "Sayaç 15, üçüncü kutu seçili. Başka aroma varsa hedef doluluğundan sonra bunu denetle.",
+      "edge": "Sarsıntı kapalıysa metin ve sabit çerçeve kullan. Yanlış hedef hiçbir hakkı azaltmaz.",
+      "rows": [],
+      "labels": [
+        "Başka hedef",
+        "Seçimi kaldır"
+      ],
+      "art": "screens/S52-carton.webp"
     }
   },
   {
@@ -848,6 +1057,19 @@
         "Mola"
       ],
       "art": "screens/S53-pouch.webp"
+    },
+    "carton": {
+      "title": "Ek kutulu tur",
+      "purpose": "Yedinci kabı da erişilebilir göster.",
+      "lead": "Ek kutun sağ altta.",
+      "commit": "Kaynağın ilk geçerli döküşü rezervasyonu tüketir. Diğer bütün pano kuralları aynıdır.",
+      "edge": "Kayıt yazılamazsa döküşü ve harcamayı geri çevir.",
+      "rows": [],
+      "labels": [
+        "Döküşleri bitir",
+        "Mola"
+      ],
+      "art": "screens/S53-carton.webp"
     }
   },
   {
@@ -954,6 +1176,23 @@
         "Son alan"
       ],
       "art": "screens/S21-pouch.webp"
+    },
+    "carton": {
+      "title": "Alan tamam!",
+      "purpose": "Son görevle sandığı ve yeni alanı aç.",
+      "lead": "Nane Serası seni bekliyor.",
+      "commit": "Son görev, sandık ve alan kilidi tek kalıcı işlem. Ödül sabit ve önceden görünür.",
+      "edge": "30. alanda yeni alan vaadi yerine tamamlandı yaz. Atlanan animasyon ödülü engellemez.",
+      "rows": [
+        "+200 altın     ·     +1 ek kutu",
+        "5 / 5 görev tamamlandı"
+      ],
+      "labels": [
+        "Yeni alanı gör",
+        "Mandıraya dön",
+        "Son alan"
+      ],
+      "art": "screens/S21-carton.webp"
     }
   },
   {
@@ -1078,7 +1317,7 @@
     "rows": [
       "Aroma şekilleri      Açık",
       "Hareketi azalt      Sistem",
-      "Büyük etiketler      Açık"
+      "Büyük yazılar      Açık"
     ],
     "actions": [
       {
@@ -1103,13 +1342,30 @@
       "rows": [
         "Aroma şekilleri      Açık",
         "Hareketi azalt      Sistem",
-        "Büyük etiketler      Açık"
+        "Büyük yazılar      Açık"
       ],
       "labels": [
         "Önizle",
         "Kaydet"
       ],
       "art": "screens/S49-pouch.webp"
+    },
+    "carton": {
+      "title": "Erişilebilirlik",
+      "purpose": "Renk, hareket ve ses alternatiflerini sun.",
+      "lead": "Kutular sana uyum sağlasın.",
+      "commit": "Her katmana benzersiz şekil. Sistem hareket azaltmayı zorunlu alt sınır kabul et.",
+      "edge": "Yüksek yazı boyutunda alt sayfaya veya kaydırmaya geç. Ses kapalıyken metin görünür.",
+      "rows": [
+        "Aroma şekilleri      Açık",
+        "Hareketi azalt      Sistem",
+        "Büyük yazılar      Açık"
+      ],
+      "labels": [
+        "Önizle",
+        "Kaydet"
+      ],
+      "art": "screens/S49-carton.webp"
     }
   },
   {
@@ -1152,7 +1408,8 @@
     "lead": "İki şişe de hazır.",
     "rows": [
       "+1 yıldız     ·     +50 altın",
-      "Mili için papatya açıldı."
+      "Mili için papatya açıldı.",
+      "Artık üç ambalajı da seçebilirsin."
     ],
     "actions": [
       {
@@ -1160,11 +1417,15 @@
         "target": "S05"
       },
       {
+        "label": "Ambalajları gör",
+        "target": "S98"
+      },
+      {
         "label": "Mili’ye tak",
         "target": "S31"
       }
     ],
-    "commit": "Temiz kurulumda ilk galibiyet sonrası 550 altın ve 1 yıldız. Sıfırlama sonrası bir yıldız ver, daha önce kazanılan altını ve ödül satırını tekrarlama. Seri görünmez. Papatya otomatik olarak dolaba eklenir. S05 tasarımı bölüm 18 için örnektir.",
+    "commit": "Bölüm 1 zaferini kaydet, başka iki ambalajı ücretsiz aç. İlk açılışı tekrar gösterme. Temiz kurulumda ilk galibiyet sonrası 550 altın ve 1 yıldız. Sıfırlama sonrası bir yıldız ver, daha önce kazanılan altını ve ödül satırını tekrarlama. Seri görünmez. Papatya otomatik olarak dolaba eklenir. S05 tasarımı bölüm 18 için örnektir.",
     "edge": "Kapanıp açılırsa aynı bölümü tekrar ödüllendirme. İlk görev düğmesi bölüm 2 açıldığında görünür.",
     "layout": "sheet",
     "art": "screens/S68.webp",
@@ -1172,17 +1433,37 @@
       "title": "İlk siparişin!",
       "purpose": "İlk galibiyeti yeni ödül ve görev hedefiyle bağla.",
       "lead": "İki poşet de hazır.",
-      "commit": "Temiz kurulumda ilk galibiyet sonrası 550 altın ve 1 yıldız. Sıfırlama sonrası bir yıldız ver, daha önce kazanılan altını ve ödül satırını tekrarlama. Seri görünmez. Papatya otomatik olarak dolaba eklenir. S05 tasarımı bölüm 18 için örnektir.",
+      "commit": "Bölüm 1 zaferini kaydet, başka iki ambalajı ücretsiz aç. İlk açılışı tekrar gösterme. Temiz kurulumda ilk galibiyet sonrası 550 altın ve 1 yıldız. Sıfırlama sonrası bir yıldız ver, daha önce kazanılan altını ve ödül satırını tekrarlama. Seri görünmez. Papatya otomatik olarak dolaba eklenir. S05 tasarımı bölüm 18 için örnektir.",
       "edge": "Kapanıp açılırsa aynı bölümü tekrar ödüllendirme. İlk görev düğmesi bölüm 2 açıldığında görünür.",
       "rows": [
         "+1 yıldız     ·     +50 altın",
-        "Mili için papatya açıldı."
+        "Mili için papatya açıldı.",
+        "Artık üç ambalajı da seçebilirsin."
       ],
       "labels": [
         "Mandıraya dön",
+        "Ambalajları gör",
         "Mili’ye tak"
       ],
       "art": "screens/S68-pouch.webp"
+    },
+    "carton": {
+      "title": "İlk siparişin!",
+      "purpose": "İlk galibiyeti yeni ödül ve görev hedefiyle bağla.",
+      "lead": "İki kutu da hazır.",
+      "commit": "Bölüm 1 zaferini kaydet, başka iki ambalajı ücretsiz aç. İlk açılışı tekrar gösterme. Temiz kurulumda ilk galibiyet sonrası 550 altın ve 1 yıldız. Sıfırlama sonrası bir yıldız ver, daha önce kazanılan altını ve ödül satırını tekrarlama. Seri görünmez. Papatya otomatik olarak dolaba eklenir. S05 tasarımı bölüm 18 için örnektir.",
+      "edge": "Kapanıp açılırsa aynı bölümü tekrar ödüllendirme. İlk görev düğmesi bölüm 2 açıldığında görünür.",
+      "rows": [
+        "+1 yıldız     ·     +50 altın",
+        "Mili için papatya açıldı.",
+        "Artık üç ambalajı da seçebilirsin."
+      ],
+      "labels": [
+        "Mandıraya dön",
+        "Ambalajları gör",
+        "Mili’ye tak"
+      ],
+      "art": "screens/S68-carton.webp"
     }
   },
   {
@@ -1225,6 +1506,20 @@
         "Hazırlık"
       ],
       "art": "screens/S69-pouch.webp"
+    },
+    "carton": {
+      "title": "Özel sipariş",
+      "purpose": "İlk kapak için doğru aromayı vurgula.",
+      "lead": "Önce çileği kapat.  +25 altın",
+      "commit": "Beşinci bölümde çilek rozeti ilk kapak anına kadar görünür. Doğru kapakta onay, farklı kapakta nötr durum göster.",
+      "edge": "Yanlış sırada ilk kez bitiren de 75 altın, seri, yıldız ve ilk tarifi kazanır.",
+      "rows": [],
+      "labels": [
+        "Normal bölüm sonucu",
+        "Mola",
+        "Hazırlık"
+      ],
+      "art": "screens/S69-carton.webp"
     }
   },
   {
@@ -1334,6 +1629,23 @@
         "Hedeflere dön"
       ],
       "art": "screens/S25-pouch.webp"
+    },
+    "carton": {
+      "title": "Teslimat yolu",
+      "purpose": "İlk zaferleri küçük yerel ödüllere bağla.",
+      "lead": "17 / 20 teslimat",
+      "commit": "Her yirmilik grupta 5, 10 ve 20. ilk geçişte hak yaz. Hedef ilerlemesi kalıcı.",
+      "edge": "Tekrarda ikinci hak yok. Bekleyen ödül bir sonraki gruba taşınır.",
+      "rows": [
+        "5 bölüm    1 ipucu",
+        "10 bölüm    100 altın",
+        "20 bölüm    1 ek kutu"
+      ],
+      "labels": [
+        "Ödüllerim",
+        "Hedeflere dön"
+      ],
+      "art": "screens/S25-carton.webp"
     }
   },
   {
@@ -2745,6 +3057,20 @@
         "Bırak"
       ],
       "art": "screens/S75-pouch.webp"
+    },
+    "carton": {
+      "title": "Ustalık · Bölüm 3",
+      "purpose": "Çevrimdışı rekorda eşit koşullu panoyu göster.",
+      "lead": "Yardımsız oyna · Can harcanmaz",
+      "commit": "NVNC, VVCN, CVCN ve iki boş kap. 16 hamlede başla. 10 döküş ve 6 kalan hamle 160 puan getirir. Bitişte yalnız daha yüksek yerel sonucu yaz.",
+      "edge": "Yeniden açılışta aynı tur ve pano. Bırakma ya da kayıp, canı ve kişisel en iyiyi değiştirmez. Yardım, ek hamle ve ücretli devam yok.",
+      "rows": [],
+      "labels": [
+        "Yeni rekor",
+        "Eski rekor korundu",
+        "Bırak"
+      ],
+      "art": "screens/S75-carton.webp"
     }
   },
   {
@@ -3328,13 +3654,14 @@
     "id": "S95",
     "group": "Ayarlar",
     "title": "Süt ambalajı",
-    "purpose": "Süt şişesini veya plastik süt poşetini seç. Otomatik mod iPhone bölgesini izler.",
+    "purpose": "İlk bölümde bölgenin ambalajıyla oyna. Kazanınca şişe, poşet ve kutu arasında seçim yap.",
     "illustration": "bottle",
-    "lead": "Sütünü nasıl sıralamak istersin?",
+    "lead": "Süt ambalajını seç",
     "rows": [
       "Otomatik",
       "Süt şişesi",
-      "Süt poşeti"
+      "Süt poşeti",
+      "Kutu süt"
     ],
     "actions": [
       {
@@ -3347,19 +3674,29 @@
         "exampleOnly": true
       },
       {
+        "label": "Kutu örneği",
+        "target": "S97",
+        "exampleOnly": true
+      },
+      {
         "label": "Panoya bak",
         "target": "S08",
         "exampleOnly": true
       }
     ],
-    "commit": "Seçimi bu cihazda sakla. Elle seçim bölgeden önceliklidir. Otomatik modda bölge bilinmiyorsa şişeyi göster. Her iki görünüm de ücretsizdir.",
-    "edge": "Geri dönmek mevcut tercihi korur. Yazma başarısızsa son kayıtlı seçime dön ve yeniden deneme sun. Açık turu değiştirme.",
+    "commit": "İlk zafer kaydedilene kadar bölgesel görünümü kullan. Sonrasında seçimi cihazda sakla. Elle seçim bölgeden önceliklidir. Önizleme örnekleri kilit açmaz.",
+    "edge": "Geri dönmek tercihi korur. Yazma başarısızsa son kayıtlı seçime dön ve yeniden deneme sun. Açık turu değiştirme.",
     "layout": "packaging",
     "art": "screens/S95.webp",
     "options": {
+      "locked-bottle": "screens/S95-locked-bottle.webp",
+      "locked-pouch": "screens/S95-locked-pouch.webp",
+      "locked-carton": "screens/S95-locked-carton.webp",
       "auto-pouch": "screens/S95-auto-pouch.webp",
+      "auto-carton": "screens/S95-auto-carton.webp",
       "bottle": "screens/S95-bottle.webp",
-      "pouch": "screens/S95-pouch.webp"
+      "pouch": "screens/S95-pouch.webp",
+      "carton": "screens/S95-carton.webp"
     }
   },
   {
@@ -3387,5 +3724,58 @@
     "layout": "board",
     "art": "screens/S96.webp",
     "fixedStyle": "pouch"
+  },
+  {
+    "id": "S97",
+    "group": "Siparişler",
+    "title": "Kutu sütle ilk sipariş",
+    "purpose": "Kutunun saydam gövdesinde dört katmanı ve numaranın yanındaki onay işaretini gör.",
+    "illustration": "crate",
+    "lead": "Çilek hazır! Vanilyaları birleştir.",
+    "rows": [],
+    "actions": [
+      {
+        "label": "Ambalajı seç",
+        "target": "S95"
+      },
+      {
+        "label": "Sipariş hazır",
+        "target": "S68",
+        "exampleOnly": true,
+        "previewStyle": "carton"
+      }
+    ],
+    "commit": "1→3 ve 2→1 sonrasında ilk kutunun kapağı kapanır. Son hamle 2→3.",
+    "edge": "Bu tasarım örneği tercih kaydetmez, ilerleme veya kilit açma işlemi yapmaz.",
+    "layout": "board",
+    "art": "screens/S97.webp",
+    "fixedStyle": "carton"
+  },
+  {
+    "id": "S98",
+    "group": "Ayarlar",
+    "title": "Ambalajlar açıldı!",
+    "purpose": "İlk sipariş sonrası ücretsiz seçenekleri göster.",
+    "illustration": "star",
+    "lead": "Artık üç ambalaj da senin!",
+    "rows": [
+      "Süt şişesi",
+      "Süt poşeti",
+      "Kutu süt"
+    ],
+    "actions": [
+      {
+        "label": "Ambalajı seç",
+        "target": "S95"
+      },
+      {
+        "label": "Şimdi değil",
+        "target": "S05"
+      }
+    ],
+    "commit": "Bölüm 1 ilk kez kazanıldığında S68 kartından erişilir. Bölgeye göre gelen ambalaj seçili kalır. S95’te değiştirilebilir.",
+    "edge": "İptal tercihi değiştirmez, kilitleri kapatmaz ve ödülü yinelemez. Bu ekranı galeriden açmak bölüm kazanmak sayılmaz.",
+    "layout": "unlocked",
+    "art": "screens/S98.webp"
   }
 ]
