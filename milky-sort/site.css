@@ -48,8 +48,8 @@ article{max-width:825px;overflow-wrap:anywhere;line-height:1.72}article h1,.page
 .milk-modes button[aria-pressed=true]{background:#126460;color:white;box-shadow:0 2px 3px #19395922}
 .milk-controls output,.milk-controls small{display:block;margin:7px 0 0;line-height:1.32}
 .milk-controls small{font-weight:650;font-size:13px}
-.try-region{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:10px 0 4px}
-.try-region select{overflow:hidden;text-overflow:ellipsis;border:1px solid #92bcbf;border-radius:12px;padding:6px 8px;min-width:0;max-width:62%;background:white;min-height:44px;height:44px;font-size:16px}
+.try-region{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;text-align:left;margin:10px 0 4px}
+.try-region select{overflow:hidden;text-overflow:ellipsis;border:1px solid #92bcbf;border-radius:12px;padding:6px 8px;min-width:0;width:100%;background:white;min-height:44px;height:44px;font-size:16px}
 .flask{width:100%;max-width:71px;min-width:0}
 .flask svg{display:block;width:100%;filter:drop-shadow(0 4px 2px #07163366)}
 .flask.lit svg{filter:drop-shadow(0 0 4px #ffd940aa)}
