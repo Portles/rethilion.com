@@ -1,0 +1,170 @@
+[
+  {
+    "id": "G01",
+    "area": "Ürün",
+    "criterion": "Ad, marka, görsel, ses, font ve lisans hakları için araştırma ve kaynak kaydı oluştur. Rakip adlarını metadata içine ekleme.",
+    "status": "pending",
+    "evidence": null
+  },
+  {
+    "id": "G02",
+    "area": "Hesap",
+    "criterion": "Geliştirici üyeliği, takım erişimi, sözleşmeler, ücretli uygulama anlaşması, banka, vergi ve pazar bazlı tacir durumunu doğrula.",
+    "status": "pending",
+    "evidence": null
+  },
+  {
+    "id": "G03",
+    "area": "Kimlik",
+    "criterion": "Uygun Bundle ID, SKU, pazarlama sürümü ve artan derleme numarasını kaydet. Uygulama adı müsaitliğini App Store Connect içinde sınayıp karar kaydı tut.",
+    "status": "pending",
+    "evidence": null
+  },
+  {
+    "id": "G04",
+    "area": "Hedef",
+    "criterion": "iPhone cihaz ailesi, dikey yön, asgari iOS sürümü, entitlements, Apple ile Giriş ve imza profilini karşılaştır.",
+    "status": "pending",
+    "evidence": null
+  },
+  {
+    "id": "G05",
+    "area": "Dağıtım",
+    "criterion": "iPad uyumluluk sunumu dahil gerçek davranışı dene. Mac ve Vision Pro kullanılabilirliğini kontrol et. Bölge, baz fiyat ve çıkış tercihini onayla.",
+    "status": "pending",
+    "evidence": null
+  },
+  {
+    "id": "G06",
+    "area": "SDK",
+    "criterion": "O gün izin verilen Xcode ve iOS SDK ikilisini Apple’ın Upcoming Requirements sayfasıyla karşılaştır. Yerel 27.2 kurulumu yayıma uygunluğu tek başına kanıtlamaz.",
+    "status": "pending",
+    "evidence": null
+  },
+  {
+    "id": "G07",
+    "area": "İçerik",
+    "criterion": "Her bölümün çözümü, seri, sipariş ve görev maliyeti aynı sürüme ait olmalı. Güçlendiricisiz tamamlama, tekrar ve son bölüm davranışlarını sınayarak kanıtla.",
+    "status": "pending",
+    "evidence": null
+  },
+  {
+    "id": "G08",
+    "area": "Yerelleştirme",
+    "criterion": "String Catalog, çoğul kuralları, sayı, fiyat, saat, ses ve ekran okuyucu metinlerini Türkçe ve İngilizceyle kontrol et. Eksik anahtar bırakma.",
+    "status": "pending",
+    "evidence": null
+  },
+  {
+    "id": "G09",
+    "area": "Sanat",
+    "criterion": "İkon kaynaklarını, açık ve koyu görünümü, ekran oranlarını, cam kenarlarını, cihaz belleği ve enerji tüketimini son yapıda denetle.",
+    "status": "pending",
+    "evidence": null
+  },
+  {
+    "id": "G10",
+    "area": "Ağ",
+    "criterion": "Üretim alanı ve hizmetler çalışır olmalı. Sürüm uyuşmazlığı, kesinti, sunucu yedeği, geri alma, yük ve alarmlar için tatbikat yap.",
+    "status": "pending",
+    "evidence": null
+  },
+  {
+    "id": "G11",
+    "area": "Gizlilik",
+    "criterion": "Gerçek veri envanteri, SDK beyanları, zorunlu sebep API’leri, izin metinleri, saklama, kullanıcı hakları ve uluslararası aktarımları onaylat.",
+    "status": "pending",
+    "evidence": null
+  },
+  {
+    "id": "G12",
+    "area": "Belgeler",
+    "criterion": "Destek, gizlilik, tercihler, koşullar, yaş ve erişilebilirlik metinlerini son sürümle eşleştir. Taslak ibaresini yalnız doğrulamadan sonra kaldır. Uygulama ve web içindeki bağlantıları bağımsız cihazda aç.",
+    "status": "pending",
+    "evidence": null
+  },
+  {
+    "id": "G13",
+    "area": "Yaş",
+    "criterion": "Apple anketinde yarışmalar, kullanıcı etkileşimi, hazır iletiler, kullanıcı içeriği, kontroller ve erişilebilen web içeriğini gerçek sürüme göre cevapla. Bölgesel sonuçları kontrol et.",
+    "status": "pending",
+    "evidence": null
+  },
+  {
+    "id": "G14",
+    "area": "Güvenlik",
+    "criterion": "İstenmeyen ileti engeli, rapor kuyruğu, destek sorumlusu, kod kısıtları, silme, veri dışa aktarma ve yeniden giriş akışını iki hesapla doğrula.",
+    "status": "pending",
+    "evidence": null
+  },
+  {
+    "id": "G15",
+    "area": "Ticaret",
+    "criterion": "İki ürünün kimlik, tür, yerel başlık, açıklama, vergi kategorisi, satış ülkesi, fiyatı ve inceleme görselini doğrula. İlk ürünleri ilk sürümle ilişkilendir.",
+    "status": "pending",
+    "evidence": null
+  },
+  {
+    "id": "G16",
+    "area": "Sandbox",
+    "criterion": "Her ürün için satın alma, iptal, onay bekleme, kopuş, yeniden başlatma ve iade kayıtlarını tek işlem defteriyle karşılaştır.",
+    "status": "pending",
+    "evidence": null
+  },
+  {
+    "id": "G17",
+    "area": "Erişilebilirlik",
+    "criterion": "Sesli erişim, VoiceOver, hareket azaltma, kontrast, dokunma ve büyük yazıyı cihazda tamamla. Yalnız test edilmiş erişilebilirlik özelliklerini beyan et.",
+    "status": "pending",
+    "evidence": null
+  },
+  {
+    "id": "G18",
+    "area": "Uyum",
+    "criterion": "Şifreleme kullanımı ve dağıtım bölgelerine göre ihracat sorularını gerçek ikiliyle değerlendir. Üçüncü taraf içerik hakları ve bölgesel izin belgelerini gerekiyorsa sağla.",
+    "status": "pending",
+    "evidence": null
+  },
+  {
+    "id": "G19",
+    "area": "Kalite",
+    "criterion": "Q01–Q40 matrisinin her satırına yapı, cihaz, işletim sistemi, tarih, sonuç ve kanıt ekle. Kritik sorun kalmadığını doğrula.",
+    "status": "pending",
+    "evidence": null
+  },
+  {
+    "id": "G20",
+    "area": "Arşiv öncesi",
+    "criterion": "Sürüm yapılandırması, üretim adresleri, imza, simgeler, semboller, gizli veri taraması, çökme raporu ve dağıtım doğrulamasını tamamla. Burada yükleme yetkisi yok.",
+    "status": "pending",
+    "evidence": null
+  },
+  {
+    "id": "G21",
+    "area": "Beta",
+    "criterion": "Daha sonra yetkili yüklenen yapıda işleme durumunu, TestFlight iç ve gerekiyorsa dış beta incelemesini, deneme talimatını ve hata geri bildirimini kontrol et.",
+    "status": "pending",
+    "evidence": null
+  },
+  {
+    "id": "G22",
+    "area": "Mağaza",
+    "criterion": "TR ve EN isim, alt başlık, açıklama, anahtar sözcükler, tanıtım, gizlilik, destek ve pazarlama URL’lerini gir. Gerçek yapıdan alınmış altışar kare ekle.",
+    "status": "pending",
+    "evidence": null
+  },
+  {
+    "id": "G23",
+    "area": "İnceleme",
+    "criterion": "Geri dönüş kişisi ve telefonunu yalnız özel alana gir. Hesap gerektiren tüm özellikler için Apple’ın erişebildiği test hesabı veya kabul edilen tam işlevli demo yolu hazırla. İnceleme ekibine eşikleri ve satın alma yollarını açıkla.",
+    "status": "pending",
+    "evidence": null
+  },
+  {
+    "id": "G24",
+    "area": "Son kapı",
+    "criterion": "Doğru işlenmiş yapı, ürünler, yaş, fiyat, gizlilik ve içerik hakkı cevaplarını tekrar oku. Açık hata ve eksik alan yoksa imzalı onay kaydı al. İnceleme gönderimini başlatmadan dur.",
+    "status": "pending",
+    "evidence": null
+  }
+]

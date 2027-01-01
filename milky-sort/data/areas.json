@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "title": "Çilek Mandırası",
+    "tasks": [
+      {
+        "id": "A1.1",
+        "title": "Taş yolu döşe",
+        "stars": 2
+      },
+      {
+        "id": "A1.2",
+        "title": "Kapıyı boya",
+        "stars": 3
+      },
+      {
+        "id": "A1.3",
+        "title": "Tenteyi aç",
+        "stars": 4
+      },
+      {
+        "id": "A1.4",
+        "title": "Çilekleri dik",
+        "stars": 5
+      },
+      {
+        "id": "A1.5",
+        "title": "Şişe kulesini kur",
+        "stars": 6
+      }
+    ],
+    "reward": {
+      "coins": 200,
+      "bottle": 1
+    }
+  },
+  {
+    "id": 2,
+    "title": "Nane Serası",
+    "tasks": [
+      {
+        "id": "A2.1",
+        "title": "Saksıları diz",
+        "stars": 2
+      },
+      {
+        "id": "A2.2",
+        "title": "Sulamayı kur",
+        "stars": 3
+      },
+      {
+        "id": "A2.3",
+        "title": "Camları tak",
+        "stars": 4
+      },
+      {
+        "id": "A2.4",
+        "title": "Naneyi dik",
+        "stars": 5
+      },
+      {
+        "id": "A2.5",
+        "title": "Serayı ışıklandır",
+        "stars": 6
+      }
+    ],
+    "reward": {
+      "coins": 200,
+      "bottle": 1
+    }
+  },
+  {
+    "id": 3,
+    "title": "Vanilya İskelesi",
+    "tasks": [
+      {
+        "id": "A3.1",
+        "title": "Kazıkları çak",
+        "stars": 2
+      },
+      {
+        "id": "A3.2",
+        "title": "İskeleyi döşe",
+        "stars": 3
+      },
+      {
+        "id": "A3.3",
+        "title": "Feneri yak",
+        "stars": 4
+      },
+      {
+        "id": "A3.4",
+        "title": "Sandalları bağla",
+        "stars": 5
+      },
+      {
+        "id": "A3.5",
+        "title": "Satış tezgâhını aç",
+        "stars": 6
+      }
+    ],
+    "reward": {
+      "coins": 200,
+      "bottle": 1
+    }
+  },
+  {
+    "id": 4,
+    "title": "Kakao Değirmeni",
+    "tasks": [
+      {
+        "id": "A4.1",
+        "title": "Dereye set kur",
+        "stars": 2
+      },
+      {
+        "id": "A4.2",
+        "title": "Çarkı tak",
+        "stars": 3
+      },
+      {
+        "id": "A4.3",
+        "title": "Çuvalları getir",
+        "stars": 4
+      },
+      {
+        "id": "A4.4",
+        "title": "Kazanı ısıt",
+        "stars": 5
+      },
+      {
+        "id": "A4.5",
+        "title": "İlk kakaoyu öğüt",
+        "stars": 6
+      }
+    ],
+    "reward": {
+      "coins": 200,
+      "bottle": 1
+    }
+  },
+  {
+    "id": 5,
+    "title": "Yaban Mersini Yaylası",
+    "tasks": [
+      {
+        "id": "A5.1",
+        "title": "Patikayı aç",
+        "stars": 2
+      },
+      {
+        "id": "A5.2",
+        "title": "Çitleri kur",
+        "stars": 3
+      },
+      {
+        "id": "A5.3",
+        "title": "Çalıları ek",
+        "stars": 4
+      },
+      {
+        "id": "A5.4",
+        "title": "Sepetleri doldur",
+        "stars": 5
+      },
+      {
+        "id": "A5.5",
+        "title": "Teleferiği çalıştır",
+        "stars": 6
+      }
+    ],
+    "reward": {
+      "coins": 200,
+      "bottle": 1
+    }
+  },
+  {
+    "id": 6,
+    "title": "Süt Bayramı",
+    "tasks": [
+      {
+        "id": "A6.1",
+        "title": "Meydanı süpür",
+        "stars": 2
+      },
+      {
+        "id": "A6.2",
+        "title": "Stantları kur",
+        "stars": 3
+      },
+      {
+        "id": "A6.3",
+        "title": "Flamaları as",
+        "stars": 4
+      },
+      {
+        "id": "A6.4",
+        "title": "Sahneyi aç",
+        "stars": 5
+      },
+      {
+        "id": "A6.5",
+        "title": "Işıkları yak",
+        "stars": 6
+      }
+    ],
+    "reward": {
+      "coins": 200,
+      "bottle": 1
+    }
+  }
+]

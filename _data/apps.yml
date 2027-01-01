@@ -86,3 +86,15 @@
   support: MMSupport.html
   privacy: MMPrivacyPolicy.html
   terms: MMTermsNConditions.html
+- name: Milky Sort
+  icon: milky-sort.webp
+  summary: iPhone puzzle · Design preview
+  website: milky-sort/
+  guide: milky-sort/guide.html
+  support: milky-sort/support.html
+  privacy: milky-sort/privacy.html
+  choices: milky-sort/privacy-choices.html
+  age: milky-sort/age-suitability.html
+  accessibility: milky-sort/accessibility.html
+  terms: milky-sort/terms.html
+  email: info@rethilion.com

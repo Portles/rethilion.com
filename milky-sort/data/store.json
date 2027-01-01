@@ -1,0 +1,55 @@
+{
+  "version": "1.0",
+  "proposedBundleID": "com.rethilion.milkysort",
+  "proposedSKU": "MS-IPHONE-001",
+  "category": [
+    "Games",
+    "Puzzle",
+    "Casual"
+  ],
+  "status": "copy draft",
+  "urls": {
+    "marketing": "https://www.rethilion.com/milky-sort/",
+    "support": "https://www.rethilion.com/milky-sort/support.html",
+    "privacy": "https://www.rethilion.com/milky-sort/privacy.html",
+    "privacy-choices": "https://www.rethilion.com/milky-sort/privacy-choices.html",
+    "terms": "https://www.rethilion.com/milky-sort/terms.html",
+    "accessibility": "https://www.rethilion.com/milky-sort/accessibility.html",
+    "guide": "https://www.rethilion.com/milky-sort/guide.html",
+    "age-suitability": "https://www.rethilion.com/milky-sort/age-suitability.html"
+  },
+  "localizations": {
+    "tr": {
+      "name": "Milky Sort",
+      "subtitle": "Renkli süt şişesi bulmacası",
+      "keywords": "zeka,mantık,sıralama,aroma,çilek,çiftlik,mandıra,dökme,katman,rahatlatıcı",
+      "promotionalText": "Bir şişe seç, aynı aromaları buluştur. İlk siparişini hazırla ve kazandığın yıldızlarla kendi mandıranı kur.",
+      "description": "Mili’nin mandırasında her şişeye tek aroma sığmalı. Üstteki katmanı boş bir şişeye ya da aynı aromanın üzerine dök. Hamlelerin bitmeden siparişi tamamla.\n\nYıldızlarla taş yolu döşe, çilekleri dik ve yeni alanları aç. Özel siparişlerde önce istenen aromayı şişelemeyi dene. Her aromayı rengi ve şekliyle ayırt edebilirsin.\n\nAna bölümleri çevrimdışı oyna. İstersen Apple ile giriş yaparak ilerlemeni eşitle, takımından can iste ve haftalık yarışa katıl. Çevrimiçi özellikler bağlantı gerektirir. İsteğe bağlı oyun altını paketleri uygulama içinden satın alınabilir.",
+      "shots": [
+        "Tek şişe, tek aroma",
+        "Doğru sırayı bul",
+        "Mandıranı kur",
+        "Siparişi önce sen hazırla",
+        "Takımınla yardımlaş",
+        "Yeni tarifleri keşfet"
+      ]
+    },
+    "en": {
+      "name": "Milky Sort",
+      "subtitle": "Colorful milk bottle puzzles",
+      "keywords": "sort,pour,logic,farm,layer,brain,strawberry,dairy,relaxing,flavor,matching",
+      "promotionalText": "Pick a bottle and bring matching flavors together. Fill your first order and spend stars to build a little dairy of your own.",
+      "description": "Help Mili fill each bottle with a single flavor. Pour the top layer into an empty bottle or onto the same flavor. Finish your order before you run out of moves.\n\nSpend stars on a stone path, plant strawberries and open new areas. Try bottling the requested flavor first on special orders. Each flavor has a distinct color and symbol.\n\nPlay the main levels offline. Sign in with Apple if you want to sync progress, request lives from a team and enter weekly races. Online features require a connection. Optional in-app purchases of coin packs are available.",
+      "shots": [
+        "One bottle, one flavor",
+        "Plan your next pour",
+        "Build your dairy",
+        "Fill the special order",
+        "Help your teammates",
+        "Discover new recipes"
+      ]
+    }
+  },
+  "reviewNotes": "Launch as a guest. Tap bottle 1 then 3, 2 then 1, 2 then 3. At level 6, open Shop. For online features use Settings > Account > Sign in with Apple. Team access starts at level 12. To delete an account open Settings > Privacy > Manage data > Delete account. Use the separately supplied review access instructions for unlocked online features. Payments are optional consumable coin packs.",
+  "reviewNotesStatus": "Draft. Replace the access sentence with tested App Review instructions in the private console. Never publish credentials."
+}

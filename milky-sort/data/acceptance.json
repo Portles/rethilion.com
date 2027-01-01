@@ -1,0 +1,363 @@
+[
+  {
+    "id": "Q01",
+    "screen": "S01",
+    "given": "Kayıt sağlam",
+    "when": "İki kez aç",
+    "then": "Tek oturum ve bir işlem dinleyicisi",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q02",
+    "screen": "S04",
+    "given": "Şema bilinmiyor",
+    "when": "Yükle ve vazgeç",
+    "then": "Dosya korunur ve yeniden deneme görünür",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q03",
+    "screen": "S03",
+    "given": "CCVV,VVCC,boş",
+    "when": "1→3 2→1 2→3",
+    "then": "6 hamle kalır ve kazanım bir kez yazılır",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q04",
+    "screen": "S09",
+    "given": "Bölüm 18",
+    "when": "3→1",
+    "then": "Dolu uyarısı ve aynı 15 hamle",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q05",
+    "screen": "S08",
+    "given": "Üst N, hedef üst C, boşluk var",
+    "when": "Dök",
+    "then": "Farklı aroma uyarısı ve aynı pano",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q06",
+    "screen": "S10",
+    "given": "Bölüm 18",
+    "when": "3→5 ardından geri al",
+    "then": "MCVV,VCCM,CMNN,MVNN,boş,boş ve 15 hamle, geri alma sıfır",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q07",
+    "screen": "S08",
+    "given": "Kaynak CNNN hedef VVN",
+    "when": "Dök",
+    "then": "CNN ve VVNN, bir hamle harcanır",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q08",
+    "screen": "S08",
+    "given": "Aktarım sürüyor",
+    "when": "İkinci dokunuş ve arka plan",
+    "then": "Tek pano sürümü, devamda aynı sonuç",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q09",
+    "screen": "S11",
+    "given": "İpucu hesabı sürüyor",
+    "when": "Geri dön, eski yanıtı al",
+    "then": "Harcanan hak yok",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q10",
+    "screen": "S13",
+    "given": "Bir hamle kaldı ve son döküş geçerli",
+    "when": "Bitir, uygulamayı kapat ve aç",
+    "then": "Tek ödül, devam teklifi yok",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q11",
+    "screen": "S14",
+    "given": "Çözüm için ≤5 hamle ve 300 altın",
+    "when": "İki kez devam",
+    "then": "0 altın ve 5 hamle, ikinci devam yok",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q12",
+    "screen": "S14",
+    "given": "299 altın",
+    "when": "Devam ve iptal",
+    "then": "Ödeme başlamaz ve tur aynı kalır",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q13",
+    "screen": "S16",
+    "given": "Kesin çıkmaz",
+    "when": "Devamı incele",
+    "then": "Ücretli teklif yok ve hak varsa geri alma açık",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q14",
+    "screen": "S15",
+    "given": "Ek şişe seçili",
+    "when": "İlk döküşten önce bırak",
+    "then": "Stok, can, seri korunur",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q15",
+    "screen": "S18",
+    "given": "Korumasız turda bir döküş var",
+    "when": "İki kez bırak",
+    "then": "Tek can kaybı ve seri sıfır",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q16",
+    "screen": "S17",
+    "given": "3 can, t0 ilk eksilme",
+    "when": "1799, 1800 ve 3600 saniyede oku",
+    "then": "3, 4, 5 ve sonraki sayaç yok",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q17",
+    "screen": "S17",
+    "given": "Tarih geri çekildi",
+    "when": "Yeniden aç",
+    "then": "Negatif can ve çift dolum yok",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q18",
+    "screen": "S21",
+    "given": "Son görev tam 6 yıldız",
+    "when": "Art arda iki kez onayla",
+    "then": "0 yıldız, bir sandık, bir alan",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q19",
+    "screen": "S24",
+    "given": "Etkinliğin bitiş anı",
+    "when": "Galibiyeti gönder",
+    "then": "Ana bölüm ödülü var ve yarış puanı yok",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q20",
+    "screen": "S25",
+    "given": "İlk puan kayıtlı",
+    "when": "Takım değiştir",
+    "then": "Eski katkı korunur ve ikinci katılım yok",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q21",
+    "screen": "S32",
+    "given": "Son yardım yeri",
+    "when": "Aynı anda iki bağış",
+    "then": "Tek kabul ve tek yardım bedeli",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q22",
+    "screen": "S35",
+    "given": "Engellenmiş kişi",
+    "when": "İleti ve davet al",
+    "then": "İkisi de görünmez, rapor yolu açık",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q23",
+    "screen": "S38",
+    "given": "Ödeme iptal",
+    "when": "Mağazaya dön",
+    "then": "Altın, hata ve otomatik tekrar yok",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q24",
+    "screen": "S40",
+    "given": "Onay bekliyor",
+    "when": "Uygulamayı kapat sonra onayla",
+    "then": "Doğrulama ve kalıcı kayıt sonrası tek teslim",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q25",
+    "screen": "S41",
+    "given": "İmza geçersiz",
+    "when": "Aynı işlem yeniden gelir",
+    "then": "Kredi ve finish yok, destek yolu açık",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q26",
+    "screen": "S39",
+    "given": "Sunucu yazdı, yanıt kesildi",
+    "when": "Aynı işlem kimliğiyle yinele",
+    "then": "Bir kez 600, sonra finish",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q27",
+    "screen": "S46",
+    "given": "İki farklı dolu kayıt",
+    "when": "Girişten vazgeç",
+    "then": "Misafir kayıt korunur, bakiyeler toplanmaz",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q28",
+    "screen": "S65",
+    "given": "Yeniden giriş iptal",
+    "when": "Geri dön",
+    "then": "Silme isteği oluşmaz",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q29",
+    "screen": "S67",
+    "given": "Silme talebi alındı",
+    "when": "Eski kuyrukla eşitle",
+    "then": "Eski oturum reddedilir, profil yeniden açılmaz",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q30",
+    "screen": "S48",
+    "given": "Ağsız ilk galibiyet",
+    "when": "Aynı kuyruğu iki kez gönder",
+    "then": "Tek bölüm ödülü ve sıfır geriye dönük yarış puanı",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q31",
+    "screen": "S49",
+    "given": "VoiceOver, şekiller ve azaltılmış hareket",
+    "when": "Eğitimi tamamla",
+    "then": "Renge, sese ve harekete bağımlı adım yok",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q32",
+    "screen": "S08",
+    "given": "En küçük ekran ve en uzun yerelleştirme",
+    "when": "10 şişe ve büyük yazı",
+    "then": "Örtüşme yok, her hedef en az 44 pt",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q33",
+    "screen": "S12",
+    "given": "50 tur aç ve kapat",
+    "when": "Bellek ve kare sürelerini ölç",
+    "then": "Terk edilen sahne tutulmaz, dinleyici bir adet",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q34",
+    "screen": "S05",
+    "given": "Yayın adayı",
+    "when": "Destek ve gizlilik bağlantılarına git",
+    "then": "HTTPS 200, doğru sürüm ve geri dönüş",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q35",
+    "screen": "S27",
+    "given": "Son bölüm geçildi",
+    "when": "Lig ve yeni içerik aç",
+    "then": "Ödülsüz alıştırma, ana ilerleme geri alınmaz",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q36",
+    "screen": "S51",
+    "given": "Şişe seçildi, disk dolu",
+    "when": "İlk döküşü dene",
+    "then": "Stok ve pano aynı, tekrar seçeneği var",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q37",
+    "screen": "S26",
+    "given": "Beşinci galibiyet, sipariş yanlış",
+    "when": "Tamamla",
+    "then": "Tarif açılır, +25 yok",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q38",
+    "screen": "S28",
+    "given": "Talep kaydedildi ve yanıt kesildi",
+    "when": "Yeniden talep et",
+    "then": "Aynı teslim, çift bakiye yok",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q39",
+    "screen": "S44",
+    "given": "Oturum değişti",
+    "when": "Eski hesaba ait StoreKit olayı",
+    "then": "Yeni hesaba kredi yok",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q40",
+    "screen": "S08",
+    "given": "Tüm 120 tahta",
+    "when": "Çözümleri sırayla uygula",
+    "then": "Her biri limit içinde, her aroma dört ölçü, tüm özel siparişler tutar",
+    "scope": "content",
+    "status": "passed-content-only",
+    "evidence": "All 120 stored solutions replayed, 1992 valid transfers, all 24 requested first flavors matched. No iOS build involved."
+  }
+]
