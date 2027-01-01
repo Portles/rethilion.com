@@ -9,7 +9,7 @@
   {
     "id": "G02",
     "area": "Hesap",
-    "criterion": "Geliştirici üyeliği, takım erişimi, sözleşmeler, ücretli uygulama anlaşması, banka, vergi ve pazar bazlı tacir durumunu doğrula.",
+    "criterion": "Geliştirici üyeliği, geliştirici ekibi yetkileri, sözleşmeler, ücretli uygulama anlaşması, banka, vergi ve pazar bazlı tacir durumunu doğrula.",
     "status": "pending",
     "evidence": null
   },
@@ -23,7 +23,7 @@
   {
     "id": "G04",
     "area": "Hedef",
-    "criterion": "iPhone cihaz ailesi, dikey yön, asgari iOS sürümü, entitlements, Apple ile Giriş ve imza profilini karşılaştır.",
+    "criterion": "iPhone, dikey yön, asgari sürüm, imza ve Game Center entitlement değerlerini arşivde doğrula. Gereksiz iCloud ve giriş yetkilerini çıkar.",
     "status": "pending",
     "evidence": null
   },
@@ -44,7 +44,7 @@
   {
     "id": "G07",
     "area": "İçerik",
-    "criterion": "Her bölümün çözümü, seri, sipariş ve görev maliyeti aynı sürüme ait olmalı. Güçlendiricisiz tamamlama, tekrar ve son bölüm davranışlarını sınayarak kanıtla.",
+    "criterion": "120 bölüm, üç gövde, 16 parça ve bütün sahneleri paketle. İlk açılışı uçak modunda yap, ilk ve son bölümü ağsız doğrula.",
     "status": "pending",
     "evidence": null
   },
@@ -64,8 +64,8 @@
   },
   {
     "id": "G10",
-    "area": "Ağ",
-    "criterion": "Üretim alanı ve hizmetler çalışır olmalı. Sürüm uyuşmazlığı, kesinti, sunucu yedeği, geri alma, yük ve alarmlar için tatbikat yap.",
+    "area": "Çevrimdışı",
+    "criterion": "Temiz kurulumdan son göreve kadar ağsız test yap. StoreKit ve Game Center hata, iptal ve geç yanıtlarından sonra kaynak ekranı doğrula.",
     "status": "pending",
     "evidence": null
   },
@@ -86,14 +86,14 @@
   {
     "id": "G13",
     "area": "Yaş",
-    "criterion": "Apple anketinde yarışmalar, kullanıcı etkileşimi, hazır iletiler, kullanıcı içeriği, kontroller ve erişilebilen web içeriğini gerçek sürüme göre cevapla. Bölgesel sonuçları kontrol et.",
+    "criterion": "Apple anketinde Game Center sıralaması, kullanıcı etkileşimi, kontroller ve erişilebilen web içeriğini gerçek sürüme göre cevapla. Bölgesel sonuçları kontrol et.",
     "status": "pending",
     "evidence": null
   },
   {
     "id": "G14",
-    "area": "Güvenlik",
-    "criterion": "İstenmeyen ileti engeli, rapor kuyruğu, destek sorumlusu, kod kısıtları, silme, veri dışa aktarma ve yeniden giriş akışını iki hesapla doğrula.",
+    "area": "Game Center",
+    "criterion": "Klasik Ustalık tablosunu oluştur, yüksek puan ve azalan sıra seç. Kimlik, aralık, yerelleştirme, sürüm ilişkisi, inceleme ve iki oyunculu test kanıtını doğrula.",
     "status": "pending",
     "evidence": null
   },
@@ -107,7 +107,7 @@
   {
     "id": "G16",
     "area": "Sandbox",
-    "criterion": "Her ürün için satın alma, iptal, onay bekleme, kopuş, yeniden başlatma ve iade kayıtlarını tek işlem defteriyle karşılaştır.",
+    "criterion": "Her ürün için iptal, onay bekleme, bağlantı kopması, yeniden başlatma, yerel doğrulama ve teslimin tekilliğini kontrol et. Yeniden kurulum sınırlamasını göster.",
     "status": "pending",
     "evidence": null
   },
@@ -156,7 +156,7 @@
   {
     "id": "G23",
     "area": "İnceleme",
-    "criterion": "Geri dönüş kişisi ve telefonunu yalnız özel alana gir. Hesap gerektiren tüm özellikler için Apple’ın erişebildiği test hesabı veya kabul edilen tam işlevli demo yolu hazırla. İnceleme ekibine eşikleri ve satın alma yollarını açıkla.",
+    "criterion": "İletişim bilgilerini özel alana gir. Hesapsız ilk tur, Mili, Ustalık, Game Center ve gerçek para paketlerinin giriş yollarını gerçek sürüm üzerinden anlat.",
     "status": "pending",
     "evidence": null
   },

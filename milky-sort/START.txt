@@ -1,13 +1,13 @@
-MILKY SORT | Üretim devri | 1.0-plan.1
+MILKY SORT | Üretim devri | 1.0-plan.2
 
 Uygulama çalışmasına ancak kullanıcı geliştirmeye başlamayı istediğinde geç.
 Bu klasörün çevrimdışı girişi index.html. Ana kayıt PLAN.md veya plan.html.
-Önce ana planın 01, 03 ve 08–10 bölümlerini, sonra data/contract.json dosyasını oku.
-Bu paket tasarımdır. Swift uygulaması, çalışan sunucu, gerçek satın alma, canlı oyun verisi veya son hukuk onayı içermez.
+Önce ana planın 01, 03, 06 ve 08–10 bölümlerini, sonra data/contract.json dosyasını oku.
+Bu paket tasarımdır. Swift uygulaması, gerçek satın alma, canlı oyun verisi veya son hukuk onayı içermez.
 
 1. Mevcut projenin talimatlarını, git durumunu, imza ve SDK sınırını incele. İşe başlamadan önce uygulama hedefiyle web deposunu ayır. Web deposuna Swift projesi ekleme.
 2. data/screens.json içindeki id, purpose, actions, commit, edge ve art alanlarını birlikte kullan. screens/ içindeki 780 × 1688 tasarımlar 390 × 844 pt referansıdır. Resimleri uygulamanın tıklanabilir arayüzü yerine koyma. Tasarımdaki senaryo atlamalarını üretimde eylem olarak ekleme.
-3. data/levels.json, areas.json, tokens.json ve interfaces.json ile model ve örnekleri kur. İlk dilim S01 → S02 → S03 → S06 → S68 → S05. Kaynağın açılışa kadar tam gidiş ve dönüşünü test et. Sonra bölüm 12'deki iş paketlerini sırayla uygula.
+3. data/mili.json büyüme, aksesuar ve yetenek sözleşmesidir. mili.html çevrimdışı tasarım denemesidir. Oyuna sunucu, hesap, takım veya eşitleme ekleme. Yalnız StoreKit satın alımı ve Game Center sıralaması bağlantı ister. Ulaşılamazsa çağıran yerel ekrana dön. data/levels.json, areas.json, tokens.json ve interfaces.json ile model ve örnekleri kur. İlk dilim S01 → S02 → S03 → S06 → S68 → S05. Kaynağın açılışa kadar tam gidiş ve dönüşünü test et. Sonra bölüm 12'deki iş paketlerini sırayla uygula.
 4. data/acceptance.json testlerini otomasyona çevir. Her değişimde başarı, hata, iptal ve bir entegrasyon sınırını doğrudan sına. İlerleme defterine test edilmemiş donanım ve işletim sistemi risklerini yaz.
 5. data/store.json ile data/release.json birer taslaktır. Apple hesap ayrıntılarını, ödeme anahtarlarını ve test hesabını yalnız özel ortamda tut. Herkese açık dosyalarda gizli veri saklama.
 6. Yeni karar geldiğinde plana sürüm ver, ilgili görseli, test vektörünü ve sözleşmeyi güncelle. Her teslimde değişen yollar, giriş noktası, durum sahibi, başarısızlık nedeni, test kanıtı ve kalan riskleri raporla.
@@ -19,6 +19,6 @@ screens.html — filtrelenebilir geçişler
 artboards.html — düzenlenebilir HTML ve CSS tasarım yüzeyleri
 levels.html — çözüm adımları, statik veri
 guide, support, privacy, privacy-choices, terms, accessibility ve age-suitability — iki dilli oyuncu sayfaları
-assets/ — mandıra, ikon, ödül atlasından ayrılmış dokuz parça, Nunito ve OFL
+assets/ — mandıra, Mili evreleri, 16 aksesuar, ikon, ödül atlasından ayrılmış dokuz parça, Nunito ve OFL
 data/art-prompts.txt — görsel istemleri
 manifest.json — paket kapsamı ve SHA-256 özetleri

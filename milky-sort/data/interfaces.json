@@ -1,259 +1,67 @@
 {
-  "version": 1,
-  "designOnly": true,
-  "requiredWriteEnvelope": {
-    "commandID": "UUID",
-    "expectedRevision": "UInt64",
-    "schemaVersion": 1,
-    "contentVersion": 1
+  "version": 2,
+  "authority": "device",
+  "backendRoutes": [],
+  "services": [
+    "StoreKit 2",
+    "GameKit"
+  ],
+  "initialOfflineAllowed": true,
+  "localOnly": [
+    "board",
+    "levels",
+    "companions",
+    "wardrobe",
+    "achievements",
+    "masteryScores",
+    "wallet",
+    "tasks",
+    "settings"
+  ],
+  "invariants": [
+    "write balance and verified transaction key atomically before finish",
+    "one active ability per new campaign attempt",
+    "no automatic submit on reconnect",
+    "return to origin on failure or cancel",
+    "a local reset preserves economic grants, consumables and transaction keys"
+  ],
+  "returnPaths": {
+    "shopPack": "S36",
+    "historyCheck": "S41",
+    "leaderboard": [
+      "S05",
+      "S24"
+    ],
+    "externalHelp": "S47"
   },
-  "serverIdentity": "Resolve subject from authenticated session. Exclude initial sign-in and signed Apple notifications from session envelope. Deduplicate Apple notifications by notificationUUID.",
-  "time": "ISO 8601 UTC",
-  "errors": {
-    "401": "reauth",
-    "403": "permissionDenied",
-    "409": "refreshAndReconcile",
-    "422": "invalidCommand",
-    "429": "retryAfter",
-    "503": "retrySameID"
-  },
-  "routes": [
-    {
-      "route": "GET /v1/state",
-      "inputs": [
-        "profile scope"
-      ],
-      "outputs": [
-        "snapshot",
-        "revision",
-        "serverTime"
-      ],
-      "exampleError": 401
-    },
-    {
-      "route": "POST /v1/auth/apple",
-      "inputs": [
-        "authorizationCode",
-        "identityToken",
-        "nonce"
-      ],
-      "outputs": [
-        "session",
-        "profileState"
-      ],
-      "exampleError": 401
-    },
-    {
-      "route": "POST /v1/progress/import",
-      "inputs": [
-        "guestHistory",
-        "contentVersion"
-      ],
-      "outputs": [
-        "snapshot"
-      ],
-      "exampleError": 409
-    },
-    {
-      "route": "POST /v1/attempts",
-      "inputs": [
-        "level",
-        "mode",
-        "extraBottle"
-      ],
-      "outputs": [
-        "attemptID",
-        "board",
-        "remaining"
-      ],
-      "exampleError": 409
-    },
-    {
-      "route": "POST /v1/attempts/commit",
-      "inputs": [
-        "attemptID",
-        "orderedCommands",
-        "levelVersion"
-      ],
-      "outputs": [
-        "outcome",
-        "ledgerDelta",
-        "snapshot"
-      ],
-      "exampleError": 422
-    },
-    {
-      "route": "POST /v1/tasks/complete",
-      "inputs": [
-        "areaID",
-        "taskID"
-      ],
-      "outputs": [
-        "newStage",
-        "reward"
-      ],
-      "exampleError": 409
-    },
-    {
-      "route": "POST /v1/wallet/spend",
-      "inputs": [
-        "sku",
-        "attemptID?",
-        "expectedPrice"
-      ],
-      "outputs": [
-        "balance",
-        "grant"
-      ],
-      "exampleError": 409
-    },
-    {
-      "route": "POST /v1/purchases/verify",
-      "inputs": [
-        "signedTransaction"
-      ],
-      "outputs": [
-        "receiptStatus",
-        "balance"
-      ],
-      "exampleError": 422
-    },
-    {
-      "route": "GET /v1/purchases",
-      "inputs": [
-        "cursor?"
-      ],
-      "outputs": [
-        "deliveries",
-        "nextCursor?"
-      ],
-      "exampleError": 401
-    },
-    {
-      "route": "POST /v1/apple/notifications",
-      "inputs": [
-        "signedPayload"
-      ],
-      "outputs": [
-        "acknowledgement"
-      ],
-      "exampleError": 400
-    },
-    {
-      "route": "GET /v1/events",
-      "inputs": [
-        "cursor?"
-      ],
-      "outputs": [
-        "periods",
-        "standings",
-        "nextCursor?"
-      ],
-      "exampleError": 503
-    },
-    {
-      "route": "POST /v1/inbox/claim",
-      "inputs": [
-        "grantID"
-      ],
-      "outputs": [
-        "ledgerDelta",
-        "snapshot"
-      ],
-      "exampleError": 409
-    },
-    {
-      "route": "POST /v1/teams/manage",
-      "inputs": [
-        "create/join/leave/transfer/remove",
-        "teamID?",
-        "memberID?"
-      ],
-      "outputs": [
-        "team",
-        "role"
-      ],
-      "exampleError": 403
-    },
-    {
-      "route": "POST /v1/teams/help",
-      "inputs": [
-        "request/donate",
-        "requestID?"
-      ],
-      "outputs": [
-        "requestState",
-        "walletDelta"
-      ],
-      "exampleError": 409
-    },
-    {
-      "route": "POST /v1/teams/messages",
-      "inputs": [
-        "teamID",
-        "phraseID"
-      ],
-      "outputs": [
-        "messageID",
-        "serverTime"
-      ],
-      "exampleError": 429
-    },
-    {
-      "route": "POST /v1/social",
-      "inputs": [
-        "invite/accept/remove/block/unblock/report",
-        "subjectID",
-        "reasonCode?"
-      ],
-      "outputs": [
-        "status",
-        "reference?"
-      ],
-      "exampleError": 403
-    },
-    {
-      "route": "POST /v1/profile",
-      "inputs": [
-        "aliasID",
-        "frameID"
-      ],
-      "outputs": [
-        "profile"
-      ],
-      "exampleError": 422
-    },
-    {
-      "route": "POST /v1/data/export",
-      "inputs": [
-        "reauth"
-      ],
-      "outputs": [
-        "reference",
-        "status"
-      ],
-      "exampleError": 401
-    },
-    {
-      "route": "DELETE /v1/account",
-      "inputs": [
-        "reauth",
-        "requestID"
-      ],
-      "outputs": [
-        "reference",
-        "status",
-        "deadline"
-      ],
-      "exampleError": 401
-    }
+  "attemptModes": [
+    "campaign",
+    "mastery"
   ],
   "snapshotExample": {
-    "schemaVersion": 1,
+    "schemaVersion": 2,
     "revision": 42,
-    "profileScope": "local-example",
+    "completedLevelIDs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
     "nextLevel": 18,
-    "areaID": 1,
+    "activeArea": 1,
     "completedTasks": [
       "A1.1",
       "A1.2",
@@ -264,14 +72,32 @@
       "stars": 8,
       "lives": 5,
       "regenAt": null,
-      "extraBottles": 1,
-      "hints": 3
+      "bottle": 1,
+      "hint": 3
     },
-    "streak": 2,
+    "mili": {
+      "outfit": {
+        "hat": "hat1",
+        "neck": "neck1",
+        "ear": "ear1",
+        "prop": "prop1"
+      },
+      "favorites": [
+        null,
+        null,
+        null
+      ],
+      "selectedSkill": "guide"
+    },
+    "masteryBests": {
+      "1": 160,
+      "2": 160
+    },
+    "settledPurchases": [],
     "attempt": {
-      "id": "example-18",
-      "status": "playing",
-      "level": 18,
+      "attemptID": "example-18",
+      "mode": "campaign",
+      "levelID": 18,
       "board": [
         "MCVV",
         "VCCM",
@@ -281,56 +107,31 @@
         ""
       ],
       "remaining": 15,
+      "skill": "guide",
       "firstCapped": null,
       "undoLeft": 1,
-      "freeHintLeft": 1,
+      "freeHintsLeft": 2,
       "continues": 0,
-      "history": [],
-      "reservedBottle": false
-    },
-    "outbox": []
+      "history": []
+    }
   },
   "types": {
-    "coins": "Int64 >= 0",
-    "stars": "Int >= 0",
-    "lives": "Int 0...5",
-    "regenAt": "Date? nil when full",
+    "completedLevelIDs": "Set<Int> 1...120",
+    "regenAt": "Date?",
     "attempt": "Attempt?",
-    "board": "Array<String> bottom first",
-    "commandID": "UUID",
-    "status": [
-      "prepared",
-      "playing",
-      "blocked",
-      "won",
-      "abandoned"
-    ],
-    "mode": [
-      "campaign",
-      "league",
-      "practice"
-    ],
-    "terminal": [
-      "won",
-      "abandoned"
-    ],
-    "history": "ordered accepted pour commands with previous remaining and firstCapped",
-    "orderedCommands": [
-      "pour(source,target)",
-      "undo",
-      "useHint",
-      "continue(receiptID)",
-      "abandon"
-    ],
     "firstCapped": "Flavor?",
-    "streak": "Int 0...3"
+    "wallet": "nonnegative integer fields, lives <=5",
+    "skill": "SkillID?",
+    "favorites": "three optional Outfit values",
+    "settledPurchases": "unique (environment,Transaction.id)",
+    "origin": "ephemeral local route, selection, attempt, revision",
+    "masteryBests": "levelID -> Int; no player identity stored"
   },
   "idempotency": [
-    "profile+levelID for first clear",
-    "profile+areaID+taskID",
-    "profile+eventInstance+milestone",
-    "storeEnvironment+transactionID",
-    "teamRequestID+sender",
-    "profile+commandID"
+    "campaign + levelID",
+    "taskID",
+    "delivery + absolute level",
+    "storeEnvironment + transactionID",
+    "mastery + levelID + max(previous,current)"
   ]
 }

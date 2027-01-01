@@ -1,0 +1,263 @@
+{
+  "version": 2,
+  "progress": "count(distinct campaignFirstClear.levelID)",
+  "stages": [
+    {
+      "id": "calf",
+      "name": "Buzağı",
+      "wins": 0,
+      "asset": "assets/mili/calf.webp",
+      "anchors": [
+        [
+          50,
+          33,
+          35
+        ],
+        [
+          51,
+          74,
+          23
+        ],
+        [
+          26,
+          43,
+          14
+        ],
+        [
+          77,
+          90,
+          22
+        ]
+      ]
+    },
+    {
+      "id": "young",
+      "name": "Genç inek",
+      "wins": 20,
+      "asset": "assets/mili/young.webp",
+      "anchors": [
+        [
+          48,
+          19,
+          39
+        ],
+        [
+          48,
+          63,
+          27
+        ],
+        [
+          22,
+          30,
+          15
+        ],
+        [
+          81,
+          88,
+          24
+        ]
+      ]
+    },
+    {
+      "id": "adult",
+      "name": "Yetişkin inek",
+      "wins": 60,
+      "asset": "assets/mili/adult.webp",
+      "anchors": [
+        [
+          49,
+          7,
+          44
+        ],
+        [
+          49,
+          56,
+          30
+        ],
+        [
+          20,
+          19,
+          16
+        ],
+        [
+          83,
+          90,
+          26
+        ]
+      ]
+    }
+  ],
+  "anchorFormat": "x%, y%, width% of 724x724 sprite. hat bottom, neck top, ear center, prop bottom. Multiply width by item.scale.",
+  "slots": {
+    "hat": "Başlık",
+    "neck": "Boyunluk",
+    "ear": "Kulak süsü",
+    "prop": "Yan eşya"
+  },
+  "items": [
+    {
+      "id": "hat1",
+      "slot": "hat",
+      "name": "Çilek beresi",
+      "wins": 5,
+      "scale": 1,
+      "asset": "assets/mili/hat1.webp"
+    },
+    {
+      "id": "hat2",
+      "slot": "hat",
+      "name": "Hasır şapka",
+      "wins": 20,
+      "scale": 1.28,
+      "asset": "assets/mili/hat2.webp"
+    },
+    {
+      "id": "hat3",
+      "slot": "hat",
+      "name": "Şef şapkası",
+      "wins": 50,
+      "scale": 0.95,
+      "asset": "assets/mili/hat3.webp"
+    },
+    {
+      "id": "hat4",
+      "slot": "hat",
+      "name": "Süt tacı",
+      "wins": 120,
+      "scale": 1.06,
+      "asset": "assets/mili/hat4.webp"
+    },
+    {
+      "id": "neck1",
+      "slot": "neck",
+      "name": "Çıngırak",
+      "wins": 0,
+      "scale": 0.62,
+      "asset": "assets/mili/neck1.webp"
+    },
+    {
+      "id": "neck2",
+      "slot": "neck",
+      "name": "Nane papyonu",
+      "wins": 10,
+      "scale": 1,
+      "asset": "assets/mili/neck2.webp"
+    },
+    {
+      "id": "neck3",
+      "slot": "neck",
+      "name": "Puantiyeli fular",
+      "wins": 40,
+      "scale": 1,
+      "asset": "assets/mili/neck3.webp"
+    },
+    {
+      "id": "neck4",
+      "slot": "neck",
+      "name": "Kalpli papyon",
+      "wins": 90,
+      "scale": 1,
+      "asset": "assets/mili/neck4.webp"
+    },
+    {
+      "id": "ear1",
+      "slot": "ear",
+      "name": "Papatya",
+      "wins": 1,
+      "scale": 1,
+      "asset": "assets/mili/ear1.webp"
+    },
+    {
+      "id": "ear2",
+      "slot": "ear",
+      "name": "Çilek tokası",
+      "wins": 15,
+      "scale": 0.9,
+      "asset": "assets/mili/ear2.webp"
+    },
+    {
+      "id": "ear3",
+      "slot": "ear",
+      "name": "Kelebek",
+      "wins": 30,
+      "scale": 1.12,
+      "asset": "assets/mili/ear3.webp"
+    },
+    {
+      "id": "ear4",
+      "slot": "ear",
+      "name": "Yıldız broş",
+      "wins": 75,
+      "scale": 1,
+      "asset": "assets/mili/ear4.webp"
+    },
+    {
+      "id": "prop1",
+      "slot": "prop",
+      "name": "Çilekli süt",
+      "wins": 3,
+      "scale": 0.75,
+      "asset": "assets/mili/prop1.webp"
+    },
+    {
+      "id": "prop2",
+      "slot": "prop",
+      "name": "Sulama kabı",
+      "wins": 25,
+      "scale": 1.24,
+      "asset": "assets/mili/prop2.webp"
+    },
+    {
+      "id": "prop3",
+      "slot": "prop",
+      "name": "Piknik sepeti",
+      "wins": 60,
+      "scale": 1.1,
+      "asset": "assets/mili/prop3.webp"
+    },
+    {
+      "id": "prop4",
+      "slot": "prop",
+      "name": "Kutlama pastası",
+      "wins": 105,
+      "scale": 1.08,
+      "asset": "assets/mili/prop4.webp"
+    }
+  ],
+  "skills": [
+    {
+      "id": "guide",
+      "name": "Keskin göz",
+      "wins": 10,
+      "delta": {
+        "freeHints": 1
+      }
+    },
+    {
+      "id": "undo",
+      "name": "İkinci şans",
+      "wins": 40,
+      "delta": {
+        "freeUndo": 1
+      }
+    },
+    {
+      "id": "moves",
+      "name": "Sakin adım",
+      "wins": 90,
+      "delta": {
+        "moves": 2
+      }
+    }
+  ],
+  "initialOutfit": {
+    "hat": null,
+    "neck": "neck1",
+    "ear": null,
+    "prop": null
+  },
+  "loadoutCount": 3,
+  "maxActiveSkills": 1,
+  "scoreModeSkills": false,
+  "penaltyForInactivity": false
+}

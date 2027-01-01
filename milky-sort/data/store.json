@@ -23,33 +23,33 @@
       "name": "Milky Sort",
       "subtitle": "Renkli süt şişesi bulmacası",
       "keywords": "zeka,mantık,sıralama,aroma,çilek,çiftlik,mandıra,dökme,katman,rahatlatıcı",
-      "promotionalText": "Bir şişe seç, aynı aromaları buluştur. İlk siparişini hazırla ve kazandığın yıldızlarla kendi mandıranı kur.",
-      "description": "Mili’nin mandırasında her şişeye tek aroma sığmalı. Üstteki katmanı boş bir şişeye ya da aynı aromanın üzerine dök. Hamlelerin bitmeden siparişi tamamla.\n\nYıldızlarla taş yolu döşe, çilekleri dik ve yeni alanları aç. Özel siparişlerde önce istenen aromayı şişelemeyi dene. Her aromayı rengi ve şekliyle ayırt edebilirsin.\n\nAna bölümleri çevrimdışı oyna. İstersen Apple ile giriş yaparak ilerlemeni eşitle, takımından can iste ve haftalık yarışa katıl. Çevrimiçi özellikler bağlantı gerektirir. İsteğe bağlı oyun altını paketleri uygulama içinden satın alınabilir.",
+      "promotionalText": "İnternetsiz oyna, Mili’yi büyüt. İlk papatyadan süt tacına, her yeni başarıda çiftliğini biraz daha kendin gibi yap.",
+      "description": "Çilekli sütü vanilyadan ayır, tek aromalı şişeleri tamamla ve yıldızlarınla mandıranı inşa et. 120 bölümü, tarifleri ve kişisel rekor turlarını internet olmadan oyna.\n\nİlk zaferinde Mili bir papatya kazanır. Onu büyüt, aksesuarları birleştir, üç favori görünüm sakla ve ana turda sana yardımcı olacak yeteneğini seç. Bütün parçalar oynayarak açılır.\n\nUstalık turlarında yardımsız oyna ve en iyi puanını yükselt. İstersen internet varken Game Center sıralamasını aç veya App Store’dan altın paketi al. İlerleme ve oyun içi bakiye bu iPhone’da tutulur.",
       "shots": [
-        "Tek şişe, tek aroma",
-        "Doğru sırayı bul",
+        "Her şişede tek aroma",
+        "Mili ile büyü",
+        "Kendi tarzını yarat",
         "Mandıranı kur",
-        "Siparişi önce sen hazırla",
-        "Takımınla yardımlaş",
-        "Yeni tarifleri keşfet"
+        "İnternetsiz oyna",
+        "Ustalık rekorunu kır"
       ]
     },
     "en": {
       "name": "Milky Sort",
       "subtitle": "Colorful milk bottle puzzles",
       "keywords": "sort,pour,logic,farm,layer,brain,strawberry,dairy,relaxing,flavor,matching",
-      "promotionalText": "Pick a bottle and bring matching flavors together. Fill your first order and spend stars to build a little dairy of your own.",
-      "description": "Help Mili fill each bottle with a single flavor. Pour the top layer into an empty bottle or onto the same flavor. Finish your order before you run out of moves.\n\nSpend stars on a stone path, plant strawberries and open new areas. Try bottling the requested flavor first on special orders. Each flavor has a distinct color and symbol.\n\nPlay the main levels offline. Sign in with Apple if you want to sync progress, request lives from a team and enter weekly races. Online features require a connection. Optional in-app purchases of coin packs are available.",
+      "promotionalText": "Play offline and raise Mili. From her first daisy to a sparkling crown, every new milestone makes the farm a little more yours.",
+      "description": "Separate strawberry and vanilla milk, fill single-flavor bottles and use stars to build your dairy. Play all 120 levels, collect recipes and improve personal bests without internet.\n\nGive Mili her first daisy, watch her grow, mix accessories, save three favorite outfits and choose a skill to help you in the main levels. Every item unlocks through play.\n\nReplay levels without aids in Mastery. When online, optionally open the Game Center leaderboard or buy coin packs from the App Store. Progress and game balances are stored on this iPhone.",
       "shots": [
         "One bottle, one flavor",
-        "Plan your next pour",
+        "Grow with Mili",
+        "Make her look your own",
         "Build your dairy",
-        "Fill the special order",
-        "Help your teammates",
-        "Discover new recipes"
+        "Play offline",
+        "Beat your best"
       ]
     }
   },
-  "reviewNotes": "Launch as a guest. Tap bottle 1 then 3, 2 then 1, 2 then 3. At level 6, open Shop. For online features use Settings > Account > Sign in with Apple. Team access starts at level 12. To delete an account open Settings > Privacy > Manage data > Delete account. Use the separately supplied review access instructions for unlocked online features. Payments are optional consumable coin packs.",
-  "reviewNotesStatus": "Draft. Replace the access sentence with tested App Review instructions in the private console. Never publish credentials."
+  "reviewNotes": "No game account is required. Start offline and tap 1 then 3, 2 then 1, 2 then 3 to clear the tutorial. Tap Mili, then Wardrobe, to try the daisy. Replay a cleared level in Mastery. Go online and tap Rankings to view the Game Center leaderboard or explicitly submit the best total. From level 6 the Shop offers two optional consumable packs through StoreKit. Offline attempts return to the previous local view. Progress and consumable balances are local to the device.",
+  "reviewNotesStatus": "Draft. Test on the release build and supply any private reviewer access instructions only in App Store Connect."
 }

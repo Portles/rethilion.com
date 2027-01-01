@@ -26,7 +26,7 @@
       }
     ],
     "commit": "Yerel sürüm, son sağlam kayıt ve bekleyen tur aynı açılışta okunur. Sistem Launch Screen sabit, burası uygulama içindeki yükleme görünümüdür.",
-    "edge": "Ağ yanıtı yerel açılışı engellemez. Süresi aşılmış oturumda çevrimiçi işlemleri kilitle.",
+    "edge": "İlk açılışta bile ağ, mağaza ve Game Center beklenmez.",
     "layout": "splash",
     "art": "screens/S01.webp"
   },
@@ -38,7 +38,7 @@
     "illustration": "icon",
     "lead": "Ben Mili. İlk siparişi birlikte hazırlayalım!",
     "rows": [
-      "Misafir olarak bu iPhone’da oyna.",
+      "Bu iPhone’da internetsiz oyna.",
       "Gizlilik ve kullanım koşullarını inceleyebilirsin."
     ],
     "actions": [
@@ -122,12 +122,16 @@
         "target": "S19"
       },
       {
-        "label": "Etkinlikler",
+        "label": "Hedefler",
         "target": "S23"
       },
       {
-        "label": "Takım",
+        "label": "Mili",
         "target": "S30"
+      },
+      {
+        "label": "Sıralama",
+        "target": "S34"
       },
       {
         "label": "Dükkân",
@@ -146,7 +150,7 @@
         "target": "S17"
       },
       {
-        "label": "Gelen kutusu",
+        "label": "Ödüller",
         "target": "S28"
       },
       {
@@ -154,8 +158,8 @@
         "target": "S26"
       }
     ],
-    "commit": "Tek aktif deneme varsa ana düğme Devam et olur. Her dönüşte cüzdan ve roller tek kayıt sürümünden okunur.",
-    "edge": "Kilitli özellik açılma bölümünü söyler. Çevrimdışı rozetleri sakla, yerel turlar açık kalsın.",
+    "commit": "Tek aktif deneme varsa ana düğme Devam et olur. Her dönüşte cüzdan ve Mili tek kayıt sürümünden okunur.",
+    "edge": "Kilitli özellik açılma bölümünü söyler. Sıralama bağlanamazsa bu ekranda kal.",
     "layout": "home",
     "art": "screens/S05.webp"
   },
@@ -210,6 +214,10 @@
       {
         "label": "Ek şişe seç",
         "target": "S51"
+      },
+      {
+        "label": "Yetenek seç",
+        "target": "S58"
       },
       {
         "label": "Özel sipariş",
@@ -309,7 +317,7 @@
         "target": "S12"
       }
     ],
-    "commit": "3→5 sonucunda CM ve NN kalır. 14 hamle. Geri al son döküşü ve hamleyi iade eder, ücretsiz hak turda bir.",
+    "commit": "3→5 sonucunda CM ve NN kalır. 14 hamle. Geri al son döküşü ve hamleyi iade eder, ücretsiz hak turda bir, İkinci şans ile iki.",
     "edge": "Eşya iadesi veya ikinci ödül üretme. Hak bitince kontrolü devre dışı bırak.",
     "layout": "board",
     "art": "screens/S10.webp"
@@ -335,7 +343,7 @@
         "target": "S08"
       }
     ],
-    "commit": "Geçerli pano sürümüne bağlı çözümün ilk hamlesini göster. İlki ücretsiz, sonrakiler envanterden onayla.",
+    "commit": "Geçerli pano sürümüne bağlı çözümün ilk hamlesini göster. İlk hak ücretsiz. Keskin göz etkinse ikinci hak da ücretsiz. Sonra envanterden onayla.",
     "edge": "Arama süre aşımı, iptal veya eski sürümde ipucu eksilmez. Çıkmaz kesinleşirse S16.",
     "layout": "sheet",
     "art": "screens/S11.webp"
@@ -379,6 +387,7 @@
     "lead": "Bütün şişeler hazır!",
     "rows": [
       "+1 yıldız     ·     +50 altın",
+      "Mili     18 / 20",
       "Seri   3 / 3     ·     +30 altın"
     ],
     "actions": [
@@ -397,6 +406,14 @@
       {
         "label": "Son bölüm",
         "target": "S27"
+      },
+      {
+        "label": "Mili büyüdü",
+        "target": "S33"
+      },
+      {
+        "label": "Yeni eşya",
+        "target": "S32"
       }
     ],
     "commit": "Örnek normal tur ödülü. İlk zaferi ve ilgili defter kayıtlarını tek işlemde yaz. Son hamlede zafer önceliklidir.",
@@ -484,36 +501,6 @@
     "edge": "Süre aşımında çıkmaz ilan etme. Geri alma kullanılamıyorsa sebebini belirt.",
     "layout": "sheet",
     "art": "screens/S16.webp"
-  },
-  {
-    "id": "S17",
-    "group": "Şişeler",
-    "title": "Canların",
-    "purpose": "Bekleme, yardım ve dolum seçeneklerini sun.",
-    "illustration": "heart",
-    "lead": "0 / 5     ·     Sonraki can 12:08",
-    "rows": [
-      "Takımdan can iste",
-      "5 cana tamamla    ·    500 altın"
-    ],
-    "actions": [
-      {
-        "label": "Yardım iste",
-        "target": "S32"
-      },
-      {
-        "label": "Doldur",
-        "target": "S05"
-      },
-      {
-        "label": "Bekle",
-        "target": "S05"
-      }
-    ],
-    "commit": "İlk eksilmede 30 dakikalık sayaç başlar. Eksik canı doldur, fazlasını kırp. Satın alma öncesi miktarı yeniden göster.",
-    "edge": "Takım yoksa S30. Dolmuşsa ücret çekme. Bekleme ekranını kapatmak sayacı durdurmaz.",
-    "layout": "sheet",
-    "art": "screens/S17.webp"
   },
   {
     "id": "S18",
@@ -751,132 +738,8 @@
     "art": "screens/S22.webp"
   },
   {
-    "id": "S23",
-    "group": "Etkinlikler",
-    "title": "Etkinlikler",
-    "purpose": "Kalan süreyi ve katılım durumunu göster.",
-    "illustration": "cup",
-    "lead": "Bu haftanın teslimatları",
-    "rows": [
-      "Süt Koşusu     02:18:40",
-      "Mandıra Birliği     1 gün",
-      "Sezon Yolu     8 gün"
-    ],
-    "actions": [
-      {
-        "label": "Yarışa gir",
-        "target": "S24"
-      },
-      {
-        "label": "Birliği gör",
-        "target": "S25"
-      },
-      {
-        "label": "Sezon Yolu",
-        "target": "S55"
-      },
-      {
-        "label": "Mandıraya dön",
-        "target": "S05"
-      },
-      {
-        "label": "Çevrimdışı",
-        "target": "S48"
-      }
-    ],
-    "commit": "Sunucu takvimi ve katılım koşullarına göre sırala. Süre bitince giriş yerine sonucu göster.",
-    "edge": "Kapanan etkinliğe puan ekleme. Geçersiz önbellekte kalan süre iddiası gösterme.",
-    "layout": "full",
-    "art": "screens/S23.webp"
-  },
-  {
-    "id": "S24",
-    "group": "Etkinlikler",
-    "title": "Süt Koşusu",
-    "purpose": "Bireysel yarış sıralamasını takip et.",
-    "illustration": "cup",
-    "lead": "Kalan süre   02:18:40",
-    "rows": [
-      "1    Fındık       24",
-      "2    Sen       18",
-      "3    Bulut       16"
-    ],
-    "actions": [
-      {
-        "label": "Bölüm oyna",
-        "target": "S07"
-      },
-      {
-        "label": "Yarış sonucu",
-        "target": "S71"
-      },
-      {
-        "label": "Etkinlikler",
-        "target": "S23"
-      }
-    ],
-    "commit": "Yirmi kişilik grupta yeni galibiyetler 1, 2 veya 3 puan. Eşitlikte puana ilk ulaşan önde.",
-    "edge": "Katılımcı azsa gerçek kişi sayısını yaz. Sonucu sunucu kesinleştirir.",
-    "layout": "full",
-    "art": "screens/S24.webp"
-  },
-  {
-    "id": "S25",
-    "group": "Etkinlikler",
-    "title": "Mandıra Birliği",
-    "purpose": "Takım teslimatını ortak hedefe bağla.",
-    "illustration": "crate",
-    "lead": "74 / 100 kasa",
-    "rows": [
-      "Takımın     Nane Bahçesi",
-      "Senin katkın     8 kasa",
-      "Ödül     250 altın"
-    ],
-    "actions": [
-      {
-        "label": "Takıma dön",
-        "target": "S31"
-      },
-      {
-        "label": "Etkinlikler",
-        "target": "S23"
-      }
-    ],
-    "commit": "İlk puanda takım sabitlenir. Her geçerli galibiyet bir kasa. 100 kasada katkı yapan uygun üyelere tek ödül.",
-    "edge": "Etkinlik sırasında ayrılan yeni ekiple tekrar katılamaz. Puan eski takımda kalır.",
-    "layout": "full",
-    "art": "screens/S25.webp"
-  },
-  {
-    "id": "S55",
-    "group": "Etkinlikler",
-    "title": "Sezon Yolu",
-    "purpose": "Açık ödülleri ve sıradaki eşiği göster.",
-    "illustration": "gift",
-    "lead": "8 / 28 damla  ·  8 gün kaldı",
-    "rows": [
-      "✓  4 damla      1 ipucu",
-      "8 damla       100 altın",
-      "12 damla      1 ek şişe"
-    ],
-    "actions": [
-      {
-        "label": "Ödülü al",
-        "target": "S28"
-      },
-      {
-        "label": "Etkinlikler",
-        "target": "S23"
-      }
-    ],
-    "commit": "Ücretsiz hat. Sunucuda onaylanan ilk galibiyet bir damla. Eşik başına bir talep.",
-    "edge": "Süre bitiminde hak edilenler otomatik postaya geçer. Ödenmiş hak içermez.",
-    "layout": "full",
-    "art": "screens/S55.webp"
-  },
-  {
     "id": "S26",
-    "group": "Etkinlikler",
+    "group": "Mandıra",
     "title": "Tarif defteri",
     "purpose": "Tekrarsız koleksiyonu sergile.",
     "illustration": "crate",
@@ -897,623 +760,9 @@
       }
     ],
     "commit": "Her beşinci yeni galibiyet sıradaki tarifi açar. Dört tarifte tek rozet.",
-    "edge": "Tekrar ve lig turunda yeni tarif verilmez. Ödül için ağ gerekmez.",
+    "edge": "Tekrar ve ustalık turunda yeni tarif verilmez. Ödül için ağ gerekmez.",
     "layout": "full",
     "art": "screens/S26.webp"
-  },
-  {
-    "id": "S27",
-    "group": "Etkinlikler",
-    "title": "Yayla Ligi",
-    "purpose": "Son bölümden sonra tekrar oynama yolu sun.",
-    "illustration": "cup",
-    "lead": "120 bölüm tamamlandı!",
-    "rows": [
-      "Lig sırası     8",
-      "Bu hafta     11 puan",
-      "Yeni bölüme kadar yarış."
-    ],
-    "actions": [
-      {
-        "label": "Lig turu",
-        "target": "S07"
-      },
-      {
-        "label": "Sıralama",
-        "target": "S34"
-      },
-      {
-        "label": "Mandıraya dön",
-        "target": "S05"
-      }
-    ],
-    "commit": "Lig listesi her hafta yenilenir. Lig turları yıldız, temel altın, seri ve tarif üretmez.",
-    "edge": "Ağ yoksa ödülsüz ücretsiz alıştırma. Yeni bölüm gelince ana düğme yeni bölüme döner.",
-    "layout": "full",
-    "art": "screens/S27.webp"
-  },
-  {
-    "id": "S28",
-    "group": "Etkinlikler",
-    "title": "Gelen kutusu",
-    "purpose": "Teslim edilen ve bekleyen hakları ayır.",
-    "illustration": "gift",
-    "lead": "2 yeni teslimat",
-    "rows": [
-      "Süt Koşusu     300 altın",
-      "Sezon Yolu     100 altın",
-      "Takım canları     0 / 10"
-    ],
-    "actions": [
-      {
-        "label": "İlk ödülü al",
-        "target": "S56"
-      },
-      {
-        "label": "Mandıraya dön",
-        "target": "S05"
-      }
-    ],
-    "commit": "Ödülde hak ve cüzdan aynı sunucu işleminde güncellenir. Kapasite doluyken canı talep etme.",
-    "edge": "Bağlantı kesilirse bekliyor durumuna geç ve aynı kimlikle sorgula. Boşsa yeni ileti yok yaz.",
-    "layout": "sheet",
-    "art": "screens/S28.webp"
-  },
-  {
-    "id": "S56",
-    "group": "Etkinlikler",
-    "title": "Ödül teslim edildi",
-    "purpose": "Sadece doğrulanmış tutarı göster.",
-    "illustration": "coin",
-    "lead": "+300 altın",
-    "rows": [
-      "Süt Koşusu   ·   2. sıra",
-      "Ödül cüzdanına eklendi."
-    ],
-    "actions": [
-      {
-        "label": "Gelen kutusu",
-        "target": "S28"
-      },
-      {
-        "label": "Mandıraya dön",
-        "target": "S05"
-      }
-    ],
-    "commit": "Görünüm sunucunun verdiği işlem kimliğini tüketir.",
-    "edge": "Yinelenen cevapta yeni bakiye ekleme. Alınmış öğeyi geçmişte göster.",
-    "layout": "sheet",
-    "art": "screens/S56.webp"
-  },
-  {
-    "id": "S29",
-    "group": "Takım ve profil",
-    "title": "Profilim",
-    "purpose": "Kişisel ilerleme ve görünür bilgileri ayır.",
-    "illustration": "icon",
-    "lead": "Papatya 42   ·   Bölüm 18",
-    "rows": [
-      "En iyi seri     9",
-      "Takım     Nane Bahçesi",
-      "Çerçeve     Çilek"
-    ],
-    "actions": [
-      {
-        "label": "Görünümü seç",
-        "target": "S57"
-      },
-      {
-        "label": "Sıralama",
-        "target": "S34"
-      },
-      {
-        "label": "Hesap",
-        "target": "S44"
-      },
-      {
-        "label": "Mandıraya dön",
-        "target": "S05"
-      }
-    ],
-    "commit": "Seçilen takma ad, çerçeve ve bölüm sosyal yüzeylerde görünür. Destek kimliği görünmez.",
-    "edge": "Misafirin seçimi bu cihazda kalır. Profil fotoğrafı yüklenmez.",
-    "layout": "full",
-    "art": "screens/S29.webp"
-  },
-  {
-    "id": "S57",
-    "group": "Takım ve profil",
-    "title": "Görünüm",
-    "purpose": "Hazır ad ve rozetlerden seçim yap.",
-    "illustration": "icon",
-    "lead": "Papatya 42",
-    "rows": [
-      "Papatya 42   ·   Yonca 12",
-      "Çilek çerçevesi    ✓",
-      "Nane çerçevesi    Kilitli"
-    ],
-    "actions": [
-      {
-        "label": "Kaydet",
-        "target": "S29"
-      },
-      {
-        "label": "Vazgeç",
-        "target": "S29"
-      }
-    ],
-    "commit": "Yalnız izin listesindeki kimlikleri kaydet. Takma ad yanında ayırt edici numara sunucuya ait.",
-    "edge": "İptal önceki değeri korur. Ağ hatasında çevrimiçi profil değişmez.",
-    "layout": "sheet",
-    "art": "screens/S57.webp"
-  },
-  {
-    "id": "S30",
-    "group": "Takım ve profil",
-    "title": "Takım bul",
-    "purpose": "Açık takıma katıl veya kendi takımını oluştur.",
-    "illustration": "barn",
-    "lead": "Birlikte daha çok sipariş!",
-    "rows": [
-      "Nane Bahçesi     23 / 30",
-      "Kakao Vadisi     17 / 30",
-      "Arama   ·   Takım kodu"
-    ],
-    "actions": [
-      {
-        "label": "Nane Bahçesi’ne katıl",
-        "target": "S31"
-      },
-      {
-        "label": "Takım kur",
-        "target": "S58"
-      },
-      {
-        "label": "Hesap bağla",
-        "target": "S44"
-      },
-      {
-        "label": "Mandıraya dön",
-        "target": "S05"
-      }
-    ],
-    "commit": "Bölüm 12 ve bağlı profil gerekir. Üyelik sunucuda atomiktir. Arama yalnız takım koduyla.",
-    "edge": "Takım dolarsa listeyi yenile. Boş sonuçta kodu temizle. İptalde üyelik yazma.",
-    "layout": "full",
-    "art": "screens/S30.webp"
-  },
-  {
-    "id": "S31",
-    "group": "Takım ve profil",
-    "title": "Nane Bahçesi",
-    "purpose": "Takım akışında can ve hazır ileti paylaş.",
-    "illustration": "crate",
-    "lead": "24 / 30 üye    ·    Açık takım",
-    "rows": [
-      "Yonca    Can istiyor    2 / 5",
-      "Bulut    Teşekkürler!",
-      "Papatya    İyi oyunlar!"
-    ],
-    "actions": [
-      {
-        "label": "Can yardımı",
-        "target": "S32"
-      },
-      {
-        "label": "Takım yönetimi",
-        "target": "S33"
-      },
-      {
-        "label": "Bildir veya engelle",
-        "target": "S35"
-      },
-      {
-        "label": "Mandıraya dön",
-        "target": "S05"
-      },
-      {
-        "label": "Hazır ileti",
-        "target": "S59"
-      }
-    ],
-    "commit": "Sunucu sırası ve izin listesiyle hazır iletileri göster. Gelen metni serbest HTML olarak işleme.",
-    "edge": "Engellenen oyuncunun iletileri gizlenir. Üyelik sona erdiyse S30.",
-    "layout": "full",
-    "art": "screens/S31.webp"
-  },
-  {
-    "id": "S32",
-    "group": "Takım ve profil",
-    "title": "Can yardımı",
-    "purpose": "Yardım için kendi canından harcama.",
-    "illustration": "heart",
-    "lead": "Yonca     2 / 5 can",
-    "rows": [
-      "Yardım et      +5 altın",
-      "Kendi isteğin     Hazır",
-      "Bekleyen can     1 / 10"
-    ],
-    "actions": [
-      {
-        "label": "Yardım et",
-        "target": "S31"
-      },
-      {
-        "label": "Can iste",
-        "target": "S31"
-      },
-      {
-        "label": "Geri",
-        "target": "S31"
-      }
-    ],
-    "commit": "İstek başına kişi başı bir yardım. Bağış can düşürmez. Kendi isteğini iki saat sonra yenile.",
-    "edge": "Eşzamanlı son yardımda tek kazanan. Kapasite doluysa nedenini ve bekleme süresini yaz.",
-    "layout": "sheet",
-    "art": "screens/S32.webp"
-  },
-  {
-    "id": "S33",
-    "group": "Takım ve profil",
-    "title": "Takım yönetimi",
-    "purpose": "Üye ve lider yetkilerini ayır.",
-    "illustration": "barn",
-    "lead": "Nane Bahçesi    ·    24 üye",
-    "rows": [
-      "Lider     Yonca 12",
-      "Üye     Papatya 42",
-      "Kod     NANE42"
-    ],
-    "actions": [
-      {
-        "label": "Ayrılmayı incele",
-        "target": "S60"
-      },
-      {
-        "label": "Geri",
-        "target": "S31"
-      },
-      {
-        "label": "Lider araçları",
-        "target": "S61"
-      }
-    ],
-    "commit": "Üye profil, bildirim ve ayrılmayı görür. Lider ayrıca devir ve çıkarma yapabilir.",
-    "edge": "Lider ayrılmadan önce rol devri gerekir. Son üye ayrılırsa takım kapanır.",
-    "layout": "full",
-    "art": "screens/S33.webp"
-  },
-  {
-    "id": "S58",
-    "group": "Takım ve profil",
-    "title": "Takım kur",
-    "purpose": "Hazır ad ve arma seçerek ücretsiz takım kur.",
-    "illustration": "barn",
-    "lead": "Yeni takımın",
-    "rows": [
-      "Ad    ·    Kakao Vadisi",
-      "Arma    ·    Çilek",
-      "Katılım    ·    Açık"
-    ],
-    "actions": [
-      {
-        "label": "Ücretsiz kur",
-        "target": "S31"
-      },
-      {
-        "label": "Vazgeç",
-        "target": "S30"
-      }
-    ],
-    "commit": "Kimlik ve liderlik tek istekte. Başka takım üyeliği engeller.",
-    "edge": "Aynı adı kullanan takımlar kod ile ayrılır. Ağ kesilirse üyeliği sorgula.",
-    "layout": "sheet",
-    "art": "screens/S58.webp"
-  },
-  {
-    "id": "S59",
-    "group": "Takım ve profil",
-    "title": "Hazır iletiler",
-    "purpose": "Kişisel veri girişi olmadan iletişim kur.",
-    "illustration": "crate",
-    "lead": "Bir ifade seç",
-    "rows": [
-      "İyi oyunlar!",
-      "Teşekkürler!",
-      "Harika takım!"
-    ],
-    "actions": [
-      {
-        "label": "Teşekkürler gönder",
-        "target": "S31"
-      },
-      {
-        "label": "Vazgeç",
-        "target": "S31"
-      }
-    ],
-    "commit": "Mesaj kodu ve takım kimliğini sunucu denetler. Her oyuncu için on saniyede bir ileti.",
-    "edge": "Engel, sessiz mod veya hız sınırında ileti kuyruğa girmez.",
-    "layout": "sheet",
-    "art": "screens/S59.webp"
-  },
-  {
-    "id": "S60",
-    "group": "Takım ve profil",
-    "title": "Takımdan ayrıl?",
-    "purpose": "Kaybedilecek etkinlik hakkını açıkla.",
-    "illustration": "cup",
-    "lead": "Bu haftaki takım ödülünü kaybedebilirsin.",
-    "rows": [
-      "Kazandığın önceki ödüller korunur."
-    ],
-    "actions": [
-      {
-        "label": "Takımda kal",
-        "target": "S31"
-      },
-      {
-        "label": "Ayrıl",
-        "target": "S30"
-      }
-    ],
-    "commit": "Ayrılmayı sunucu onayladıktan sonra üyeliği temizle.",
-    "edge": "Liderlik devri gerekiyorsa ayrılma reddedilir. İptalde etkinlik hakkı kalır.",
-    "layout": "sheet",
-    "art": "screens/S60.webp"
-  },
-  {
-    "id": "S61",
-    "group": "Takım ve profil",
-    "title": "Lider araçları",
-    "purpose": "Tek bir hedef ve onay ile yönet.",
-    "illustration": "barn",
-    "lead": "Seçili üye    ·    Yonca 12",
-    "rows": [
-      "Yetki devredilirse üye olursun.",
-      "Üyeyi çıkarırsan takım erişimi biter."
-    ],
-    "actions": [
-      {
-        "label": "Devri onayla",
-        "target": "S33"
-      },
-      {
-        "label": "Çıkarmayı onayla",
-        "target": "S33"
-      },
-      {
-        "label": "Vazgeç",
-        "target": "S33"
-      }
-    ],
-    "commit": "Seçili işlem ve oyuncuyu ayrı onayda tekrar et. Rol ile üye sürümünü sunucuda karşılaştır.",
-    "edge": "Eski rol veya silinmiş üyede yönetimi yenile. İşlem kaydını koru.",
-    "layout": "sheet",
-    "art": "screens/S61.webp"
-  },
-  {
-    "id": "S34",
-    "group": "Takım ve profil",
-    "title": "Sıralama",
-    "purpose": "Güncel ve kişisel sırayı göster.",
-    "illustration": "cup",
-    "lead": "Haftalık     ·     Takımım",
-    "rows": [
-      "1    Fındık 08       24",
-      "2    Papatya 42       18",
-      "3    Yonca 12       16"
-    ],
-    "actions": [
-      {
-        "label": "Profili gör",
-        "target": "S29"
-      },
-      {
-        "label": "Arkadaşlar",
-        "target": "S62"
-      },
-      {
-        "label": "Mandıraya dön",
-        "target": "S05"
-      }
-    ],
-    "commit": "Dönem, lig ve takım filtrelerini ayır. Kişinin kendi satırını sabit tut.",
-    "edge": "Boş grupta ilk geçerli galibiyet koşulunu yaz. Çevrimdışı son yenileme zamanı görünür.",
-    "layout": "full",
-    "art": "screens/S34.webp"
-  },
-  {
-    "id": "S62",
-    "group": "Takım ve profil",
-    "title": "Arkadaşlar",
-    "purpose": "Yalnız karşılıklı onaylı arkadaşlık oluştur.",
-    "illustration": "heart",
-    "lead": "Kodla ekle    ·    1 istek",
-    "rows": [
-      "Yonca 12    İstek gönderdi",
-      "Bulut 16    Arkadaşın",
-      "Kişiler listene erişilmez."
-    ],
-    "actions": [
-      {
-        "label": "Kabul et",
-        "target": "S34"
-      },
-      {
-        "label": "Reddet",
-        "target": "S34"
-      },
-      {
-        "label": "Kodu yönet",
-        "target": "S63"
-      },
-      {
-        "label": "Bildir veya engelle",
-        "target": "S35"
-      }
-    ],
-    "commit": "Tek kullanımlık kod, istek ve karşılıklı kabul. Mevcut arkadaş satırından kaldırma onayı sun.",
-    "edge": "Engelden sonra iki yönlü görünürlüğü ve davetleri kes. Tekrar kabul ikinci kayıt üretmez.",
-    "layout": "full",
-    "art": "screens/S62.webp"
-  },
-  {
-    "id": "S63",
-    "group": "Takım ve profil",
-    "title": "Davet kodu",
-    "purpose": "Süreli arkadaşlık kodunu paylaş veya gir.",
-    "illustration": "gift",
-    "lead": "Örnek kod    MİLİ42",
-    "rows": [
-      "Kalan süre    09:38",
-      "Kod gir    ·    Arkadaşlık isteği",
-      "Paylaşmadan önce alıcıyı kontrol et."
-    ],
-    "actions": [
-      {
-        "label": "İstek gönder",
-        "target": "S62"
-      },
-      {
-        "label": "Kodumu iptal et",
-        "target": "S62"
-      },
-      {
-        "label": "Geri",
-        "target": "S62"
-      }
-    ],
-    "commit": "Yeni kod eskisini geçersiz kılar. Kodu uygulamada elle kopyala. Kendine istek gönderemezsin.",
-    "edge": "Süre dolduysa yenile. Paylaşım iptali mesaj göndermez.",
-    "layout": "sheet",
-    "art": "screens/S63.webp"
-  },
-  {
-    "id": "S35",
-    "group": "Takım ve profil",
-    "title": "Güvenlik",
-    "purpose": "Rahatsız edici davranışı bildir veya görünürlüğü kes.",
-    "illustration": "heart",
-    "lead": "Seçili oyuncu    ·    Yonca 12",
-    "rows": [
-      "Neden    ·    Tekrarlı istek",
-      "Son etkileşimin kimliği eklenir.",
-      "Destek    info@rethilion.com"
-    ],
-    "actions": [
-      {
-        "label": "Engelle",
-        "target": "S31"
-      },
-      {
-        "label": "Bildir",
-        "target": "S47"
-      },
-      {
-        "label": "Vazgeç",
-        "target": "S31"
-      }
-    ],
-    "commit": "Engel yerelde hemen uygulanır ve sunucuya iletilir. Bildirim neden kodu ve olay kimliğini içerir.",
-    "edge": "Kuyruktaki bildirim için teslim edildi deme. Engeli Ayarlar’dan kaldırabilirsin.",
-    "layout": "sheet",
-    "art": "screens/S35.webp"
-  },
-  {
-    "id": "S36",
-    "group": "Dükkân",
-    "title": "Dükkân",
-    "purpose": "Gerçek para ve oyun altınını ayır.",
-    "illustration": "chest",
-    "lead": "Bakiyen    1.250 altın",
-    "rows": [
-      "600 altın    ·    Apple fiyatı",
-      "1.800 altın    ·    Apple fiyatı",
-      "1 ipucu    ·    100 altın"
-    ],
-    "actions": [
-      {
-        "label": "600 altını incele",
-        "target": "S37"
-      },
-      {
-        "label": "İpucu al",
-        "target": "S50"
-      },
-      {
-        "label": "İşlemler",
-        "target": "S41"
-      },
-      {
-        "label": "Mandıraya dön",
-        "target": "S05"
-      }
-    ],
-    "commit": "Her ürünün fiyatı StoreKit displayPrice ile yerelleşir. Her iki altın paketi aynı detay şablonunu kullanır.",
-    "edge": "Ürün veya bağlı profil yoksa gerçek para düğmesi kilitli. Fiyat yokken ödeme başlatma.",
-    "layout": "full",
-    "art": "screens/S36.webp"
-  },
-  {
-    "id": "S37",
-    "group": "Dükkân",
-    "title": "600 altın",
-    "purpose": "Tek seferlik bir paketi teyit ettir.",
-    "illustration": "coin",
-    "lead": "600 oyun altını",
-    "rows": [
-      "Tek seferlik tüketilebilir paket",
-      "Fiyat    ·    StoreKit’ten gelir",
-      "Abonelik içermez."
-    ],
-    "actions": [
-      {
-        "label": "Apple ile onayla",
-        "target": "S38"
-      },
-      {
-        "label": "Vazgeç",
-        "target": "S36"
-      }
-    ],
-    "commit": "Yalnız kullanıcı başlatır. Doğru hesap ve ürün eşleşmesini kontrol et. Apple ödeme sayfasını sistem sunar.",
-    "edge": "Fiyat değiştiyse yeni fiyatla onay iste. Tasarımda gerçek ücret veya ödeme yok.",
-    "layout": "sheet",
-    "art": "screens/S37.webp"
-  },
-  {
-    "id": "S38",
-    "group": "Dükkân",
-    "title": "Ödeme sonucu",
-    "purpose": "Sistem ödeme sayfasından gelen sonucu yönet.",
-    "illustration": "coin",
-    "lead": "Apple yanıtı bekleniyor…",
-    "rows": [
-      "İşlem sürerken ikinci satın alma yapılamaz."
-    ],
-    "actions": [
-      {
-        "label": "Doğrulandı",
-        "target": "S39"
-      },
-      {
-        "label": "Onay bekliyor",
-        "target": "S40"
-      },
-      {
-        "label": "İptal",
-        "target": "S36"
-      },
-      {
-        "label": "Hata",
-        "target": "S41"
-      }
-    ],
-    "commit": "Bu şema sistemin ardından olası dalları gösterir. Doğrulama ve kalıcı teslim öncesinde bakiye değişmez.",
-    "edge": "Uygulama kapanırsa açılıştaki işlem dinleyicisi devam eder. Kullanıcı iptalinde uyarı gösterme.",
-    "layout": "sheet",
-    "art": "screens/S38.webp"
   },
   {
     "id": "S39",
@@ -1536,70 +785,37 @@
         "target": "S05"
       }
     ],
-    "commit": "Doğrulanmış işlem sunucuda kalıcı olunca bakiyeyi yenile ve işlemi bitir.",
+    "commit": "Doğrulanmış işlem ve altın bu iPhone’a tek sefer yazılınca görünümü yenile ve işlemi bitir.",
     "edge": "Eski işlem yeniden gelirse yeni bakiye farkı veya kutlama üretme.",
     "layout": "sheet",
     "art": "screens/S39.webp"
   },
   {
-    "id": "S40",
-    "group": "Dükkân",
-    "title": "Onay bekleniyor",
-    "purpose": "Gecikmeli ödeme ile iptali ayır.",
-    "illustration": "gift",
-    "lead": "Henüz altın eklenmedi.",
+    "id": "S49",
+    "group": "Ayarlar",
+    "title": "Erişilebilirlik",
+    "purpose": "Renk, hareket ve ses alternatiflerini sun.",
+    "illustration": "bottle",
+    "lead": "Şişeler sana uyum sağlasın.",
     "rows": [
-      "Onay geldiğinde teslimatı kontrol edeceğiz.",
-      "Tekrar satın alma gerekmiyor."
+      "Aroma şekilleri      Açık",
+      "Hareketi azalt      Sistem",
+      "Büyük etiketler      Açık"
     ],
     "actions": [
       {
-        "label": "Kapat",
-        "target": "S05"
+        "label": "Önizle",
+        "target": "S08"
       },
       {
-        "label": "İşlemler",
-        "target": "S41"
+        "label": "Kaydet",
+        "target": "S42"
       }
     ],
-    "commit": "Bekleyen sonuç ödül vermez. Güncelleme doğrulanınca S39, reddedilirse işlem kapanır.",
-    "edge": "Hesap değişirse doğru kullanıcıya bağlanana kadar beklet. Süre aşımı satın alma başarısı sayılmaz.",
-    "layout": "sheet",
-    "art": "screens/S40.webp"
-  },
-  {
-    "id": "S41",
-    "group": "Dükkân",
-    "title": "İşlem geçmişi",
-    "purpose": "Eksik teslimi aynı işlemle uzlaştır.",
-    "illustration": "coin",
-    "lead": "Teslimat doğrulanamadı.",
-    "rows": [
-      "600 altın     ·     Kontrol ediliyor",
-      "Tamamlanmış harcamalar tekrar yüklenmez."
-    ],
-    "actions": [
-      {
-        "label": "Tekrar kontrol et",
-        "target": "S38"
-      },
-      {
-        "label": "Destek",
-        "target": "S47"
-      },
-      {
-        "label": "Geri",
-        "target": "S36"
-      },
-      {
-        "label": "İade",
-        "target": "S72"
-      }
-    ],
-    "commit": "Tamamlanmamış StoreKit işlemleri ve sunucu makbuz kayıtlarını karşılaştır. Yeni ödeme yapma.",
-    "edge": "Doğrulanamayan işlemi bitirme. Kısa destek referansı ver, tam makbuz isteme.",
-    "layout": "sheet",
-    "art": "screens/S41.webp"
+    "commit": "Her katmana benzersiz şekil. Sistem hareket azaltmayı zorunlu alt sınır kabul et.",
+    "edge": "Yüksek yazı boyutunda alt sayfaya veya kaydırmaya geç. Ses kapalıyken metin görünür.",
+    "layout": "full",
+    "art": "screens/S49.webp"
   },
   {
     "id": "S50",
@@ -1632,374 +848,6 @@
     "art": "screens/S50.webp"
   },
   {
-    "id": "S42",
-    "group": "Ayarlar ve kurtarma",
-    "title": "Ayarlar",
-    "purpose": "Yerel seçenekler ve yardım bağlantılarını topla.",
-    "illustration": "barn",
-    "lead": "Ses ve görünüm",
-    "rows": [
-      "Ses   Açık    ·    Müzik   Açık",
-      "Titreşim   Açık    ·    Dil   Türkçe",
-      "Takım iletileri   Açık"
-    ],
-    "actions": [
-      {
-        "label": "Görünüm",
-        "target": "S49"
-      },
-      {
-        "label": "Hesap",
-        "target": "S44"
-      },
-      {
-        "label": "Gizlilik",
-        "target": "S43"
-      },
-      {
-        "label": "Destek",
-        "target": "S47"
-      },
-      {
-        "label": "Kapat",
-        "target": "S05"
-      },
-      {
-        "label": "Engeller",
-        "target": "S64"
-      }
-    ],
-    "commit": "Her anahtar ayrı kaydedilir. Bildirimler başlangıçta kapalı. Yalnız açınca yerel izin iste.",
-    "edge": "Red durumunda sistem ayarına bağlantı göster. Mola üzerinden gelindiyse aynı molaya dön.",
-    "layout": "full",
-    "art": "screens/S42.webp"
-  },
-  {
-    "id": "S43",
-    "group": "Ayarlar ve kurtarma",
-    "title": "Gizlilik",
-    "purpose": "Yerel ve çevrimiçi verileri ayırt et.",
-    "illustration": "icon",
-    "lead": "Tercihlerin sana ait.",
-    "rows": [
-      "Misafir kaydı bu iPhone’da.",
-      "Çevrimiçi profil isteğe bağlı.",
-      "Gizlilik, koşullar ve yaş rehberi"
-    ],
-    "actions": [
-      {
-        "label": "Verilerimi yönet",
-        "target": "S45"
-      },
-      {
-        "label": "Destek",
-        "target": "S47"
-      },
-      {
-        "label": "Geri",
-        "target": "S42"
-      }
-    ],
-    "commit": "Politika, tercihler, koşullar, yaş ve erişilebilirlik URL’lerini aç. Ön bilgilendirme onay yerine geçmez.",
-    "edge": "İnternet yoksa paketlenmiş tarihli metni sun. İlk girişte geri düğmesi S02’ye döner.",
-    "layout": "sheet",
-    "art": "screens/S43.webp"
-  },
-  {
-    "id": "S44",
-    "group": "Ayarlar ve kurtarma",
-    "title": "Hesap",
-    "purpose": "İsteğe bağlı eşitlemeyi ve hesap durumunu yönet.",
-    "illustration": "icon",
-    "lead": "İlerlemeni başka bir iPhone’a taşı.",
-    "rows": [
-      "Apple ile giriş    ·    İsteğe bağlı",
-      "Takım ve mağaza için bağlantı gerekir.",
-      "Misafir oyununa devam edebilirsin."
-    ],
-    "actions": [
-      {
-        "label": "Bağlan",
-        "target": "S70"
-      },
-      {
-        "label": "Çakışma",
-        "target": "S46"
-      },
-      {
-        "label": "Verilerim",
-        "target": "S45"
-      },
-      {
-        "label": "Vazgeç",
-        "target": "S42"
-      }
-    ],
-    "commit": "Sistem Apple ile Giriş kontrolü kullanılır. Bağlı durumda son eşitleme, çıkış ve hesap silme görünür.",
-    "edge": "İptalde misafir verisi korunur. Yetki geri çekilirse çevrimiçi oturumu kapat, kayıtları karıştırma.",
-    "layout": "sheet",
-    "art": "screens/S44.webp"
-  },
-  {
-    "id": "S45",
-    "group": "Ayarlar ve kurtarma",
-    "title": "Verilerim",
-    "purpose": "Dışa aktarma, yerel sıfırlama ve hesap silmeyi ayır.",
-    "illustration": "barn",
-    "lead": "Bir işlem seç",
-    "rows": [
-      "Yerel verinin bir kopyasını al.",
-      "Sıfırlama bu iPhone’u etkiler.",
-      "Hesabı silme sunucuyu da etkiler."
-    ],
-    "actions": [
-      {
-        "label": "Hesap silmeyi incele",
-        "target": "S65"
-      },
-      {
-        "label": "Yerel sıfırlama",
-        "target": "S66"
-      },
-      {
-        "label": "Kopya al",
-        "target": "S47"
-      },
-      {
-        "label": "Vazgeç",
-        "target": "S43"
-      }
-    ],
-    "commit": "Dışa aktarımda geçici dosyayı temizle. Sunucu verisi için oturum doğrulanmış talep kaydı sun.",
-    "edge": "Misafirde hesap satırını gizle. Doğrulanamayan çevrimiçi isteği tamamlanmış sayma.",
-    "layout": "sheet",
-    "art": "screens/S45.webp"
-  },
-  {
-    "id": "S46",
-    "group": "Ayarlar ve kurtarma",
-    "title": "İki kayıt bulundu",
-    "purpose": "Kayıtları birleştirmeden açık seçim yaptır.",
-    "illustration": "barn",
-    "lead": "Hangisiyle devam edelim?",
-    "rows": [
-      "Bu iPhone     ·     Bölüm 18",
-      "Bulut     ·     Bölüm 24",
-      "Altın ve haklar toplanmaz."
-    ],
-    "actions": [
-      {
-        "label": "Bulut kaydını seç",
-        "target": "S05"
-      },
-      {
-        "label": "Misafirde kal",
-        "target": "S05"
-      },
-      {
-        "label": "Destek",
-        "target": "S47"
-      }
-    ],
-    "commit": "İki dolu kayıt çakışırsa bulut hesabını aç veya misafir kal. Diğer kayıt ayrı korunur, aktarım yapılmaz.",
-    "edge": "Seçim öncesi bağlantı koparsa etkin kimliği değiştirme. Açık satın alma yanlış profile geçmez.",
-    "layout": "sheet",
-    "art": "screens/S46.webp"
-  },
-  {
-    "id": "S47",
-    "group": "Ayarlar ve kurtarma",
-    "title": "Yardım",
-    "purpose": "Talebi ve erişilebilir destek yolunu göster.",
-    "illustration": "icon",
-    "lead": "Nasıl yardımcı olalım?",
-    "rows": [
-      "Oyun    info@rethilion.com",
-      "Gizlilik    request@rethilion.com",
-      "Parola veya kart bilgisi ekleme."
-    ],
-    "actions": [
-      {
-        "label": "Rehberi incele",
-        "target": "S03"
-      },
-      {
-        "label": "Ayarlara dön",
-        "target": "S42"
-      }
-    ],
-    "commit": "Dış bağlantılar guide.html ve support.html. Duruma göre dışa aktarma veya bildirim referansı göster. E-postayı kullanıcı gönderir.",
-    "edge": "Mail yoksa adresi kopyala. İptalde destek iletildi bildirimi verme.",
-    "layout": "sheet",
-    "art": "screens/S47.webp"
-  },
-  {
-    "id": "S48",
-    "group": "Ayarlar ve kurtarma",
-    "title": "Bağlantı yok",
-    "purpose": "Yerel oyun ile ağ gerektiren yüzeyleri ayır.",
-    "illustration": "barn",
-    "lead": "Çevrimdışı oynayabilirsin.",
-    "rows": [
-      "Etkinlik puanı işlenmez.",
-      "Takım ve mağaza bağlantı bekler."
-    ],
-    "actions": [
-      {
-        "label": "Yeniden dene",
-        "target": "S23"
-      },
-      {
-        "label": "Yerel oyna",
-        "target": "S07"
-      },
-      {
-        "label": "Mandıraya dön",
-        "target": "S05"
-      }
-    ],
-    "commit": "Geri gelince bekleyen denemeleri sıra ile doğrula. Etkinlik puanı geriye dönük eklenmez.",
-    "edge": "Tekrar başarısızsa yerel kaydı koru. Eski hesap yanıtlarını geçerli oturuma uygulama.",
-    "layout": "sheet",
-    "art": "screens/S48.webp"
-  },
-  {
-    "id": "S49",
-    "group": "Ayarlar ve kurtarma",
-    "title": "Erişilebilirlik",
-    "purpose": "Renk, hareket ve ses alternatiflerini sun.",
-    "illustration": "bottle",
-    "lead": "Şişeler sana uyum sağlasın.",
-    "rows": [
-      "Aroma şekilleri      Açık",
-      "Hareketi azalt      Sistem",
-      "Büyük etiketler      Açık"
-    ],
-    "actions": [
-      {
-        "label": "Önizle",
-        "target": "S08"
-      },
-      {
-        "label": "Kaydet",
-        "target": "S42"
-      }
-    ],
-    "commit": "Her katmana benzersiz şekil. Sistem hareket azaltmayı zorunlu alt sınır kabul et.",
-    "edge": "Yüksek yazı boyutunda alt sayfaya veya kaydırmaya geç. Ses kapalıyken metin görünür.",
-    "layout": "full",
-    "art": "screens/S49.webp"
-  },
-  {
-    "id": "S64",
-    "group": "Ayarlar ve kurtarma",
-    "title": "Engellenenler",
-    "purpose": "Engeli kaldırmadan sonucunu açıkla.",
-    "illustration": "heart",
-    "lead": "Yonca 12",
-    "rows": [
-      "Kaldırırsan yeni takım iletilerini görebilirsin.",
-      "Arkadaşlık otomatik kurulmaz."
-    ],
-    "actions": [
-      {
-        "label": "Engeli kaldır",
-        "target": "S42"
-      },
-      {
-        "label": "Vazgeç",
-        "target": "S42"
-      }
-    ],
-    "commit": "Sunucu onayında engel kaydını kaldır. Eski iletileri geri getirme.",
-    "edge": "Boş listede kimseyi engellemedin yaz. Bağlantı yoksa engeli koru.",
-    "layout": "sheet",
-    "art": "screens/S64.webp"
-  },
-  {
-    "id": "S65",
-    "group": "Ayarlar ve kurtarma",
-    "title": "Hesap silinsin mi?",
-    "purpose": "Geri döndürülemez hesabı silme talebini doğrula.",
-    "illustration": "heart",
-    "lead": "Profilin, ilerlemen ve bakiyen silinecek.",
-    "rows": [
-      "Gerekli işlem kayıtları yasal süreyle saklanabilir.",
-      "Kimliğini tekrar doğrula."
-    ],
-    "actions": [
-      {
-        "label": "Vazgeç",
-        "target": "S45"
-      },
-      {
-        "label": "Silme talebi gönder",
-        "target": "S67"
-      },
-      {
-        "label": "Bağlantı hatası",
-        "target": "S48"
-      }
-    ],
-    "commit": "Yeniden kimlik doğrula. Sunucu talebi alınca oturumu kapat, Apple yetkisini iptal sırasına al ve yerel hesap kopyasını temizle.",
-    "edge": "Hata veya iptalde kayıt silinmez. Sonucu belirsiz isteği aynı talep kimliğiyle sorgula.",
-    "layout": "sheet",
-    "art": "screens/S65.webp"
-  },
-  {
-    "id": "S66",
-    "group": "Ayarlar ve kurtarma",
-    "title": "Bu cihazı sıfırla?",
-    "purpose": "Yerel misafir kaybına ayrı onay al.",
-    "illustration": "barn",
-    "lead": "Bu cihazdaki misafir kaydı geri alınamaz.",
-    "rows": [
-      "Bulut hesabın silinmez.",
-      "Bekleyen işlemler önce tamamlanmalı."
-    ],
-    "actions": [
-      {
-        "label": "Vazgeç",
-        "target": "S45"
-      },
-      {
-        "label": "Yerel veriyi sil",
-        "target": "S02"
-      }
-    ],
-    "commit": "Yalnız seçili yerel kaydı sil. Bağlı hesabın kalıcı verisi için ayrı akış.",
-    "edge": "Yazma hatasında mevcut kayıt açık kalır. Ödenmiş bekleyen teslimi silme.",
-    "layout": "sheet",
-    "art": "screens/S66.webp"
-  },
-  {
-    "id": "S67",
-    "group": "Ayarlar ve kurtarma",
-    "title": "Talep alındı",
-    "purpose": "Silme talebiyle tamamlanmasını ayır.",
-    "illustration": "icon",
-    "lead": "Talebini kaydettik.",
-    "rows": [
-      "Örnek başvuru   MS-042",
-      "Hedef süre    30 gün içinde",
-      "Durum için gizlilik ekibine ulaş."
-    ],
-    "actions": [
-      {
-        "label": "Başlangıca dön",
-        "target": "S02"
-      },
-      {
-        "label": "Destek",
-        "target": "S47"
-      }
-    ],
-    "commit": "Onaylanan talep durum ve hedef süre ile görünür. Eski çevrimdışı kuyruk silinen hesabı canlandıramaz.",
-    "edge": "İşlem gecikirse referansla durum göster. Kesin silinme teyidini yalnız sunucu tamamladığında ver.",
-    "layout": "sheet",
-    "art": "screens/S67.webp"
-  },
-  {
     "id": "S68",
     "group": "Başlangıç",
     "title": "İlk siparişin!",
@@ -2008,7 +856,7 @@
     "lead": "İki şişe de hazır.",
     "rows": [
       "+1 yıldız     ·     +50 altın",
-      "İlk görev için bir yıldız daha kazan."
+      "Mili için papatya açıldı."
     ],
     "actions": [
       {
@@ -2016,11 +864,11 @@
         "target": "S05"
       },
       {
-        "label": "Görevleri gör",
-        "target": "S19"
+        "label": "Mili’ye tak",
+        "target": "S31"
       }
     ],
-    "commit": "Bölüm 1 ilk galibiyetinde bakiye 550 altın ve 1 yıldız. Seri görünmez. S05 tasarımı bölüm 18 için örnektir.",
+    "commit": "Bölüm 1 ilk galibiyetinde bakiye 550 altın ve 1 yıldız. Seri görünmez. Papatya otomatik olarak dolaba eklenir. S05 tasarımı bölüm 18 için örnektir.",
     "edge": "Kapanıp açılırsa aynı bölümü tekrar ödüllendirme. İlk görev düğmesi bölüm 2 açıldığında görünür.",
     "layout": "sheet",
     "art": "screens/S68.webp"
@@ -2043,7 +891,7 @@
         "target": "S12"
       },
       {
-        "label": "Bölüm defteri",
+        "label": "Hazırlık",
         "target": "S07"
       }
     ],
@@ -2053,49 +901,136 @@
     "art": "screens/S69.webp"
   },
   {
-    "id": "S70",
-    "group": "Ayarlar ve kurtarma",
-    "title": "Hesabın bağlı",
-    "purpose": "Bağlı profilin durumunu ve çıkış yolunu sun.",
-    "illustration": "icon",
-    "lead": "Papatya 42     ·     Eşitlendi",
+    "id": "S17",
+    "group": "Mandıra",
+    "title": "Canların",
+    "purpose": "Çevrimdışı dolum veya ücretsiz tekrar seç.",
+    "illustration": "heart",
+    "lead": "0 / 5     ·     Sonraki can 12:08",
     "rows": [
-      "Son kayıt bugün 14.06",
-      "Çıkış yapınca misafir profiline geçersin."
+      "5 cana tamamla    ·    500 altın",
+      "Ustalık turları can harcamaz."
     ],
     "actions": [
+      {
+        "label": "Dolumu incele",
+        "target": "S50"
+      },
+      {
+        "label": "Ustalık turu",
+        "target": "S24"
+      },
+      {
+        "label": "Bekle",
+        "target": "S05"
+      }
+    ],
+    "commit": "İlk eksilmeden itibaren her 30 dakikada bir can ver. Ücreti onay anında denetle.",
+    "edge": "Sayaç dolduysa para düşme. Hiç bitmiş bölüm yoksa öğretici açıktır.",
+    "layout": "sheet",
+    "art": "screens/S17.webp"
+  },
+  {
+    "id": "S23",
+    "group": "Mandıra",
+    "title": "Çiftlik hedefleri",
+    "purpose": "Süresiz yerel hedefleri göster.",
+    "illustration": "crate",
+    "lead": "Çevrimdışı hedeflerin",
+    "rows": [
+      "Mili     17 / 20",
+      "Çilek tarifleri     3 / 4",
+      "Teslimatlar     17 / 20"
+    ],
+    "actions": [
+      {
+        "label": "Gelişime bak",
+        "target": "S55"
+      },
+      {
+        "label": "Teslimat yolu",
+        "target": "S25"
+      },
+      {
+        "label": "Tarif defteri",
+        "target": "S26"
+      },
       {
         "label": "Mandıraya dön",
         "target": "S05"
-      },
-      {
-        "label": "Verilerim",
-        "target": "S45"
-      },
-      {
-        "label": "Çıkış yap",
-        "target": "S44"
       }
     ],
-    "commit": "Çıkışta bekleyen işlemleri doğru hesapta tut. Yalnız doğrulanan son kaydın zamanını yaz.",
-    "edge": "Çevrimdışı bekleyen yerel değişiklik varsa son eşitleme tarihini ve bekleyen kayıt sayısını göster.",
-    "layout": "sheet",
-    "art": "screens/S70.webp"
+    "commit": "İlk geçiş sayısından ve tariflerden türet. Saat veya dönem bitişi yok.",
+    "edge": "Sayaç görüntüsü eskiyse kayıt revizyonundan yenile.",
+    "layout": "full",
+    "art": "screens/S23.webp"
   },
   {
-    "id": "S71",
-    "group": "Etkinlikler",
-    "title": "Yarış sona erdi",
-    "purpose": "Puan kesinleştiğinde ödülün yerini göster.",
-    "illustration": "cup",
-    "lead": "2. oldun!",
+    "id": "S25",
+    "group": "Mandıra",
+    "title": "Teslimat yolu",
+    "purpose": "İlk zaferleri küçük yerel ödüllere bağla.",
+    "illustration": "gift",
+    "lead": "17 / 20 teslimat",
     "rows": [
-      "18 puan     ·     20 oyuncu",
-      "300 altın gelen kutunda."
+      "5 bölüm    1 ipucu",
+      "10 bölüm    100 altın",
+      "20 bölüm    1 ek şişe"
     ],
     "actions": [
       {
-        "label": "Kutuyu aç",
+        "label": "Ödüllerim",
+        "target": "S28"
+      },
+      {
+        "label": "Hedeflere dön",
+        "target": "S23"
+      }
+    ],
+    "commit": "Her yirmilik grupta 5, 10 ve 20. ilk geçişte hak yaz. Hedef ilerlemesi kalıcı.",
+    "edge": "Tekrarda ikinci hak yok. Bekleyen ödül bir sonraki gruba taşınır.",
+    "layout": "full",
+    "art": "screens/S25.webp"
+  },
+  {
+    "id": "S28",
+    "group": "Mandıra",
+    "title": "Ödüllerim",
+    "purpose": "Kazanılmış teslimatları yerelde al.",
+    "illustration": "gift",
+    "lead": "Bir ödülün hazır",
+    "rows": [
+      "10. teslimat     100 altın",
+      "5. teslimat     Alındı"
+    ],
+    "actions": [
+      {
+        "label": "100 altını al",
+        "target": "S56"
+      },
+      {
+        "label": "Mandıraya dön",
+        "target": "S05"
+      }
+    ],
+    "commit": "Hak anahtarı mutlak bölüm numarası. Alındı bayrağı ve bakiye aynı yerel işlemde yazılır.",
+    "edge": "Disk doluysa hak korunur ve tekrar dene gösterilir. Süre sonu yok.",
+    "layout": "sheet",
+    "art": "screens/S28.webp"
+  },
+  {
+    "id": "S56",
+    "group": "Mandıra",
+    "title": "Ödül teslim edildi",
+    "purpose": "Yazılan hareketi göster.",
+    "illustration": "coin",
+    "lead": "+100 altın",
+    "rows": [
+      "10. teslimat    ·    Alındı"
+    ],
+    "actions": [
+      {
+        "label": "Ödüllerim",
         "target": "S28"
       },
       {
@@ -2103,21 +1038,836 @@
         "target": "S05"
       }
     ],
-    "commit": "Ödül oluşturulduktan sonra sırayı ve tutarı sunucudan oku. Hak kazanamayana sonuç ve yeni dönem tarihi göster.",
-    "edge": "Kesin sıra bekleniyorsa geçici ödül yazma. Önceki ekran sonucunu yeni dönemde kullanma.",
+    "commit": "Yalnız başarılı yerel kayıt sonrası kutla.",
+    "edge": "İkinci dokunuşta bakiye artmaz.",
+    "layout": "sheet",
+    "art": "screens/S56.webp"
+  },
+  {
+    "id": "S27",
+    "group": "Mandıra",
+    "title": "Çiftlik tamamlandı",
+    "purpose": "120 galibiyet sonrasında gelişimi sürdür.",
+    "illustration": "mili/hat4",
+    "lead": "Süt tacı senin!",
+    "rows": [
+      "120 / 120 bölüm",
+      "Ustalık puanını iyileştirebilirsin."
+    ],
+    "actions": [
+      {
+        "label": "Tacı dene",
+        "target": "S57"
+      },
+      {
+        "label": "Ustalık turu",
+        "target": "S24"
+      },
+      {
+        "label": "Mandıraya dön",
+        "target": "S05"
+      }
+    ],
+    "commit": "120. ilk galibiyet son aksesuarı açar. Alanların son görevleri hâlâ yapılabilir.",
+    "edge": "İnternet olmadan dolap, görevler ve tüm tekrarlar çalışır.",
+    "layout": "sheet",
+    "art": "screens/S27.webp"
+  },
+  {
+    "id": "S29",
+    "group": "Mandıra",
+    "title": "İlerlemem",
+    "purpose": "Oyuncunun kişisel istatistiklerini göster.",
+    "illustration": "icon",
+    "lead": "Bu iPhone’da kayıtlı",
+    "rows": [
+      "İlk zafer     17",
+      "En iyi seri     9",
+      "Ustalık     320 puan"
+    ],
+    "actions": [
+      {
+        "label": "Ustalık",
+        "target": "S24"
+      },
+      {
+        "label": "Mili",
+        "target": "S30"
+      },
+      {
+        "label": "Mandıraya dön",
+        "target": "S05"
+      }
+    ],
+    "commit": "Tek cihaz profili ve ilk geçiş toplamı. Kullanıcı adı, arkadaş listesi ve özel hesap yok.",
+    "edge": "Game Center oturumu değişince yerel ilerleme değişmez.",
+    "layout": "full",
+    "art": "screens/S29.webp"
+  },
+  {
+    "id": "S30",
+    "group": "Mili",
+    "title": "Mili’nin bahçesi",
+    "purpose": "İneğin büyümesini ve görünümünü birlikte göster.",
+    "illustration": "mili/calf",
+    "lead": "Mili    ·    Buzağı",
+    "rows": [
+      "17 / 20    ·    Genç olmasına 3 bölüm"
+    ],
+    "actions": [
+      {
+        "label": "Dolabı aç",
+        "target": "S31"
+      },
+      {
+        "label": "Yetenekler",
+        "target": "S58"
+      },
+      {
+        "label": "Gelişim",
+        "target": "S55"
+      },
+      {
+        "label": "Mandıraya dön",
+        "target": "S05"
+      },
+      {
+        "label": "Kombinler",
+        "target": "S59"
+      }
+    ],
+    "commit": "Kalıcı kıyafeti, etkin yeteneği ve farklı kazanılmış bölüm sayısını yerelden getir.",
+    "edge": "Dışarı çıkmak gelişimi azaltmaz. Ağ veya saat gerekmez.",
+    "layout": "dressing",
+    "art": "screens/S30.webp"
+  },
+  {
+    "id": "S31",
+    "group": "Mili",
+    "title": "Mili’nin dolabı",
+    "purpose": "Dört bölgeden birine eşya tak veya çıkar.",
+    "illustration": "mili/ear1",
+    "lead": "Kulak süsü",
+    "rows": [
+      "Papatya    ·    1 zafer"
+    ],
+    "actions": [
+      {
+        "label": "Üzerinde dene",
+        "target": "S57"
+      },
+      {
+        "label": "Kilitli eşya",
+        "target": "S60"
+      },
+      {
+        "label": "Kombinler",
+        "target": "S59"
+      },
+      {
+        "label": "Vazgeç",
+        "target": "S30"
+      }
+    ],
+    "commit": "Takılı görünümden ayrı taslak oluştur. Aynı yuvada yeni seçim eskisinin yerini alır. Seçiliye yeniden dokunmak çıkarır.",
+    "edge": "Kaydetmeden geri dönmek kalıcı görünüme dokunmaz.",
+    "layout": "dressing",
+    "art": "screens/S31.webp"
+  },
+  {
+    "id": "S32",
+    "group": "Mili",
+    "title": "Yeni aksesuar",
+    "purpose": "İlerleme ile yeni açılan kişiselleştirmeyi kutla.",
+    "illustration": "mili/hat1",
+    "lead": "Çilek beresi senin!",
+    "rows": [
+      "5 farklı bölüm tamamladın.",
+      "Altın veya yıldız gerekmez."
+    ],
+    "actions": [
+      {
+        "label": "Şimdi dene",
+        "target": "S57"
+      },
+      {
+        "label": "Sonra",
+        "target": "S05"
+      }
+    ],
+    "commit": "Görünüm dolaba eklenmiştir. Kutlamayı atlamak eşyayı kaybettirmez.",
+    "edge": "İki kez açıldığında aynı öğe çoğaltılmaz.",
+    "layout": "sheet",
+    "art": "screens/S32.webp"
+  },
+  {
+    "id": "S33",
+    "group": "Mili",
+    "title": "Mili büyüdü!",
+    "purpose": "20. zaferde görünür büyümeyi göster.",
+    "illustration": "mili/young",
+    "lead": "Genç inek    ·    20 zafer",
+    "rows": [
+      "Hasır şapka açıldı."
+    ],
+    "actions": [
+      {
+        "label": "Dolabı aç",
+        "target": "S31"
+      },
+      {
+        "label": "Sonraki evre",
+        "target": "S61"
+      },
+      {
+        "label": "Mandıraya dön",
+        "target": "S05"
+      }
+    ],
+    "commit": "Mevcut aksesuarları yeni evrenin bağlantı noktalarına taşı. Küçük modeli ve kombini sakla.",
+    "edge": "Kapatıp açma ikinci kez ödül vermez. Hareketi azalt açıksa doğrudan son görünüm.",
+    "layout": "dressing",
+    "art": "screens/S33.webp"
+  },
+  {
+    "id": "S55",
+    "group": "Mili",
+    "title": "Büyüme yolu",
+    "purpose": "Kalıcı gelişimi sayıyla ve görünümle anlat.",
+    "illustration": "mili/young",
+    "lead": "Her yeni bölüm bir adım.",
+    "rows": [
+      "0    Buzağı",
+      "20    Genç inek",
+      "60    Yetişkin inek"
+    ],
+    "actions": [
+      {
+        "label": "Genç Mili",
+        "target": "S33"
+      },
+      {
+        "label": "Yetişkin Mili",
+        "target": "S61"
+      },
+      {
+        "label": "Yetenekler",
+        "target": "S58"
+      },
+      {
+        "label": "Geri",
+        "target": "S30"
+      }
+    ],
+    "commit": "En yüksek geçilen eşiği uygula. Önceki evreleri albümde görüntüleyebilirsin.",
+    "edge": "Önizleme aşamayı geri almaz. Tekrar, satın alma ve başarısızlık sayacı değiştirmez.",
+    "layout": "full",
+    "art": "screens/S55.webp"
+  },
+  {
+    "id": "S57",
+    "group": "Mili",
+    "title": "Üzerinde dene",
+    "purpose": "Birden fazla parçayı aynı anda karşılaştır.",
+    "illustration": "mili/hat4",
+    "lead": "Süt tacı   ·   Kutlama seti",
+    "rows": [
+      "Dört parça seçildi."
+    ],
+    "actions": [
+      {
+        "label": "Kaydet",
+        "target": "S30"
+      },
+      {
+        "label": "Kombine ekle",
+        "target": "S59"
+      },
+      {
+        "label": "Vazgeç",
+        "target": "S31"
+      }
+    ],
+    "commit": "Örnek 120 zaferi gösterir. Kaydet, dört parçayı tek seferde doğrulayıp yazar.",
+    "edge": "Kilitli eşya varken kayıt kapalıdır. Başarısız yazımda taslak kalır.",
+    "layout": "dressing",
+    "art": "screens/S57.webp"
+  },
+  {
+    "id": "S58",
+    "group": "Mili",
+    "title": "Mili’nin yetenekleri",
+    "purpose": "Turdan önce tek yardımı etkinleştir.",
+    "illustration": "mili/ear3",
+    "lead": "Sonraki ana tur için birini seç.",
+    "rows": [
+      "10    Keskin göz     +1 ipucu",
+      "40    İkinci şans     +1 geri al",
+      "90    Sakin adım     +2 hamle"
+    ],
+    "actions": [
+      {
+        "label": "Etkinleştir",
+        "target": "S62"
+      },
+      {
+        "label": "Kapalı tut",
+        "target": "S30"
+      },
+      {
+        "label": "Vazgeç",
+        "target": "S07"
+      }
+    ],
+    "commit": "Önceden açık bir beceri seçilmişse değiştir. Seçim yeni denemede sabitlenir.",
+    "edge": "Ustalıkta etkiler kapalı. Açık denemenin ayarları değişmez.",
+    "layout": "full",
+    "art": "screens/S58.webp"
+  },
+  {
+    "id": "S59",
+    "group": "Mili",
+    "title": "Kombinlerim",
+    "purpose": "Üç favori görünümü cihazda sakla.",
+    "illustration": "mili/neck2",
+    "lead": "Kombin 1    ·    Çayır",
+    "rows": [
+      "Kombin 2     Boş",
+      "Kombin 3     Boş"
+    ],
+    "actions": [
+      {
+        "label": "Kullan",
+        "target": "S57"
+      },
+      {
+        "label": "Üzerine yaz",
+        "target": "S63"
+      },
+      {
+        "label": "Dolaba dön",
+        "target": "S31"
+      }
+    ],
+    "commit": "Yeni yuvaya yalnız açık eşyaların kimliklerini yaz. Kullan komutu taslağa yükler.",
+    "edge": "Silinen bir içerik varsa yalnız ilgili alanı boşalt. Kombin yeteneği değiştirmez.",
+    "layout": "dressing",
+    "art": "screens/S59.webp"
+  },
+  {
+    "id": "S60",
+    "group": "Mili",
+    "title": "Henüz kilitli",
+    "purpose": "Hedefi göster, fiyat gösterme.",
+    "illustration": "mili/hat2",
+    "lead": "Hasır şapka    ·    20 zafer",
+    "rows": [
+      "17 / 20    ·    3 bölüm kaldı."
+    ],
+    "actions": [
+      {
+        "label": "Bölüm oyna",
+        "target": "S07"
+      },
+      {
+        "label": "Dolaba dön",
+        "target": "S31"
+      }
+    ],
+    "commit": "Gelecek öğenin tek görselini ve eşiğini göster. Kilidi açma yalnız yeni zaferde değerlendirilir.",
+    "edge": "Kaydet, satış ve bildirim izni yok. Önceki kombin korunur.",
+    "layout": "sheet",
+    "art": "screens/S60.webp"
+  },
+  {
+    "id": "S61",
+    "group": "Mili",
+    "title": "Mili yetişkin oldu",
+    "purpose": "60. zaferde yeni vücut ve yeni aksesuar göster.",
+    "illustration": "mili/adult",
+    "lead": "Yetişkin inek    ·    60 zafer",
+    "rows": [
+      "Piknik sepetini dene."
+    ],
+    "actions": [
+      {
+        "label": "Sepeti dene",
+        "target": "S57"
+      },
+      {
+        "label": "Gelişim",
+        "target": "S55"
+      },
+      {
+        "label": "Mandıraya dön",
+        "target": "S05"
+      }
+    ],
+    "commit": "Eski kıyafetler yeni ölçeğe taşınır. Sonraki büyük hedef 90. zaferde Sakin adım.",
+    "edge": "Süre geçmesi, kayıp veya uygulamayı kapatma evreyi değiştirmez.",
+    "layout": "dressing",
+    "art": "screens/S61.webp"
+  },
+  {
+    "id": "S62",
+    "group": "Mili",
+    "title": "Keskin göz",
+    "purpose": "Yetenek etkisini uygulamadan önce anlat.",
+    "illustration": "mili/ear3",
+    "lead": "Bir ücretsiz ipucu daha",
+    "rows": [
+      "Ana turda toplam 2 ücretsiz ipucu.",
+      "Ustalık puanını etkilemez."
+    ],
+    "actions": [
+      {
+        "label": "Seçimi kaydet",
+        "target": "S07"
+      },
+      {
+        "label": "Vazgeç",
+        "target": "S58"
+      }
+    ],
+    "commit": "10. ilk zaferden itibaren kullanılabilir. Tur başında iki hak. Kullanılmayan hak taşınmaz.",
+    "edge": "Arama başarısızsa hak eksilmez. Ustalıkta araçlar görünmez.",
+    "layout": "sheet",
+    "art": "screens/S62.webp"
+  },
+  {
+    "id": "S63",
+    "group": "Mili",
+    "title": "Kombini değiştir?",
+    "purpose": "Mevcut favoriyi koruyarak onay al.",
+    "illustration": "mili/neck3",
+    "lead": "Kombin 1 yeniden yazılacak.",
+    "rows": [
+      "Dolaptaki parçaların kaybolmaz."
+    ],
+    "actions": [
+      {
+        "label": "Vazgeç",
+        "target": "S59"
+      },
+      {
+        "label": "Üzerine yaz",
+        "target": "S59"
+      }
+    ],
+    "commit": "Yalnız seçilen yuva değişir. Aktif kıyafet için ayrıca Kaydet gerekir.",
+    "edge": "Yazım hatasında eski favori ve taslak korunur.",
+    "layout": "sheet",
+    "art": "screens/S63.webp"
+  },
+  {
+    "id": "S24",
+    "group": "Ustalık ve Game Center",
+    "title": "Ustalık defteri",
+    "purpose": "Bitmiş bölümleri ücretsiz ve eşit şartlarda tekrarla.",
+    "illustration": "cup",
+    "lead": "Kişisel rekor    ·    320",
+    "rows": [
+      "Bölüm 1     160",
+      "Bölüm 2     160",
+      "Bölüm 3     Henüz puan yok"
+    ],
+    "actions": [
+      {
+        "label": "Bölüm 3’ü oyna",
+        "target": "S64"
+      },
+      {
+        "label": "Sıralama",
+        "target": "S34"
+      },
+      {
+        "label": "Mandıraya dön",
+        "target": "S05"
+      }
+    ],
+    "commit": "Yerel kişisel en iyileri topla. İnternetsiz tekrar serbest. İlerleme koşulu yalnız o bölümün tamamlanması.",
+    "edge": "Ana tur açıksa önce onu sürdür veya tamamla. İlk bölüm bitmediyse eğitime yönlendir.",
+    "layout": "full",
+    "art": "screens/S24.webp"
+  },
+  {
+    "id": "S64",
+    "group": "Ustalık ve Game Center",
+    "title": "Ustalık turu",
+    "purpose": "Yardımları kapatıp tur kurallarını göster.",
+    "illustration": "cup",
+    "lead": "Bölüm 3    ·    Tekrar",
+    "rows": [
+      "Can harcanmaz. Yardım yok.",
+      "100 puan + kalan hamle × 10",
+      "Özel sipariş tutarsa +25"
+    ],
+    "actions": [
+      {
+        "label": "Başla",
+        "target": "S71"
+      },
+      {
+        "label": "Vazgeç",
+        "target": "S24"
+      }
+    ],
+    "commit": "Örnekte tamamlanmış sonuca geçilir. Gerçek akış S08 pano düzenini araçsız, ustalık başlığıyla kullanır.",
+    "edge": "Kayıp ve bırakmada eski rekor kalır. Ücretli devam, ödül, seri ve Mili ilerlemesi yok.",
+    "layout": "sheet",
+    "art": "screens/S64.webp"
+  },
+  {
+    "id": "S71",
+    "group": "Ustalık ve Game Center",
+    "title": "Yeni rekor!",
+    "purpose": "Sadece iyileşen bölüm farkını ekle.",
+    "illustration": "cup",
+    "lead": "Bölüm 3    ·    160 puan",
+    "rows": [
+      "Önceki en iyi     0",
+      "Kalan hamle     6",
+      "Toplam     480"
+    ],
+    "actions": [
+      {
+        "label": "Deftere dön",
+        "target": "S24"
+      },
+      {
+        "label": "Game Center",
+        "target": "S34"
+      }
+    ],
+    "commit": "Kalıcı rekor her bölümde en yüksek tek bitiriş. Hiçbir ağa yazmadan önce yerel sonuç gösterilir.",
+    "edge": "Daha düşük tekrarda eski puan ve toplam korunur. Kayıt hatası puan göndermez.",
     "layout": "sheet",
     "art": "screens/S71.webp"
+  },
+  {
+    "id": "S34",
+    "group": "Ustalık ve Game Center",
+    "title": "Game Center",
+    "purpose": "Apple’ın sıralamasını oyuncu isteğiyle aç.",
+    "illustration": "cup",
+    "lead": "Ustalık    ·    480 puan",
+    "rows": [
+      "Yerel rekorun bu cihazda.",
+      "Apple sıralaması için internet gerekir."
+    ],
+    "actions": [
+      {
+        "label": "Sıralamayı aç",
+        "target": "S35"
+      },
+      {
+        "label": "Puanımı gönder",
+        "target": "S44"
+      },
+      {
+        "label": "Geri",
+        "target": "S05"
+      },
+      {
+        "label": "İnternet yok",
+        "target": "S48"
+      }
+    ],
+    "commit": "Bu yerel bilgilendirme kartı bağlantı varken görünür. Sıralama için GameKit oturum ve kısıt kontrolü yapılır.",
+    "edge": "Çevrimdışıysa kartı açmadan önceki ekranda kal. Veri yokken sahte sıralama gösterme.",
+    "layout": "sheet",
+    "art": "screens/S34.webp"
+  },
+  {
+    "id": "S35",
+    "group": "Ustalık ve Game Center",
+    "title": "Sıralamaya geçiş",
+    "purpose": "GameKit’in yerel sistem sunumunun sınırını göster.",
+    "illustration": "cup",
+    "lead": "Apple Game Center",
+    "rows": [
+      "Milky Sort    ·    Ustalık",
+      "Tüm zamanlar    ·    En yüksek puan"
+    ],
+    "actions": [
+      {
+        "label": "Kapat",
+        "target": "S05"
+      },
+      {
+        "label": "Oturum yok",
+        "target": "S46"
+      },
+      {
+        "label": "Bağlantı kesildi",
+        "target": "S48"
+      }
+    ],
+    "commit": "Bu bir geçiş çizimidir. Gerçek sıralama Apple arayüzünde açılır. Başarıyla kapandığında çağıran ekrana dön.",
+    "edge": "İptalde tekrar giriş isteme. Hesap yoksa yerel oyunu koru.",
+    "layout": "sheet",
+    "art": "screens/S35.webp"
+  },
+  {
+    "id": "S44",
+    "group": "Ustalık ve Game Center",
+    "title": "Puan gönder?",
+    "purpose": "Doğrulanmış Game Center oyuncusunu onayla.",
+    "illustration": "cup",
+    "lead": "480 puanı paylaş",
+    "rows": [
+      "Etkin Game Center oyuncusu",
+      "Yalnız bu tablonun puanı gönderilir."
+    ],
+    "actions": [
+      {
+        "label": "Onayla",
+        "target": "S70"
+      },
+      {
+        "label": "Vazgeç",
+        "target": "S05"
+      },
+      {
+        "label": "Hesap değişti",
+        "target": "S46"
+      }
+    ],
+    "commit": "Sistem takma adını ve toplamı göster. Gönderimden hemen önce aynı oyuncu ve aynı revizyonu doğrula.",
+    "edge": "Farklı hesaba otomatik aktarım veya yerel tekrar kuyruğu yok. Sonuç belirsizse yeniden sorgula.",
+    "layout": "sheet",
+    "art": "screens/S44.webp"
+  },
+  {
+    "id": "S46",
+    "group": "Ustalık ve Game Center",
+    "title": "Sıralama kapandı",
+    "purpose": "İptal veya hesap kısıtında oyuncuyu geri götür.",
+    "illustration": "cup",
+    "lead": "Oyuna döndün.",
+    "rows": [
+      "Rekorun bu iPhone’da duruyor."
+    ],
+    "actions": [
+      {
+        "label": "Önceki ekran",
+        "target": "S05"
+      },
+      {
+        "label": "Yerel defter",
+        "target": "S24"
+      }
+    ],
+    "commit": "Sistem akışından çıkınca açan yerel ekrana dön. Neden görünürse erişilebilir kısa bildirim ver.",
+    "edge": "Hesap değişiminde eski oyuncunun callback sonucunu yok say. Yeniden giriş yalnız açık komutla.",
+    "layout": "sheet",
+    "art": "screens/S46.webp"
+  },
+  {
+    "id": "S70",
+    "group": "Ustalık ve Game Center",
+    "title": "Puan gönderildi",
+    "purpose": "GameKit yanıtı ile yerel puanı ayır.",
+    "illustration": "cup",
+    "lead": "480 puan gönderildi.",
+    "rows": [
+      "Sıralama güncellemesi gecikebilir."
+    ],
+    "actions": [
+      {
+        "label": "Sıralamaya bak",
+        "target": "S35"
+      },
+      {
+        "label": "Kapat",
+        "target": "S24"
+      }
+    ],
+    "commit": "İşlem sonucu pozitifse onay ver. Sıra numarası yalnız Game Center’dan gelir.",
+    "edge": "Hata veya zaman aşımında başarı gösterme. Yeni ödül verme.",
+    "layout": "sheet",
+    "art": "screens/S70.webp"
+  },
+  {
+    "id": "S36",
+    "group": "Dükkân",
+    "title": "Dükkân",
+    "purpose": "Yerel eşya ve çevrimiçi ödemeyi ayır.",
+    "illustration": "chest",
+    "lead": "Bakiyen    1.250 altın",
+    "rows": [
+      "1 ipucu    100 oyun altını",
+      "600 altın    Apple fiyatı",
+      "1.800 altın    Apple fiyatı"
+    ],
+    "actions": [
+      {
+        "label": "İpucu al",
+        "target": "S50"
+      },
+      {
+        "label": "Paketleri incele",
+        "target": "S37"
+      },
+      {
+        "label": "İşlemler",
+        "target": "S41"
+      },
+      {
+        "label": "İnternet yok",
+        "target": "S48"
+      },
+      {
+        "label": "Geri",
+        "target": "S05"
+      }
+    ],
+    "commit": "Yerel sekme ağsız çalışır. Apple fiyatları yalnız bağlantı ile ürünler yüklenince görünür.",
+    "edge": "Bağlantısız paket dokunuşu dükkâna geri döner. Yerel alışveriş açık kalır.",
+    "layout": "full",
+    "art": "screens/S36.webp"
+  },
+  {
+    "id": "S37",
+    "group": "Dükkân",
+    "title": "600 altın",
+    "purpose": "Tek kullanımlık ödeme niyetini doğrula.",
+    "illustration": "coin",
+    "lead": "Tek seferlik paket",
+    "rows": [
+      "Fiyat Apple’dan gelir.",
+      "Altın bu cihazda tutulur.",
+      "Silme sonrası geri yüklenemez."
+    ],
+    "actions": [
+      {
+        "label": "Apple ile onayla",
+        "target": "S38"
+      },
+      {
+        "label": "Vazgeç",
+        "target": "S36"
+      },
+      {
+        "label": "Bağlantı yok",
+        "target": "S48"
+      }
+    ],
+    "commit": "Product.displayPrice göster. 1.800 paketi aynı şablonu kullanır. Ödeme öncesi ağı ve ürün kimliğini tekrar kontrol et.",
+    "edge": "Çevrimdışı veya erişilemeyen üründe sayfayı kapat, S36’ya dön. Ücret ve bakiye oluşturma.",
+    "layout": "sheet",
+    "art": "screens/S37.webp"
+  },
+  {
+    "id": "S38",
+    "group": "Dükkân",
+    "title": "Ödeme sonucu",
+    "purpose": "Apple sistem sayfasından gelen sonucu yönet.",
+    "illustration": "coin",
+    "lead": "Apple yanıtı bekleniyor…",
+    "rows": [
+      "İkinci satın alma başlatılmaz."
+    ],
+    "actions": [
+      {
+        "label": "Doğrulandı",
+        "target": "S39"
+      },
+      {
+        "label": "Onay bekliyor",
+        "target": "S40"
+      },
+      {
+        "label": "İptal",
+        "target": "S36"
+      },
+      {
+        "label": "Hata",
+        "target": "S41"
+      },
+      {
+        "label": "Ağ kesildi",
+        "target": "S48"
+      }
+    ],
+    "commit": "Apple sayfası bir sistem yüzeyi. Doğrulanmış işlem gelirse bağlantı kesilmiş olsa bile tek teslim yapılır.",
+    "edge": "İptal sessiz geri döner. Ağ kaybında sonuç belirsizse yeniden satın alma önerme.",
+    "layout": "sheet",
+    "art": "screens/S38.webp"
+  },
+  {
+    "id": "S40",
+    "group": "Dükkân",
+    "title": "Onay bekleniyor",
+    "purpose": "Gecikmeli ödeme ile iptali ayır.",
+    "illustration": "gift",
+    "lead": "Henüz altın eklenmedi.",
+    "rows": [
+      "Onay geldiğinde işlem otomatik denetlenir."
+    ],
+    "actions": [
+      {
+        "label": "Dükkâna dön",
+        "target": "S36"
+      },
+      {
+        "label": "İşlemler",
+        "target": "S41"
+      }
+    ],
+    "commit": "Ask to Buy veya bekleyen işlem hak üretmez. Sistem güncellemesi yerel doğrulama yoluna girer.",
+    "edge": "Ekranı kapatmak bekleyen işlemi iptal etmez. Açılışta unfinished işlemlerini kontrol et.",
+    "layout": "sheet",
+    "art": "screens/S40.webp"
+  },
+  {
+    "id": "S41",
+    "group": "Dükkân",
+    "title": "İşlem geçmişi",
+    "purpose": "Geç ve eksik teslimi incele.",
+    "illustration": "coin",
+    "lead": "Bu cihazdaki işlemler",
+    "rows": [
+      "600 altın    Kontrol bekliyor",
+      "Apple yanıtını almadan tekrar satın alma."
+    ],
+    "actions": [
+      {
+        "label": "Kontrol et",
+        "target": "S38"
+      },
+      {
+        "label": "Destek",
+        "target": "S47"
+      },
+      {
+        "label": "İade kaydı",
+        "target": "S72"
+      },
+      {
+        "label": "İnternet yok",
+        "target": "S48"
+      },
+      {
+        "label": "Geri",
+        "target": "S36"
+      }
+    ],
+    "commit": "Geçmiş yerel defterden gelir. Kontrol düğmesi yeni bir satın alma açmaz.",
+    "edge": "Doğrulanamayan işlem bitirilmez. İnternet yoksa geçmişe geri dön.",
+    "layout": "sheet",
+    "art": "screens/S41.webp"
   },
   {
     "id": "S72",
     "group": "Dükkân",
     "title": "İade kaydı",
-    "purpose": "İadenin cüzdana etkisini açıkla.",
+    "purpose": "İade ve satın alım geçmişini ayır.",
     "illustration": "coin",
-    "lead": "İaden Apple tarafından onaylandı.",
+    "lead": "Apple iade bildirimi",
     "rows": [
-      "600 kullanılmamış altın düşüldü.",
-      "Aynı işlem için tekrar kesinti yapılmaz."
+      "Doğrulanmış iptal kaydı alındı.",
+      "Ayrıntılar için Apple’a başvur."
     ],
     "actions": [
       {
@@ -2129,9 +1879,254 @@
         "target": "S47"
       }
     ],
-    "commit": "Sadece sunucuda doğrulanmış iade için tek telafi kaydı oluştur. Harcanmamış miktarı ayır.",
-    "edge": "Yeterli tutar yoksa eksi bakiye oluşturma, destek incelemesi bekliyor yaz.",
+    "commit": "Yerelde yalnız doğrulanmış iptal veya geri alma bilgisini bir kez işle. Yeni kredi yazma.",
+    "edge": "Tüketilebilir ürünün her iadesinin cihaza ulaşacağını varsayma. Bakiye otomatik eksiye düşmez.",
     "layout": "sheet",
     "art": "screens/S72.webp"
+  },
+  {
+    "id": "S42",
+    "group": "Ayarlar",
+    "title": "Ayarlar",
+    "purpose": "Yerel tercih ve bilgi sayfalarını aç.",
+    "illustration": "barn",
+    "lead": "Ses ve görünüm",
+    "rows": [
+      "Ses    Açık    ·    Müzik açık",
+      "Titreşim    Açık",
+      "Dil    Türkçe"
+    ],
+    "actions": [
+      {
+        "label": "Erişilebilirlik",
+        "target": "S49"
+      },
+      {
+        "label": "Kayıt",
+        "target": "S45"
+      },
+      {
+        "label": "Gizlilik",
+        "target": "S43"
+      },
+      {
+        "label": "Destek",
+        "target": "S47"
+      },
+      {
+        "label": "Kapat",
+        "target": "S05"
+      }
+    ],
+    "commit": "Tercihler cihazda kaydedilir. Oyun hesabı, eşitleme veya bildirim izni yok.",
+    "edge": "Moladan açıldıysa aynı tur ve mola görünümüne dön.",
+    "layout": "full",
+    "art": "screens/S42.webp"
+  },
+  {
+    "id": "S43",
+    "group": "Ayarlar",
+    "title": "Gizlilik",
+    "purpose": "Yerel kayıt ile Apple hizmetlerini ayır.",
+    "illustration": "icon",
+    "lead": "Verilerin bu iPhone’da",
+    "rows": [
+      "Satın alma    App Store",
+      "Sıralama    Game Center",
+      "Bağımsız oyun hesabı yok."
+    ],
+    "actions": [
+      {
+        "label": "Kayıt yönetimi",
+        "target": "S45"
+      },
+      {
+        "label": "Yardım",
+        "target": "S47"
+      },
+      {
+        "label": "Geri",
+        "target": "S42"
+      }
+    ],
+    "commit": "Sürümle gelen gizlilik ve koşul metinlerini internet olmadan aç.",
+    "edge": "S02’den açılırsa oraya dön. Dış bağlantı çalışmazsa metin ve iletişim görünür kalır.",
+    "layout": "sheet",
+    "art": "screens/S43.webp"
+  },
+  {
+    "id": "S45",
+    "group": "Ayarlar",
+    "title": "Cihaz kaydı",
+    "purpose": "Yerel kaydın sınırlarını belirt.",
+    "illustration": "barn",
+    "lead": "Bu iPhone’da kayıtlı",
+    "rows": [
+      "Mili, eşyalar ve bölümler yerel.",
+      "Game Center oyunu yedeklemez."
+    ],
+    "actions": [
+      {
+        "label": "İlerlemem",
+        "target": "S29"
+      },
+      {
+        "label": "Sıfırlamayı incele",
+        "target": "S65"
+      },
+      {
+        "label": "Geri",
+        "target": "S42"
+      }
+    ],
+    "commit": "Kayıt türü ve sürümünü göster. Ağ gerekmez.",
+    "edge": "Bozuk dosyada yıkıcı işlem yapma, S04 ile kurtar.",
+    "layout": "sheet",
+    "art": "screens/S45.webp"
+  },
+  {
+    "id": "S65",
+    "group": "Ayarlar",
+    "title": "İlerlemeyi sıfırla?",
+    "purpose": "Silinecek ve korunacak kayıtları ayır.",
+    "illustration": "barn",
+    "lead": "Bölümler ve Mili başa döner.",
+    "rows": [
+      "Yerel bakiye ve satın alma defteri korunur.",
+      "Apple sıralaması ayrıca saklanır."
+    ],
+    "actions": [
+      {
+        "label": "Vazgeç",
+        "target": "S45"
+      },
+      {
+        "label": "Devam",
+        "target": "S66"
+      }
+    ],
+    "commit": "Sadece ilerleme, kombinler, kişisel rekorlar ve görevleri sıfırla. Yerel ekonomik defteri ayrı tut.",
+    "edge": "Aktif tur veya tamamlanmamış ödeme varsa sıfırlamayı ertele.",
+    "layout": "sheet",
+    "art": "screens/S65.webp"
+  },
+  {
+    "id": "S66",
+    "group": "Ayarlar",
+    "title": "Son onay",
+    "purpose": "Geri alınamayan ilerleme kaybını teyit et.",
+    "illustration": "heart",
+    "lead": "Bu işlem geri alınamaz.",
+    "rows": [
+      "Mili yeniden buzağı olacak."
+    ],
+    "actions": [
+      {
+        "label": "Vazgeç",
+        "target": "S45"
+      },
+      {
+        "label": "Yerel ilerlemeyi sil",
+        "target": "S67"
+      }
+    ],
+    "commit": "Tek yerel işlemle ilerlemeyi sıfırla. Tek seferlik ekonomik ödül anahtarlarını koru.",
+    "edge": "Hata veya iptalde önceki kayıt değişmez. Apple hizmetine silme komutu gitmez.",
+    "layout": "sheet",
+    "art": "screens/S66.webp"
+  },
+  {
+    "id": "S67",
+    "group": "Ayarlar",
+    "title": "Yeni başlangıç",
+    "purpose": "Başarılı sıfırlama sonrası sonucu açıkla.",
+    "illustration": "mili/calf",
+    "lead": "Mili seni bekliyor.",
+    "rows": [
+      "İlerlemen sıfırlandı.",
+      "Altın bakiyen korundu."
+    ],
+    "actions": [
+      {
+        "label": "Başlangıç",
+        "target": "S02"
+      },
+      {
+        "label": "Geri",
+        "target": "S42"
+      }
+    ],
+    "commit": "Başlangıç hibesi ve tüketilmiş işlem ikinci kez verilmez.",
+    "edge": "Açılış yarıda kalırsa tutarlı kayıttan devam et.",
+    "layout": "sheet",
+    "art": "screens/S67.webp"
+  },
+  {
+    "id": "S47",
+    "group": "Ayarlar",
+    "title": "Yardım",
+    "purpose": "Çevrimdışı kuralları ve adresleri göster.",
+    "illustration": "icon",
+    "lead": "Nasıl yardımcı olalım?",
+    "rows": [
+      "Oyun    info@rethilion.com",
+      "Gizlilik    request@rethilion.com",
+      "Bağlantı olmadan rehberi açabilirsin."
+    ],
+    "actions": [
+      {
+        "label": "Eğitimi incele",
+        "target": "S03"
+      },
+      {
+        "label": "Ayarlar",
+        "target": "S42"
+      },
+      {
+        "label": "İnternet yok",
+        "target": "S48"
+      }
+    ],
+    "commit": "S03 yardım örneği salt okunur. E-posta veya dış web bağlantısı yalnız açık istekle denenir.",
+    "edge": "Ağ yoksa uygulamada kal, adresi kopyalama olanağı ver.",
+    "layout": "sheet",
+    "art": "screens/S47.webp"
+  },
+  {
+    "id": "S48",
+    "group": "Ayarlar",
+    "title": "İnternet yok",
+    "purpose": "Bağlantı isteyen işlemi kapatıp geldiği ekrana dön.",
+    "illustration": "barn",
+    "lead": "İnternet yok. Oyuna döndün.",
+    "rows": [
+      "Oyundaki ilerlemen korundu."
+    ],
+    "actions": [
+      {
+        "label": "Dükkân örneği",
+        "target": "S36"
+      },
+      {
+        "label": "Mandıra örneği",
+        "target": "S05"
+      },
+      {
+        "label": "Defter örneği",
+        "target": "S24"
+      },
+      {
+        "label": "İşlem geçmişi",
+        "target": "S41"
+      },
+      {
+        "label": "Yardım",
+        "target": "S47"
+      }
+    ],
+    "commit": "S48 bir bildirimdir. Yeni ekran ekleme. Saklanan yerel dönüş noktasına otomatik dön ve kısa mesajı seslendir.",
+    "edge": "Apple onayı başladıysa ödeme iptal edildi deme. Sistem sayfasını zorla kapatma. Tekrar bağlanınca kendiliğinden ödeme veya puan gönderme.",
+    "layout": "notice",
+    "art": "screens/S48.webp"
   }
 ]
