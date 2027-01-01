@@ -2,9 +2,9 @@
 
 iPhone için çevrimdışı bir süt sıralama bulmacası. Mili her yeni bölümle büyür. Mandırayı kur, görünümünü tasarla ve kişisel rekorlarını geliştir.
 
-**Sürüm 1.0-plan.4 · 1 Ocak 2027 · Tasarım aşaması.** Bu dosya geliştirmenin başlangıç noktasıdır. Ekranların, içerik verisinin, metinlerin ve kabul senaryolarının tamamı aynı pakettedir. Uygulama, çevrimiçi servis, ücretli ürün ve mağaza kaydı oluşturulmadı.
+**Sürüm 1.0-plan.5 · 1 Ocak 2027 · Tasarım aşaması.** Bu dosya geliştirmenin başlangıç noktasıdır. Ekranların, içerik verisinin, metinlerin ve kabul senaryolarının tamamı aynı pakettedir. Uygulama, çevrimiçi servis, ücretli ürün ve mağaza kaydı oluşturulmadı.
 
-[Mili’yi giydir](mili.html) · [240 modeli aç](library.html) · [30 alanı gez](chapters.html) · [94 ekranı incele](screens.html#S05) · [600 bölümü incele](levels.html) · [Tasarım paketini indir](Milky-Sort.zip)
+[Mili’yi giydir](mili.html) · [240 modeli aç](library.html) · [30 alanı gez](chapters.html) · [Ambalajı seç](screens.html#S95) · [96 ekranı incele](screens.html#S05) · [600 bölümü incele](levels.html) · [Tasarım paketini indir](Milky-Sort.zip)
 
 ## 01 · Kararlar ve kapsam
 
@@ -12,7 +12,8 @@ iPhone için çevrimdışı bir süt sıralama bulmacası. Mili her yeni bölüm
 |---|---|---|
 | Kullanıcının belirlediği | Milky Sort, yalnız iPhone hedefi, SceneKit ve gerektiğinde doğrudan Metal | Swift projesi yalnız geliştirme talebi geldiğinde açılacak. |
 | Kullanıcının belirlediği | Bölüm dışındaki sistemlerde Royal Match, görsel dilde verilen dört oyun referans | Benzer işlevlerin her biri için özgün isim, çizim, metin ve veri modeli kullan. |
-| Çalışma varsayımı | Şişeler arasında aroma aktarma, hamle sınırı, her beşinci bölümde ek sipariş | Kullanıcı tercihi değişirse ilk olarak pano, bölüm ve öğretici verilerini birlikte sürümle. |
+| Kullanıcının belirlediği | Süt şişesi veya plastik süt poşeti, bölgeye göre otomatik seçim | Ayarlar → Süt ambalajı. İki görünümde de aynı kurallar ve tek envanter. |
+| Çalışma varsayımı | Kaplar arasında aroma aktarma, hamle sınırı, her beşinci bölümde ek sipariş | Kullanıcı tercihi değişirse ilk olarak pano, bölüm ve öğretici verilerini birlikte sürümle. |
 | Kullanıcının belirlediği | İlk açılış dahil oyun bütünüyle çevrimdışı. Sıralama yalnız Game Center. İnternet isteyen işlevde bağlantı yoksa geri dön. | Özel sunucu, oyun hesabı, eşitleme, takımlar, çevrimiçi etkinlikler ve sohbet kaldırıldı. |
 | Kullanıcının belirlediği | İlerledikçe büyüyen, gelişen ve kişiselleşen inek | Ana ekranda aktif kıyafet görünür. Büyüme, parça ve yetenekler bölüm başarılarıyla açılır. |
 | Önerilen denge | iOS 17+, Türkçe ve İngilizce, 600 bölüm, 30 alan, 20 görünüm, 8 kaplama, 152 parça, altı büyüme evresi ve üç yetenek | İki tüketilebilir paket isteğe bağlı. Gelişimin tamamı ücretsiz. |
@@ -41,6 +42,8 @@ iPhone için çevrimdışı bir süt sıralama bulmacası. Mili her yeni bölüm
 | 150 görev tamamlanınca | Bütün tamamlanmış alanların albümü | S84 |
 
 ## 03 · Döküş sözleşmesi
+
+Bu belgede şişe, seçilen süt ambalajını ifade eder. Poşet seçildiğinde kapak, poşetin mühürlenmesi anlamına gelir.
 
 **Pano.** Her şişe 4 ölçü alır. Dizgiler dipten üste okunur. Boş dizgi boş şişedir. Şişe numarası sol üstten sağa, sonra alt satıra, 1’den başlar. Her aroma tam dört kez bulunur. Bir şişe ancak dört ölçüsü de aynıysa kapanır. Kapalı şişe seçilemez. Ek şişeler dahil kalanların hepsi boşsa kazanılır.
 
@@ -244,10 +247,35 @@ S31 ve S77 aynı taslağı paylaşır. Metal detayı bulunmayan bir parçada bu 
 
 ## 07 · Tasarım ve erişilebilirlik
 
+### Süt ambalajı
+
+[**Ayarlar → Süt ambalajı**](screens.html#S95) bölümünde üç seçenek vardır. İlk açılışta **Otomatik** seçilidir. Süt şişesi ve Süt poşeti ücretsizdir. Elle seçim, bölge değişse bile geçerlidir. Otomatik’e dönüldüğü anda güncel bölgeyi tekrar oku. Ayarlar moladan açılmışsa aynı molaya dön. Sıfırlama, diğer cihaz ayarları gibi ambalaj tercihini de korur.
+
+| Görünüm | Döküş başlangıcı | Dört eş ölçü |
+|---|---|---|
+| [Süt şişesi](screens/S08.webp) | Kalın cam ağız, kısa boyun, geniş ve yuvarlak omuz, mavi damla etiketi. Akış ağız merkezinden çıkar. | Kırmızı tırtıklı kapak ve onay işareti |
+| [Plastik süt poşeti](screens/S08-pouch.webp) | İki ucu presli, yanları esnek ve saydam film. Akış sağ üstteki kesik köşeden çıkar. | [Kesik köşe kapanır](screens.html#S96), üst kenar boydan boya mühürlenir ve onay işareti görünür. |
+
+**iPhone bölgesi.** Açılışta ilk öğretici çizilmeden önce [Locale.autoupdatingCurrent](https://developer.apple.com/documentation/foundation/locale/autoupdatingcurrent) üzerinden `region?.identifier` değerini oku. İki harfli kodu büyük harfe çevir. Uygulama yeniden etkinleştiğinde, ayarlar açıldığında ve [bölge değişikliği bildiriminde](https://developer.apple.com/documentation/foundation/nslocale/currentlocaledidchangenotification) güncelle. Dil, App Store mağazası, SIM, GPS, saat dilimi ve IP kullanılmaz. Ağ isteği ve konum izni yoktur.
+
+**İlk bölge listesi.** [Ambalaj sözleşmesindeki](data/packaging.json) AR, BD, BO, BR, CA, CN, CO, EC, EE, HU, IL, IN, IR, KE, LT, LV, MX, NP, PE, PK, PY, RU, UA, UY, ZA kodlarında Otomatik, poşeti seçer. Türkiye dahil diğer bölgelerde, bölge eksikse veya liste okunamazsa süt şişesi geçerlidir. Ülke kodu il veya eyalet ayrımı yapmaz. Bu liste poşette sütün satışına dair örnekler üzerinden seçilmiş bir başlangıç tercihidir. Her tüketicinin veya bütün bir ülkenin alışkanlığını temsil etmez. Yeni pazarlar eklendikçe yalnızca sürümlenmiş yerel listeyi değiştir. Sabit seçimleri koru.
+
+**Bölge seçiminin dayanakları.** [Eater](https://www.eater.com/2019/10/21/20919693/milk-carton-bag-pouch-history) ve [WorldAtlas](https://www.worldatlas.com/articles/countries-that-use-milk-bags.html) Kanada, Asya, Avrupa, Afrika ve Güney Amerika örneklerini veriyor. Ek ürün ve ambalaj örnekleri [Bangladeş](https://pranfoods.net/brand/product/126), [Bolivya](https://pilbolivia.com.bo/producto/leche-natural-uht/), [Brezilya](https://www.itambe.com.br/portal/produto/leite-pasteurizado-integral-saquinho-1l), [Estonya](https://farmi.ee/tooted/piim-25-1l-kilepakendis/), [Kenya](https://www.naivas.online/tuzo-fresh-milk-500ml-pouch), [Letonya](https://www.valio.lv/produkti/alma-piens-25-1-l-polipaka/), [Litvanya](https://mypick.lt/product/pienas-dvaro-35-rieb-mais-1-l/), [Meksika](https://www.liconsa.gob.mx/wp-content/uploads/2012/01/man-nor-cal-prod-ter-hist.pdf#page=10), [Nepal](https://dftqc.gov.np/noticefiles/Press-note-2082-12-02-rokka-1774341792.pdf#page=2), [Pakistan](https://www.niu.com.pk/products/pasteurized-pouch-milk), [Paraguay](https://stock.com.py/products/2000-leche-en-sachet-trebol-sch-1-lt-entera.aspx) ve [Peru](https://www.gloria.com.pe/images/RESUMENEJECUTIVO-ITSALFA-01.pdf#page=4) için incelendi.
+
+**Kayıt.** `GameRepository` yalnızca `preferences.milkContainer` alanına `auto`, `bottle` veya `pouch` yazar. Bölgeyi ve otomatik seçimin sonucunu kaydetme. Eski kayıtta alan yoksa veya tek başına bu alan geçersizse `auto` ile devam et. Diğer kayıt doğrulamalarını koru. Eş zamanlı yazmaları sıraya al, seçim kaydedilene kadar ikinci komutu engelle. Hata olursa son onaylı seçimi göster ve yeniden deneme sun. Geri dönülmüşse geç yanıtla ayar sayfasını tekrar açma. Bildirimleri tek uygulama oturumunda dinle ve gözlemciyi oturumla birlikte kaldır. SwiftUI ve SceneKit sunumunu ana aktörde güncelle.
+
+**Oyun durumu.** [Çizim referansı](vessels.js) ve [ambalaj değerleri](data/packaging.json) iki modelin aynı dört katmanı ve aynı aroma simgelerini kullanmasını sağlar. 100 × 186 birimlik çizimde akış başlangıçları şişede (50, 7,5), poşette (82, 24,5) konumundadır. Soldaki hedefe dökerken poşetin yönünü çevir, rakamları ve simgeleri aynalama. Dokunma hedefi her iki biçimde en az 44 × 44 pt kalır. Döküş sırasında değişiklik gelirse son tercihi beklet. Animasyon tamamlanınca veya kesintiden dönünce son kayıtlı panoyu bu görünümle çiz. Tur kimliği, hamle, stok, çözüm, sıralama, can, Mili ve özel sipariş aynı kalır. Ek şişe ile Ek poşet aynı `wallet.bottle` sayacıdır.
+
+**Metin ve ses.** Öğretici, ipucu, hata, mola, ödül, ek kap, Ustalık ve VoiceOver metinlerini seçilen ambalaja göre üret. Şişe için “Şişe 3, iki ölçü nane”, poşet için “Poşet 3, iki ölçü nane” kullan. Boş, seçili, hedef ve kapalı durumlarını ayrıca oku. Poşette cam tıkırtısı yerine hafif film hışırtısı, kapak yerine kısa bir mühür sesi tasarla. Alan dekoru olan Şişe kulesi bu ayardan bağımsızdır.
+
+**Web önizlemesi.** [Bölüm 18’de](levels.html#18) adım kaybetmeden görünümü değiştir. Site yalnızca tarayıcının bildirdiği yerel ayarda açıkça bulunan bölge kodunu kullanabilir. [Bölgeyi dene](screens.html#S95) menüsü iPhone tasarımının dışındaki bir test aracıdır. Deneme kodu açık sayfada kalır. Site yalnızca ambalaj tercihini tarayıcıya yazar. En baştan depolama erişimi yoksa seçimi yalnızca o sayfada tut ve kullanıcıya bildir. Mevcut kayıt okunabildiği halde yazma hatası alınırsa önceki seçimi koru ve yeniden deneme sun. [Poşet örneği](screens.html#S96) ayarı değiştirmeden her zaman poşet gösterir. Web önizlemesi gerçek iPhone bölge ve erişilebilirlik testinin yerini tutmaz.
+
+### Pano ve erişilebilirlik
+
 [Görsel galeri](screens.html#S05) 390 × 844 pt örnek yüzeyler ve 2× çıktılardan oluşur. Her biri bağımsız bir durumdur. İlgili kontrolün sonucunu yan panelden seç. Bazı bağlantılar senaryo atlamasıdır. Örneğin S08’den S13’e gitmek uygulamada kazanma düğmesi oluşturmaz. S38, Apple’ın ödeme ekranından sonraki dalları anlatır. Örnek fiyat alanı uygulamada doğrudan yerel fiyatla değiştirilir. S34, S35, S44, S46 ve S70 tek bir Game Center isteğinin dönüş noktasını taşır. Başarılı kapanış, iptal, giriş kısıtı ve ağ hatası aynı yerel ekrana döner. Galerideki örnek dönüşleri yönlendirme tablosu olarak kullanma. S48 yalnız kısa bir erişilebilir bildirimdir.
 
 - Mandıra açık gökyüzü, krem seramik, çilek rengi çatı ve deniz mavisi kapıdan oluşur. Mili yönlendirmede konuşur. Oyun sırasında rafta hareketli karakter yok. Üst şerit profil, can, altın, yıldız ve ayarlar. Alt şerit dükkân, ustalık, mandıra, Mili ve hedefler. Görev ile sonraki bölüm sağ başparmak erişiminde.
-- Pano koyu mavi, cam kenarı parlak ve şeffaf. Sıvı mat, ölçü sınırında açık elips. Üç şişeye kadar tek raf, 4–8 için iki, 9–10 için üç raf. Dengeli dağıt, kalanları üstten doldur. 320 pt genişlikte 16 pt kenar ve 8 pt aralıkla dörtlü satır 66 pt hedef bırakır. Düşey alan daralınca cam boyunu küçült, hedefi 44 pt altına düşürme.
+- Pano koyu mavi, cam ve film kenarları parlak ve şeffaf. Sıvı mat, ölçü sınırında açık elips. Üç şişeye kadar tek raf, 4–8 için iki, 9–10 için üç raf. Dengeli dağıt, kalanları üstten doldur. 320 pt genişlikte 16 pt kenar ve 8 pt aralıkla dörtlü satır 66 pt hedef bırakır. Düşey alan daralınca ambalaj boyunu küçült, hedefi 44 pt altına düşürme.
 - Referans güvenli alan üstte 47, altta 34 pt. Gerçekte iPhone’un değerlerini kullan. Üst bilgi için yaklaşık 64 pt, alt araçlar için 96 pt ayır. Metin büyüyünce panel kayar, ana eylem ve kapatma erişilebilir kalır. Ekranda birincil eylem yeşil, ikincil mavi, yıkıcı eylem kırmızı ve ikinci sırada.
 - [Tasarım değerleri](data/tokens.json) aralık, köşe, yazı, renk, süre ve aroma eşleşmesinin kaynağıdır. Web örneklerindeki Nunito, uygulama için önerilen yuvarlak sistem yazısına yakındır. Küçük metinde 4,5:1, büyük metin ve anlamlı şekillerde 3:1 hedefle. Üretim tonlarını gerçek cihazda ölç. Şekiller görünür, sistem kontrast artırınca saydamlık azalır.
 
@@ -279,6 +307,7 @@ Aşağıdaki yollar önerilen dosya sınırlarıdır. Uygulama deposu oluştuğu
 |---|---|---|
 | MilkySort/App/MilkySortApp.swift | Başlatma ve scenePhase → S01, kayıt veya bekleyen tur | Tek oturum, uygulama ömründe bir ödeme dinleyicisi |
 | App/AppStore.swift | Eylem ve kalıcı snapshot → rota ve görünür durum | @MainActor, tek modal, eski oturum ve sürüm yanıtını ele |
+| Presentation/MilkContainerStyle.swift | Tercih, cihaz bölgesi ve yerel liste → şişe veya poşet | Değer türü. Üretilen görünüm pano kurallarına verilmez. |
 | Domain/Board.swift ve Attempt.swift | Bölüm ve dokunuş → doğrulanmış yeni değer ve etki listesi | Sendable değer türleri, saat ve görsel bağımlılığı yok |
 | Domain/Solver.swift | Sabit pano ve sürüm → hamle, kanıtlı çıkmaz veya belirsiz sonuç | İptal edilebilir ayrı hesaplama, oyuncu durumuna doğrudan erişmez |
 | Presentation/BoardHost.swift | SwiftUI → UIViewRepresentable, SCNView, erişilebilir bindirmeler | Coordinator girişleri ana aktöre taşır, kapanışta jest, görev ve gözlemciyi kaldırır |
@@ -376,7 +405,7 @@ Ağ trafiğini temiz kurulumdan itibaren kayıt altına al. Her veri için amaç
 | İş paketi | Somut teslim | Geçiş koşulu |
 |---|---|---|
 | A · Ürün ve sanat | Mekanik, hedef cihaz, pazar, isim ve ürün onayı, ilk üç pano, ilk alan katmanları, ses ve lisans kaydı | Eğitimin gözlem testi ve özgünlük incelemesi |
-| B · İlk çalışan akış | S01–S13, saf pano modeli, kayıt ve geri alma, çizim denemesi | İlk bölüm, geçersiz hedef, zorla kapatma ve devam testi |
+| B · İlk çalışan akış | S01–S13, S95–S96, saf pano modeli, kayıt ve geri alma, çizim denemesi | İlk bölüm, geçersiz hedef, zorla kapatma ve devam testi |
 | C · İçerik ve ekonomi | 600 pano, 30 alan, 150 görev, seri, can ve tarifler | Otomatik çözüm tekrarı, zaman sınırları, çift ödül önleme |
 | D · Mili ve Ustalık | Altı evre, sekiz yuva, dolap, favoriler, yardımlar, yerel rekor ve Game Center | Uçak modu, iki farklı Apple oyuncusu, oturum değişimi ve iptal |
 | E · Ticaret | StoreKit ürünleri, defter, bildirimler ve destek | Test mağazasında eksiksiz işlem matrisi |
@@ -483,7 +512,7 @@ Maddeler tamamlanmış iş iddiası taşımaz. Her biri için sürüm, sorumlu, 
 
 ☐ **G18 · Uyum** — Şifreleme kullanımı ve dağıtım bölgelerine göre ihracat sorularını gerçek ikiliyle değerlendir. Üçüncü taraf içerik hakları ve bölgesel izin belgelerini gerekiyorsa sağla.
 
-☐ **G19 · Kalite** — Q01–Q50 matrisinin her satırına yapı, cihaz, işletim sistemi, tarih, sonuç ve kanıt ekle. Kritik sorun kalmadığını doğrula.
+☐ **G19 · Kalite** — Q01–Q78 matrisinin her satırına yapı, cihaz, işletim sistemi, tarih, sonuç ve kanıt ekle. Kritik sorun kalmadığını doğrula.
 
 ☐ **G20 · Arşiv öncesi** — Sürüm yapılandırması, üretim adresleri, imza, simgeler, semboller, gizli veri taraması, çökme raporu ve dağıtım doğrulamasını tamamla. Burada yükleme yetkisi yok.
 
@@ -521,7 +550,7 @@ Son kontrol tamamlandığında dur. Bu görevin sınırı plan ve tasarımdır. 
 
 [Düzenlenebilir tasarım yüzeyleri](artboards.html) · [24 maddelik yayın kontrolü](data/release.json) · [Dosya doğrulama listesi](manifest.json)
 
-[Başlangıç talimatı](START.txt) → [sürüm ve kurallar](data/contract.json) → [Mili verileri](data/mili.json) → [tasarım değerleri](data/tokens.json) → [ekran sözleşmeleri](data/screens.json) → [bölümler](data/levels.json) → [alanlar](data/areas.json) → [arayüzler](data/interfaces.json) → [kabul testleri](data/acceptance.json) → [mağaza kaydı](data/store.json). Ekran başına okuma sırası amaç, görsel, eylem, kayıt ve istisna. Çelişkide kullanıcının son kararı, sonra sürümlü sözleşme, sonra metin ve en son örnek resim gelir. Değiştirilen kararın verisini, çizimini ve testini birlikte güncelle.
+[Başlangıç talimatı](START.txt) → [sürüm ve kurallar](data/contract.json) → [Mili verileri](data/mili.json) → [ambalaj kuralları](data/packaging.json) → [tasarım değerleri](data/tokens.json) → [ekran sözleşmeleri](data/screens.json) → [bölümler](data/levels.json) → [alanlar](data/areas.json) → [arayüzler](data/interfaces.json) → [kabul testleri](data/acceptance.json) → [mağaza kaydı](data/store.json). Ekran başına okuma sırası amaç, görsel, eylem, kayıt ve istisna. Çelişkide kullanıcının son kararı, sonra sürümlü sözleşme, sonra metin ve en son örnek resim gelir. Değiştirilen kararın verisini, çizimini ve testini birlikte güncelle.
 
 ## 17 · Ekran dizini ve durum geçişleri
 
@@ -569,7 +598,7 @@ Altı dokunuşla iki aromayı öğret. Bölüm 1 rotası 1→3, 2→1, 2→3. He
 
 [Mandıraya dön → S05](screens.html#S05) · [Mili’ye tak → S31](screens.html#S31)
 
-### Şişeler
+### Siparişler
 
 #### [S05 · Mandıra](screens.html#S05)
 
@@ -705,7 +734,7 @@ Yedinci kabı da erişilebilir göster. Kaynağın ilk geçerli döküşü rezer
 
 **İstisna** — Yanlış sırada ilk kez bitiren de 75 altın, seri, yıldız ve ilk tarifi kazanır.
 
-[Siparişi tamamla → S13](screens.html#S13) · [Mola → S12](screens.html#S12) · [Hazırlık → S07](screens.html#S07)
+[Normal bölüm sonucu → S13](screens.html#S13) · [Mola → S12](screens.html#S12) · [Hazırlık → S07](screens.html#S07)
 
 #### [S74 · Altın yetmiyor](screens.html#S74)
 
@@ -714,6 +743,14 @@ Yetersiz bakiyede turu ve seçenekleri koru. Açık denemeye dokunma. Dükkânı
 **İstisna** — İptal veya bağlantı hatası yeni satın alma tetiklemez. Yerel dükkân kilitliyse yalnız tura dönüşü göster.
 
 [Tura dön → S14](screens.html#S14) · [Dükkânı incele → S36](screens.html#S36)
+
+#### [S96 · Poşetle ilk sipariş](screens.html#S96)
+
+İlk bölümde iki döküşten sonraki plastik süt poşetlerini incele. Örnek daima poşet gösterir. 1→3 ve 2→1 sonrasında ilk poşet mühürlenir. 2→3 son hamledir.
+
+**İstisna** — Örneği açmak görünüm tercihini, bölüm kaydını veya hamleleri değiştirmez.
+
+[Ambalajı seç → S95](screens.html#S95) · [Sipariş hazır → S68](screens.html#S68)
 
 ### Mandıra
 
@@ -737,7 +774,7 @@ Değişimi göster ve inşaya devam et. Görevden sonra ilgili dekor katmanını
 
 Son görevle sandığı ve yeni alanı aç. Son görev, sandık ve alan kilidi tek kalıcı işlem. Ödül sabit ve önceden görünür.
 
-**İstisna** — Altıncı alanda yeni alan vaadi yerine tamamlandı yaz. Atlanan animasyon ödülü engellemez.
+**İstisna** — 30. alanda yeni alan vaadi yerine tamamlandı yaz. Atlanan animasyon ödülü engellemez.
 
 [Yeni alanı gör → S54](screens.html#S54) · [Mandıraya dön → S05](screens.html#S05) · [Son alan → S84](screens.html#S84)
 
@@ -911,7 +948,7 @@ Yerel tercih ve bilgi sayfalarını aç. Tercihler cihazda kaydedilir. Oyun hesa
 
 **İstisna** — Moladan açıldıysa aynı tur ve mola görünümüne dön.
 
-[Erişilebilirlik → S49](screens.html#S49) · [Kayıt → S45](screens.html#S45) · [Gizlilik → S43](screens.html#S43) · [Destek → S47](screens.html#S47) · [Kapat → S05](screens.html#S05)
+[Süt ambalajı → S95](screens.html#S95) · [Erişilebilirlik → S49](screens.html#S49) · [Kayıt → S45](screens.html#S45) · [Gizlilik → S43](screens.html#S43) · [Destek → S47](screens.html#S47) · [Kapat → S05](screens.html#S05)
 
 #### [S43 · Gizlilik](screens.html#S43)
 
@@ -968,6 +1005,14 @@ Bağlantı isteyen işlemi kapatıp geldiği ekrana dön. S48 bir bildirimdir. Y
 **İstisna** — Apple onayı başladıysa ödeme iptal edildi deme. Sistem sayfasını zorla kapatma. Tekrar bağlanınca kendiliğinden ödeme veya puan gönderme.
 
 [Dükkân örneği → S36](screens.html#S36) · [Mandıra örneği → S05](screens.html#S05) · [Defter örneği → S24](screens.html#S24) · [Rekor örneği → S71](screens.html#S71) · [İşlem geçmişi → S41](screens.html#S41) · [Yardım → S47](screens.html#S47)
+
+#### [S95 · Süt ambalajı](screens.html#S95)
+
+Süt şişesini veya plastik süt poşetini seç. Otomatik mod iPhone bölgesini izler. Seçimi bu cihazda sakla. Elle seçim bölgeden önceliklidir. Otomatik modda bölge bilinmiyorsa şişeyi göster. Her iki görünüm de ücretsizdir.
+
+**İstisna** — Geri dönmek mevcut tercihi korur. Yazma başarısızsa son kayıtlı seçime dön ve yeniden deneme sun. Açık turu değiştirme.
+
+[Ayarlara dön → S42](screens.html#S42) · [Poşet örneği → S96](screens.html#S96) · [Panoya bak → S08](screens.html#S08)
 
 ### Mili
 
@@ -1379,3 +1424,11 @@ Son zaferden sonra elde edilebilen bir koleksiyon örneği göster. Kaide, gör�
 | [Q68](screens.html#S88) | Küpe ve kuyruk süsü takılı | Yakından modunda kategoriyi değiştir, döndür ve geri dön | Kamera ilgili bağlantıyı izler. Takılı kimlikler, işlem ve ücret aynı kalır |
 | [Q69](screens.html#S78) | Kaide etkin, 179 zafer | Yeni ana bölüm kazan. Kapalı bağlantıda tekrar aç ve tek parça incele | 180’de Deniz kabuğu görünür. Tek parça ve paket incelerken kaide gizlenir |
 | [Q70](screens.html#S76) | 569 zafer, sekiz yuva dolu | Nova görünümünü dene, 570. bölümden sonra uygula | Kilit önce korur. Açılınca küpe Nova kulağına oturur ve diğer yedi kimlik aynı kalır |
+| [Q71](screens.html#S95) | Kayıtsız ilk açılış, uçak modu, Türkçe arayüz ve CA bölgesi | Eğitime gir | Otomatik açık, kesik köşeli poşet, konum izni ve servis çağrısı yok |
+| [Q72](screens.html#S95) | Otomatik mod ve EN dili | Listeyi, TR, US ve eksik bölgeyi sırayla dene | Listedeki her bölgede poşet, diğerlerinde şişe |
+| [Q73](screens.html#S95) | CA bölgesi | Şişe seç, kapat, yeniden aç, bölgeyi değiştir ve tekrar CA yap | Elle seçilen şişe kalır. Otomatik seçilince poşet geri gelir |
+| [Q74](screens.html#S95) | TR bölgesi ve devam eden tur | Molada poşet seç, dön, sonra otomatiğe dön | Aynı hamle, seçim geçmişi, envanter ve puan, yalnız görünüm değişir |
+| [Q75](screens.html#S96) | İlk bölüm, iki döküş | VoiceOver ile ilk poşeti kontrol et ve 2→3 dök | İlk poşet kapalı, ikinci boşalır, üçüncü mühürlenir, tek zafer |
+| [Q76](screens.html#S95) | Eksik veya tanınmayan kayıtlı görünüm | Yükle, sonra kaydetmeyi engelle ve görünümü değiştir | Otomatik başlar, hata ile son onaylı tercihe dönülür, ilerleme korunur |
+| [Q77](screens.html#S08) | Döküş animasyonu veya kesinti sırasında otomatik mod, TR | Bölgeyi IN yap, tekrar etkinleştir | Animasyon bittiğinde güncel poşet görünümü, tek işlem, tek sayaç, ikinci ödül yok |
+| [Q78](screens.html#S95) | Ayarlar moladan açıldı | Değiştirmeden geri dön, sonra ek kapla iki görünümü dene | Tercih korunur, ek kap aynı stoktan bir kez tüketilir, her iki görünümde 44 pt hedef |

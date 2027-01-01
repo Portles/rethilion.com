@@ -1,8 +1,8 @@
-MILKY SORT | Üretim devri | 1.0-plan.4
+MILKY SORT | Üretim devri | 1.0-plan.5
 
 Uygulama çalışmasına ancak kullanıcı geliştirmeye başlamayı istediğinde geç.
 Bu klasörün çevrimdışı girişi index.html. Ana kayıt PLAN.md veya plan.html.
-Önce ana planın 01, 03, 06 ve 08–10 bölümlerini, sonra data/contract.json dosyasını oku.
+Önce ana planın 01, 03 ve 06–10 bölümlerini, sonra data/contract.json dosyasını oku.
 Bu paket tasarımdır. Swift uygulaması, gerçek satın alma, canlı oyun verisi veya son hukuk onayı içermez.
 
 1. Mevcut projenin talimatlarını, git durumunu, imza ve SDK sınırını incele. İşe başlamadan önce uygulama hedefiyle web deposunu ayır. Web deposuna Swift projesi ekleme.
@@ -17,7 +17,9 @@ Bu paket tasarımdır. Swift uygulaması, gerçek satın alma, canlı oyun veris
 plan.html ve PLAN.md — ana planın aynı sürümü
 screens.html — filtrelenebilir geçişler
 artboards.html — düzenlenebilir HTML ve CSS tasarım yüzeyleri
-levels.html — çözüm adımları, statik veri
+levels.html — 600 çözüm ve ambalaj seçimi
+screens.html#S95 — bölge denemesi ve şişe/poşet ayarı
+data/packaging.json, vessels.js, packaging.js — bölge listesi, çizimler ve çevrimdışı tercih
 guide, support, privacy, privacy-choices, terms, accessibility ve age-suitability — iki dilli oyuncu sayfaları
 library.html ve data/apple-models.json — 240 modeli ayrı ayrı USDZ veya GLB olarak üret
 chapters.html — 30 döndürülebilir alan, 150 görev, bölümler ve Mili bağlantıları

@@ -83,7 +83,8 @@
       "hint": 3
     },
     "preferences": {
-      "showStand": false
+      "showStand": false,
+      "milkContainer": "auto"
     },
     "mili": {
       "breedID": "mili",
@@ -234,5 +235,14 @@
     "lastLevel": "20 * chapter",
     "gate": "A(previous).5 for construction only",
     "onFinalTask": "write task and one-time chest grant atomically, final chapter opens album"
+  },
+  "packaging": {
+    "policy": "data/packaging.json",
+    "field": "preferences.milkContainer",
+    "owner": "GameRepository actor",
+    "observe": "@MainActor, scene active and currentLocaleDidChange",
+    "migration": "Missing, null, non-string or unrecognized value -> auto, retain progression",
+    "reset": "retain as a setting",
+    "writes": "Serialize changes and publish committed preference only. Do not snapshot the resolved region or mutate the attempt."
   }
 }

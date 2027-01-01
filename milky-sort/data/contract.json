@@ -1,5 +1,5 @@
 {
-  "version": "1.0-plan.4",
+  "version": "1.0-plan.5",
   "status": "proposed",
   "platform": {
     "deviceFamily": [
@@ -198,5 +198,6 @@
       "profile physical iPhone",
       "SceneKit and MetalKit capture parity"
     ]
-  }
+  },
+  "packaging": "data/packaging.json"
 }

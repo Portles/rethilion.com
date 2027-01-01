@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "setting": "preferences.milkContainer",
+  "default": "auto",
+  "modes": {
+    "auto": {
+      "tr": "Otomatik",
+      "en": "Automatic"
+    },
+    "bottle": {
+      "tr": "Süt şişesi",
+      "en": "Milk bottle"
+    },
+    "pouch": {
+      "tr": "Süt poşeti",
+      "en": "Milk pouch"
+    }
+  },
+  "pouchRegions": [
+    "AR",
+    "BD",
+    "BO",
+    "BR",
+    "CA",
+    "CN",
+    "CO",
+    "EC",
+    "EE",
+    "HU",
+    "IL",
+    "IN",
+    "IR",
+    "KE",
+    "LT",
+    "LV",
+    "MX",
+    "NP",
+    "PE",
+    "PK",
+    "PY",
+    "RU",
+    "UA",
+    "UY",
+    "ZA"
+  ],
+  "fallback": "bottle",
+  "region": "Locale.autoupdatingCurrent.region?.identifier",
+  "refresh": [
+    "launch",
+    "openSettings",
+    "becameActive",
+    "currentLocaleDidChange",
+    "settingChanged"
+  ],
+  "resolution": "Explicit mode wins. For auto, use pouch for a listed region, otherwise bottle. Missing or unrecognized mode means auto. Never persist the resolved mode.",
+  "dataSources": [
+    "deviceRegion",
+    "localPreference",
+    "bundledPolicy"
+  ],
+  "network": false,
+  "location": false,
+  "renderAfter": "lastCommittedBoardAtRest",
+  "capacity": 4,
+  "extraInventoryKey": "wallet.bottle",
+  "rendering": {
+    "source": "vessels.js",
+    "viewBox": [
+      0,
+      0,
+      100,
+      186
+    ],
+    "layerTopsFromBottom": [
+      140,
+      112,
+      84,
+      56
+    ],
+    "bottle": {
+      "pourOrigin": [
+        50,
+        7.5
+      ],
+      "closure": "cap"
+    },
+    "pouch": {
+      "pourOrigin": [
+        82,
+        24.5
+      ],
+      "closure": "heatSeal"
+    }
+  },
+  "strings": {
+    "bottle": {
+      "tr": [
+        "Şişe",
+        "Ek şişe",
+        "Şişe kapandı"
+      ],
+      "en": [
+        "Bottle",
+        "Extra bottle",
+        "Bottle sealed"
+      ]
+    },
+    "pouch": {
+      "tr": [
+        "Poşet",
+        "Ek poşet",
+        "Poşet mühürlendi"
+      ],
+      "en": [
+        "Pouch",
+        "Extra pouch",
+        "Pouch sealed"
+      ]
+    }
+  }
+}

@@ -1,7 +1,7 @@
 <!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Üretim planı · Milky Sort</title><meta name="description" content="Milky Sort için ilk dokunuştan App Store hazırlığına kadar tek uygulama belgesi."><link rel="canonical" href="https://www.rethilion.com/milky-sort/plan.html"><meta property="og:image" content="https://www.rethilion.com/milky-sort/assets/icon.png"><meta name="theme-color" content="#fffdf7"><link rel="icon" href="assets/icon.webp"><link rel="stylesheet" href="site.css"><link rel="stylesheet" href="mili.css"></head><body class=""><a class="skip" href="#main">İçeriğe geç</a><header><div class="wrap head"><a class="brand" href="index.html"><img class="" src="assets/icon.webp" alt="">Milky Sort</a><nav><a class="" href="mili.html">Mili</a><a class="" href="chapters.html">Alanlar</a><a class="" href="levels.html">Bölümler</a><a class="" href="screens.html">Ekranlar</a><a class="current" href="plan.html">Plan</a><a class="" href="guide.html">Rehber</a><a class="" href="index.html#documents">Belgeler</a></nav><a class="download" href="Milky-Sort.zip">Paketi indir ↓</a></div></header><main id="main" tabindex="-1"><div class="wrap reader"><aside><b>İçindekiler</b><div><a class="" href="#p01">01 · Kararlar ve kapsam</a><a class="" href="#p02">02 · İlk beş dakika</a><a class="" href="#p03">03 · Döküş sözleşmesi</a><a class="" href="#p04">04 · Bölüm ve alan üretimi</a><a class="" href="#p05">05 · Can, ekonomi ve kazanım</a><a class="" href="#p06">06 · Mili’nin gelişimi ve dolabı</a><a class="" href="#p07">07 · Tasarım ve erişilebilirlik</a><a class="" href="#p08">08 · Swift uygulama sınırları</a><a class="" href="#p09">09 · Çevrimdışı kayıt ve Game Center</a><a class="" href="#p10">10 · StoreKit ve iş modeli</a><a class="" href="#p11">11 · Gizlilik ve güvenlik incelemesi</a><a class="" href="#p12">12 · Üretim sırası ve kabul kapıları</a><a class="" href="#p13">13 · Mağaza sayfası ve çekim planı</a><a class="" href="#p14">14 · App Store Connect kontrol listesi</a><a class="" href="#p15">15 · Kaynakların tasarıma etkisi</a><a class="" href="#p16">16 · Uygulama devri</a><a class="" href="#p17">17 · Ekran dizini ve durum geçişleri</a><a class="" href="#p18">18 · Kabul senaryoları</a></div><a href="PLAN.md" download>Markdown indir ↓</a></aside><article><h1>Milky Sort · Üretim planı</h1>
 <p>iPhone için çevrimdışı bir süt sıralama bulmacası. Mili her yeni bölümle büyür. Mandırayı kur, görünümünü tasarla ve kişisel rekorlarını geliştir.</p>
-<p><strong>Sürüm 1.0-plan.4 · 1 Ocak 2027 · Tasarım aşaması.</strong> Bu dosya geliştirmenin başlangıç noktasıdır. Ekranların, içerik verisinin, metinlerin ve kabul senaryolarının tamamı aynı pakettedir. Uygulama, çevrimiçi servis, ücretli ürün ve mağaza kaydı oluşturulmadı.</p>
-<p><a href="mili.html">Mili’yi giydir</a> · <a href="library.html">240 modeli aç</a> · <a href="chapters.html">30 alanı gez</a> · <a href="screens.html#S05">94 ekranı incele</a> · <a href="levels.html">600 bölümü incele</a> · <a href="Milky-Sort.zip">Tasarım paketini indir</a></p>
+<p><strong>Sürüm 1.0-plan.5 · 1 Ocak 2027 · Tasarım aşaması.</strong> Bu dosya geliştirmenin başlangıç noktasıdır. Ekranların, içerik verisinin, metinlerin ve kabul senaryolarının tamamı aynı pakettedir. Uygulama, çevrimiçi servis, ücretli ürün ve mağaza kaydı oluşturulmadı.</p>
+<p><a href="mili.html">Mili’yi giydir</a> · <a href="library.html">240 modeli aç</a> · <a href="chapters.html">30 alanı gez</a> · <a href="screens.html#S95">Ambalajı seç</a> · <a href="screens.html#S05">96 ekranı incele</a> · <a href="levels.html">600 bölümü incele</a> · <a href="Milky-Sort.zip">Tasarım paketini indir</a></p>
 <h2 id="p01">01 · Kararlar ve kapsam</h2>
 <div class="table" tabindex="0"><table>
 <thead>
@@ -23,8 +23,13 @@
 <td>Benzer işlevlerin her biri için özgün isim, çizim, metin ve veri modeli kullan.</td>
 </tr>
 <tr>
+<td>Kullanıcının belirlediği</td>
+<td>Süt şişesi veya plastik süt poşeti, bölgeye göre otomatik seçim</td>
+<td>Ayarlar → Süt ambalajı. İki görünümde de aynı kurallar ve tek envanter.</td>
+</tr>
+<tr>
 <td>Çalışma varsayımı</td>
-<td>Şişeler arasında aroma aktarma, hamle sınırı, her beşinci bölümde ek sipariş</td>
+<td>Kaplar arasında aroma aktarma, hamle sınırı, her beşinci bölümde ek sipariş</td>
 <td>Kullanıcı tercihi değişirse ilk olarak pano, bölüm ve öğretici verilerini birlikte sürümle.</td>
 </tr>
 <tr>
@@ -50,7 +55,7 @@
 </tbody>
 </table></div>
 <p>Ürün hedefi, ilk açılıştan ilk anlaşılır döküşe en çok 20 saniyede ulaşmak, ilk siparişi 90 saniyede tamamlatmak ve ikinci oturumda mandıradaki değişimi oyuncuya hatırlatmaktır. Bunlar kullanıcı testi hedefleridir. Gerçek kullanıcı ölçümü henüz yok. Önce en az 10 katılımcıyla yönlendirmesiz testte sekizinin eğitim bölümünü tamamlayabildiğini ölç. İlk hata, tereddüt edilen düğme ve yanlış renk eşleşmesini kaydet. Üretim sürümüne otomatik izleme ekleme.</p>
-<h2 id="p02">02 · İlk beş dakika</h2><div class="trio"><a class="" href="screens.html#S03"><img alt="İlk sipariş · Altı dokunuşla iki aromayı öğret." class="" height="1688" loading="lazy" src="screens/S03.webp" width="780"/></a><a class="" href="screens.html#S06"><img alt="İlk döküş · Döküşün sonucunu ve ikinci hamleyi göster." class="" height="1688" loading="lazy" src="screens/S06.webp" width="780"/></a><a class="" href="screens.html#S13"><img alt="Sipariş hazır! · Kazanımı göster ve sıradaki hedefi öner." class="" height="1688" loading="lazy" src="screens/S13.webp" width="780"/></a></div>
+<h2 id="p02">02 · İlk beş dakika</h2><div class="trio"><a class="" href="screens.html#S03"><img alt="İlk sipariş · Altı dokunuşla iki aromayı öğret." class="" data-bottle-src="screens/S03.webp" data-pouch-src="screens/S03-pouch.webp" height="1688" loading="lazy" src="screens/S03.webp" width="780"/></a><a class="" href="screens.html#S06"><img alt="İlk döküş · Döküşün sonucunu ve ikinci hamleyi göster." class="" height="1688" loading="lazy" src="screens/S06.webp" width="780"/></a><a class="" href="screens.html#S13"><img alt="Sipariş hazır! · Kazanımı göster ve sıradaki hedefi öner." class="" data-bottle-src="screens/S13.webp" data-pouch-src="screens/S13-pouch.webp" height="1688" loading="lazy" src="screens/S13.webp" width="780"/></a></div>
 <ol>
 <li>S01 kaydı denetler. İlk giriş S02’de Mili oyuncuyu karşılar. Üye olmadan başla. İzin isteme. S03’te sadece doğru kaynak ve hedefi vurgula.</li>
 <li>Bölüm 1’de soldaki şişeden boş şişeye iki vanilya, ortadan sola iki çilek, ortadan son şişeye iki vanilya aktar. İlk şişe tamamlandığında kapak, ikincide zil ve yıldız görünür. S68’te 1 yıldız ve 50 altın ver. Yeni kurulumda ilk kazançtan sonra bakiye 550 altın olur. Sıfırlama sonrası daha önce alınmış ekonomik ödülleri tekrar verme. Mili için ilk papatya açılır. İstersen hemen dolaba geç, istersen sonraki bölüme devam et.</li>
@@ -115,6 +120,7 @@
 </tbody>
 </table></div>
 <h2 id="p03">03 · Döküş sözleşmesi</h2>
+<p>Bu belgede şişe, seçilen süt ambalajını ifade eder. Poşet seçildiğinde kapak, poşetin mühürlenmesi anlamına gelir.</p>
 <p><strong>Pano.</strong> Her şişe 4 ölçü alır. Dizgiler dipten üste okunur. Boş dizgi boş şişedir. Şişe numarası sol üstten sağa, sonra alt satıra, 1’den başlar. Her aroma tam dört kez bulunur. Bir şişe ancak dört ölçüsü de aynıysa kapanır. Kapalı şişe seçilemez. Ek şişeler dahil kalanların hepsi boşsa kazanılır.</p>
 <p><strong>Seçim.</strong> Tek dokunuş kaynağı 12 pt kaldırır. Aynı kaynağa dokunmak seçimi siler. Boş kaynak, kapalı şişe veya dolu hedefe ilişkin açıklama tek satırda ve VoiceOver duyurusuyla verilir. Boş hedef geçerlidir. Hedef doluysa veya üst aroması farklıysa seçim sürer, hak düşmez. Tek aromalı yarım şişeyi boş diğerine taşımak gereksiz olsa da geçerli bir hamledir. Çözüm aramasında bu eşdeğer değişim atlanabilir.</p>
 <p><strong>Aktarım.</strong> Üstteki aynı aroma grubunun boyu ile hedefteki boşluğun küçüğü kadar dök. Tek geçerli aktarım bir hamledir. Örneğin CNNN → VVN işlemi CNN ve VVNN üretir. Alt katman asla taşınmaz. Kalan hamle 0 olmadan önce girdi alınır. Kaynak ve hedef aynı olamaz.</p>
@@ -742,11 +748,42 @@
 </table></div>
 <p><strong>Kutlama sırası.</strong> Her ilk zafer tek işlemde pano, ödüller ve gelişim kaydını oluşturur. Ekranda önce sonuç, sonra varsa büyüme, parça ve yetenek tek birleşik kartta görünür. Atla kalıcı hakları değiştirmez. Mili’nin arka planı karaktersizdir. Sahneye tek gövde yerleştir, ardından seçili parçaları sekiz yerel bağlantı noktasına tak. Küçük evrede şapka yüze değmez. Yeni gövde yüklenene kadar eskisini göster. Hızlı değişiklikte eski yükleme sonucunu görmezden gel. Her kombin için yeni sahne kurma.</p>
 <p><strong>Şahsi hedefler.</strong> S23, S25 ve S28’de teslimat, tarif ve büyüme sayacı göster. Diğer oyuncular yerine kişinin kendi geçmişini kullan. Ödül ekranı ağ sorgusu yapmaz. Süresiz hedefleri bölüm sayısından türet.</p>
-<h2 id="p07">07 · Tasarım ve erişilebilirlik</h2><div class="trio"><a class="" href="screens.html#S08"><img alt="Bölüm 18 · Aroma işaretleriyle kaynak ve hedef seç." class="" height="1688" loading="lazy" src="screens/S08.webp" width="780"/></a><a class="" href="screens.html#S09"><img alt="Şişe seçildi · Uyumlu hedefleri göster." class="" height="1688" loading="lazy" src="screens/S09.webp" width="780"/></a><a class="" href="screens.html#S10"><img alt="Döküş tamam · İki ölçünün tek hamle olduğunu göster." class="" height="1688" loading="lazy" src="screens/S10.webp" width="780"/></a></div>
+<h2 id="p07">07 · Tasarım ve erişilebilirlik</h2><div class="trio"><a class="" href="screens.html#S08"><img alt="Bölüm 18 · Aroma işaretleriyle kaynak ve hedef seç." class="" data-bottle-src="screens/S08.webp" data-pouch-src="screens/S08-pouch.webp" height="1688" loading="lazy" src="screens/S08.webp" width="780"/></a><a class="" href="screens.html#S95"><img alt="Süt ambalajı · Süt şişesini veya plastik süt poşetini seç. Otomatik mod iPhone bölgesini izler." class="" height="1688" loading="lazy" src="screens/S95.webp" width="780"/></a><a class="" href="screens.html#S96"><img alt="Poşetle ilk sipariş · İlk bölümde iki döküşten sonraki plastik süt poşetlerini incele." class="" height="1688" loading="lazy" src="screens/S96.webp" width="780"/></a></div>
+<h3>Süt ambalajı</h3>
+<p><a href="screens.html#S95"><strong>Ayarlar → Süt ambalajı</strong></a> bölümünde üç seçenek vardır. İlk açılışta <strong>Otomatik</strong> seçilidir. Süt şişesi ve Süt poşeti ücretsizdir. Elle seçim, bölge değişse bile geçerlidir. Otomatik’e dönüldüğü anda güncel bölgeyi tekrar oku. Ayarlar moladan açılmışsa aynı molaya dön. Sıfırlama, diğer cihaz ayarları gibi ambalaj tercihini de korur.</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Görünüm</th>
+<th>Döküş başlangıcı</th>
+<th>Dört eş ölçü</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="screens/S08.webp">Süt şişesi</a></td>
+<td>Kalın cam ağız, kısa boyun, geniş ve yuvarlak omuz, mavi damla etiketi. Akış ağız merkezinden çıkar.</td>
+<td>Kırmızı tırtıklı kapak ve onay işareti</td>
+</tr>
+<tr>
+<td><a href="screens/S08-pouch.webp">Plastik süt poşeti</a></td>
+<td>İki ucu presli, yanları esnek ve saydam film. Akış sağ üstteki kesik köşeden çıkar.</td>
+<td><a href="screens.html#S96">Kesik köşe kapanır</a>, üst kenar boydan boya mühürlenir ve onay işareti görünür.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>iPhone bölgesi.</strong> Açılışta ilk öğretici çizilmeden önce <a href="https://developer.apple.com/documentation/foundation/locale/autoupdatingcurrent">Locale.autoupdatingCurrent</a> üzerinden <code>region?.identifier</code> değerini oku. İki harfli kodu büyük harfe çevir. Uygulama yeniden etkinleştiğinde, ayarlar açıldığında ve <a href="https://developer.apple.com/documentation/foundation/nslocale/currentlocaledidchangenotification">bölge değişikliği bildiriminde</a> güncelle. Dil, App Store mağazası, SIM, GPS, saat dilimi ve IP kullanılmaz. Ağ isteği ve konum izni yoktur.</p>
+<p><strong>İlk bölge listesi.</strong> <a href="data/packaging.json">Ambalaj sözleşmesindeki</a> AR, BD, BO, BR, CA, CN, CO, EC, EE, HU, IL, IN, IR, KE, LT, LV, MX, NP, PE, PK, PY, RU, UA, UY, ZA kodlarında Otomatik, poşeti seçer. Türkiye dahil diğer bölgelerde, bölge eksikse veya liste okunamazsa süt şişesi geçerlidir. Ülke kodu il veya eyalet ayrımı yapmaz. Bu liste poşette sütün satışına dair örnekler üzerinden seçilmiş bir başlangıç tercihidir. Her tüketicinin veya bütün bir ülkenin alışkanlığını temsil etmez. Yeni pazarlar eklendikçe yalnızca sürümlenmiş yerel listeyi değiştir. Sabit seçimleri koru.</p>
+<p><strong>Bölge seçiminin dayanakları.</strong> <a href="https://www.eater.com/2019/10/21/20919693/milk-carton-bag-pouch-history">Eater</a> ve <a href="https://www.worldatlas.com/articles/countries-that-use-milk-bags.html">WorldAtlas</a> Kanada, Asya, Avrupa, Afrika ve Güney Amerika örneklerini veriyor. Ek ürün ve ambalaj örnekleri <a href="https://pranfoods.net/brand/product/126">Bangladeş</a>, <a href="https://pilbolivia.com.bo/producto/leche-natural-uht/">Bolivya</a>, <a href="https://www.itambe.com.br/portal/produto/leite-pasteurizado-integral-saquinho-1l">Brezilya</a>, <a href="https://farmi.ee/tooted/piim-25-1l-kilepakendis/">Estonya</a>, <a href="https://www.naivas.online/tuzo-fresh-milk-500ml-pouch">Kenya</a>, <a href="https://www.valio.lv/produkti/alma-piens-25-1-l-polipaka/">Letonya</a>, <a href="https://mypick.lt/product/pienas-dvaro-35-rieb-mais-1-l/">Litvanya</a>, <a href="https://www.liconsa.gob.mx/wp-content/uploads/2012/01/man-nor-cal-prod-ter-hist.pdf#page=10">Meksika</a>, <a href="https://dftqc.gov.np/noticefiles/Press-note-2082-12-02-rokka-1774341792.pdf#page=2">Nepal</a>, <a href="https://www.niu.com.pk/products/pasteurized-pouch-milk">Pakistan</a>, <a href="https://stock.com.py/products/2000-leche-en-sachet-trebol-sch-1-lt-entera.aspx">Paraguay</a> ve <a href="https://www.gloria.com.pe/images/RESUMENEJECUTIVO-ITSALFA-01.pdf#page=4">Peru</a> için incelendi.</p>
+<p><strong>Kayıt.</strong> <code>GameRepository</code> yalnızca <code>preferences.milkContainer</code> alanına <code>auto</code>, <code>bottle</code> veya <code>pouch</code> yazar. Bölgeyi ve otomatik seçimin sonucunu kaydetme. Eski kayıtta alan yoksa veya tek başına bu alan geçersizse <code>auto</code> ile devam et. Diğer kayıt doğrulamalarını koru. Eş zamanlı yazmaları sıraya al, seçim kaydedilene kadar ikinci komutu engelle. Hata olursa son onaylı seçimi göster ve yeniden deneme sun. Geri dönülmüşse geç yanıtla ayar sayfasını tekrar açma. Bildirimleri tek uygulama oturumunda dinle ve gözlemciyi oturumla birlikte kaldır. SwiftUI ve SceneKit sunumunu ana aktörde güncelle.</p>
+<p><strong>Oyun durumu.</strong> <a href="vessels.js">Çizim referansı</a> ve <a href="data/packaging.json">ambalaj değerleri</a> iki modelin aynı dört katmanı ve aynı aroma simgelerini kullanmasını sağlar. 100 × 186 birimlik çizimde akış başlangıçları şişede (50, 7,5), poşette (82, 24,5) konumundadır. Soldaki hedefe dökerken poşetin yönünü çevir, rakamları ve simgeleri aynalama. Dokunma hedefi her iki biçimde en az 44 × 44 pt kalır. Döküş sırasında değişiklik gelirse son tercihi beklet. Animasyon tamamlanınca veya kesintiden dönünce son kayıtlı panoyu bu görünümle çiz. Tur kimliği, hamle, stok, çözüm, sıralama, can, Mili ve özel sipariş aynı kalır. Ek şişe ile Ek poşet aynı <code>wallet.bottle</code> sayacıdır.</p>
+<p><strong>Metin ve ses.</strong> Öğretici, ipucu, hata, mola, ödül, ek kap, Ustalık ve VoiceOver metinlerini seçilen ambalaja göre üret. Şişe için “Şişe 3, iki ölçü nane”, poşet için “Poşet 3, iki ölçü nane” kullan. Boş, seçili, hedef ve kapalı durumlarını ayrıca oku. Poşette cam tıkırtısı yerine hafif film hışırtısı, kapak yerine kısa bir mühür sesi tasarla. Alan dekoru olan Şişe kulesi bu ayardan bağımsızdır.</p>
+<p><strong>Web önizlemesi.</strong> <a href="levels.html#18">Bölüm 18’de</a> adım kaybetmeden görünümü değiştir. Site yalnızca tarayıcının bildirdiği yerel ayarda açıkça bulunan bölge kodunu kullanabilir. <a href="screens.html#S95">Bölgeyi dene</a> menüsü iPhone tasarımının dışındaki bir test aracıdır. Deneme kodu açık sayfada kalır. Site yalnızca ambalaj tercihini tarayıcıya yazar. En baştan depolama erişimi yoksa seçimi yalnızca o sayfada tut ve kullanıcıya bildir. Mevcut kayıt okunabildiği halde yazma hatası alınırsa önceki seçimi koru ve yeniden deneme sun. <a href="screens.html#S96">Poşet örneği</a> ayarı değiştirmeden her zaman poşet gösterir. Web önizlemesi gerçek iPhone bölge ve erişilebilirlik testinin yerini tutmaz.</p>
+<h3>Pano ve erişilebilirlik</h3>
 <p><a href="screens.html#S05">Görsel galeri</a> 390 × 844 pt örnek yüzeyler ve 2× çıktılardan oluşur. Her biri bağımsız bir durumdur. İlgili kontrolün sonucunu yan panelden seç. Bazı bağlantılar senaryo atlamasıdır. Örneğin S08’den S13’e gitmek uygulamada kazanma düğmesi oluşturmaz. S38, Apple’ın ödeme ekranından sonraki dalları anlatır. Örnek fiyat alanı uygulamada doğrudan yerel fiyatla değiştirilir. S34, S35, S44, S46 ve S70 tek bir Game Center isteğinin dönüş noktasını taşır. Başarılı kapanış, iptal, giriş kısıtı ve ağ hatası aynı yerel ekrana döner. Galerideki örnek dönüşleri yönlendirme tablosu olarak kullanma. S48 yalnız kısa bir erişilebilir bildirimdir.</p>
 <ul>
 <li>Mandıra açık gökyüzü, krem seramik, çilek rengi çatı ve deniz mavisi kapıdan oluşur. Mili yönlendirmede konuşur. Oyun sırasında rafta hareketli karakter yok. Üst şerit profil, can, altın, yıldız ve ayarlar. Alt şerit dükkân, ustalık, mandıra, Mili ve hedefler. Görev ile sonraki bölüm sağ başparmak erişiminde.</li>
-<li>Pano koyu mavi, cam kenarı parlak ve şeffaf. Sıvı mat, ölçü sınırında açık elips. Üç şişeye kadar tek raf, 4–8 için iki, 9–10 için üç raf. Dengeli dağıt, kalanları üstten doldur. 320 pt genişlikte 16 pt kenar ve 8 pt aralıkla dörtlü satır 66 pt hedef bırakır. Düşey alan daralınca cam boyunu küçült, hedefi 44 pt altına düşürme.</li>
+<li>Pano koyu mavi, cam ve film kenarları parlak ve şeffaf. Sıvı mat, ölçü sınırında açık elips. Üç şişeye kadar tek raf, 4–8 için iki, 9–10 için üç raf. Dengeli dağıt, kalanları üstten doldur. 320 pt genişlikte 16 pt kenar ve 8 pt aralıkla dörtlü satır 66 pt hedef bırakır. Düşey alan daralınca ambalaj boyunu küçült, hedefi 44 pt altına düşürme.</li>
 <li>Referans güvenli alan üstte 47, altta 34 pt. Gerçekte iPhone’un değerlerini kullan. Üst bilgi için yaklaşık 64 pt, alt araçlar için 96 pt ayır. Metin büyüyünce panel kayar, ana eylem ve kapatma erişilebilir kalır. Ekranda birincil eylem yeşil, ikincil mavi, yıkıcı eylem kırmızı ve ikinci sırada.</li>
 <li><a href="data/tokens.json">Tasarım değerleri</a> aralık, köşe, yazı, renk, süre ve aroma eşleşmesinin kaynağıdır. Web örneklerindeki Nunito, uygulama için önerilen yuvarlak sistem yazısına yakındır. Küçük metinde 4,5:1, büyük metin ve anlamlı şekillerde 3:1 hedefle. Üretim tonlarını gerçek cihazda ölç. Şekiller görünür, sistem kontrast artırınca saydamlık azalır.</li>
 </ul>
@@ -829,6 +866,11 @@
 <td>App/AppStore.swift</td>
 <td>Eylem ve kalıcı snapshot → rota ve görünür durum</td>
 <td>@MainActor, tek modal, eski oturum ve sürüm yanıtını ele</td>
+</tr>
+<tr>
+<td>Presentation/MilkContainerStyle.swift</td>
+<td>Tercih, cihaz bölgesi ve yerel liste → şişe veya poşet</td>
+<td>Değer türü. Üretilen görünüm pano kurallarına verilmez.</td>
 </tr>
 <tr>
 <td>Domain/Board.swift ve Attempt.swift</td>
@@ -1043,7 +1085,7 @@
 </tr>
 <tr>
 <td>B · İlk çalışan akış</td>
-<td>S01–S13, saf pano modeli, kayıt ve geri alma, çizim denemesi</td>
+<td>S01–S13, S95–S96, saf pano modeli, kayıt ve geri alma, çizim denemesi</td>
 <td>İlk bölüm, geçersiz hedef, zorla kapatma ve devam testi</td>
 </tr>
 <tr>
@@ -1159,7 +1201,7 @@ One bottle, one flavor · Grow with Mili · Make her look your own · Build your
 <p>☐ <strong>G16 · Sandbox</strong> — Her ürün için iptal, onay bekleme, bağlantı kopması, yeniden başlatma, yerel doğrulama ve teslimin tekilliğini kontrol et. Yeniden kurulum sınırlamasını göster.</p>
 <p>☐ <strong>G17 · Erişilebilirlik</strong> — Sesli erişim, VoiceOver, hareket azaltma, kontrast, dokunma ve büyük yazıyı cihazda tamamla. Yalnız test edilmiş erişilebilirlik özelliklerini beyan et.</p>
 <p>☐ <strong>G18 · Uyum</strong> — Şifreleme kullanımı ve dağıtım bölgelerine göre ihracat sorularını gerçek ikiliyle değerlendir. Üçüncü taraf içerik hakları ve bölgesel izin belgelerini gerekiyorsa sağla.</p>
-<p>☐ <strong>G19 · Kalite</strong> — Q01–Q50 matrisinin her satırına yapı, cihaz, işletim sistemi, tarih, sonuç ve kanıt ekle. Kritik sorun kalmadığını doğrula.</p>
+<p>☐ <strong>G19 · Kalite</strong> — Q01–Q78 matrisinin her satırına yapı, cihaz, işletim sistemi, tarih, sonuç ve kanıt ekle. Kritik sorun kalmadığını doğrula.</p>
 <p>☐ <strong>G20 · Arşiv öncesi</strong> — Sürüm yapılandırması, üretim adresleri, imza, simgeler, semboller, gizli veri taraması, çökme raporu ve dağıtım doğrulamasını tamamla. Burada yükleme yetkisi yok.</p>
 <p>☐ <strong>G21 · Beta</strong> — Daha sonra yetkili yüklenen yapıda işleme durumunu, TestFlight iç ve gerekiyorsa dış beta incelemesini, deneme talimatını ve hata geri bildirimini kontrol et.</p>
 <p>☐ <strong>G22 · Mağaza</strong> — TR ve EN isim, alt başlık, açıklama, anahtar sözcükler, tanıtım, gizlilik, destek ve pazarlama URL’lerini gir. Gerçek yapıdan alınmış altışar kare ekle.</p>
@@ -1212,7 +1254,7 @@ One bottle, one flavor · Grow with Mili · Make her look your own · Build your
 <h2 id="p16">16 · Uygulama devri</h2>
 <p><a href="Milky-Models.zip">Model arşivi</a> · <a href="data/mounts.json">Yerleşim matrisleri</a> · <a href="data/fit-report.json">Doğrulama raporu</a> · <a href="THIRD-PARTY.txt">Lisanslar</a></p>
 <p><a href="artboards.html">Düzenlenebilir tasarım yüzeyleri</a> · <a href="data/release.json">24 maddelik yayın kontrolü</a> · <a href="manifest.json">Dosya doğrulama listesi</a></p>
-<p><a href="START.txt">Başlangıç talimatı</a> → <a href="data/contract.json">sürüm ve kurallar</a> → <a href="data/mili.json">Mili verileri</a> → <a href="data/tokens.json">tasarım değerleri</a> → <a href="data/screens.json">ekran sözleşmeleri</a> → <a href="data/levels.json">bölümler</a> → <a href="data/areas.json">alanlar</a> → <a href="data/interfaces.json">arayüzler</a> → <a href="data/acceptance.json">kabul testleri</a> → <a href="data/store.json">mağaza kaydı</a>. Ekran başına okuma sırası amaç, görsel, eylem, kayıt ve istisna. Çelişkide kullanıcının son kararı, sonra sürümlü sözleşme, sonra metin ve en son örnek resim gelir. Değiştirilen kararın verisini, çizimini ve testini birlikte güncelle.</p>
+<p><a href="START.txt">Başlangıç talimatı</a> → <a href="data/contract.json">sürüm ve kurallar</a> → <a href="data/mili.json">Mili verileri</a> → <a href="data/packaging.json">ambalaj kuralları</a> → <a href="data/tokens.json">tasarım değerleri</a> → <a href="data/screens.json">ekran sözleşmeleri</a> → <a href="data/levels.json">bölümler</a> → <a href="data/areas.json">alanlar</a> → <a href="data/interfaces.json">arayüzler</a> → <a href="data/acceptance.json">kabul testleri</a> → <a href="data/store.json">mağaza kaydı</a>. Ekran başına okuma sırası amaç, görsel, eylem, kayıt ve istisna. Çelişkide kullanıcının son kararı, sonra sürümlü sözleşme, sonra metin ve en son örnek resim gelir. Değiştirilen kararın verisini, çizimini ve testini birlikte güncelle.</p>
 <h2 id="p17">17 · Ekran dizini ve durum geçişleri</h2>
 <p>Aşağıdaki her satırın hedefi galerideki görseli ve durum örneğini açar. Durumu temsil eden örnek sayılar oturumlar arası kalıcı bakiye sayılmaz. Ekran adları uygulama içinde görünmek zorunda değildir.</p>
 <h3>Başlangıç</h3>
@@ -1236,7 +1278,7 @@ One bottle, one flavor · Grow with Mili · Make her look your own · Build your
 <p>İlk galibiyeti yeni ödül ve görev hedefiyle bağla. Temiz kurulumda ilk galibiyet sonrası 550 altın ve 1 yıldız. Sıfırlama sonrası bir yıldız ver, daha önce kazanılan altını ve ödül satırını tekrarlama. Seri görünmez. Papatya otomatik olarak dolaba eklenir. S05 tasarımı bölüm 18 için örnektir.</p>
 <p><strong>İstisna</strong> — Kapanıp açılırsa aynı bölümü tekrar ödüllendirme. İlk görev düğmesi bölüm 2 açıldığında görünür.</p>
 <p><a href="screens.html#S05">Mandıraya dön → S05</a> · <a href="screens.html#S31">Mili’ye tak → S31</a></p>
-<h3>Şişeler</h3>
+<h3>Siparişler</h3>
 <h4><a href="screens.html#S05">S05 · Mandıra</a></h4>
 <p>Tek dokunuşla sıradaki bölüme eriş. Tek aktif deneme varsa ana düğme Devam et olur. Her dönüşte cüzdan ve Mili tek kayıt sürümünden okunur.</p>
 <p><strong>İstisna</strong> — Kilitli özellik açılma bölümünü söyler. Sıralama bağlanamazsa bu ekranda kal.</p>
@@ -1304,11 +1346,15 @@ One bottle, one flavor · Grow with Mili · Make her look your own · Build your
 <h4><a href="screens.html#S69">S69 · Özel sipariş</a></h4>
 <p>İlk kapak için doğru aromayı vurgula. Beşinci bölümde çilek rozeti ilk kapak anına kadar görünür. Doğru kapakta onay, farklı kapakta nötr durum göster.</p>
 <p><strong>İstisna</strong> — Yanlış sırada ilk kez bitiren de 75 altın, seri, yıldız ve ilk tarifi kazanır.</p>
-<p><a href="screens.html#S13">Siparişi tamamla → S13</a> · <a href="screens.html#S12">Mola → S12</a> · <a href="screens.html#S07">Hazırlık → S07</a></p>
+<p><a href="screens.html#S13">Normal bölüm sonucu → S13</a> · <a href="screens.html#S12">Mola → S12</a> · <a href="screens.html#S07">Hazırlık → S07</a></p>
 <h4><a href="screens.html#S74">S74 · Altın yetmiyor</a></h4>
 <p>Yetersiz bakiyede turu ve seçenekleri koru. Açık denemeye dokunma. Dükkânı kapatınca S14’e dön. Yeterli bakiye oluşsa da devamı yeniden onaylat.</p>
 <p><strong>İstisna</strong> — İptal veya bağlantı hatası yeni satın alma tetiklemez. Yerel dükkân kilitliyse yalnız tura dönüşü göster.</p>
 <p><a href="screens.html#S14">Tura dön → S14</a> · <a href="screens.html#S36">Dükkânı incele → S36</a></p>
+<h4><a href="screens.html#S96">S96 · Poşetle ilk sipariş</a></h4>
+<p>İlk bölümde iki döküşten sonraki plastik süt poşetlerini incele. Örnek daima poşet gösterir. 1→3 ve 2→1 sonrasında ilk poşet mühürlenir. 2→3 son hamledir.</p>
+<p><strong>İstisna</strong> — Örneği açmak görünüm tercihini, bölüm kaydını veya hamleleri değiştirmez.</p>
+<p><a href="screens.html#S95">Ambalajı seç → S95</a> · <a href="screens.html#S68">Sipariş hazır → S68</a></p>
 <h3>Mandıra</h3>
 <h4><a href="screens.html#S19">S19 · Çilek Mandırası</a></h4>
 <p>Yıldızları sıradaki yapı adımına bağla. Sadece ilk bitmemiş görevi, yeterli yıldız ve doğru alan sürümüyle bir kez tamamla.</p>
@@ -1320,7 +1366,7 @@ One bottle, one flavor · Grow with Mili · Make her look your own · Build your
 <p><a href="screens.html#S05">Devam et → S05</a> · <a href="screens.html#S21">Son görev örneği → S21</a></p>
 <h4><a href="screens.html#S21">S21 · Alan tamam!</a></h4>
 <p>Son görevle sandığı ve yeni alanı aç. Son görev, sandık ve alan kilidi tek kalıcı işlem. Ödül sabit ve önceden görünür.</p>
-<p><strong>İstisna</strong> — Altıncı alanda yeni alan vaadi yerine tamamlandı yaz. Atlanan animasyon ödülü engellemez.</p>
+<p><strong>İstisna</strong> — 30. alanda yeni alan vaadi yerine tamamlandı yaz. Atlanan animasyon ödülü engellemez.</p>
 <p><a href="screens.html#S54">Yeni alanı gör → S54</a> · <a href="screens.html#S05">Mandıraya dön → S05</a> · <a href="screens.html#S84">Son alan → S84</a></p>
 <h4><a href="screens.html#S54">S54 · Alanlar</a></h4>
 <p>Tamamlanan alanları ve sıradaki hedefi göster. Aktif alan sırayla açılır. Geçmiş sahneler salt okunur.</p>
@@ -1407,7 +1453,7 @@ One bottle, one flavor · Grow with Mili · Make her look your own · Build your
 <h4><a href="screens.html#S42">S42 · Ayarlar</a></h4>
 <p>Yerel tercih ve bilgi sayfalarını aç. Tercihler cihazda kaydedilir. Oyun hesabı, eşitleme veya bildirim izni yok.</p>
 <p><strong>İstisna</strong> — Moladan açıldıysa aynı tur ve mola görünümüne dön.</p>
-<p><a href="screens.html#S49">Erişilebilirlik → S49</a> · <a href="screens.html#S45">Kayıt → S45</a> · <a href="screens.html#S43">Gizlilik → S43</a> · <a href="screens.html#S47">Destek → S47</a> · <a href="screens.html#S05">Kapat → S05</a></p>
+<p><a href="screens.html#S95">Süt ambalajı → S95</a> · <a href="screens.html#S49">Erişilebilirlik → S49</a> · <a href="screens.html#S45">Kayıt → S45</a> · <a href="screens.html#S43">Gizlilik → S43</a> · <a href="screens.html#S47">Destek → S47</a> · <a href="screens.html#S05">Kapat → S05</a></p>
 <h4><a href="screens.html#S43">S43 · Gizlilik</a></h4>
 <p>Yerel kayıt ile Apple hizmetlerini ayır. Sürümle gelen gizlilik ve koşul metinlerini internet olmadan aç.</p>
 <p><strong>İstisna</strong> — S02’den açılırsa oraya dön. Dış bağlantı çalışmazsa metin ve iletişim görünür kalır.</p>
@@ -1436,6 +1482,10 @@ One bottle, one flavor · Grow with Mili · Make her look your own · Build your
 <p>Bağlantı isteyen işlemi kapatıp geldiği ekrana dön. S48 bir bildirimdir. Yeni ekran ekleme. Saklanan yerel dönüş noktasına otomatik dön ve kısa mesajı seslendir.</p>
 <p><strong>İstisna</strong> — Apple onayı başladıysa ödeme iptal edildi deme. Sistem sayfasını zorla kapatma. Tekrar bağlanınca kendiliğinden ödeme veya puan gönderme.</p>
 <p><a href="screens.html#S36">Dükkân örneği → S36</a> · <a href="screens.html#S05">Mandıra örneği → S05</a> · <a href="screens.html#S24">Defter örneği → S24</a> · <a href="screens.html#S71">Rekor örneği → S71</a> · <a href="screens.html#S41">İşlem geçmişi → S41</a> · <a href="screens.html#S47">Yardım → S47</a></p>
+<h4><a href="screens.html#S95">S95 · Süt ambalajı</a></h4>
+<p>Süt şişesini veya plastik süt poşetini seç. Otomatik mod iPhone bölgesini izler. Seçimi bu cihazda sakla. Elle seçim bölgeden önceliklidir. Otomatik modda bölge bilinmiyorsa şişeyi göster. Her iki görünüm de ücretsizdir.</p>
+<p><strong>İstisna</strong> — Geri dönmek mevcut tercihi korur. Yazma başarısızsa son kayıtlı seçime dön ve yeniden deneme sun. Açık turu değiştirme.</p>
+<p><a href="screens.html#S42">Ayarlara dön → S42</a> · <a href="screens.html#S96">Poşet örneği → S96</a> · <a href="screens.html#S08">Panoya bak → S08</a></p>
 <h3>Mili</h3>
 <h4><a href="screens.html#S30">S30 · Mili’nin bahçesi</a></h4>
 <p>İneğin büyümesini ve görünümünü birlikte göster. Kalıcı kıyafeti, etkin yeteneği ve farklı kazanılmış bölüm sayısını yerelden getir.</p>
@@ -2043,6 +2093,54 @@ One bottle, one flavor · Grow with Mili · Make her look your own · Build your
 <td>569 zafer, sekiz yuva dolu</td>
 <td>Nova görünümünü dene, 570. bölümden sonra uygula</td>
 <td>Kilit önce korur. Açılınca küpe Nova kulağına oturur ve diğer yedi kimlik aynı kalır</td>
+</tr>
+<tr>
+<td><a href="screens.html#S95">Q71</a></td>
+<td>Kayıtsız ilk açılış, uçak modu, Türkçe arayüz ve CA bölgesi</td>
+<td>Eğitime gir</td>
+<td>Otomatik açık, kesik köşeli poşet, konum izni ve servis çağrısı yok</td>
+</tr>
+<tr>
+<td><a href="screens.html#S95">Q72</a></td>
+<td>Otomatik mod ve EN dili</td>
+<td>Listeyi, TR, US ve eksik bölgeyi sırayla dene</td>
+<td>Listedeki her bölgede poşet, diğerlerinde şişe</td>
+</tr>
+<tr>
+<td><a href="screens.html#S95">Q73</a></td>
+<td>CA bölgesi</td>
+<td>Şişe seç, kapat, yeniden aç, bölgeyi değiştir ve tekrar CA yap</td>
+<td>Elle seçilen şişe kalır. Otomatik seçilince poşet geri gelir</td>
+</tr>
+<tr>
+<td><a href="screens.html#S95">Q74</a></td>
+<td>TR bölgesi ve devam eden tur</td>
+<td>Molada poşet seç, dön, sonra otomatiğe dön</td>
+<td>Aynı hamle, seçim geçmişi, envanter ve puan, yalnız görünüm değişir</td>
+</tr>
+<tr>
+<td><a href="screens.html#S96">Q75</a></td>
+<td>İlk bölüm, iki döküş</td>
+<td>VoiceOver ile ilk poşeti kontrol et ve 2→3 dök</td>
+<td>İlk poşet kapalı, ikinci boşalır, üçüncü mühürlenir, tek zafer</td>
+</tr>
+<tr>
+<td><a href="screens.html#S95">Q76</a></td>
+<td>Eksik veya tanınmayan kayıtlı görünüm</td>
+<td>Yükle, sonra kaydetmeyi engelle ve görünümü değiştir</td>
+<td>Otomatik başlar, hata ile son onaylı tercihe dönülür, ilerleme korunur</td>
+</tr>
+<tr>
+<td><a href="screens.html#S08">Q77</a></td>
+<td>Döküş animasyonu veya kesinti sırasında otomatik mod, TR</td>
+<td>Bölgeyi IN yap, tekrar etkinleştir</td>
+<td>Animasyon bittiğinde güncel poşet görünümü, tek işlem, tek sayaç, ikinci ödül yok</td>
+</tr>
+<tr>
+<td><a href="screens.html#S95">Q78</a></td>
+<td>Ayarlar moladan açıldı</td>
+<td>Değiştirmeden geri dön, sonra ek kapla iki görünümü dene</td>
+<td>Tercih korunur, ek kap aynı stoktan bir kez tüketilir, her iki görünümde 44 pt hedef</td>
 </tr>
 </tbody>
 </table></div><a href="#main">Başa dön ↑</a></article></div></main><footer><div class="wrap foot"><a class="brand" href="index.html"><img class="" src="assets/icon.webp" alt="">Milky Sort</a><div><a class="" href="guide.html">Nasıl oynanır?</a><a class="" href="support.html">Destek</a><a class="" href="privacy.html">Gizlilik politikası</a><a class="" href="privacy-choices.html">Gizlilik tercihleri</a><a class="" href="terms.html">Kullanım koşulları</a><a class="" href="age-suitability.html">Yaş uygunluğu</a><a class="" href="accessibility.html">Erişilebilirlik</a></div><p>© 2027 Rethilion · Milky Sort · Tasarım önizlemesi</p></div></footer></body></html>

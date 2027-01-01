@@ -629,5 +629,77 @@
     "then": "Kilit önce korur. Açılınca küpe Nova kulağına oturur ve diğer yedi kimlik aynı kalır",
     "scope": "implementation",
     "status": "planned"
+  },
+  {
+    "id": "Q71",
+    "screen": "S95",
+    "given": "Kayıtsız ilk açılış, uçak modu, Türkçe arayüz ve CA bölgesi",
+    "when": "Eğitime gir",
+    "then": "Otomatik açık, kesik köşeli poşet, konum izni ve servis çağrısı yok",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q72",
+    "screen": "S95",
+    "given": "Otomatik mod ve EN dili",
+    "when": "Listeyi, TR, US ve eksik bölgeyi sırayla dene",
+    "then": "Listedeki her bölgede poşet, diğerlerinde şişe",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q73",
+    "screen": "S95",
+    "given": "CA bölgesi",
+    "when": "Şişe seç, kapat, yeniden aç, bölgeyi değiştir ve tekrar CA yap",
+    "then": "Elle seçilen şişe kalır. Otomatik seçilince poşet geri gelir",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q74",
+    "screen": "S95",
+    "given": "TR bölgesi ve devam eden tur",
+    "when": "Molada poşet seç, dön, sonra otomatiğe dön",
+    "then": "Aynı hamle, seçim geçmişi, envanter ve puan, yalnız görünüm değişir",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q75",
+    "screen": "S96",
+    "given": "İlk bölüm, iki döküş",
+    "when": "VoiceOver ile ilk poşeti kontrol et ve 2→3 dök",
+    "then": "İlk poşet kapalı, ikinci boşalır, üçüncü mühürlenir, tek zafer",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q76",
+    "screen": "S95",
+    "given": "Eksik veya tanınmayan kayıtlı görünüm",
+    "when": "Yükle, sonra kaydetmeyi engelle ve görünümü değiştir",
+    "then": "Otomatik başlar, hata ile son onaylı tercihe dönülür, ilerleme korunur",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q77",
+    "screen": "S08",
+    "given": "Döküş animasyonu veya kesinti sırasında otomatik mod, TR",
+    "when": "Bölgeyi IN yap, tekrar etkinleştir",
+    "then": "Animasyon bittiğinde güncel poşet görünümü, tek işlem, tek sayaç, ikinci ödül yok",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q78",
+    "screen": "S95",
+    "given": "Ayarlar moladan açıldı",
+    "when": "Değiştirmeden geri dön, sonra ek kapla iki görünümü dene",
+    "then": "Tercih korunur, ek kap aynı stoktan bir kez tüketilir, her iki görünümde 44 pt hedef",
+    "scope": "implementation",
+    "status": "planned"
   }
 ]
