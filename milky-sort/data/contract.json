@@ -1,5 +1,5 @@
 {
-  "version": "1.0-plan.7",
+  "version": "1.0-plan.8",
   "status": "proposed",
   "platform": {
     "deviceFamily": [
@@ -216,5 +216,22 @@
     "requiresNetwork": false,
     "currencyDelta": 0,
     "optionalPresentation": true
+  },
+  "accessibility": {
+    "source": "data/accessibility.json",
+    "device": "iPhone",
+    "features": [
+      "voiceover",
+      "voice-control",
+      "larger-text",
+      "dark-interface",
+      "differentiate-without-color-alone",
+      "sufficient-contrast",
+      "reduced-motion",
+      "captions",
+      "audio-descriptions"
+    ],
+    "supportDeclared": null,
+    "preview": "play.html"
   }
 }

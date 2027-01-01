@@ -1,7 +1,7 @@
 <!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Üretim planı · Milky Sort</title><meta name="description" content="Milky Sort için ilk dokunuştan App Store hazırlığına kadar tek uygulama belgesi."><link rel="canonical" href="https://www.rethilion.com/milky-sort/plan.html"><meta property="og:image" content="https://www.rethilion.com/milky-sort/assets/icon.png"><meta name="theme-color" content="#fffdf7"><link rel="icon" href="assets/icon.webp"><link rel="stylesheet" href="site.css"><link rel="stylesheet" href="mili.css"></head><body class=""><a class="skip" href="#main">İçeriğe geç</a><header><div class="wrap head"><a class="brand" href="index.html"><img class="" src="assets/icon.webp" alt="">Milky Sort</a><nav><a class="" href="mili.html">Mili</a><a class="" href="chapters.html">Alanlar</a><a class="" href="levels.html">Bölümler</a><a class="" href="screens.html">Ekranlar</a><a class="current" href="plan.html">Plan</a><a class="" href="tastes.html">Atlas</a><a class="" href="guide.html">Rehber</a><a class="" href="index.html#documents">Belgeler</a></nav><a class="download" href="Milky-Sort.zip">Paketi indir ↓</a></div></header><main id="main" tabindex="-1"><div class="wrap reader"><aside><b>İçindekiler</b><div><a class="" href="#p01">01 · Kararlar ve kapsam</a><a class="" href="#p02">02 · İlk beş dakika</a><a class="" href="#p03">03 · Döküş sözleşmesi</a><a class="" href="#p04">04 · Bölüm ve alan üretimi</a><a class="" href="#p05">05 · Can, ekonomi ve kazanım</a><a class="" href="#p06">06 · Mili’nin gelişimi ve dolabı</a><a class="" href="#p07">07 · Tasarım ve erişilebilirlik</a><a class="" href="#p08">08 · Swift uygulama sınırları</a><a class="" href="#p09">09 · Çevrimdışı kayıt ve Game Center</a><a class="" href="#p10">10 · StoreKit ve iş modeli</a><a class="" href="#p11">11 · Gizlilik ve güvenlik incelemesi</a><a class="" href="#p12">12 · Üretim sırası ve kabul kapıları</a><a class="" href="#p13">13 · Mağaza sayfası ve çekim planı</a><a class="" href="#p14">14 · App Store Connect kontrol listesi</a><a class="" href="#p15">15 · Kaynakların tasarıma etkisi</a><a class="" href="#p16">16 · Uygulama devri</a><a class="" href="#p17">17 · Ekran dizini ve durum geçişleri</a><a class="" href="#p18">18 · Kabul senaryoları</a></div><a href="PLAN.md" download>Markdown indir ↓</a></aside><article><h1>Milky Sort · Üretim planı</h1>
 <p>iPhone için çevrimdışı bir süt sıralama bulmacası. Mili her yeni bölümle büyür. Mandırayı kur, görünümünü tasarla ve kişisel rekorlarını geliştir.</p>
-<p><strong>Sürüm 1.0-plan.7 · 1 Ocak 2027 · Tasarım aşaması.</strong> Bu dosya geliştirmenin başlangıç noktasıdır. Ekranların, içerik verisinin, metinlerin ve kabul senaryolarının tamamı aynı pakettedir. Uygulama, çevrimiçi servis, ücretli ürün ve mağaza kaydı oluşturulmadı.</p>
-<p><a href="mili.html">Mili’yi giydir</a> · <a href="library.html">240 modeli aç</a> · <a href="chapters.html">30 alanı gez</a> · <a href="screens.html#S95">Ambalajı seç</a> · <a href="tastes.html">Lezzet Atlası</a> · <a href="screens.html#S05">105 ekranı incele</a> · <a href="levels.html">600 bölümü incele</a> · <a href="Milky-Sort.zip">Tasarım paketini indir</a></p>
+<p><strong>Sürüm 1.0-plan.8 · 1 Ocak 2027 · Tasarım aşaması.</strong> Bu dosya geliştirmenin başlangıç noktasıdır. Ekranların, içerik verisinin, metinlerin ve kabul senaryolarının tamamı aynı pakettedir. Uygulama, çevrimiçi servis, ücretli ürün ve mağaza kaydı oluşturulmadı.</p>
+<p><a href="mili.html">Mili’yi giydir</a> · <a href="library.html">240 modeli aç</a> · <a href="chapters.html">30 alanı gez</a> · <a href="screens.html#S95">Ambalajı seç</a> · <a href="tastes.html">Lezzet Atlası</a> · <a href="play.html">Erişilebilir oyun</a> · <a href="screens.html#S05">108 ekranı incele</a> · <a href="levels.html">600 bölümü incele</a> · <a href="Milky-Sort.zip">Tasarım paketini indir</a></p>
 <h2 id="p01">01 · Kararlar ve kapsam</h2>
 <div class="table" tabindex="0"><table>
 <thead>
@@ -122,7 +122,7 @@
 <h2 id="p03">03 · Döküş sözleşmesi</h2>
 <p>Bu belgede şişe, seçilen süt ambalajını ifade eder. Poşet seçildiğinde kapak, poşetin mühürlenmesi anlamına gelir.</p>
 <p><strong>Pano.</strong> Her şişe 4 ölçü alır. Dizgiler dipten üste okunur. Boş dizgi boş şişedir. Şişe numarası sol üstten sağa, sonra alt satıra, 1’den başlar. Her aroma tam dört kez bulunur. Bir şişe ancak dört ölçüsü de aynıysa kapanır. Kapalı şişe seçilemez. Ek şişeler dahil kalanların hepsi boşsa kazanılır.</p>
-<p><strong>Seçim.</strong> Tek dokunuş kaynağı 12 pt kaldırır. Aynı kaynağa dokunmak seçimi siler. Boş kaynak, kapalı şişe veya dolu hedefe ilişkin açıklama tek satırda ve VoiceOver duyurusuyla verilir. Boş hedef geçerlidir. Hedef doluysa veya üst aroması farklıysa seçim sürer, hak düşmez. Tek aromalı yarım şişeyi boş diğerine taşımak gereksiz olsa da geçerli bir hamledir. Çözüm aramasında bu eşdeğer değişim atlanabilir.</p>
+<p><strong>Seçim.</strong> Tek dokunuş kaynağı 12 pt kaldırır. Aynı kaynağa dokunmak seçimi siler. Boş kaynak, kapalı şişe veya dolu hedefe ilişkin açıklama gerektiği kadar satırda ve VoiceOver duyurusuyla verilir. Boş hedef geçerlidir. Hedef doluysa veya üst aroması farklıysa seçim sürer, hak düşmez. Tek aromalı yarım şişeyi boş diğerine taşımak gereksiz olsa da geçerli bir hamledir. Çözüm aramasında bu eşdeğer değişim atlanabilir.</p>
 <p><strong>Aktarım.</strong> Üstteki aynı aroma grubunun boyu ile hedefteki boşluğun küçüğü kadar dök. Tek geçerli aktarım bir hamledir. Örneğin CNNN → VVN işlemi CNN ve VVNN üretir. Alt katman asla taşınmaz. Kalan hamle 0 olmadan önce girdi alınır. Kaynak ve hedef aynı olamaz.</p>
 <p><strong>Kesin işlem sırası.</strong> Tur ve pano sürümünü sınayıp şişeleri değiştir. İlk döküşse varsa ek şişe tüketimini aynı işlemde yaz. İlk geçerli döküşte hasEverPoured doğru, seçili ek şişe durumu spent olur. Geri alma bu iki alanı, araçların tüketimini veya harcanmış altını geri çevirmez. Geçmiş boşalsa da ikinci şişe seçilemez. Her döküş ve geri alma boardRevision değerini artırır, eski ipucu yanıtı atılır. Kaynak, hedef, kalan hamle, ilk kapak ve geri alma geçmişini kaydet. Tüm şişeler bittiyse zaferi aynı işlemde yaz. Aksi halde hamle biterse devam uygunluğunu, hamle varsa çıkmazı kontrol et. Görsel efektler bu sonucun üzerine oynar. Kayıt hatasında önceki anlık görüntü ve tüm haklar korunur.</p>
 <p><strong>Özel sipariş.</strong> Her beşinci bölümün sipariş rozeti ilk kapatılması istenen aromayı gösterir. O aromayı önce bitirip bölümü kazanmak 25 altın ekler. Yanlış ilk kapak kazanmayı engellemez. Geri alma, ilk kapak bilgisini de geri alır. Tekrar oynama ek altın üretmez. Bölüm 5’in örnek çözümünde çilek, 20’de vanilya ilk kapanır.</p>
@@ -1214,6 +1214,141 @@
 <p><strong>Hareket.</strong> Seçim 110 ms, yükseltme 120 ms, akış 190 + ölçü başına 45 ms, dönüş 150 ms, kapak 200 ms, ödül 650 ms. Şişe ağzını hedef eksenine getir. Sıvı yüzeyi dünya düşeyine dik ve hacim toplamı sabit kalır. Ağız eşiği aşılınca akışı başlat. Son ölçüde akışı kes, şişeyi geri getir. Modelin sonucunu parçacık çarpışmasına bağlama. Hareket azaltmada 100 ms’lik sabit geçiş, sarsılma ve uçuş yok.</p>
 <p><strong>Ses ve dokunma.</strong> Seçimde kısa cam tıkırtısı, aktarmada hacme bağlı akış, kapakta tek tok ses ve hafif dokunuş, başarıda iki aşamalı yumuşak vurgu. Aynı anda en çok üç efekt. Arama ve kulaklık kesintisinde sesi durdur. Ses, müzik ve titreşim bağımsız. Müzik, efekt dosyaları ve lisans kaydı üretimde hazırlanacak.</p>
 <p><strong>VoiceOver.</strong> Odak üst bilgi, şişeler satır sırasıyla, araçlar, mola şeklindedir. Örnek okuma “Şişe 3, dört ölçü. Üstten nane iki, mavi yemiş bir, çilek bir. Seçmek için çift dokun.” Kaynaktan sonra uyumlu hedefleri belirt. İşlemden sonra “Beşinci şişeye iki nane aktarıldı. 14 hamle kaldı.” Renk görme farklılıkları, Switch Control, kalın metin, Dynamic Type ve Türkçe karakterlerle fiziksel test yap.</p>
+<h3 id="access">App Store erişilebilirlik etiketleri</h3>
+<p><a href="play.html">Panoda dene</a> · <a href="play.html?appearance=dark&amp;text=200#puzzle">Koyu görünüm ve %200 yazı</a> · <a href="play.html#story">İlk siparişi dinle</a> · <a href="accessibility.html">Oyuncu rehberi</a> · <a href="data/accessibility.json">Erişilebilirlik verisi</a></p>
+<p><strong>Kapsam.</strong> Dokuz özellik, iPhone sürümünün tasarım hedefidir. <a href="https://developer.apple.com/help/app-store-connect/manage-app-accessibility/overview-of-accessibility-nutrition-labels/">Apple’ın değerlendirme kuralı</a> uyarınca bir özelliği beyan etmeden önce o özellikle oyunun bütün yaygın görevlerini tamamla. Etiketler App Store’da iOS 26 ve sonrasında görüntülenir. Oyunun iOS 17 alt sınırı korunur. Henüz native derleme veya App Store Connect yanıtı yok. Aşağıdaki bağlantılar her etiketin Apple ölçütünü açar.</p>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>iPhone hedefi</th>
+<th>Cihaz kabulü</th>
+<th>Kontrol</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://developer.apple.com/help/app-store-connect/manage-app-accessibility/voiceover-evaluation-criteria/">VoiceOver</a> · VoiceOver</td>
+<td>Ekrana bakmadan başlık, durum, kaplar ve eylemler okunur. Odağı kaybetmeden oyna, pencereyi kapat ve kaldığın denemeye dön.</td>
+<td>Q95</td>
+</tr>
+<tr>
+<td><a href="https://developer.apple.com/help/app-store-connect/manage-app-accessibility/voice-control-evaluation-criteria/">Sesle Denetim</a> · Voice Control</td>
+<td>Ekrana dokunmadan adlar ve numaralarla tüm etkin kontrolleri tetikle. Aynı adlı hedefleri ayır. Sürüklemenin yanında düğme sun.</td>
+<td>Q96</td>
+</tr>
+<tr>
+<td><a href="https://developer.apple.com/help/app-store-connect/manage-app-accessibility/larger-text-evaluation-criteria/">Daha Büyük Metin</a> · Larger Text</td>
+<td>Varsayılan, %200, AX3 ve AX5 ile en dar genişlikte oyna. Satırlar uzasın, fiyat, onay ve kapatma kaybolmasın.</td>
+<td>Q97</td>
+</tr>
+<tr>
+<td><a href="https://developer.apple.com/help/app-store-connect/manage-app-accessibility/dark-interface-evaluation-criteria/">Koyu Arayüz</a> · Dark Interface</td>
+<td>Açık ve koyu görünüm arasında ekran açıkken geç. Başlatma, pano, 3B arka plan, pencere ve hatalarda aydınlık parlamayı engelle.</td>
+<td>Q98</td>
+</tr>
+<tr>
+<td><a href="https://developer.apple.com/help/app-store-connect/manage-app-accessibility/differentiate-without-color-alone-evaluation-criteria/">Yalnızca Renge Bağlı Kalmama</a> · Differentiate Without Color Alone</td>
+<td>Gri tonlarda yedi aromayı şekil ve adla ayır. Kaynak, hedef, kilit, başarı, hata ve zorluk metin veya farklı simge taşısın.</td>
+<td>Q99</td>
+</tr>
+<tr>
+<td><a href="https://developer.apple.com/help/app-store-connect/manage-app-accessibility/sufficient-contrast-evaluation-criteria/">Yeterli Kontrast</a> · Sufficient Contrast</td>
+<td>Açık, koyu ve artırılmış kontrastta gerçek yüzeyi ölç. Metinde en az 4,5:1, büyük metin ve anlamlı grafiklerde en az 3:1. Saydamlığı azaltmayı da dene.</td>
+<td>Q100</td>
+</tr>
+<tr>
+<td><a href="https://developer.apple.com/help/app-store-connect/manage-app-accessibility/reduced-motion-evaluation-criteria/">Azaltılmış Hareket</a> · Reduced Motion</td>
+<td>Sistem tercihini hareket ortasında aç. Uçuş, dönme, parçacık, yakınlaşma ve otomatik kamera dursun. Sabit sonuç aynı kazancı göstersin.</td>
+<td>Q101</td>
+</tr>
+<tr>
+<td><a href="https://developer.apple.com/help/app-store-connect/manage-app-accessibility/captions-evaluation-criteria/">Altyazılar</a> · Captions</td>
+<td>Sistem altyazısını açıp sesi kapat. Bütün konuşmalar ve anlamlı sesler aynı sahnede okunur. Atla, tekrar ve dil değişiminde eski satır kalmaz.</td>
+<td>Q102</td>
+</tr>
+<tr>
+<td><a href="https://developer.apple.com/help/app-store-connect/manage-app-accessibility/audio-descriptions-evaluation-criteria/">Sesli Betimlemeler</a> · Audio Descriptions</td>
+<td>Sistem betimlemesiyle görmeden eğitim, görsel ipucu, ödül ve tadımı izle. Konuşma örtüşmesin. Atla ve kesinti sesi durdursun.</td>
+<td>Q103</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Görev</th>
+<th>Akış</th>
+<th>Kapsanan tasarımlar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>T01</td>
+<td>Başlangıç ve kayıt kurtarma</td>
+<td><a href="screens.html#S01">S01</a> · <a href="screens.html#S02">S02</a> · <a href="screens.html#S04">S04</a> · <a href="screens.html#S06">S06</a> · <a href="screens.html#S68">S68</a> · <a href="screens.html#S98">S98</a> · <a href="screens.html#S96">S96</a> · <a href="screens.html#S97">S97</a> · <a href="screens.html#S03">S03</a></td>
+</tr>
+<tr>
+<td>T02</td>
+<td>Ana ekran ve bölüm hazırlığı</td>
+<td><a href="screens.html#S05">S05</a> · <a href="screens.html#S07">S07</a> · <a href="screens.html#S17">S17</a> · <a href="screens.html#S18">S18</a> · <a href="screens.html#S51">S51</a> · <a href="screens.html#S53">S53</a> · <a href="screens.html#S73">S73</a></td>
+</tr>
+<tr>
+<td>T03</td>
+<td>Pano, yardım, çıkış ve devam</td>
+<td><a href="screens.html#S08">S08</a> · <a href="screens.html#S09">S09</a> · <a href="screens.html#S10">S10</a> · <a href="screens.html#S11">S11</a> · <a href="screens.html#S12">S12</a> · <a href="screens.html#S13">S13</a> · <a href="screens.html#S14">S14</a> · <a href="screens.html#S15">S15</a> · <a href="screens.html#S16">S16</a> · <a href="screens.html#S52">S52</a> · <a href="screens.html#S69">S69</a> · <a href="screens.html#S74">S74</a></td>
+</tr>
+<tr>
+<td>T04</td>
+<td>Görev, alan ve albüm</td>
+<td><a href="screens.html#S19">S19</a> · <a href="screens.html#S20">S20</a> · <a href="screens.html#S21">S21</a> · <a href="screens.html#S54">S54</a> · <a href="screens.html#S82">S82</a> · <a href="screens.html#S83">S83</a> · <a href="screens.html#S84">S84</a></td>
+</tr>
+<tr>
+<td>T05</td>
+<td>İlerleme ve ödüller</td>
+<td><a href="screens.html#S22">S22</a> · <a href="screens.html#S23">S23</a> · <a href="screens.html#S25">S25</a> · <a href="screens.html#S27">S27</a> · <a href="screens.html#S28">S28</a> · <a href="screens.html#S29">S29</a> · <a href="screens.html#S56">S56</a></td>
+</tr>
+<tr>
+<td>T06</td>
+<td>Mili, dolap ve büyüme</td>
+<td><a href="screens.html#S30">S30</a> · <a href="screens.html#S31">S31</a> · <a href="screens.html#S32">S32</a> · <a href="screens.html#S33">S33</a> · <a href="screens.html#S55">S55</a> · <a href="screens.html#S57">S57</a> · <a href="screens.html#S58">S58</a> · <a href="screens.html#S59">S59</a> · <a href="screens.html#S60">S60</a> · <a href="screens.html#S61">S61</a> · <a href="screens.html#S62">S62</a> · <a href="screens.html#S63">S63</a> · <a href="screens.html#S76">S76</a> · <a href="screens.html#S77">S77</a> · <a href="screens.html#S78">S78</a> · <a href="screens.html#S79">S79</a> · <a href="screens.html#S80">S80</a> · <a href="screens.html#S81">S81</a> · <a href="screens.html#S87">S87</a> · <a href="screens.html#S88">S88</a> · <a href="screens.html#S89">S89</a> · <a href="screens.html#S90">S90</a> · <a href="screens.html#S91">S91</a> · <a href="screens.html#S92">S92</a> · <a href="screens.html#S93">S93</a> · <a href="screens.html#S94">S94</a></td>
+</tr>
+<tr>
+<td>T07</td>
+<td>Müze, hazırlık ve tadım</td>
+<td><a href="screens.html#S26">S26</a> · <a href="screens.html#S99">S99</a> · <a href="screens.html#S100">S100</a> · <a href="screens.html#S101">S101</a> · <a href="screens.html#S102">S102</a> · <a href="screens.html#S103">S103</a> · <a href="screens.html#S104">S104</a> · <a href="screens.html#S105">S105</a></td>
+</tr>
+<tr>
+<td>T08</td>
+<td>Ustalık ve Game Center</td>
+<td><a href="screens.html#S24">S24</a> · <a href="screens.html#S64">S64</a> · <a href="screens.html#S71">S71</a> · <a href="screens.html#S34">S34</a> · <a href="screens.html#S35">S35</a> · <a href="screens.html#S44">S44</a> · <a href="screens.html#S46">S46</a> · <a href="screens.html#S70">S70</a> · <a href="screens.html#S75">S75</a></td>
+</tr>
+<tr>
+<td>T09</td>
+<td>Dükkân, satın alma ve geçmiş</td>
+<td><a href="screens.html#S36">S36</a> · <a href="screens.html#S37">S37</a> · <a href="screens.html#S38">S38</a> · <a href="screens.html#S39">S39</a> · <a href="screens.html#S40">S40</a> · <a href="screens.html#S41">S41</a> · <a href="screens.html#S50">S50</a> · <a href="screens.html#S72">S72</a> · <a href="screens.html#S85">S85</a> · <a href="screens.html#S86">S86</a></td>
+</tr>
+<tr>
+<td>T10</td>
+<td>Tercihler, gizlilik, destek ve sıfırlama</td>
+<td><a href="screens.html#S42">S42</a> · <a href="screens.html#S43">S43</a> · <a href="screens.html#S45">S45</a> · <a href="screens.html#S47">S47</a> · <a href="screens.html#S48">S48</a> · <a href="screens.html#S49">S49</a> · <a href="screens.html#S65">S65</a> · <a href="screens.html#S66">S66</a> · <a href="screens.html#S67">S67</a> · <a href="screens.html#S95">S95</a> · <a href="screens.html#S106">S106</a> · <a href="screens.html#S107">S107</a> · <a href="screens.html#S108">S108</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Ekran sözleşmesi.</strong> <a href="screens.html#S42">Ayarlar</a> → <a href="screens.html#S49">Erişilebilirlik</a> → <a href="screens.html#S106">Görünüm ve yazı</a> veya <a href="screens.html#S107">Ses ve altyazı</a> → <a href="screens.html#S108">Önizleme</a>. İlk siparişten önce de sistem değerlerini uygula. Kullanıcının yalnız uygulama içindeki ek tercihlerini cihazda sakla. VoiceOver, Sesle Denetim, işitme ve görme özelliklerinin durumunu profilleme veya dışarı aktarma. Tercihler ilerlemeyi sıfırlarken kalır. Kayıt başarısızlığında son sağlam değere dön ve odaktaki öğeden tekrar denemeye izin ver.</p>
+<p><strong>Anlamlı ad, değer ve durum.</strong> Ekran verisindeki örnek rotalar test içindir. Canlı denemenin geçerli denetimlerini göster. Galerideki “zafer”, “sıkışma”, “ödeme sonucu” veya “başarısızlık” gibi simülasyon kısayollarını uygulama düğmesine çevirme. Her ekrandaki yerelleştirilmiş görünür adı ilk <a href="https://developer.apple.com/documentation/swiftui/view/accessibilityinputlabels%28_%3A%29">sesli giriş adı</a> ve erişilebilir ad yap. Simgeye tek bir ad ver. Türü ve seçilme durumunu erişilebilirlik özelliklerinde, değişken bilgiyi değerde tut. Kartın adı “Kutu 3”, değeri “Üstten alta vanilya iki, çilek bir. Bir boş yer. Uygun hedef.” Adın sonuna düğme türünü veya teknik kayıt anahtarını ekleme. Sayı, ölçü, ürün ve StoreKit fiyatlarını yerel biçimle üret. Türkçe ve İngilizce çoğulları, üç ambalajı ve sesli adları String Catalog’da denetle.</p>
+<p><strong>Pano.</strong> Alt katmandan başlayarak sakla. Okurken diziyi ters çevir ve yalnız bitişik eş aromaları grupla. Kap 1–10 için konumu değişmeyen birer erişilebilir denetim kullan. Seçimde odağı kaynakta tut, uygun hedefleri numarayla bildir. Aynı kaba yeniden dokunmak ve Vazgeç yalnız seçimi kaldırır. Hatalı hedefte nedeni açıkla. Geçerli hamlede hedefi odakta tut. Kayıt onaylandıktan sonra miktar, kapanan kap, kalan hak ve varsa sonucu tek kez duyur. Geri alındığında ilk kapanış, hak ve değişen katmanları güncelle. İpucu ve stok için mevcut kapılar geçerli. Hiçbir erişim seçeneği ekonomi, yıldız, Ustalık puanı veya Game Center hakkını değiştirmez.</p>
+<p><strong>Etkileşim.</strong> SwiftUI’nin yerleşik Button, Toggle, Picker ve başlık semantiğini kullan. SceneKit veya Metal katmanını çizim için ayır. Aynı nesneyi hem 3B görünümde hem bindirmede okutma. BoardHost, denetimlerin çerçevesini güvenli alan ve metin boyutu değiştikçe yeniler. Her nesne için sabit kimlik kullan. Pencerede ilk erişilebilir başlığa geç, arka planı gizle, kapatmada çağıran öğeye dön. S48 gibi kısa durumlarda odağı çalma. Can sayacı her saniye konuşmaz. VoiceOver ekran perdesiyle, Sesle Denetim ise ad ve numara bindirmeleriyle ayrı denenir. İlk işletim sistemi dil kurulumu gerekse bile oyunu kilitleme.</p>
+<ul>
+<li>Mili, dolap, paketler ve salonlarda sürüklemeye ek olarak önceki, sonraki, sağa ve sola çevir, öne dön ve ayrıntı eylemleri sun. Derece, yön, tür, evre, takılı parça ve görünürlük durumunu bildir. Favori eylemlerine yuva numarası ekle. Kart ve kilitli kostüm, açılma eşiğini okur. Üç dokunuş veya Atla ile tadımı bitir. Sonuçta başlığa dön.</li>
+<li>Görevde yıldız bedelini ve sonucu, dükkânda fiyatı, onay ve vazgeçmeyi, sıralamada yerel puan ve gönderim iznini ayrı adlandır. S38 ve Game Center ekranlarının sistem odak zincirini koru. Bağlantı yoksa veya vazgeçilirse bekleyen isteği bırak, eski ekranın etkin kontrolüne dön. Geç gelen işlem tek teslimat kuralını izler. S66’da ilk odak silme onayı olmasın.</li>
+<li>Koyu tema açılış, yükleme, sistem geçişi, hata, 3B sahne, modal perde ve sonuçta tutarlı olmalı. 3B ürün renklerini tersine çevirme. Saydamlığı azaltırken metni opak yüzeye al. Renk kodunun yanında her katmanda kalıcı şekil ve okunabilir metin alternatifi, zorlukta daire, baklava veya yıldız ve ad olsun. Kontrastı gerçek oyun karelerinin en zayıf noktasında ve basılı, seçili, kilitli durumlarda ölç. Krem üzerinde mercan rengini küçük metin için kullanma.</li>
+<li>Dynamic Type için sistem metin stilleri ve ölçeklenen simgeler kullan. 17 pt gövdeyi %200 testinde en az 34 pt göster. Daha büyük sistem ayarını kırpma. Gerekirse tek sütunlu kap listesine geç, metni sar ve kaydır. Denetimler en az 44 × 44 pt, ad ve fiyat örtüşmez. Görsel galeri statik referanstır. İçeriği görüntü büyüterek ölçekleme.</li>
+<li>Azaltılmış harekette Mili’nin eylemi, yükselen kap, sıvı uçuşu, paralaks, konfeti, otomatik dönüş ve kamera yakınlaşması yerine sabit başlangıç ve sonuç, isteğe bağlı kısa çözülme kullan. Kullanıcının açı seçimini sabit duruşla göster. Tercih hareket sırasında açılırsa sürmekte olan efektleri kes, işlenmiş hamle veya keşfi geri alma.</li>
+</ul>
+<p><strong>Altyazı ve sesli betimleme.</strong> <a href="data/accessibility.json">Medya olayları</a> içindeki her sahne için görülen değişimi, konuşanı, tam konuşmayı, anlamlı sesleri ve zaman aralığını dil başına bağla. Oyun olayının başlangıcı altyazının da başlangıcıdır. Diyalog boyunca görünür tut, konuşmalar arasında betimleme için zaman ayır. Gerekirse ara sahneyi beklet. Senkron altyazı, kapatma, tekrarlama ve tam metin sun. Her görsel ipucunun, açılışın, büyüme anının, alan ve ödül sunumunun, 30 tadım repliğinin ve gelecekteki videoların kapsamını denetle. Yalnız anlatım düğmesi veya erişilebilir ad eklemek yeterli değildir.</p>
+<p><strong>iOS bağlama noktası.</strong> <a href="https://developer.apple.com/documentation/uikit/uiaccessibility/isclosedcaptioningenabled">Altyazı tercihini</a> ve <a href="https://developer.apple.com/documentation/mediaaccessibility/maaudiblemediacopypreferredcharacteristics%28%29">betimleme tercihini</a> açılış, aktifleşme ve ilgili ayar değişiminde yeniden oku. iOS 17 hedefindeki Swift köprüsünde MAAudibleMediaCopyPreferredCharacteristics sonucunun sahipliğini takeRetainedValue() ile bir kez al. Güvenli dizi dönüşümü yap ve MAMediaCharacteristicDescribesVideoForAccessibility değerini tara. Sistem özelliği açıksa varsayılan etkin olsun. Kapalı olsa da kullanıcı ek destek seçebilir. UIAccessibility.closedCaptioningStatusDidChangeNotification ve kMAAudibleMediaSettingsChangedNotification gözlemcilerini ekran sahibi bırakır. UIKit ve odak güncellemeleri @MainActor üzerinde yapılır. Medya dosyalarında <a href="https://developer.apple.com/documentation/avfoundation/avplayer/appliesmediaselectioncriteriaautomatically">otomatik seçim</a>, uygun dilde altyazı ve betimleme izi kullan. Gerçek zamanlı sahnelerde aynı olayı yerel anlatıma bağla. Offline dil sesini paketle veya çevrimdışı kullanılabilirliğini doğrula. VoiceOver duyurusuyla aynı cümleyi iki kez okutma.</p>
+<p><strong>Kesinti sınırı.</strong> GameRepository actor kalıcı durumu yönetir. Görsel ve sesli sunumlar başarıyla yazılmış aynı değer kopyasını okur. Ekran, ilerleme dönemi, deneme, revizyon, olay, oynatım veya dil değiştiğinde eski sonuçları reddet. Aynı replik yeniden başladığında bile her oynatım için yeni playbackID üret. Atla, durdur, arka plan ve ses kesintisiyle bekleyen zamanlayıcı, gözlemci, konuşma ve geçici düğümü temizle. Yeni sahneye eski konuşma taşınmaz. Ses veya iz bulunamazsa metin ve kontroller kalır. Karşılanmayan cihaz koşulunu beklemede bırak.</p>
+<p><strong>Web denemesi.</strong> <a href="play.html">Türkçe</a> ve <a href="play.html?lang=en">İngilizce</a> alıştırmada 600 başlangıç panosu, geri alma, örnek çözüm yolunda yönlendirme, hareket azaltma, kontrast, %200 yazı, beş duraklı ilk sipariş, çevrimdışı cihaz sesi ve eşzamanlı açıklamalar bulunur. Ses seçimi yalnız tarayıcının yerel bildirdiği sesleri kabul eder. Web örneği sistemdeki iOS altyazı veya betimleme tercihini okuyamaz. Oyun kaydı, satın alma ve sıralama oluşturmaz. Web dışındaki App Store cihaz testleri ayrıca tamamlanır.</p>
 <h2 id="p08">08 · Swift uygulama sınırları</h2>
 <p><strong>Hedef.</strong> Tek iOS target, TARGETED_DEVICE_FAMILY = 1, dikey yön, Catalyst kapalı. App Store Connect’te Apple silicon Mac ve Apple Vision Pro dağıtım tercihlerini denetle ve kapat. Apple, iPhone uygulamalarının mümkün olduğunda iPad’de çalışmasını bekler. iPad uyumluluk sunumunu mutlak olarak engelleme garantisi yoktur. Yapay donanım koşulu veya açılışta cihaz kilidi koyma. <a href="https://developer.apple.com/app-store/review/guidelines/">App Review 2.4.1 ve 2.5.1</a></p>
 <p><strong>Çizim kararı.</strong> İlk ölçümü SceneKit ile yap. Apple’ın <a href="https://developer.apple.com/videos/play/wwdc2025/288/">SceneKit bakım modu açıklaması</a> nedeniyle SCNView ve düğümleri yalnız çizim katmanında tut. Aynı anda iki motor inşa etme. Kullanılan SDK’da bulunurluğu kontrol et. En yoğun 10 şişeli sahnede ısınma sonrası on dakikalık Metal System Trace ölçümünde 60 Hz ekranda p95 kare süresi 16,7 ms’yi aşarsa önce düğüm, saydam katman ve çizim çağrılarını azalt. İki tekrar testinde aşım sürerse veya cam kesitinde hacim hatası giderilemiyorsa yalnız pano çizicisini MTKView ve doğrudan Metal’e geçir. Kamera ortografik. Cam, sıvı katmanları, maske ve vurgular ayrı geçişler. Düşük güçte önce efekt yoğunluğunu düşür. Bu hedefler ölçülmedi.</p>
@@ -1553,6 +1688,7 @@ One container, one flavor · Grow with Mili · Make her look your own · Build y
 <p>Öneri her dilde altı dikey kare, 1320 × 2868 px. Teslim gününde <a href="https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications">Apple boyut tablosunu</a> yeniden denetle. Bunları uygulama içinden çek. Galeri çizimleri mağaza ekran görüntüsü değildir. <a href="assets/icon.png">İkon çalışması</a> 1024 × 1024 opak taslaktır. Finalde sistem maskesini, farklı görünümleri, küçük boyut ayrıntısını ve hakları kontrol et.</p>
 <h2 id="p14">14 · App Store Connect kontrol listesi</h2>
 <p>Maddeler tamamlanmış iş iddiası taşımaz. Her biri için sürüm, sorumlu, tarih, kanıt ve geçiş durumu özel sürüm kaydına girilir. Apple’ın <a href="https://developer.apple.com/support/upcoming-requirements/">güncel gereksinimleri</a> ve <a href="https://developer.apple.com/app-store/review/guidelines/">inceleme kuralları</a> teslim günü yeniden okunur.</p>
+<p><strong><a href="https://developer.apple.com/help/app-store-connect/manage-app-accessibility/manage-accessibility-nutrition-labels/">App Accessibility</a>.</strong> Milky Sort → App Accessibility → iPhone altında her özellik için T01–T10’u ve Q95–Q108’i incele. <a href="data/accessibility.json">90 değerlendirme hücresinin</a> başlangıç sonucu pending. Her cihaz, sürüm ve dil koşusu için yeni kanıt satırı oluştur. Yapı numarası, iPhone, iOS, dil, ayarlar, sonuç, tarih ve kanıt kimliği kaydedilir. Uygulanmayan bir sahne için gerekçeyi açıkla. Tek bir eksik veya başarısız yaygın görev o özelliğin beyanını bekletir. Test edilmeyen bir özelliğe otomatik olarak evet veya hayır deme. Şu anda yanıtlar boş. Özellikleri ve <a href="accessibility.html">erişilebilirlik adresini</a> arşivdeki gerçek davranışla karşılaştır. Canlı sürümden önce yayınlanmış destek iddiası oluşturma. Sonraki yapı veya içerik değişikliğinde etkilenen kontrolleri yeniden yap.</p>
 <p>☐ <strong>G01 · Ürün</strong> — Ad, marka, görsel, ses, font ve lisans hakları için araştırma ve kaynak kaydı oluştur. Rakip adlarını metadata içine ekleme.</p>
 <p>☐ <strong>G02 · Hesap</strong> — Geliştirici üyeliği, geliştirici ekibi yetkileri, sözleşmeler, ücretli uygulama anlaşması, banka, vergi ve pazar bazlı tacir durumunu doğrula.</p>
 <p>☐ <strong>G03 · Kimlik</strong> — Uygun Bundle ID, SKU, pazarlama sürümü ve artan derleme numarasını kaydet. Uygulama adı müsaitliğini App Store Connect içinde sınayıp karar kaydı tut.</p>
@@ -1569,9 +1705,9 @@ One container, one flavor · Grow with Mili · Make her look your own · Build y
 <p>☐ <strong>G14 · Game Center</strong> — Klasik Ustalık tablosunu oluştur, yüksek puan ve azalan sıra seç. İlk tabloyu sürümle aynı inceleme gönderimine bağla. Kimlik, aralık, yerelleştirme, sürüm ilişkisi, inceleme ve iki oyunculu test kanıtını doğrula.</p>
 <p>☐ <strong>G15 · Ticaret</strong> — İki ürünün kimlik, tür, yerel başlık, açıklama, vergi kategorisi, satış ülkesi, fiyatı ve inceleme görselini doğrula. İlk ürünleri ilk sürümle ilişkilendir.</p>
 <p>☐ <strong>G16 · Sandbox</strong> — Her ürün için iptal, onay bekleme, bağlantı kopması, yeniden başlatma, yerel doğrulama ve teslimin tekilliğini kontrol et. Yeniden kurulum sınırlamasını göster.</p>
-<p>☐ <strong>G17 · Erişilebilirlik</strong> — Sesli erişim, VoiceOver, hareket azaltma, kontrast, dokunma ve büyük yazıyı cihazda tamamla. Yalnız test edilmiş erişilebilirlik özelliklerini beyan et.</p>
+<p>☐ <strong>G17 · Erişilebilirlik</strong> — App Store Connect → App Accessibility → iPhone. data/accessibility.json içindeki dokuz özelliği T01–T10 ile gerçek sürümde dene. Her özellik için Q95–Q108 kanıtını değerlendir. Yalnız tamamı doğrulananları işaretle, Accessibility URL ve oyuncu sayfasını kontrol et.</p>
 <p>☐ <strong>G18 · Uyum</strong> — Şifreleme kullanımı ve dağıtım bölgelerine göre ihracat sorularını gerçek ikiliyle değerlendir. Üçüncü taraf içerik hakları ve bölgesel izin belgelerini gerekiyorsa sağla.</p>
-<p>☐ <strong>G19 · Kalite</strong> — Q01–Q94 matrisinin her satırına yapı, cihaz, işletim sistemi, tarih, sonuç ve kanıt ekle. Kritik sorun kalmadığını doğrula.</p>
+<p>☐ <strong>G19 · Kalite</strong> — Q01–Q108 matrisinin her satırına yapı, cihaz, işletim sistemi, tarih, sonuç ve kanıt ekle. Kritik sorun kalmadığını doğrula.</p>
 <p>☐ <strong>G20 · Arşiv öncesi</strong> — Sürüm yapılandırması, üretim adresleri, imza, simgeler, semboller, gizli veri taraması, çökme raporu ve dağıtım doğrulamasını tamamla. Burada yükleme yetkisi yok.</p>
 <p>☐ <strong>G21 · Beta</strong> — Daha sonra yetkili yüklenen yapıda işleme durumunu, TestFlight iç ve gerekiyorsa dış beta incelemesini, deneme talimatını ve hata geri bildirimini kontrol et.</p>
 <p>☐ <strong>G22 · Mağaza</strong> — TR ve EN isim, alt başlık, açıklama, anahtar sözcükler, tanıtım, gizlilik, destek ve pazarlama URL’lerini gir. Gerçek yapıdan alınmış altışar kare ekle.</p>
@@ -1821,9 +1957,9 @@ One container, one flavor · Grow with Mili · Make her look your own · Build y
 <p><a href="screens.html#S17">500 altın kullan → S17</a> · <a href="screens.html#S17">Vazgeç → S17</a> · <a href="screens.html#S36">Yetersiz bakiye → S36</a></p>
 <h3>Ayarlar</h3>
 <h4><a href="screens.html#S49">S49 · Erişilebilirlik</a></h4>
-<p>Renk, hareket ve ses alternatiflerini sun. Her katmana benzersiz şekil. Sistem hareket azaltmayı zorunlu alt sınır kabul et.</p>
-<p><strong>İstisna</strong> — Yüksek yazı boyutunda alt sayfaya veya kaydırmaya geç. Ses kapalıyken metin görünür.</p>
-<p><a href="screens.html#S08">Önizle → S08</a> · <a href="screens.html#S42">Kaydet → S42</a></p>
+<p>Görünüm, hareket, altyazı ve betimleme ayarlarına ulaş. Şekil ve metin her zaman açık. Sistem tercihlerini izle, yardımcı teknoloji durumunu kaydetme.</p>
+<p><strong>İstisna</strong> — Tercihler değişirken seçili kap, hamle ve odak korunur.</p>
+<p><a href="screens.html#S106">Görünüm ve yazı → S106</a> · <a href="screens.html#S107">Ses ve altyazı → S107</a> · <a href="screens.html#S42">Ayarlara dön → S42</a></p>
 <h4><a href="screens.html#S42">S42 · Ayarlar</a></h4>
 <p>Yerel tercih ve bilgi sayfalarını aç. Tercihler cihazda kaydedilir. Oyun hesabı, eşitleme veya bildirim izni yok.</p>
 <p><strong>İstisna</strong> — Moladan açıldıysa aynı tur ve mola görünümüne dön.</p>
@@ -1864,6 +2000,18 @@ One container, one flavor · Grow with Mili · Make her look your own · Build y
 <p>İlk sipariş sonrası ücretsiz seçenekleri göster. Bölüm 1 ilk kez kazanıldığında S68 kartından erişilir. Bölgeye göre gelen ambalaj seçili kalır. S95’te değiştirilebilir.</p>
 <p><strong>İstisna</strong> — İptal tercihi değiştirmez, kilitleri kapatmaz ve ödülü yinelemez. Bu ekranı galeriden açmak bölüm kazanmak sayılmaz.</p>
 <p><a href="screens.html#S95">Ambalajı seç → S95</a> · <a href="screens.html#S05">Şimdi değil → S05</a></p>
+<h4><a href="screens.html#S106">S106 · Görünüm ve yazı</a></h4>
+<p>Sistem görünümünü izle. Aydınlık, koyu ve daha yüksek kontrastlı örnekleri karşılaştır. Bu bağımsız örnekte gövde yazıları iki katına çıkar. Üretimde yazı tercihini küçültme. Sistem AX5’te içerik kayar.</p>
+<p><strong>İstisna</strong> — Kapatırken seçimi koru. Yazma hatasında son sağlam tercihe dön ve yeniden dene.</p>
+<p><a href="screens.html#S108">Pano önizlemesi → S108</a> · <a href="screens.html#S49">Erişilebilirliğe dön → S49</a></p>
+<h4><a href="screens.html#S107">S107 · Ses ve altyazı</a></h4>
+<p>İlk siparişi eşzamanlı altyazı ve sesli betimlemeyle incele. Sistem altyazı ve betimleme ayarını ilk açılışta ve değiştiğinde uygula. Çevrimdışı yerel dille oynat.</p>
+<p><strong>İstisna</strong> — Sesi durdur veya çık. Kaynak açılamazsa metni koru, eksik betimleme doğrulamasını beklet.</p>
+<p><a href="screens.html#S108">Sahneyi oynat → S108</a> · <a href="screens.html#S49">Erişilebilirliğe dön → S49</a></p>
+<h4><a href="screens.html#S108">S108 · Pano önizlemesi</a></h4>
+<p>Koyu görünüm, büyüyen yazı ve sıralı kap betimlemelerini oyundan bağımsız dene. Şekil ve isimle seç. Etiket, doluluk, üstten alta katmanlar ve hedef durumu birlikte verilir.</p>
+<p><strong>İstisna</strong> — Örnek oyun kaydını değiştirmez. Kullanıcı durdurunca ses ve bekleyen bildirimler kesilir.</p>
+<p><a href="screens.html#S107">Sahneyi durdur → S107</a> · <a href="screens.html#S49">Erişilebilirliğe dön → S49</a></p>
 <h3>Mili</h3>
 <h4><a href="screens.html#S30">S30 · Mili’nin bahçesi</a></h4>
 <p>İneğin büyümesini ve görünümünü birlikte göster. Kalıcı kıyafeti, etkin yeteneği ve farklı kazanılmış bölüm sayısını yerelden getir.</p>
@@ -2644,6 +2792,90 @@ One container, one flavor · Grow with Mili · Make her look your own · Build y
 <td>Hatalı katalog veya eksik dosya</td>
 <td>Çakışan kimlik, yanlış eşik ve kayıp WebP dene</td>
 <td>Yalnız ilgili yuva boş görünür. Sağlam kartlar ve ilerleme korunur</td>
+</tr>
+<tr>
+<td><a href="screens.html#S03">Q95</a></td>
+<td>iPhone · VoiceOver · T01–T10 · TR/EN</td>
+<td>Ekrana bakmadan başlık, durum, kaplar ve eylemler okunur. Odağı kaybetmeden oyna, pencereyi kapat ve kaldığın denemeye dön.</td>
+<td>Tüm yaygın görevlerde bağımsız tamamlama. Sürüm ve cihaz kanıtı ekle. Eksik testte beyan verme.</td>
+</tr>
+<tr>
+<td><a href="screens.html#S08">Q96</a></td>
+<td>iPhone · Voice Control · T01–T10 · TR/EN</td>
+<td>Ekrana dokunmadan adlar ve numaralarla tüm etkin kontrolleri tetikle. Aynı adlı hedefleri ayır. Sürüklemenin yanında düğme sun.</td>
+<td>Tüm yaygın görevlerde bağımsız tamamlama. Sürüm ve cihaz kanıtı ekle. Eksik testte beyan verme.</td>
+</tr>
+<tr>
+<td><a href="screens.html#S07">Q97</a></td>
+<td>iPhone · Larger Text · T01–T10 · TR/EN</td>
+<td>Varsayılan, %200, AX3 ve AX5 ile en dar genişlikte oyna. Satırlar uzasın, fiyat, onay ve kapatma kaybolmasın.</td>
+<td>Tüm yaygın görevlerde bağımsız tamamlama. Sürüm ve cihaz kanıtı ekle. Eksik testte beyan verme.</td>
+</tr>
+<tr>
+<td><a href="screens.html#S01">Q98</a></td>
+<td>iPhone · Dark Interface · T01–T10 · TR/EN</td>
+<td>Açık ve koyu görünüm arasında ekran açıkken geç. Başlatma, pano, 3B arka plan, pencere ve hatalarda aydınlık parlamayı engelle.</td>
+<td>Tüm yaygın görevlerde bağımsız tamamlama. Sürüm ve cihaz kanıtı ekle. Eksik testte beyan verme.</td>
+</tr>
+<tr>
+<td><a href="screens.html#S08">Q99</a></td>
+<td>iPhone · Differentiate Without Color Alone · T01–T10 · TR/EN</td>
+<td>Gri tonlarda yedi aromayı şekil ve adla ayır. Kaynak, hedef, kilit, başarı, hata ve zorluk metin veya farklı simge taşısın.</td>
+<td>Tüm yaygın görevlerde bağımsız tamamlama. Sürüm ve cihaz kanıtı ekle. Eksik testte beyan verme.</td>
+</tr>
+<tr>
+<td><a href="screens.html#S08">Q100</a></td>
+<td>iPhone · Sufficient Contrast · T01–T10 · TR/EN</td>
+<td>Açık, koyu ve artırılmış kontrastta gerçek yüzeyi ölç. Metinde en az 4,5:1, büyük metin ve anlamlı grafiklerde en az 3:1. Saydamlığı azaltmayı da dene.</td>
+<td>Tüm yaygın görevlerde bağımsız tamamlama. Sürüm ve cihaz kanıtı ekle. Eksik testte beyan verme.</td>
+</tr>
+<tr>
+<td><a href="screens.html#S10">Q101</a></td>
+<td>iPhone · Reduced Motion · T01–T10 · TR/EN</td>
+<td>Sistem tercihini hareket ortasında aç. Uçuş, dönme, parçacık, yakınlaşma ve otomatik kamera dursun. Sabit sonuç aynı kazancı göstersin.</td>
+<td>Tüm yaygın görevlerde bağımsız tamamlama. Sürüm ve cihaz kanıtı ekle. Eksik testte beyan verme.</td>
+</tr>
+<tr>
+<td><a href="screens.html#S02">Q102</a></td>
+<td>iPhone · Captions · T01–T10 · TR/EN</td>
+<td>Sistem altyazısını açıp sesi kapat. Bütün konuşmalar ve anlamlı sesler aynı sahnede okunur. Atla, tekrar ve dil değişiminde eski satır kalmaz.</td>
+<td>Tüm yaygın görevlerde bağımsız tamamlama. Sürüm ve cihaz kanıtı ekle. Eksik testte beyan verme.</td>
+</tr>
+<tr>
+<td><a href="screens.html#S03">Q103</a></td>
+<td>iPhone · Audio Descriptions · T01–T10 · TR/EN</td>
+<td>Sistem betimlemesiyle görmeden eğitim, görsel ipucu, ödül ve tadımı izle. Konuşma örtüşmesin. Atla ve kesinti sesi durdursun.</td>
+<td>Tüm yaygın görevlerde bağımsız tamamlama. Sürüm ve cihaz kanıtı ekle. Eksik testte beyan verme.</td>
+</tr>
+<tr>
+<td><a href="screens.html#S108">Q104</a></td>
+<td>İlk üç kap ve onuncu ek kap</td>
+<td>Sesle veya dokunarak yanlış hedef, tekrar seçim, iptal ve doğru döküş</td>
+<td>İlk üçünde hak düşmez. Sonuncuda tek hamle ve tek sonuç duyurusu</td>
+</tr>
+<tr>
+<td><a href="screens.html#S107">Q105</a></td>
+<td>Ağ ve yerel konuşma sesi yok</td>
+<td>Sahneyi başlat, kes, atla ve tekrar aç</td>
+<td>Metin erişilebilir. Eski anlatım başlamaz. Sesli betimleme kanıtı beklemede kalır</td>
+</tr>
+<tr>
+<td><a href="screens.html#S38">Q106</a></td>
+<td>Satın alma veya Game Center etkin</td>
+<td>Vazgeç, çevrimdışına geç ve geciken sonucu gözle</td>
+<td>Çağıran öğeye dön. Çift bildirim, çift kredi veya istenmeyen gönderim yok</td>
+</tr>
+<tr>
+<td><a href="screens.html#S101">Q107</a></td>
+<td>Tadım veya Mili hareketi sürüyor</td>
+<td>Hareketi Azalt ve kontrastı değiştir. Atla, geri dön</td>
+<td>Hareket durur. Odak görünür, kilit ve kombin aynı. Eski replik okunmaz</td>
+</tr>
+<tr>
+<td><a href="screens.html#S49">Q108</a></td>
+<td>TR/EN ve en büyük metin</td>
+<td>Yazım hatasını, kapatmayı, geri açmayı ve ilerleme sıfırlamayı dene</td>
+<td>Kayıt hatasında son sağlam tercihler geri gelir. Erişim ayarları ilerlemeden bağımsızdır</td>
 </tr>
 </tbody>
 </table></div><a href="#main">Başa dön ↑</a></article></div></main><footer><div class="wrap foot"><a class="brand" href="index.html"><img class="" src="assets/icon.webp" alt="">Milky Sort</a><div><a class="" href="guide.html">Nasıl oynanır?</a><a class="" href="support.html">Destek</a><a class="" href="privacy.html">Gizlilik politikası</a><a class="" href="privacy-choices.html">Gizlilik tercihleri</a><a class="" href="terms.html">Kullanım koşulları</a><a class="" href="age-suitability.html">Yaş uygunluğu</a><a class="" href="accessibility.html">Erişilebilirlik</a></div><p>© 2027 Rethilion · Milky Sort · Tasarım önizlemesi</p></div></footer></body></html>

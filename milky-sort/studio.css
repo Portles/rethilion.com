@@ -101,7 +101,7 @@ html:has(.atelier3) #pasture.maximized #mili-view{top:9.3%;height:79%}
 #stand[aria-pressed=true] em{border:1px solid #a3e5d5;border-radius:16px;padding:5px 9px}
 #finish-panel summary:focus-visible,.atelier3 button:focus-visible{outline:3px solid #b12853;outline-offset:2px}
 @media(max-width:780px) and (min-height:480px){
- #pasture:not(.maximized) button{min-height:40px}
+ #pasture:not(.maximized) button{min-height:44px;min-width:44px}
  #a-contents button,#saves button,.a-growth button{min-height:44px}
  .a-panel button,.a-panel summary{scroll-margin-block:calc(33svh + 22px) 15px}
 }
@@ -128,3 +128,11 @@ html:has(.atelier3) #pasture.maximized #mili-view{top:9.3%;height:79%}
 #pasture.poster-only #front{color:#344e5e;opacity:1;cursor:default}
 #pasture.poster-only #mili-view{visibility:hidden;pointer-events:none}
 #pasture.poster-only #still{cursor:default}
+.atelier3 .a-nav,.atelier3 .a-mode{flex-wrap:wrap}
+.atelier3 .a-mode{max-width:calc(100% - 80px);padding:3px}
+.atelier3 .a-mode button,.atelier3 .a-nav button,.atelier3 .a-zooms button,.atelier3 .a-pasture:not(.maximized) .a-rotate button,.atelier3 #enlarge,.atelier3 #pet,.atelier3 #preset button{min-height:44px;min-width:44px;height:auto}
+.atelier3 .a-growth #preset{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(3.3rem,100%),1fr))}
+.atelier3 #categories:not(:empty){grid-template-columns:repeat(auto-fit,minmax(min(5.5rem,100%),1fr))}
+.atelier3 #choices:not(.packView){grid-template-columns:repeat(auto-fill,minmax(min(6.3rem,100%),1fr))}
+.atelier3 #choices .product span,.atelier3 #categories button{overflow-wrap:anywhere;white-space:normal}
+@media(max-width:440px){.atelier3 .a-mode{left:6px;max-width:calc(100% - 66px)}.atelier3 .a-mode button{padding:4px 6px}.atelier3 .a-nav button{flex:1 0 auto}.atelier3 #choices:not(.packView){grid-template-columns:repeat(auto-fill,minmax(min(5.65rem,100%),1fr))}.atelier3 .a-zooms{right:6px}.atelier3 #enlarge{right:7px}}

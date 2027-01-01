@@ -1328,62 +1328,33 @@
     "id": "S49",
     "group": "Ayarlar",
     "title": "Erişilebilirlik",
-    "purpose": "Renk, hareket ve ses alternatiflerini sun.",
-    "illustration": "bottle",
-    "lead": "Şişeler sana uyum sağlasın.",
+    "purpose": "Görünüm, hareket, altyazı ve betimleme ayarlarına ulaş.",
+    "illustration": "studio/stage-calf",
+    "lead": "Sistem tercihlerin geçerli.",
     "rows": [
-      "Aroma şekilleri      Açık",
-      "Hareketi azalt      Sistem",
-      "Büyük yazılar      Açık"
+      "VoiceOver ve Sesle Denetim",
+      "Renkler ve şekiller    Birlikte",
+      "Hareketi azalt    Sistem"
     ],
     "actions": [
       {
-        "label": "Önizle",
-        "target": "S08"
+        "label": "Görünüm ve yazı",
+        "target": "S106"
       },
       {
-        "label": "Kaydet",
+        "label": "Ses ve altyazı",
+        "target": "S107"
+      },
+      {
+        "label": "Ayarlara dön",
         "target": "S42"
       }
     ],
-    "commit": "Her katmana benzersiz şekil. Sistem hareket azaltmayı zorunlu alt sınır kabul et.",
-    "edge": "Yüksek yazı boyutunda alt sayfaya veya kaydırmaya geç. Ses kapalıyken metin görünür.",
+    "commit": "Şekil ve metin her zaman açık. Sistem tercihlerini izle, yardımcı teknoloji durumunu kaydetme.",
+    "edge": "Tercihler değişirken seçili kap, hamle ve odak korunur.",
     "layout": "full",
     "art": "screens/S49.webp",
-    "pouch": {
-      "title": "Erişilebilirlik",
-      "purpose": "Renk, hareket ve ses alternatiflerini sun.",
-      "lead": "Poşetler sana uyum sağlasın.",
-      "commit": "Her katmana benzersiz şekil. Sistem hareket azaltmayı zorunlu alt sınır kabul et.",
-      "edge": "Yüksek yazı boyutunda alt sayfaya veya kaydırmaya geç. Ses kapalıyken metin görünür.",
-      "rows": [
-        "Aroma şekilleri      Açık",
-        "Hareketi azalt      Sistem",
-        "Büyük yazılar      Açık"
-      ],
-      "labels": [
-        "Önizle",
-        "Kaydet"
-      ],
-      "art": "screens/S49-pouch.webp"
-    },
-    "carton": {
-      "title": "Erişilebilirlik",
-      "purpose": "Renk, hareket ve ses alternatiflerini sun.",
-      "lead": "Kutular sana uyum sağlasın.",
-      "commit": "Her katmana benzersiz şekil. Sistem hareket azaltmayı zorunlu alt sınır kabul et.",
-      "edge": "Yüksek yazı boyutunda alt sayfaya veya kaydırmaya geç. Ses kapalıyken metin görünür.",
-      "rows": [
-        "Aroma şekilleri      Açık",
-        "Hareketi azalt      Sistem",
-        "Büyük yazılar      Açık"
-      ],
-      "labels": [
-        "Önizle",
-        "Kaydet"
-      ],
-      "art": "screens/S49-carton.webp"
-    }
+    "accessPreview": "play.html#options"
   },
   {
     "id": "S50",
@@ -3989,5 +3960,124 @@
     "layout": "sheet",
     "art": "screens/S105.webp",
     "preview": "tastes.html?wins=50#salonlar"
+  },
+  {
+    "id": "S106",
+    "group": "Ayarlar",
+    "title": "Görünüm ve yazı",
+    "purpose": "Sistem görünümünü izle. Aydınlık, koyu ve daha yüksek kontrastlı örnekleri karşılaştır.",
+    "illustration": "icon",
+    "lead": "Daha rahat bir pano",
+    "rows": [
+      "Yazı boyutu    %200",
+      "Görünüm    Koyu",
+      "Kontrastı artır    Açık",
+      "Hareketi azalt    Açık"
+    ],
+    "actions": [
+      {
+        "label": "Pano önizlemesi",
+        "target": "S108"
+      },
+      {
+        "label": "Erişilebilirliğe dön",
+        "target": "S49"
+      }
+    ],
+    "commit": "Bu bağımsız örnekte gövde yazıları iki katına çıkar. Üretimde yazı tercihini küçültme. Sistem AX5’te içerik kayar.",
+    "edge": "Kapatırken seçimi koru. Yazma hatasında son sağlam tercihe dön ve yeniden dene.",
+    "layout": "full",
+    "art": "screens/S106.webp",
+    "accessPreview": "play.html?appearance=dark&text=200"
+  },
+  {
+    "id": "S107",
+    "group": "Ayarlar",
+    "title": "Ses ve altyazı",
+    "purpose": "İlk siparişi eşzamanlı altyazı ve sesli betimlemeyle incele.",
+    "illustration": "studio/stage-calf",
+    "lead": "İlk sipariş",
+    "rows": [
+      "Altyazılar    Açık",
+      "Sesli betimleme    Açık",
+      "[Süt dökülüyor]"
+    ],
+    "actions": [
+      {
+        "label": "Sahneyi oynat",
+        "target": "S108"
+      },
+      {
+        "label": "Erişilebilirliğe dön",
+        "target": "S49"
+      }
+    ],
+    "commit": "Sistem altyazı ve betimleme ayarını ilk açılışta ve değiştiğinde uygula. Çevrimdışı yerel dille oynat.",
+    "edge": "Sesi durdur veya çık. Kaynak açılamazsa metni koru, eksik betimleme doğrulamasını beklet.",
+    "layout": "full",
+    "art": "screens/S107.webp",
+    "accessPreview": "play.html#story"
+  },
+  {
+    "id": "S108",
+    "group": "Ayarlar",
+    "title": "Pano önizlemesi",
+    "purpose": "Koyu görünüm, büyüyen yazı ve sıralı kap betimlemelerini oyundan bağımsız dene.",
+    "illustration": "bottle",
+    "lead": "İlk sipariş",
+    "rows": [
+      "Şişe 1   Seçili",
+      "Üstte iki vanilya",
+      "Şişe 3   Uygun hedef"
+    ],
+    "actions": [
+      {
+        "label": "Sahneyi durdur",
+        "target": "S107"
+      },
+      {
+        "label": "Erişilebilirliğe dön",
+        "target": "S49"
+      }
+    ],
+    "commit": "Şekil ve isimle seç. Etiket, doluluk, üstten alta katmanlar ve hedef durumu birlikte verilir.",
+    "edge": "Örnek oyun kaydını değiştirmez. Kullanıcı durdurunca ses ve bekleyen bildirimler kesilir.",
+    "layout": "full",
+    "art": "screens/S108.webp",
+    "accessPreview": "play.html?appearance=dark&text=200#puzzle",
+    "pouch": {
+      "title": "Pano önizlemesi",
+      "purpose": "Koyu görünüm, büyüyen yazı ve sıralı kap betimlemelerini oyundan bağımsız dene.",
+      "lead": "İlk sipariş",
+      "commit": "Şekil ve isimle seç. Etiket, doluluk, üstten alta katmanlar ve hedef durumu birlikte verilir.",
+      "edge": "Örnek oyun kaydını değiştirmez. Kullanıcı durdurunca ses ve bekleyen bildirimler kesilir.",
+      "rows": [
+        "Poşet 1   Seçili",
+        "Üstte iki vanilya",
+        "Poşet 3   Uygun hedef"
+      ],
+      "labels": [
+        "Sahneyi durdur",
+        "Erişilebilirliğe dön"
+      ],
+      "art": "screens/S108-pouch.webp"
+    },
+    "carton": {
+      "title": "Pano önizlemesi",
+      "purpose": "Koyu görünüm, büyüyen yazı ve sıralı kap betimlemelerini oyundan bağımsız dene.",
+      "lead": "İlk sipariş",
+      "commit": "Şekil ve isimle seç. Etiket, doluluk, üstten alta katmanlar ve hedef durumu birlikte verilir.",
+      "edge": "Örnek oyun kaydını değiştirmez. Kullanıcı durdurunca ses ve bekleyen bildirimler kesilir.",
+      "rows": [
+        "Kutu 1   Seçili",
+        "Üstte iki vanilya",
+        "Kutu 3   Uygun hedef"
+      ],
+      "labels": [
+        "Sahneyi durdur",
+        "Erişilebilirliğe dön"
+      ],
+      "art": "screens/S108-carton.webp"
+    }
   }
 ]

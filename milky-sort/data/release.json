@@ -114,7 +114,7 @@
   {
     "id": "G17",
     "area": "Erişilebilirlik",
-    "criterion": "Sesli erişim, VoiceOver, hareket azaltma, kontrast, dokunma ve büyük yazıyı cihazda tamamla. Yalnız test edilmiş erişilebilirlik özelliklerini beyan et.",
+    "criterion": "App Store Connect → App Accessibility → iPhone. data/accessibility.json içindeki dokuz özelliği T01–T10 ile gerçek sürümde dene. Her özellik için Q95–Q108 kanıtını değerlendir. Yalnız tamamı doğrulananları işaretle, Accessibility URL ve oyuncu sayfasını kontrol et.",
     "status": "pending",
     "evidence": null
   },
@@ -128,7 +128,7 @@
   {
     "id": "G19",
     "area": "Kalite",
-    "criterion": "Q01–Q94 matrisinin her satırına yapı, cihaz, işletim sistemi, tarih, sonuç ve kanıt ekle. Kritik sorun kalmadığını doğrula.",
+    "criterion": "Q01–Q108 matrisinin her satırına yapı, cihaz, işletim sistemi, tarih, sonuç ve kanıt ekle. Kritik sorun kalmadığını doğrula.",
     "status": "pending",
     "evidence": null
   },

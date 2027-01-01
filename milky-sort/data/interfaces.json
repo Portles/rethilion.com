@@ -198,7 +198,8 @@
       "economicLedger",
       "settledPurchases",
       "unclaimedDeliveries",
-      "settings"
+      "settings",
+      "preferences.accessibility"
     ],
     "next": "increment progressionEpoch, apply initial outfit and reopen level 1 with tutorial protection, override milkContainer to auto and derive locks again"
   },
@@ -272,5 +273,35 @@
     "fallback": "local poster then text",
     "onCancel": "discard presentation and reset pose",
     "onReset": "derive from empty completedLevelIDs"
+  },
+  "accessibility": {
+    "catalog": "data/accessibility.json",
+    "owner": "@MainActor",
+    "persist": "GameRepository actor, only explicit preferences, keep on progression reset",
+    "semantics": "stable accessible control per logical object, SceneKit and Metal are decorative",
+    "refresh": [
+      "sceneActive",
+      "settingChanged",
+      "localeChanged",
+      "snapshotCommitted"
+    ],
+    "guard": [
+      "screenID",
+      "progressionEpoch",
+      "attemptID",
+      "revision",
+      "cueID",
+      "playbackID",
+      "locale"
+    ],
+    "cancel": [
+      "dismiss",
+      "interrupt",
+      "background",
+      "skip",
+      "staleRevision"
+    ],
+    "announceAfterCommit": true,
+    "saveAssistiveTechnologyStatus": false
   }
 }

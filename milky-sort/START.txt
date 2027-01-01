@@ -1,4 +1,4 @@
-MILKY SORT | Üretim devri | 1.0-plan.7
+MILKY SORT | Üretim devri | 1.0-plan.8
 
 Uygulama çalışmasına ancak kullanıcı geliştirmeye başlamayı istediğinde geç.
 Bu klasörün çevrimdışı girişi index.html. Ana kayıt PLAN.md veya plan.html.
@@ -18,6 +18,7 @@ plan.html ve PLAN.md — ana planın aynı sürümü
 screens.html — filtrelenebilir geçişler
 artboards.html — düzenlenebilir HTML ve CSS tasarım yüzeyleri
 levels.html — 600 çözüm ve ambalaj seçimi
+play.html — 600 alıştırma, dokuz erişilebilirlik hedefi ve betimlemeli ilk sipariş. data/accessibility.json — T01–T10, Q95–Q108. Destek beyanından önce cihaz kanıtı gereklidir.
 tastes.html — Lezzet Atlası, data/tastes.json, Milky-Models.zip içindeki src/food.js ve src/tastes.js. S26 ve S99–S105, Q85–Q94.
 screens.html#S95 — bölge denemesi ve şişe, poşet, kutu ve oynanabilir ilk sipariş
 data/packaging.json, vessels.js, packaging.js — bölge listesi, çizimler ve çevrimdışı tercih

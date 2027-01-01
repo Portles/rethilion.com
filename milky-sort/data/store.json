@@ -8,6 +8,13 @@
     "Casual"
   ],
   "status": "copy draft",
+  "appAccessibility": {
+    "device": "iPhone",
+    "status": "not submitted",
+    "answers": null,
+    "evaluation": "data/accessibility.json",
+    "url": "https://www.rethilion.com/milky-sort/accessibility.html"
+  },
   "urls": {
     "marketing": "https://www.rethilion.com/milky-sort/",
     "support": "https://www.rethilion.com/milky-sort/support.html",

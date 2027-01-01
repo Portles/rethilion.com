@@ -94,7 +94,7 @@
   document.body.append(dialog);
   const rack=dialog.querySelector('.lesson-rack'),status=dialog.querySelector('p'),counter=dialog.querySelector('.lesson-counter');
   const board=level.board.slice();
-  let step=0,from=0,done=false;
+  let step=0,from=0,done=false,summary='';
   let currentStyle=state().style;
   const sealed=s=>s.length===policy.capacity && new Set(s).size===1;
   function draw(message='',focus=0){
@@ -103,12 +103,12 @@
    const next=level.solution[step], hint=next?.[from?1:0];
    counter.textContent=done?'✓ Sipariş hazır':(step+1)+' / '+level.solution.length+' döküş';
    rack.innerHTML=board.map((s,i)=>{
-    const n=i+1,description=s?'dipten üste '+[...s].map(c=>flavors[c].label).join(', '):'boş';
-    const label=noun+' '+n+', '+description+(sealed(s)?', kapalı':'')+(from===n?', seçili':hint===n?', sıradaki':'');
+    const n=i+1,description=MilkAccess.state(s,flavors);
+    const label=noun+' '+n+', '+description+(hint===n?' Sıradaki.':'');
     return '<button type="button" data-pour="'+n+'" aria-label="'+label+'" aria-pressed="'+(n===from)+'" '+(done?'disabled':'')+'>'+
      MilkVessel.draw('lesson'+n,style,s,flavors,n===hint||n===from)+'<span>'+n+(sealed(s)?' ✓':'')+'</span></button>';
    }).join('');
-   status.textContent=message||(done?'Diğer iki ambalaj açıldı!':from?hint+' numaraya dök.':hint+' numaralı '+({bottle:'şişeyi',pouch:'poşeti',carton:'kutuyu'})[style]+' seç.');
+   status.textContent=message||summary+(done?'Diğer iki ambalaj açıldı!':from?hint+' numaraya dök.':hint+' numaralı '+({bottle:'şişeyi',pouch:'poşeti',carton:'kutuyu'})[style]+' seç.');
    if(focus)rack.querySelector('[data-pour="'+focus+'"]')?.focus({preventScroll:true});
   }
   function win(){
@@ -132,6 +132,7 @@
    const n=Number(e.target.closest('[data-pour]')?.dataset.pour);
    if(!n||done)return;
    const [a,b]=level.solution[step];
+   summary='';
    if(n===from){from=0;draw('',n);return}
    if(!from){
     if(n!==a){draw('Önce '+a+' numarayı seç.',n);return}
@@ -143,6 +144,7 @@
    while(count<source.length&&target.length+count<policy.capacity&&source.at(-1-count)===top)count++;
    if(!count||(target&&target.at(-1)!==top))return;
    board[a-1]=source.slice(0,-count);board[b-1]+=top.repeat(count);
+   summary=b+' numaraya '+count+' ölçü '+flavors[top].label+' aktarıldı. '+(sealed(board[b-1])?'Kap kapandı. ':'');
    from=0;step++;
    if(board.every(s=>!s||sealed(s)))win();
    else draw('',n);

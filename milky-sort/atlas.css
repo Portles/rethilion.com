@@ -112,3 +112,7 @@
  .diorama{aspect-ratio:1.02}
  .world-controls{bottom:1.4%}
 }
+.atlas #chapter-levels{grid-template-columns:repeat(auto-fit,minmax(min(3.6em,100%),1fr));font-size:1.15rem}
+.atlas #chapter-levels a{font-size:inherit;line-height:1.2;min-height:max(52px,2.8em);gap:1px;padding:.15em}
+.atlas #chapter-levels a span{font-size:.76em}
+.atlas .key span{display:inline-flex;justify-content:center;min-height:44px}

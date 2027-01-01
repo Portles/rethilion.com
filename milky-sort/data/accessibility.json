@@ -1,0 +1,5655 @@
+{
+  "version": 1,
+  "platform": "iPhone",
+  "locales": [
+    "tr",
+    "en"
+  ],
+  "url": "https://www.rethilion.com/milky-sort/accessibility.html",
+  "overview": "https://developer.apple.com/help/app-store-connect/manage-app-accessibility/overview-of-accessibility-nutrition-labels/",
+  "submission": "not submitted",
+  "decision": "native evidence required per feature and common task",
+  "features": [
+    {
+      "id": "voiceover",
+      "title": {
+        "tr": "VoiceOver",
+        "en": "VoiceOver"
+      },
+      "criteria": "https://developer.apple.com/help/app-store-connect/manage-app-accessibility/voiceover-evaluation-criteria/",
+      "test": {
+        "tr": "Ekrana bakmadan başlık, durum, kaplar ve eylemler okunur. Odağı kaybetmeden oyna, pencereyi kapat ve kaldığın denemeye dön.",
+        "en": "Without looking, read the state and controls, play and return to the same attempt after a modal."
+      },
+      "examples": [
+        "S03",
+        "S08",
+        "S12",
+        "S52",
+        "S95",
+        "S99"
+      ],
+      "acceptance": "Q95",
+      "support": null
+    },
+    {
+      "id": "voice-control",
+      "title": {
+        "tr": "Sesle Denetim",
+        "en": "Voice Control"
+      },
+      "criteria": "https://developer.apple.com/help/app-store-connect/manage-app-accessibility/voice-control-evaluation-criteria/",
+      "test": {
+        "tr": "Ekrana dokunmadan adlar ve numaralarla tüm etkin kontrolleri tetikle. Aynı adlı hedefleri ayır. Sürüklemenin yanında düğme sun.",
+        "en": "Use names and numbers without touching the screen. Disambiguate controls and offer buttons for gestures."
+      },
+      "examples": [
+        "S08",
+        "S31",
+        "S77",
+        "S82",
+        "S101"
+      ],
+      "acceptance": "Q96",
+      "support": null
+    },
+    {
+      "id": "larger-text",
+      "title": {
+        "tr": "Daha Büyük Metin",
+        "en": "Larger Text"
+      },
+      "criteria": "https://developer.apple.com/help/app-store-connect/manage-app-accessibility/larger-text-evaluation-criteria/",
+      "test": {
+        "tr": "Varsayılan, %200, AX3 ve AX5 ile en dar genişlikte oyna. Satırlar uzasın, fiyat, onay ve kapatma kaybolmasın.",
+        "en": "Play at default, 200%, AX3 and AX5. Reflow text and keep prices, confirmation and dismissal reachable."
+      },
+      "examples": [
+        "S07",
+        "S08",
+        "S37",
+        "S49",
+        "S104"
+      ],
+      "acceptance": "Q97",
+      "support": null
+    },
+    {
+      "id": "dark-interface",
+      "title": {
+        "tr": "Koyu Arayüz",
+        "en": "Dark Interface"
+      },
+      "criteria": "https://developer.apple.com/help/app-store-connect/manage-app-accessibility/dark-interface-evaluation-criteria/",
+      "test": {
+        "tr": "Açık ve koyu görünüm arasında ekran açıkken geç. Başlatma, pano, 3B arka plan, pencere ve hatalarda aydınlık parlamayı engelle.",
+        "en": "Switch appearance during play. Check launch, board, 3D backgrounds, dialogs and errors for bright flashes."
+      },
+      "examples": [
+        "S01",
+        "S08",
+        "S36",
+        "S48",
+        "S94"
+      ],
+      "acceptance": "Q98",
+      "support": null
+    },
+    {
+      "id": "differentiate-without-color-alone",
+      "title": {
+        "tr": "Yalnızca Renge Bağlı Kalmama",
+        "en": "Differentiate Without Color Alone"
+      },
+      "criteria": "https://developer.apple.com/help/app-store-connect/manage-app-accessibility/differentiate-without-color-alone-evaluation-criteria/",
+      "test": {
+        "tr": "Gri tonlarda yedi aromayı şekil ve adla ayır. Kaynak, hedef, kilit, başarı, hata ve zorluk metin veya farklı simge taşısın.",
+        "en": "Use grayscale. Identify all seven flavors, source, targets, locks, success, errors and difficulty by text or shape."
+      },
+      "examples": [
+        "S08",
+        "S09",
+        "S52",
+        "S60",
+        "S69",
+        "S97"
+      ],
+      "acceptance": "Q99",
+      "support": null
+    },
+    {
+      "id": "sufficient-contrast",
+      "title": {
+        "tr": "Yeterli Kontrast",
+        "en": "Sufficient Contrast"
+      },
+      "criteria": "https://developer.apple.com/help/app-store-connect/manage-app-accessibility/sufficient-contrast-evaluation-criteria/",
+      "test": {
+        "tr": "Açık, koyu ve artırılmış kontrastta gerçek yüzeyi ölç. Metinde en az 4,5:1, büyük metin ve anlamlı grafiklerde en az 3:1. Saydamlığı azaltmayı da dene.",
+        "en": "Measure actual pixels in both appearances and higher contrast. Require 4.5:1 for regular text and 3:1 for large text and meaningful graphics. Test reduced transparency."
+      },
+      "examples": [
+        "S08",
+        "S14",
+        "S33",
+        "S95",
+        "S101"
+      ],
+      "acceptance": "Q100",
+      "support": null
+    },
+    {
+      "id": "reduced-motion",
+      "title": {
+        "tr": "Azaltılmış Hareket",
+        "en": "Reduced Motion"
+      },
+      "criteria": "https://developer.apple.com/help/app-store-connect/manage-app-accessibility/reduced-motion-evaluation-criteria/",
+      "test": {
+        "tr": "Sistem tercihini hareket ortasında aç. Uçuş, dönme, parçacık, yakınlaşma ve otomatik kamera dursun. Sabit sonuç aynı kazancı göstersin.",
+        "en": "Enable during motion. Suppress flight, spin, particles, zoom and automatic camera motion. Preserve the outcome."
+      },
+      "examples": [
+        "S10",
+        "S21",
+        "S33",
+        "S90",
+        "S101",
+        "S102"
+      ],
+      "acceptance": "Q101",
+      "support": null
+    },
+    {
+      "id": "captions",
+      "title": {
+        "tr": "Altyazılar",
+        "en": "Captions"
+      },
+      "criteria": "https://developer.apple.com/help/app-store-connect/manage-app-accessibility/captions-evaluation-criteria/",
+      "test": {
+        "tr": "Sistem altyazısını açıp sesi kapat. Bütün konuşmalar ve anlamlı sesler aynı sahnede okunur. Atla, tekrar ve dil değişiminde eski satır kalmaz.",
+        "en": "With captions on and audio muted, read all speech and important sounds in sync. Skip, replay and switch language without stale captions."
+      },
+      "examples": [
+        "S02",
+        "S06",
+        "S13",
+        "S33",
+        "S98",
+        "S102"
+      ],
+      "acceptance": "Q102",
+      "support": null
+    },
+    {
+      "id": "audio-descriptions",
+      "title": {
+        "tr": "Sesli Betimlemeler",
+        "en": "Audio Descriptions"
+      },
+      "criteria": "https://developer.apple.com/help/app-store-connect/manage-app-accessibility/audio-descriptions-evaluation-criteria/",
+      "test": {
+        "tr": "Sistem betimlemesiyle görmeden eğitim, görsel ipucu, ödül ve tadımı izle. Konuşma örtüşmesin. Atla ve kesinti sesi durdursun.",
+        "en": "Use system audio descriptions to follow onboarding, visual hints, rewards and tasting without sight. Avoid overlapping speech and stop on skip or interruption."
+      },
+      "examples": [
+        "S03",
+        "S11",
+        "S20",
+        "S33",
+        "S90",
+        "S102"
+      ],
+      "acceptance": "Q103",
+      "support": null
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T01",
+      "title": {
+        "tr": "Başlangıç ve kayıt kurtarma",
+        "en": "Launch and recovery"
+      },
+      "screens": [
+        "S01",
+        "S02",
+        "S04",
+        "S06",
+        "S68",
+        "S98",
+        "S96",
+        "S97",
+        "S03"
+      ]
+    },
+    {
+      "id": "T02",
+      "title": {
+        "tr": "Ana ekran ve bölüm hazırlığı",
+        "en": "Home and level setup"
+      },
+      "screens": [
+        "S05",
+        "S07",
+        "S17",
+        "S18",
+        "S51",
+        "S53",
+        "S73"
+      ]
+    },
+    {
+      "id": "T03",
+      "title": {
+        "tr": "Pano, yardım, çıkış ve devam",
+        "en": "Board, help, exit and resume"
+      },
+      "screens": [
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S52",
+        "S69",
+        "S74"
+      ]
+    },
+    {
+      "id": "T04",
+      "title": {
+        "tr": "Görev, alan ve albüm",
+        "en": "Tasks, construction and album"
+      },
+      "screens": [
+        "S19",
+        "S20",
+        "S21",
+        "S54",
+        "S82",
+        "S83",
+        "S84"
+      ]
+    },
+    {
+      "id": "T05",
+      "title": {
+        "tr": "İlerleme ve ödüller",
+        "en": "Progress and rewards"
+      },
+      "screens": [
+        "S22",
+        "S23",
+        "S25",
+        "S27",
+        "S28",
+        "S29",
+        "S56"
+      ]
+    },
+    {
+      "id": "T06",
+      "title": {
+        "tr": "Mili, dolap ve büyüme",
+        "en": "Mili, wardrobe and growth"
+      },
+      "screens": [
+        "S30",
+        "S31",
+        "S32",
+        "S33",
+        "S55",
+        "S57",
+        "S58",
+        "S59",
+        "S60",
+        "S61",
+        "S62",
+        "S63",
+        "S76",
+        "S77",
+        "S78",
+        "S79",
+        "S80",
+        "S81",
+        "S87",
+        "S88",
+        "S89",
+        "S90",
+        "S91",
+        "S92",
+        "S93",
+        "S94"
+      ]
+    },
+    {
+      "id": "T07",
+      "title": {
+        "tr": "Müze, hazırlık ve tadım",
+        "en": "Museum, preparation and tasting"
+      },
+      "screens": [
+        "S26",
+        "S99",
+        "S100",
+        "S101",
+        "S102",
+        "S103",
+        "S104",
+        "S105"
+      ]
+    },
+    {
+      "id": "T08",
+      "title": {
+        "tr": "Ustalık ve Game Center",
+        "en": "Mastery and Game Center"
+      },
+      "screens": [
+        "S24",
+        "S64",
+        "S71",
+        "S34",
+        "S35",
+        "S44",
+        "S46",
+        "S70",
+        "S75"
+      ]
+    },
+    {
+      "id": "T09",
+      "title": {
+        "tr": "Dükkân, satın alma ve geçmiş",
+        "en": "Shop, payment and history"
+      },
+      "screens": [
+        "S36",
+        "S37",
+        "S38",
+        "S39",
+        "S40",
+        "S41",
+        "S50",
+        "S72",
+        "S85",
+        "S86"
+      ]
+    },
+    {
+      "id": "T10",
+      "title": {
+        "tr": "Tercihler, gizlilik, destek ve sıfırlama",
+        "en": "Preferences, privacy, support and reset"
+      },
+      "screens": [
+        "S42",
+        "S43",
+        "S45",
+        "S47",
+        "S48",
+        "S49",
+        "S65",
+        "S66",
+        "S67",
+        "S95",
+        "S106",
+        "S107",
+        "S108"
+      ]
+    }
+  ],
+  "screens": [
+    {
+      "screen": "S01",
+      "task": "T01",
+      "firstFocus": "heading",
+      "headingTR": "Milky Sort",
+      "contentTR": [
+        "Mandıra hazırlanıyor…"
+      ],
+      "layout": "splash",
+      "actions": []
+    },
+    {
+      "screen": "S02",
+      "task": "T01",
+      "firstFocus": "heading",
+      "headingTR": "Hoş geldin!",
+      "contentTR": [
+        "Ben Mili. İlk siparişi birlikte hazırlayalım!",
+        "Bu iPhone’da internetsiz oyna.",
+        "Gizlilik ve kullanım koşullarını inceleyebilirsin."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S02.action.1",
+          "visibleName": {
+            "tr": "Haydi başlayalım",
+            "en": "Let's start"
+          },
+          "role": "button",
+          "target": "S03"
+        },
+        {
+          "id": "S02.action.2",
+          "visibleName": {
+            "tr": "Gizlilik",
+            "en": "Privacy"
+          },
+          "role": "button",
+          "target": "S43"
+        }
+      ]
+    },
+    {
+      "screen": "S03",
+      "task": "T01",
+      "firstFocus": "heading",
+      "headingTR": "İlk sipariş",
+      "contentTR": [
+        "Önce soldaki şişeyi seç. Sonra boş şişeye dokun."
+      ],
+      "layout": "board",
+      "actions": [
+        {
+          "id": "S03.action.1",
+          "visibleName": {
+            "tr": "Döküşü göster",
+            "en": "Show pour"
+          },
+          "role": "button",
+          "target": "S06"
+        },
+        {
+          "id": "S03.action.2",
+          "visibleName": {
+            "tr": "Daha sonra",
+            "en": "Later"
+          },
+          "role": "button",
+          "target": "S05"
+        }
+      ]
+    },
+    {
+      "screen": "S04",
+      "task": "T01",
+      "firstFocus": "heading",
+      "headingTR": "Kayıt açılamadı",
+      "contentTR": [
+        "Kopyanı koruduk. Son sağlam kaydı yeniden okumayı dene.",
+        "Satın alımlar uzlaştırılana kadar mağaza kapalı."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S04.action.1",
+          "visibleName": {
+            "tr": "Yeniden dene",
+            "en": "Retry"
+          },
+          "role": "button",
+          "target": "S01"
+        },
+        {
+          "id": "S04.action.2",
+          "visibleName": {
+            "tr": "Destek al",
+            "en": "Get support"
+          },
+          "role": "button",
+          "target": "S47"
+        }
+      ]
+    },
+    {
+      "screen": "S05",
+      "task": "T02",
+      "firstFocus": "heading",
+      "headingTR": "Mandıra",
+      "contentTR": [
+        "Çilek Mandırası"
+      ],
+      "layout": "home",
+      "actions": [
+        {
+          "id": "S05.action.1",
+          "visibleName": {
+            "tr": "Bölüm 18",
+            "en": "Level 18"
+          },
+          "role": "button",
+          "target": "S07"
+        },
+        {
+          "id": "S05.action.2",
+          "visibleName": {
+            "tr": "Görevler",
+            "en": "Tasks"
+          },
+          "role": "button",
+          "target": "S19"
+        },
+        {
+          "id": "S05.action.3",
+          "visibleName": {
+            "tr": "Hedefler",
+            "en": "Goals"
+          },
+          "role": "button",
+          "target": "S23"
+        },
+        {
+          "id": "S05.action.4",
+          "visibleName": {
+            "tr": "Mili",
+            "en": "Mili"
+          },
+          "role": "button",
+          "target": "S30"
+        },
+        {
+          "id": "S05.action.5",
+          "visibleName": {
+            "tr": "Ustalık",
+            "en": "Mastery"
+          },
+          "role": "button",
+          "target": "S24"
+        },
+        {
+          "id": "S05.action.6",
+          "visibleName": {
+            "tr": "Sıralama",
+            "en": "Leaderboard"
+          },
+          "role": "button",
+          "target": "S34"
+        },
+        {
+          "id": "S05.action.7",
+          "visibleName": {
+            "tr": "Dükkân",
+            "en": "Shop"
+          },
+          "role": "button",
+          "target": "S36"
+        },
+        {
+          "id": "S05.action.8",
+          "visibleName": {
+            "tr": "Ayarlar",
+            "en": "Settings"
+          },
+          "role": "button",
+          "target": "S42"
+        },
+        {
+          "id": "S05.action.9",
+          "visibleName": {
+            "tr": "Profil",
+            "en": "Profile"
+          },
+          "role": "button",
+          "target": "S29"
+        },
+        {
+          "id": "S05.action.10",
+          "visibleName": {
+            "tr": "Canlar",
+            "en": "Lives"
+          },
+          "role": "button",
+          "target": "S17"
+        },
+        {
+          "id": "S05.action.11",
+          "visibleName": {
+            "tr": "Ödüller",
+            "en": "Rewards"
+          },
+          "role": "button",
+          "target": "S28"
+        },
+        {
+          "id": "S05.action.12",
+          "visibleName": {
+            "tr": "Atlas",
+            "en": "Atlas"
+          },
+          "role": "button",
+          "target": "S26"
+        }
+      ]
+    },
+    {
+      "screen": "S06",
+      "task": "T01",
+      "firstFocus": "heading",
+      "headingTR": "İlk döküş",
+      "contentTR": [
+        "Şimdi ortadaki çileği soldaki şişeye dök."
+      ],
+      "layout": "board",
+      "actions": [
+        {
+          "id": "S06.action.2",
+          "visibleName": {
+            "tr": "Eğitimi tekrarla",
+            "en": "Repeat tutorial"
+          },
+          "role": "button",
+          "target": "S03"
+        }
+      ]
+    },
+    {
+      "screen": "S07",
+      "task": "T02",
+      "firstFocus": "heading",
+      "headingTR": "Bölüm 18",
+      "contentTR": [
+        "Dört aromayı ayrı ayrı şişele.",
+        "Normal · 15 hamle",
+        "Ek şişe   ×1    ·    Seçilmedi",
+        "İlk döküşe kadar vazgeçebilirsin."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S07.action.1",
+          "visibleName": {
+            "tr": "Oyna",
+            "en": "Play"
+          },
+          "role": "button",
+          "target": "S08"
+        },
+        {
+          "id": "S07.action.2",
+          "visibleName": {
+            "tr": "Geri",
+            "en": "Back"
+          },
+          "role": "button",
+          "target": "S05"
+        },
+        {
+          "id": "S07.action.4",
+          "visibleName": {
+            "tr": "Ek şişe seç",
+            "en": "Select extra bottle"
+          },
+          "role": "button",
+          "target": "S51"
+        },
+        {
+          "id": "S07.action.5",
+          "visibleName": {
+            "tr": "Yetenek seç",
+            "en": "Choose skill"
+          },
+          "role": "button",
+          "target": "S58"
+        }
+      ]
+    },
+    {
+      "screen": "S08",
+      "task": "T03",
+      "firstFocus": "heading",
+      "headingTR": "Bölüm 18",
+      "contentTR": [
+        "Her şişede tek aroma"
+      ],
+      "layout": "board",
+      "actions": [
+        {
+          "id": "S08.action.2",
+          "visibleName": {
+            "tr": "Duraklat",
+            "en": "Pause"
+          },
+          "role": "button",
+          "target": "S12"
+        },
+        {
+          "id": "S08.action.3",
+          "visibleName": {
+            "tr": "İpucu",
+            "en": "Hint"
+          },
+          "role": "button",
+          "target": "S11"
+        }
+      ]
+    },
+    {
+      "screen": "S09",
+      "task": "T03",
+      "firstFocus": "heading",
+      "headingTR": "Şişe seçildi",
+      "contentTR": [
+        "Nane · 2 ölçü. Boş bir şişe seç."
+      ],
+      "layout": "board",
+      "actions": [
+        {
+          "id": "S09.action.2",
+          "visibleName": {
+            "tr": "Seçimi kaldır",
+            "en": "Clear selection"
+          },
+          "role": "button",
+          "target": "S08"
+        }
+      ]
+    },
+    {
+      "screen": "S10",
+      "task": "T03",
+      "firstFocus": "heading",
+      "headingTR": "Döküş tamam",
+      "contentTR": [
+        "İki ölçü nane aktarıldı."
+      ],
+      "layout": "board",
+      "actions": [
+        {
+          "id": "S10.action.1",
+          "visibleName": {
+            "tr": "Geri al",
+            "en": "Undo"
+          },
+          "role": "button",
+          "target": "S08"
+        },
+        {
+          "id": "S10.action.3",
+          "visibleName": {
+            "tr": "Duraklat",
+            "en": "Pause"
+          },
+          "role": "button",
+          "target": "S12"
+        }
+      ]
+    },
+    {
+      "screen": "S11",
+      "task": "T03",
+      "firstFocus": "heading",
+      "headingTR": "İpucu",
+      "contentTR": [
+        "Naneleri bir araya getirelim.",
+        "3 → 5    ·    İki ölçü nane",
+        "İlk ipucu ücretsiz."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S11.action.1",
+          "visibleName": {
+            "tr": "Göster",
+            "en": "Show"
+          },
+          "role": "button",
+          "target": "S09"
+        },
+        {
+          "id": "S11.action.2",
+          "visibleName": {
+            "tr": "Vazgeç",
+            "en": "Cancel"
+          },
+          "role": "button",
+          "target": "S08"
+        }
+      ]
+    },
+    {
+      "screen": "S12",
+      "task": "T03",
+      "firstFocus": "heading",
+      "headingTR": "Mola",
+      "contentTR": [
+        "İlerlemen bu cihazda kayıtlı.",
+        "Ses    Açık     ·     Dokunuş    Açık",
+        "İlk hamleden sonra vazgeçersen bir can ve serin gider."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S12.action.1",
+          "visibleName": {
+            "tr": "Devam et",
+            "en": "Resume"
+          },
+          "role": "button",
+          "target": "S08"
+        },
+        {
+          "id": "S12.action.2",
+          "visibleName": {
+            "tr": "Çıkışı incele",
+            "en": "Review exit"
+          },
+          "role": "button",
+          "target": "S15"
+        },
+        {
+          "id": "S12.action.3",
+          "visibleName": {
+            "tr": "Ayarlar",
+            "en": "Settings"
+          },
+          "role": "button",
+          "target": "S42"
+        }
+      ]
+    },
+    {
+      "screen": "S13",
+      "task": "T03",
+      "firstFocus": "heading",
+      "headingTR": "Sipariş hazır!",
+      "contentTR": [
+        "Bütün şişeler hazır!",
+        "+1 yıldız     ·     +50 altın",
+        "Mili     18 / 20",
+        "Seri   3 / 3     ·     +30 altın"
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S13.action.1",
+          "visibleName": {
+            "tr": "Mandıraya dön",
+            "en": "Return to dairy"
+          },
+          "role": "button",
+          "target": "S05"
+        },
+        {
+          "id": "S13.action.2",
+          "visibleName": {
+            "tr": "Görev yap",
+            "en": "Do task"
+          },
+          "role": "button",
+          "target": "S19"
+        },
+        {
+          "id": "S13.action.3",
+          "visibleName": {
+            "tr": "Seriyi gör",
+            "en": "View streak"
+          },
+          "role": "button",
+          "target": "S22"
+        }
+      ]
+    },
+    {
+      "screen": "S14",
+      "task": "T03",
+      "firstFocus": "heading",
+      "headingTR": "Hamlen bitti",
+      "contentTR": [
+        "Aynı şişelerle devam et.",
+        "+5 hamle     ·     300 altın",
+        "Bu turda bir kez kullanılabilir."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S14.action.1",
+          "visibleName": {
+            "tr": "300 altın harca",
+            "en": "Spend 300 coins"
+          },
+          "role": "button",
+          "target": "S08"
+        },
+        {
+          "id": "S14.action.2",
+          "visibleName": {
+            "tr": "Vazgeç",
+            "en": "Cancel"
+          },
+          "role": "button",
+          "target": "S15"
+        },
+        {
+          "id": "S14.action.4",
+          "visibleName": {
+            "tr": "Geri alma hakkı",
+            "en": "Undo available"
+          },
+          "role": "button",
+          "target": "S08"
+        }
+      ]
+    },
+    {
+      "screen": "S15",
+      "task": "T03",
+      "firstFocus": "heading",
+      "headingTR": "Turu bırak?",
+      "contentTR": [
+        "Bir can kaybedeceksin.",
+        "Galibiyet serin sıfırlanacak.",
+        "Kullandığın eşya geri gelmez."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S15.action.1",
+          "visibleName": {
+            "tr": "Tura dön",
+            "en": "Return to round"
+          },
+          "role": "button",
+          "target": "S12"
+        },
+        {
+          "id": "S15.action.2",
+          "visibleName": {
+            "tr": "Turu bırak",
+            "en": "Leave round"
+          },
+          "role": "button",
+          "target": "S18"
+        }
+      ]
+    },
+    {
+      "screen": "S16",
+      "task": "T03",
+      "firstFocus": "heading",
+      "headingTR": "Yol kapandı",
+      "contentTR": [
+        "Şişeleri bu sırayla ayıramıyoruz.",
+        "Geri alma hakkın varsa son döküşü geri alabilirsin."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S16.action.1",
+          "visibleName": {
+            "tr": "Geri al",
+            "en": "Undo"
+          },
+          "role": "button",
+          "target": "S08"
+        },
+        {
+          "id": "S16.action.2",
+          "visibleName": {
+            "tr": "Çıkışı incele",
+            "en": "Review exit"
+          },
+          "role": "button",
+          "target": "S15"
+        }
+      ]
+    },
+    {
+      "screen": "S18",
+      "task": "T02",
+      "firstFocus": "heading",
+      "headingTR": "Yeni deneme",
+      "contentTR": [
+        "4 / 5 canın kaldı.",
+        "Bölüm 18   ·   Yeni bir başlangıç",
+        "Aynı şişeler, 15 hamle."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S18.action.1",
+          "visibleName": {
+            "tr": "Tekrar dene",
+            "en": "Try again"
+          },
+          "role": "button",
+          "target": "S07"
+        },
+        {
+          "id": "S18.action.2",
+          "visibleName": {
+            "tr": "Mandıraya dön",
+            "en": "Return to dairy"
+          },
+          "role": "button",
+          "target": "S05"
+        }
+      ]
+    },
+    {
+      "screen": "S51",
+      "task": "T02",
+      "firstFocus": "heading",
+      "headingTR": "Ek şişe seçildi",
+      "contentTR": [
+        "Bir boş şişe daha kullan.",
+        "Bölüm 18    ·    7 şişe",
+        "İlk döküşte 1 adet kullanılır."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S51.action.1",
+          "visibleName": {
+            "tr": "Şişeyle başla",
+            "en": "Start with bottle"
+          },
+          "role": "button",
+          "target": "S53"
+        },
+        {
+          "id": "S51.action.2",
+          "visibleName": {
+            "tr": "Seçimi kaldır",
+            "en": "Clear selection"
+          },
+          "role": "button",
+          "target": "S07"
+        }
+      ]
+    },
+    {
+      "screen": "S52",
+      "task": "T03",
+      "firstFocus": "heading",
+      "headingTR": "Hedef dolu",
+      "contentTR": [
+        "1 dolu. Boş bir şişe seç."
+      ],
+      "layout": "board",
+      "actions": [
+        {
+          "id": "S52.action.1",
+          "visibleName": {
+            "tr": "Başka hedef",
+            "en": "Another destination"
+          },
+          "role": "button",
+          "target": "S09"
+        },
+        {
+          "id": "S52.action.2",
+          "visibleName": {
+            "tr": "Seçimi kaldır",
+            "en": "Clear selection"
+          },
+          "role": "button",
+          "target": "S08"
+        }
+      ]
+    },
+    {
+      "screen": "S53",
+      "task": "T02",
+      "firstFocus": "heading",
+      "headingTR": "Ek şişeli tur",
+      "contentTR": [
+        "Ek şişen sağ altta."
+      ],
+      "layout": "board",
+      "actions": [
+        {
+          "id": "S53.action.2",
+          "visibleName": {
+            "tr": "Mola",
+            "en": "Pause"
+          },
+          "role": "button",
+          "target": "S12"
+        }
+      ]
+    },
+    {
+      "screen": "S19",
+      "task": "T04",
+      "firstFocus": "heading",
+      "headingTR": "Çilek Mandırası",
+      "contentTR": [
+        "3 / 5 görev tamamlandı",
+        "✓  Taş yol, kapı ve tente",
+        "Çilekleri dik      ★ 5",
+        "Şişe kulesini kur      ★ 6"
+      ],
+      "layout": "full",
+      "actions": [
+        {
+          "id": "S19.action.1",
+          "visibleName": {
+            "tr": "5 yıldız kullan",
+            "en": "Use 5 stars"
+          },
+          "role": "button",
+          "target": "S20"
+        },
+        {
+          "id": "S19.action.2",
+          "visibleName": {
+            "tr": "Bölüm oyna",
+            "en": "Play level"
+          },
+          "role": "button",
+          "target": "S07"
+        },
+        {
+          "id": "S19.action.3",
+          "visibleName": {
+            "tr": "Mandıraya dön",
+            "en": "Return to dairy"
+          },
+          "role": "button",
+          "target": "S05"
+        }
+      ]
+    },
+    {
+      "screen": "S20",
+      "task": "T04",
+      "firstFocus": "heading",
+      "headingTR": "Çilekler büyüdü!",
+      "contentTR": [
+        "Çilek Mandırası   ·   4 / 5",
+        "Kalan yıldız   3",
+        "Şişe kulesi için 3 yıldız daha kazan."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S20.action.1",
+          "visibleName": {
+            "tr": "Devam et",
+            "en": "Resume"
+          },
+          "role": "button",
+          "target": "S05"
+        }
+      ]
+    },
+    {
+      "screen": "S21",
+      "task": "T04",
+      "firstFocus": "heading",
+      "headingTR": "Alan tamam!",
+      "contentTR": [
+        "Nane Serası seni bekliyor.",
+        "+200 altın     ·     +1 ek şişe",
+        "5 / 5 görev tamamlandı"
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S21.action.1",
+          "visibleName": {
+            "tr": "Yeni alanı gör",
+            "en": "View new area"
+          },
+          "role": "button",
+          "target": "S54"
+        },
+        {
+          "id": "S21.action.2",
+          "visibleName": {
+            "tr": "Mandıraya dön",
+            "en": "Return to dairy"
+          },
+          "role": "button",
+          "target": "S05"
+        }
+      ]
+    },
+    {
+      "screen": "S54",
+      "task": "T04",
+      "firstFocus": "heading",
+      "headingTR": "Alanlar",
+      "contentTR": [
+        "Chapter 2 · Nane Serası",
+        "Çilek Mandırası     ✓",
+        "Nane Serası     0 / 5",
+        "Vanilya İskelesi     Kilitli"
+      ],
+      "layout": "full",
+      "actions": [
+        {
+          "id": "S54.action.1",
+          "visibleName": {
+            "tr": "Görevleri gör",
+            "en": "View tasks"
+          },
+          "role": "button",
+          "target": "S19"
+        },
+        {
+          "id": "S54.action.2",
+          "visibleName": {
+            "tr": "Mandıraya dön",
+            "en": "Return to dairy"
+          },
+          "role": "button",
+          "target": "S05"
+        },
+        {
+          "id": "S54.action.3",
+          "visibleName": {
+            "tr": "Chapter seç",
+            "en": "Choose chapter"
+          },
+          "role": "button",
+          "target": "S82"
+        }
+      ]
+    },
+    {
+      "screen": "S22",
+      "task": "T05",
+      "firstFocus": "heading",
+      "headingTR": "Köpük serisi",
+      "contentTR": [
+        "Üst üste üç sipariş!",
+        "1. galibiyet      +10 altın",
+        "2. galibiyet      +20 altın",
+        "3 ve sonrası      +30 altın"
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S22.action.1",
+          "visibleName": {
+            "tr": "Oyna",
+            "en": "Play"
+          },
+          "role": "button",
+          "target": "S07"
+        },
+        {
+          "id": "S22.action.2",
+          "visibleName": {
+            "tr": "Mandıraya dön",
+            "en": "Return to dairy"
+          },
+          "role": "button",
+          "target": "S05"
+        }
+      ]
+    },
+    {
+      "screen": "S26",
+      "task": "T07",
+      "firstFocus": "heading",
+      "headingTR": "Lezzet Atlası",
+      "contentTR": [
+        "Chapter 1    ·    Yoğurt    3 / 4",
+        "Sade    ✓",
+        "Çilekli    ✓",
+        "Ballı    ✓",
+        "Özel kup    Bölüm 20"
+      ],
+      "layout": "full",
+      "actions": [
+        {
+          "id": "S26.action.1",
+          "visibleName": {
+            "tr": "Çilekli yoğurt",
+            "en": "Strawberry yogurt"
+          },
+          "role": "button",
+          "target": "S99"
+        },
+        {
+          "id": "S26.action.2",
+          "visibleName": {
+            "tr": "Tüm salonlar",
+            "en": "All rooms"
+          },
+          "role": "button",
+          "target": "S105"
+        },
+        {
+          "id": "S26.action.3",
+          "visibleName": {
+            "tr": "Kilitli ürün",
+            "en": "Locked product"
+          },
+          "role": "button",
+          "target": "S104"
+        },
+        {
+          "id": "S26.action.4",
+          "visibleName": {
+            "tr": "Mandıraya dön",
+            "en": "Return to dairy"
+          },
+          "role": "button",
+          "target": "S05"
+        }
+      ]
+    },
+    {
+      "screen": "S39",
+      "task": "T09",
+      "firstFocus": "heading",
+      "headingTR": "Altınlar eklendi",
+      "contentTR": [
+        "+600 altın",
+        "Önce     1.250",
+        "Şimdi     1.850"
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S39.action.1",
+          "visibleName": {
+            "tr": "Dükkâna dön",
+            "en": "Return to shop"
+          },
+          "role": "button",
+          "target": "S36"
+        },
+        {
+          "id": "S39.action.2",
+          "visibleName": {
+            "tr": "Mandıraya dön",
+            "en": "Return to dairy"
+          },
+          "role": "button",
+          "target": "S05"
+        }
+      ]
+    },
+    {
+      "screen": "S49",
+      "task": "T10",
+      "firstFocus": "heading",
+      "headingTR": "Erişilebilirlik",
+      "contentTR": [
+        "Sistem tercihlerin geçerli.",
+        "VoiceOver ve Sesle Denetim",
+        "Renkler ve şekiller    Birlikte",
+        "Hareketi azalt    Sistem"
+      ],
+      "layout": "full",
+      "actions": [
+        {
+          "id": "S49.action.1",
+          "visibleName": {
+            "tr": "Görünüm ve yazı",
+            "en": "Appearance and text"
+          },
+          "role": "button",
+          "target": "S106"
+        },
+        {
+          "id": "S49.action.2",
+          "visibleName": {
+            "tr": "Ses ve altyazı",
+            "en": "Audio and captions"
+          },
+          "role": "button",
+          "target": "S107"
+        },
+        {
+          "id": "S49.action.3",
+          "visibleName": {
+            "tr": "Ayarlara dön",
+            "en": "Return to settings"
+          },
+          "role": "button",
+          "target": "S42"
+        }
+      ]
+    },
+    {
+      "screen": "S50",
+      "task": "T09",
+      "firstFocus": "heading",
+      "headingTR": "Altın kullan",
+      "contentTR": [
+        "1 ipucu al",
+        "1.250 − 100 = 1.150 altın",
+        "Gerçek para harcanmaz."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S50.action.1",
+          "visibleName": {
+            "tr": "100 altını onayla",
+            "en": "Confirm 100 coins"
+          },
+          "role": "button",
+          "target": "S36"
+        },
+        {
+          "id": "S50.action.3",
+          "visibleName": {
+            "tr": "İptal",
+            "en": "Cancel"
+          },
+          "role": "button",
+          "target": "S36"
+        }
+      ]
+    },
+    {
+      "screen": "S68",
+      "task": "T01",
+      "firstFocus": "heading",
+      "headingTR": "İlk siparişin!",
+      "contentTR": [
+        "İki şişe de hazır.",
+        "+1 yıldız     ·     +50 altın",
+        "Mili için papatya açıldı.",
+        "Artık üç ambalajı da seçebilirsin."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S68.action.1",
+          "visibleName": {
+            "tr": "Mandıraya dön",
+            "en": "Return to dairy"
+          },
+          "role": "button",
+          "target": "S05"
+        },
+        {
+          "id": "S68.action.2",
+          "visibleName": {
+            "tr": "Ambalajları gör",
+            "en": "View containers"
+          },
+          "role": "button",
+          "target": "S98"
+        },
+        {
+          "id": "S68.action.3",
+          "visibleName": {
+            "tr": "Mili’ye tak",
+            "en": "Equip on Mili"
+          },
+          "role": "button",
+          "target": "S31"
+        }
+      ]
+    },
+    {
+      "screen": "S69",
+      "task": "T03",
+      "firstFocus": "heading",
+      "headingTR": "Özel sipariş",
+      "contentTR": [
+        "Önce çileği kapat.  +25 altın"
+      ],
+      "layout": "board",
+      "actions": [
+        {
+          "id": "S69.action.2",
+          "visibleName": {
+            "tr": "Mola",
+            "en": "Pause"
+          },
+          "role": "button",
+          "target": "S12"
+        },
+        {
+          "id": "S69.action.3",
+          "visibleName": {
+            "tr": "Hazırlık",
+            "en": "Setup"
+          },
+          "role": "button",
+          "target": "S07"
+        }
+      ]
+    },
+    {
+      "screen": "S17",
+      "task": "T02",
+      "firstFocus": "heading",
+      "headingTR": "Canların",
+      "contentTR": [
+        "0 / 5     ·     Sonraki can 12:08",
+        "5 cana tamamla    ·    500 altın",
+        "Ustalık turları can harcamaz."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S17.action.1",
+          "visibleName": {
+            "tr": "Dolumu incele",
+            "en": "Review refill"
+          },
+          "role": "button",
+          "target": "S73"
+        },
+        {
+          "id": "S17.action.2",
+          "visibleName": {
+            "tr": "Ustalık turu",
+            "en": "Mastery round"
+          },
+          "role": "button",
+          "target": "S24"
+        },
+        {
+          "id": "S17.action.3",
+          "visibleName": {
+            "tr": "Bekle",
+            "en": "Wait"
+          },
+          "role": "button",
+          "target": "S05"
+        }
+      ]
+    },
+    {
+      "screen": "S23",
+      "task": "T05",
+      "firstFocus": "heading",
+      "headingTR": "Çiftlik hedefleri",
+      "contentTR": [
+        "Çevrimdışı hedeflerin",
+        "Mili     17 / 20",
+        "Yoğurt keşifleri     3 / 4",
+        "Teslimatlar     17 / 20"
+      ],
+      "layout": "full",
+      "actions": [
+        {
+          "id": "S23.action.1",
+          "visibleName": {
+            "tr": "Gelişime bak",
+            "en": "View growth"
+          },
+          "role": "button",
+          "target": "S55"
+        },
+        {
+          "id": "S23.action.2",
+          "visibleName": {
+            "tr": "Teslimat yolu",
+            "en": "Delivery trail"
+          },
+          "role": "button",
+          "target": "S25"
+        },
+        {
+          "id": "S23.action.3",
+          "visibleName": {
+            "tr": "Lezzet Atlası",
+            "en": "Flavor atlas"
+          },
+          "role": "button",
+          "target": "S26"
+        },
+        {
+          "id": "S23.action.4",
+          "visibleName": {
+            "tr": "Mandıraya dön",
+            "en": "Return to dairy"
+          },
+          "role": "button",
+          "target": "S05"
+        }
+      ]
+    },
+    {
+      "screen": "S25",
+      "task": "T05",
+      "firstFocus": "heading",
+      "headingTR": "Teslimat yolu",
+      "contentTR": [
+        "17 / 20 teslimat",
+        "5 bölüm    1 ipucu",
+        "10 bölüm    100 altın",
+        "20 bölüm    1 ek şişe"
+      ],
+      "layout": "full",
+      "actions": [
+        {
+          "id": "S25.action.1",
+          "visibleName": {
+            "tr": "Ödüllerim",
+            "en": "My rewards"
+          },
+          "role": "button",
+          "target": "S28"
+        },
+        {
+          "id": "S25.action.2",
+          "visibleName": {
+            "tr": "Hedeflere dön",
+            "en": "Return to goals"
+          },
+          "role": "button",
+          "target": "S23"
+        }
+      ]
+    },
+    {
+      "screen": "S28",
+      "task": "T05",
+      "firstFocus": "heading",
+      "headingTR": "Ödüllerim",
+      "contentTR": [
+        "Bir ödülün hazır",
+        "10. teslimat     100 altın",
+        "5. teslimat     Alındı"
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S28.action.1",
+          "visibleName": {
+            "tr": "100 altını al",
+            "en": "Claim 100 coins"
+          },
+          "role": "button",
+          "target": "S56"
+        },
+        {
+          "id": "S28.action.2",
+          "visibleName": {
+            "tr": "Mandıraya dön",
+            "en": "Return to dairy"
+          },
+          "role": "button",
+          "target": "S05"
+        }
+      ]
+    },
+    {
+      "screen": "S56",
+      "task": "T05",
+      "firstFocus": "heading",
+      "headingTR": "Ödül teslim edildi",
+      "contentTR": [
+        "+100 altın",
+        "10. teslimat    ·    Alındı"
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S56.action.1",
+          "visibleName": {
+            "tr": "Ödüllerim",
+            "en": "My rewards"
+          },
+          "role": "button",
+          "target": "S28"
+        },
+        {
+          "id": "S56.action.2",
+          "visibleName": {
+            "tr": "Mandıraya dön",
+            "en": "Return to dairy"
+          },
+          "role": "button",
+          "target": "S05"
+        }
+      ]
+    },
+    {
+      "screen": "S27",
+      "task": "T05",
+      "firstFocus": "heading",
+      "headingTR": "Tüm bölümler bitti",
+      "contentTR": [
+        "Güneş tacı senin!",
+        "600 / 600 bölüm",
+        "Ustalık puanını iyileştirebilirsin."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S27.action.1",
+          "visibleName": {
+            "tr": "Son evreyi gör",
+            "en": "View final stage"
+          },
+          "role": "button",
+          "target": "S81"
+        },
+        {
+          "id": "S27.action.2",
+          "visibleName": {
+            "tr": "Ustalık turu",
+            "en": "Mastery round"
+          },
+          "role": "button",
+          "target": "S24"
+        },
+        {
+          "id": "S27.action.3",
+          "visibleName": {
+            "tr": "Mandıraya dön",
+            "en": "Return to dairy"
+          },
+          "role": "button",
+          "target": "S05"
+        }
+      ]
+    },
+    {
+      "screen": "S29",
+      "task": "T05",
+      "firstFocus": "heading",
+      "headingTR": "İlerlemem",
+      "contentTR": [
+        "Bu iPhone’da kayıtlı",
+        "İlk zafer     17",
+        "En iyi seri     9",
+        "Ustalık     320 puan"
+      ],
+      "layout": "full",
+      "actions": [
+        {
+          "id": "S29.action.1",
+          "visibleName": {
+            "tr": "Ustalık",
+            "en": "Mastery"
+          },
+          "role": "button",
+          "target": "S24"
+        },
+        {
+          "id": "S29.action.2",
+          "visibleName": {
+            "tr": "Mili",
+            "en": "Mili"
+          },
+          "role": "button",
+          "target": "S30"
+        },
+        {
+          "id": "S29.action.3",
+          "visibleName": {
+            "tr": "Mandıraya dön",
+            "en": "Return to dairy"
+          },
+          "role": "button",
+          "target": "S05"
+        }
+      ]
+    },
+    {
+      "screen": "S30",
+      "task": "T06",
+      "firstFocus": "heading",
+      "headingTR": "Mili’nin bahçesi",
+      "contentTR": [
+        "Mili    ·    Buzağı",
+        "17 / 20    ·    Genç olmasına 3 bölüm"
+      ],
+      "layout": "dressing",
+      "actions": [
+        {
+          "id": "S30.action.1",
+          "visibleName": {
+            "tr": "Dolabı aç",
+            "en": "Open wardrobe"
+          },
+          "role": "button",
+          "target": "S31"
+        },
+        {
+          "id": "S30.action.2",
+          "visibleName": {
+            "tr": "Yetenekler",
+            "en": "Skills"
+          },
+          "role": "button",
+          "target": "S58"
+        },
+        {
+          "id": "S30.action.3",
+          "visibleName": {
+            "tr": "Gelişim",
+            "en": "Growth"
+          },
+          "role": "button",
+          "target": "S55"
+        },
+        {
+          "id": "S30.action.4",
+          "visibleName": {
+            "tr": "Mandıraya dön",
+            "en": "Return to dairy"
+          },
+          "role": "button",
+          "target": "S05"
+        },
+        {
+          "id": "S30.action.5",
+          "visibleName": {
+            "tr": "Kombinler",
+            "en": "Outfits"
+          },
+          "role": "button",
+          "target": "S59"
+        },
+        {
+          "id": "S30.action.6",
+          "visibleName": {
+            "tr": "Mili’yi sev",
+            "en": "Pet Mili"
+          },
+          "role": "button",
+          "target": "S90"
+        }
+      ]
+    },
+    {
+      "screen": "S31",
+      "task": "T06",
+      "firstFocus": "heading",
+      "headingTR": "Mili’nin dolabı",
+      "contentTR": [
+        "Kulak süsü",
+        "Papatya    ·    1 zafer"
+      ],
+      "layout": "dressing",
+      "actions": [
+        {
+          "id": "S31.action.1",
+          "visibleName": {
+            "tr": "Üzerinde dene",
+            "en": "Try on"
+          },
+          "role": "button",
+          "target": "S57"
+        },
+        {
+          "id": "S31.action.2",
+          "visibleName": {
+            "tr": "Kilitli eşya",
+            "en": "Locked item"
+          },
+          "role": "button",
+          "target": "S60"
+        },
+        {
+          "id": "S31.action.3",
+          "visibleName": {
+            "tr": "Kombinler",
+            "en": "Outfits"
+          },
+          "role": "button",
+          "target": "S59"
+        },
+        {
+          "id": "S31.action.4",
+          "visibleName": {
+            "tr": "Vazgeç",
+            "en": "Cancel"
+          },
+          "role": "button",
+          "target": "S30"
+        },
+        {
+          "id": "S31.action.5",
+          "visibleName": {
+            "tr": "İnekler",
+            "en": "Cows"
+          },
+          "role": "button",
+          "target": "S76"
+        },
+        {
+          "id": "S31.action.6",
+          "visibleName": {
+            "tr": "Tek parça",
+            "en": "One item"
+          },
+          "role": "button",
+          "target": "S77"
+        },
+        {
+          "id": "S31.action.7",
+          "visibleName": {
+            "tr": "Kombin önerileri",
+            "en": "Suggested outfits"
+          },
+          "role": "button",
+          "target": "S87"
+        },
+        {
+          "id": "S31.action.8",
+          "visibleName": {
+            "tr": "Tüm yuvalar",
+            "en": "All slots"
+          },
+          "role": "button",
+          "target": "S78"
+        },
+        {
+          "id": "S31.action.9",
+          "visibleName": {
+            "tr": "Kaplamalar",
+            "en": "Finishes"
+          },
+          "role": "button",
+          "target": "S91"
+        },
+        {
+          "id": "S31.action.10",
+          "visibleName": {
+            "tr": "Kaide",
+            "en": "Stand"
+          },
+          "role": "button",
+          "target": "S92"
+        }
+      ]
+    },
+    {
+      "screen": "S32",
+      "task": "T06",
+      "firstFocus": "heading",
+      "headingTR": "Yeni aksesuar",
+      "contentTR": [
+        "Çilek beresi senin!",
+        "5 farklı bölüm tamamladın.",
+        "Altın veya yıldız gerekmez."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S32.action.1",
+          "visibleName": {
+            "tr": "Şimdi dene",
+            "en": "Try now"
+          },
+          "role": "button",
+          "target": "S57"
+        },
+        {
+          "id": "S32.action.2",
+          "visibleName": {
+            "tr": "Sonra",
+            "en": "Later"
+          },
+          "role": "button",
+          "target": "S05"
+        }
+      ]
+    },
+    {
+      "screen": "S33",
+      "task": "T06",
+      "firstFocus": "heading",
+      "headingTR": "Mili büyüdü!",
+      "contentTR": [
+        "Genç inek    ·    20 zafer",
+        "Hasır şapka açıldı."
+      ],
+      "layout": "dressing",
+      "actions": [
+        {
+          "id": "S33.action.1",
+          "visibleName": {
+            "tr": "Dolabı aç",
+            "en": "Open wardrobe"
+          },
+          "role": "button",
+          "target": "S31"
+        },
+        {
+          "id": "S33.action.2",
+          "visibleName": {
+            "tr": "Sonraki evre",
+            "en": "Next stage"
+          },
+          "role": "button",
+          "target": "S61"
+        },
+        {
+          "id": "S33.action.3",
+          "visibleName": {
+            "tr": "Mandıraya dön",
+            "en": "Return to dairy"
+          },
+          "role": "button",
+          "target": "S05"
+        }
+      ]
+    },
+    {
+      "screen": "S55",
+      "task": "T06",
+      "firstFocus": "heading",
+      "headingTR": "Büyüme yolu",
+      "contentTR": [
+        "Her yeni bölüm bir adım.",
+        "0–59    Buzağı ve genç",
+        "60–359    Yetişkin ve rehber",
+        "360–600    Koruyucu ve efsane"
+      ],
+      "layout": "full",
+      "actions": [
+        {
+          "id": "S55.action.1",
+          "visibleName": {
+            "tr": "Genç Mili",
+            "en": "Young Mili"
+          },
+          "role": "button",
+          "target": "S33"
+        },
+        {
+          "id": "S55.action.2",
+          "visibleName": {
+            "tr": "Yetişkin Mili",
+            "en": "Adult Mili"
+          },
+          "role": "button",
+          "target": "S61"
+        },
+        {
+          "id": "S55.action.3",
+          "visibleName": {
+            "tr": "Yetenekler",
+            "en": "Skills"
+          },
+          "role": "button",
+          "target": "S58"
+        },
+        {
+          "id": "S55.action.4",
+          "visibleName": {
+            "tr": "Geri",
+            "en": "Back"
+          },
+          "role": "button",
+          "target": "S30"
+        },
+        {
+          "id": "S55.action.5",
+          "visibleName": {
+            "tr": "180 · Sürü rehberi",
+            "en": "180 · Herd guide"
+          },
+          "role": "button",
+          "target": "S79"
+        },
+        {
+          "id": "S55.action.6",
+          "visibleName": {
+            "tr": "360 · Vadi koruyucusu",
+            "en": "360 · Valley guardian"
+          },
+          "role": "button",
+          "target": "S80"
+        },
+        {
+          "id": "S55.action.7",
+          "visibleName": {
+            "tr": "600 · Mandıra efsanesi",
+            "en": "600 · Dairy legend"
+          },
+          "role": "button",
+          "target": "S81"
+        }
+      ]
+    },
+    {
+      "screen": "S57",
+      "task": "T06",
+      "firstFocus": "heading",
+      "headingTR": "Üzerinde dene",
+      "contentTR": [
+        "Süt tacı · Kutlama seti",
+        "Sekiz parça seçildi."
+      ],
+      "layout": "dressing",
+      "actions": [
+        {
+          "id": "S57.action.1",
+          "visibleName": {
+            "tr": "Kaydet",
+            "en": "Save"
+          },
+          "role": "button",
+          "target": "S30"
+        },
+        {
+          "id": "S57.action.2",
+          "visibleName": {
+            "tr": "Kombine ekle",
+            "en": "Add to outfit"
+          },
+          "role": "button",
+          "target": "S59"
+        },
+        {
+          "id": "S57.action.3",
+          "visibleName": {
+            "tr": "Vazgeç",
+            "en": "Cancel"
+          },
+          "role": "button",
+          "target": "S31"
+        },
+        {
+          "id": "S57.action.4",
+          "visibleName": {
+            "tr": "Yakından incele",
+            "en": "Inspect closely"
+          },
+          "role": "button",
+          "target": "S78"
+        }
+      ]
+    },
+    {
+      "screen": "S58",
+      "task": "T06",
+      "firstFocus": "heading",
+      "headingTR": "Mili’nin yetenekleri",
+      "contentTR": [
+        "Sonraki ana tur için birini seç.",
+        "10    Keskin göz     +1 ipucu",
+        "40    İkinci şans     +1 geri al",
+        "90    Sakin adım     +2 hamle"
+      ],
+      "layout": "full",
+      "actions": [
+        {
+          "id": "S58.action.1",
+          "visibleName": {
+            "tr": "Etkinleştir",
+            "en": "Enable"
+          },
+          "role": "button",
+          "target": "S62"
+        },
+        {
+          "id": "S58.action.2",
+          "visibleName": {
+            "tr": "Kapalı tut",
+            "en": "Keep off"
+          },
+          "role": "button",
+          "target": "S30"
+        },
+        {
+          "id": "S58.action.3",
+          "visibleName": {
+            "tr": "Vazgeç",
+            "en": "Cancel"
+          },
+          "role": "button",
+          "target": "S07"
+        }
+      ]
+    },
+    {
+      "screen": "S59",
+      "task": "T06",
+      "firstFocus": "heading",
+      "headingTR": "Kombinlerim",
+      "contentTR": [
+        "Kombin 1    ·    Çayır",
+        "Kombin 2     Boş",
+        "Kombin 3     Boş"
+      ],
+      "layout": "dressing",
+      "actions": [
+        {
+          "id": "S59.action.1",
+          "visibleName": {
+            "tr": "Kullan",
+            "en": "Use"
+          },
+          "role": "button",
+          "target": "S57"
+        },
+        {
+          "id": "S59.action.2",
+          "visibleName": {
+            "tr": "Üzerine yaz",
+            "en": "Overwrite"
+          },
+          "role": "button",
+          "target": "S63"
+        },
+        {
+          "id": "S59.action.3",
+          "visibleName": {
+            "tr": "Dolaba dön",
+            "en": "Return to wardrobe"
+          },
+          "role": "button",
+          "target": "S31"
+        }
+      ]
+    },
+    {
+      "screen": "S60",
+      "task": "T06",
+      "firstFocus": "heading",
+      "headingTR": "Henüz kilitli",
+      "contentTR": [
+        "Hasır şapka    ·    20 zafer",
+        "17 / 20    ·    3 bölüm kaldı."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S60.action.1",
+          "visibleName": {
+            "tr": "Bölüm oyna",
+            "en": "Play level"
+          },
+          "role": "button",
+          "target": "S07"
+        },
+        {
+          "id": "S60.action.2",
+          "visibleName": {
+            "tr": "Dolaba dön",
+            "en": "Return to wardrobe"
+          },
+          "role": "button",
+          "target": "S31"
+        },
+        {
+          "id": "S60.action.3",
+          "visibleName": {
+            "tr": "Tek parçayı incele",
+            "en": "Inspect item"
+          },
+          "role": "button",
+          "target": "S77"
+        }
+      ]
+    },
+    {
+      "screen": "S61",
+      "task": "T06",
+      "firstFocus": "heading",
+      "headingTR": "Mili yetişkin oldu",
+      "contentTR": [
+        "Yetişkin inek    ·    60 zafer",
+        "Piknik sepetini dene."
+      ],
+      "layout": "dressing",
+      "actions": [
+        {
+          "id": "S61.action.1",
+          "visibleName": {
+            "tr": "Sepeti dene",
+            "en": "Try basket"
+          },
+          "role": "button",
+          "target": "S57"
+        },
+        {
+          "id": "S61.action.2",
+          "visibleName": {
+            "tr": "Gelişim",
+            "en": "Growth"
+          },
+          "role": "button",
+          "target": "S55"
+        },
+        {
+          "id": "S61.action.3",
+          "visibleName": {
+            "tr": "Mandıraya dön",
+            "en": "Return to dairy"
+          },
+          "role": "button",
+          "target": "S05"
+        }
+      ]
+    },
+    {
+      "screen": "S62",
+      "task": "T06",
+      "firstFocus": "heading",
+      "headingTR": "Keskin göz",
+      "contentTR": [
+        "Bir ücretsiz ipucu daha",
+        "Ana turda toplam 2 ücretsiz ipucu.",
+        "Ustalık puanını etkilemez."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S62.action.1",
+          "visibleName": {
+            "tr": "Seçimi kaydet",
+            "en": "Save selection"
+          },
+          "role": "button",
+          "target": "S07"
+        },
+        {
+          "id": "S62.action.2",
+          "visibleName": {
+            "tr": "Vazgeç",
+            "en": "Cancel"
+          },
+          "role": "button",
+          "target": "S58"
+        }
+      ]
+    },
+    {
+      "screen": "S63",
+      "task": "T06",
+      "firstFocus": "heading",
+      "headingTR": "Kombini değiştir?",
+      "contentTR": [
+        "Kombin 1 yeniden yazılacak.",
+        "Dolaptaki parçaların kaybolmaz."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S63.action.1",
+          "visibleName": {
+            "tr": "Vazgeç",
+            "en": "Cancel"
+          },
+          "role": "button",
+          "target": "S59"
+        },
+        {
+          "id": "S63.action.2",
+          "visibleName": {
+            "tr": "Üzerine yaz",
+            "en": "Overwrite"
+          },
+          "role": "button",
+          "target": "S59"
+        }
+      ]
+    },
+    {
+      "screen": "S24",
+      "task": "T08",
+      "firstFocus": "heading",
+      "headingTR": "Ustalık defteri",
+      "contentTR": [
+        "Kişisel rekor    ·    320",
+        "Bölüm 1     160",
+        "Bölüm 2     160",
+        "Bölüm 3     Henüz puan yok"
+      ],
+      "layout": "full",
+      "actions": [
+        {
+          "id": "S24.action.1",
+          "visibleName": {
+            "tr": "Bölüm 3’ü oyna",
+            "en": "Play level 3"
+          },
+          "role": "button",
+          "target": "S64"
+        },
+        {
+          "id": "S24.action.2",
+          "visibleName": {
+            "tr": "Sıralama",
+            "en": "Leaderboard"
+          },
+          "role": "button",
+          "target": "S34"
+        },
+        {
+          "id": "S24.action.3",
+          "visibleName": {
+            "tr": "Mandıraya dön",
+            "en": "Return to dairy"
+          },
+          "role": "button",
+          "target": "S05"
+        }
+      ]
+    },
+    {
+      "screen": "S64",
+      "task": "T08",
+      "firstFocus": "heading",
+      "headingTR": "Ustalık turu",
+      "contentTR": [
+        "Bölüm 3    ·    Tekrar",
+        "Can harcanmaz. Yardım yok.",
+        "100 puan + kalan hamle × 10",
+        "Özel sipariş tutarsa +25"
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S64.action.1",
+          "visibleName": {
+            "tr": "Başla",
+            "en": "Start"
+          },
+          "role": "button",
+          "target": "S75"
+        },
+        {
+          "id": "S64.action.2",
+          "visibleName": {
+            "tr": "Vazgeç",
+            "en": "Cancel"
+          },
+          "role": "button",
+          "target": "S24"
+        }
+      ]
+    },
+    {
+      "screen": "S71",
+      "task": "T08",
+      "firstFocus": "heading",
+      "headingTR": "Yeni rekor!",
+      "contentTR": [
+        "Bölüm 3    ·    160 puan",
+        "Önceki en iyi     0",
+        "Kalan hamle     6",
+        "Toplam     480"
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S71.action.1",
+          "visibleName": {
+            "tr": "Deftere dön",
+            "en": "Return to journal"
+          },
+          "role": "button",
+          "target": "S24"
+        },
+        {
+          "id": "S71.action.2",
+          "visibleName": {
+            "tr": "Game Center",
+            "en": "Game Center"
+          },
+          "role": "button",
+          "target": "S34"
+        }
+      ]
+    },
+    {
+      "screen": "S34",
+      "task": "T08",
+      "firstFocus": "heading",
+      "headingTR": "Game Center",
+      "contentTR": [
+        "Ustalık    ·    480 puan",
+        "Yerel rekorun bu cihazda.",
+        "Apple sıralaması için internet gerekir."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S34.action.1",
+          "visibleName": {
+            "tr": "Sıralamayı aç",
+            "en": "Open leaderboard"
+          },
+          "role": "button",
+          "target": "S35"
+        },
+        {
+          "id": "S34.action.2",
+          "visibleName": {
+            "tr": "Puanımı gönder",
+            "en": "Submit my score"
+          },
+          "role": "button",
+          "target": "S44"
+        },
+        {
+          "id": "S34.action.3",
+          "visibleName": {
+            "tr": "Geri",
+            "en": "Back"
+          },
+          "role": "button",
+          "target": "S05"
+        }
+      ]
+    },
+    {
+      "screen": "S35",
+      "task": "T08",
+      "firstFocus": "heading",
+      "headingTR": "Sıralamaya geçiş",
+      "contentTR": [
+        "Apple Game Center",
+        "Milky Sort    ·    Ustalık",
+        "Tüm zamanlar    ·    En yüksek puan"
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S35.action.1",
+          "visibleName": {
+            "tr": "Kapat",
+            "en": "Close"
+          },
+          "role": "button",
+          "target": "S05"
+        }
+      ]
+    },
+    {
+      "screen": "S44",
+      "task": "T08",
+      "firstFocus": "heading",
+      "headingTR": "Puan gönder?",
+      "contentTR": [
+        "480 puanı paylaş",
+        "Oyuncu    Örnek takma ad",
+        "Yalnız bu tablonun puanı gönderilir."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S44.action.1",
+          "visibleName": {
+            "tr": "Onayla",
+            "en": "Confirm"
+          },
+          "role": "button",
+          "target": "S70"
+        },
+        {
+          "id": "S44.action.2",
+          "visibleName": {
+            "tr": "Vazgeç",
+            "en": "Cancel"
+          },
+          "role": "button",
+          "target": "S05"
+        }
+      ]
+    },
+    {
+      "screen": "S46",
+      "task": "T08",
+      "firstFocus": "heading",
+      "headingTR": "Sıralama kapandı",
+      "contentTR": [
+        "Oyuna döndün.",
+        "Rekorun bu iPhone’da duruyor."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S46.action.1",
+          "visibleName": {
+            "tr": "Önceki ekran",
+            "en": "Previous screen"
+          },
+          "role": "button",
+          "target": "S05"
+        },
+        {
+          "id": "S46.action.2",
+          "visibleName": {
+            "tr": "Yerel defter",
+            "en": "Local journal"
+          },
+          "role": "button",
+          "target": "S24"
+        }
+      ]
+    },
+    {
+      "screen": "S70",
+      "task": "T08",
+      "firstFocus": "heading",
+      "headingTR": "Puan gönderildi",
+      "contentTR": [
+        "480 puan gönderildi.",
+        "Sıralama güncellemesi gecikebilir."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S70.action.1",
+          "visibleName": {
+            "tr": "Sıralamaya bak",
+            "en": "View leaderboard"
+          },
+          "role": "button",
+          "target": "S35"
+        },
+        {
+          "id": "S70.action.2",
+          "visibleName": {
+            "tr": "Kapat",
+            "en": "Close"
+          },
+          "role": "button",
+          "target": "S24"
+        }
+      ]
+    },
+    {
+      "screen": "S36",
+      "task": "T09",
+      "firstFocus": "heading",
+      "headingTR": "Dükkân",
+      "contentTR": [
+        "Bakiyen    1.250 altın",
+        "1 ipucu    100 oyun altını",
+        "600 altın    Apple fiyatı",
+        "1.800 altın    Apple fiyatı"
+      ],
+      "layout": "full",
+      "actions": [
+        {
+          "id": "S36.action.1",
+          "visibleName": {
+            "tr": "İpucu al",
+            "en": "Get hint"
+          },
+          "role": "button",
+          "target": "S50"
+        },
+        {
+          "id": "S36.action.2",
+          "visibleName": {
+            "tr": "Paketleri incele",
+            "en": "Browse packs"
+          },
+          "role": "button",
+          "target": "S37"
+        },
+        {
+          "id": "S36.action.3",
+          "visibleName": {
+            "tr": "İşlemler",
+            "en": "Transactions"
+          },
+          "role": "button",
+          "target": "S41"
+        },
+        {
+          "id": "S36.action.5",
+          "visibleName": {
+            "tr": "Geri",
+            "en": "Back"
+          },
+          "role": "button",
+          "target": "S05"
+        },
+        {
+          "id": "S36.action.6",
+          "visibleName": {
+            "tr": "Keseyi çevir",
+            "en": "Rotate bag"
+          },
+          "role": "button",
+          "target": "S85"
+        },
+        {
+          "id": "S36.action.7",
+          "visibleName": {
+            "tr": "Sandığı çevir",
+            "en": "Rotate chest"
+          },
+          "role": "button",
+          "target": "S86"
+        }
+      ]
+    },
+    {
+      "screen": "S37",
+      "task": "T09",
+      "firstFocus": "heading",
+      "headingTR": "600 altın",
+      "contentTR": [
+        "Tek seferlik paket",
+        "Fiyat Apple’dan gelir.",
+        "Altın bu cihazda tutulur.",
+        "Silme sonrası geri yüklenemez."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S37.action.1",
+          "visibleName": {
+            "tr": "Apple ile onayla",
+            "en": "Confirm with Apple"
+          },
+          "role": "button",
+          "target": "S38"
+        },
+        {
+          "id": "S37.action.2",
+          "visibleName": {
+            "tr": "Vazgeç",
+            "en": "Cancel"
+          },
+          "role": "button",
+          "target": "S36"
+        }
+      ]
+    },
+    {
+      "screen": "S38",
+      "task": "T09",
+      "firstFocus": "heading",
+      "headingTR": "Ödeme sonucu",
+      "contentTR": [
+        "Apple yanıtı bekleniyor…",
+        "İkinci satın alma başlatılmaz."
+      ],
+      "layout": "sheet",
+      "actions": []
+    },
+    {
+      "screen": "S40",
+      "task": "T09",
+      "firstFocus": "heading",
+      "headingTR": "İstek iletildi",
+      "contentTR": [
+        "Henüz altın eklenmedi.",
+        "Onay gelirse altın daha sonra eklenir."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S40.action.1",
+          "visibleName": {
+            "tr": "Dükkâna dön",
+            "en": "Return to shop"
+          },
+          "role": "button",
+          "target": "S36"
+        }
+      ]
+    },
+    {
+      "screen": "S41",
+      "task": "T09",
+      "firstFocus": "heading",
+      "headingTR": "İşlem geçmişi",
+      "contentTR": [
+        "Bu cihazdaki işlemler",
+        "600 altın    Teslim edildi",
+        "Sorun varsa teslimi kontrol et."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S41.action.1",
+          "visibleName": {
+            "tr": "Kontrol et",
+            "en": "Check"
+          },
+          "role": "button",
+          "target": "S38"
+        },
+        {
+          "id": "S41.action.2",
+          "visibleName": {
+            "tr": "Destek",
+            "en": "Support"
+          },
+          "role": "button",
+          "target": "S47"
+        },
+        {
+          "id": "S41.action.3",
+          "visibleName": {
+            "tr": "İade kaydı",
+            "en": "Refund record"
+          },
+          "role": "button",
+          "target": "S72"
+        },
+        {
+          "id": "S41.action.5",
+          "visibleName": {
+            "tr": "Geri",
+            "en": "Back"
+          },
+          "role": "button",
+          "target": "S36"
+        }
+      ]
+    },
+    {
+      "screen": "S72",
+      "task": "T09",
+      "firstFocus": "heading",
+      "headingTR": "İade kaydı",
+      "contentTR": [
+        "Apple iade bildirimi",
+        "Doğrulanmış iptal kaydı alındı.",
+        "Ayrıntılar için Apple’a başvur."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S72.action.1",
+          "visibleName": {
+            "tr": "İşlemlere dön",
+            "en": "Return to transactions"
+          },
+          "role": "button",
+          "target": "S41"
+        },
+        {
+          "id": "S72.action.2",
+          "visibleName": {
+            "tr": "Destek",
+            "en": "Support"
+          },
+          "role": "button",
+          "target": "S47"
+        }
+      ]
+    },
+    {
+      "screen": "S42",
+      "task": "T10",
+      "firstFocus": "heading",
+      "headingTR": "Ayarlar",
+      "contentTR": [
+        "Ses ve görünüm",
+        "Ses    Açık    ·    Müzik açık",
+        "Titreşim    Açık",
+        "Dil    Türkçe"
+      ],
+      "layout": "full",
+      "actions": [
+        {
+          "id": "S42.action.1",
+          "visibleName": {
+            "tr": "Süt ambalajı",
+            "en": "Milk container"
+          },
+          "role": "button",
+          "target": "S95"
+        },
+        {
+          "id": "S42.action.2",
+          "visibleName": {
+            "tr": "Erişilebilirlik",
+            "en": "Accessibility"
+          },
+          "role": "button",
+          "target": "S49"
+        },
+        {
+          "id": "S42.action.3",
+          "visibleName": {
+            "tr": "Kayıt",
+            "en": "Save data"
+          },
+          "role": "button",
+          "target": "S45"
+        },
+        {
+          "id": "S42.action.4",
+          "visibleName": {
+            "tr": "Gizlilik",
+            "en": "Privacy"
+          },
+          "role": "button",
+          "target": "S43"
+        },
+        {
+          "id": "S42.action.5",
+          "visibleName": {
+            "tr": "Destek",
+            "en": "Support"
+          },
+          "role": "button",
+          "target": "S47"
+        },
+        {
+          "id": "S42.action.6",
+          "visibleName": {
+            "tr": "Kapat",
+            "en": "Close"
+          },
+          "role": "button",
+          "target": "S05"
+        }
+      ]
+    },
+    {
+      "screen": "S43",
+      "task": "T10",
+      "firstFocus": "heading",
+      "headingTR": "Gizlilik",
+      "contentTR": [
+        "Verilerin bu iPhone’da",
+        "Satın alma    App Store",
+        "Sıralama    Game Center",
+        "Bağımsız oyun hesabı yok."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S43.action.1",
+          "visibleName": {
+            "tr": "Kayıt yönetimi",
+            "en": "Manage save"
+          },
+          "role": "button",
+          "target": "S45"
+        },
+        {
+          "id": "S43.action.2",
+          "visibleName": {
+            "tr": "Yardım",
+            "en": "Help"
+          },
+          "role": "button",
+          "target": "S47"
+        },
+        {
+          "id": "S43.action.3",
+          "visibleName": {
+            "tr": "Geri",
+            "en": "Back"
+          },
+          "role": "button",
+          "target": "S42"
+        }
+      ]
+    },
+    {
+      "screen": "S45",
+      "task": "T10",
+      "firstFocus": "heading",
+      "headingTR": "Cihaz kaydı",
+      "contentTR": [
+        "Bu iPhone’da kayıtlı",
+        "Mili, eşyalar ve bölümler yerel.",
+        "Game Center oyunu yedeklemez."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S45.action.1",
+          "visibleName": {
+            "tr": "İlerlemem",
+            "en": "My progress"
+          },
+          "role": "button",
+          "target": "S29"
+        },
+        {
+          "id": "S45.action.2",
+          "visibleName": {
+            "tr": "Sıfırlamayı incele",
+            "en": "Review reset"
+          },
+          "role": "button",
+          "target": "S65"
+        },
+        {
+          "id": "S45.action.3",
+          "visibleName": {
+            "tr": "Geri",
+            "en": "Back"
+          },
+          "role": "button",
+          "target": "S42"
+        }
+      ]
+    },
+    {
+      "screen": "S65",
+      "task": "T10",
+      "firstFocus": "heading",
+      "headingTR": "İlerlemeyi sıfırla?",
+      "contentTR": [
+        "Bölümler ve Mili başa döner.",
+        "Yerel bakiye ve satın alma defteri korunur.",
+        "Apple sıralaması ayrıca saklanır."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S65.action.1",
+          "visibleName": {
+            "tr": "Vazgeç",
+            "en": "Cancel"
+          },
+          "role": "button",
+          "target": "S45"
+        },
+        {
+          "id": "S65.action.2",
+          "visibleName": {
+            "tr": "Devam",
+            "en": "Continue"
+          },
+          "role": "button",
+          "target": "S66"
+        }
+      ]
+    },
+    {
+      "screen": "S66",
+      "task": "T10",
+      "firstFocus": "heading",
+      "headingTR": "Son onay",
+      "contentTR": [
+        "Bu işlem geri alınamaz.",
+        "Mili yeniden buzağı olacak."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S66.action.1",
+          "visibleName": {
+            "tr": "Vazgeç",
+            "en": "Cancel"
+          },
+          "role": "button",
+          "target": "S45"
+        },
+        {
+          "id": "S66.action.2",
+          "visibleName": {
+            "tr": "Yerel ilerlemeyi sil",
+            "en": "Delete local progress"
+          },
+          "role": "button",
+          "target": "S67"
+        }
+      ]
+    },
+    {
+      "screen": "S67",
+      "task": "T10",
+      "firstFocus": "heading",
+      "headingTR": "Yeni başlangıç",
+      "contentTR": [
+        "Mili seni bekliyor.",
+        "İlerlemen sıfırlandı.",
+        "Altın bakiyen korundu."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S67.action.1",
+          "visibleName": {
+            "tr": "Başlangıç",
+            "en": "Start"
+          },
+          "role": "button",
+          "target": "S02"
+        },
+        {
+          "id": "S67.action.2",
+          "visibleName": {
+            "tr": "Geri",
+            "en": "Back"
+          },
+          "role": "button",
+          "target": "S42"
+        }
+      ]
+    },
+    {
+      "screen": "S47",
+      "task": "T10",
+      "firstFocus": "heading",
+      "headingTR": "Yardım",
+      "contentTR": [
+        "Nasıl yardımcı olalım?",
+        "Oyun    info@rethilion.com",
+        "Gizlilik    request@rethilion.com",
+        "Bağlantı olmadan rehberi açabilirsin."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S47.action.1",
+          "visibleName": {
+            "tr": "Eğitimi incele",
+            "en": "Review tutorial"
+          },
+          "role": "button",
+          "target": "S03"
+        },
+        {
+          "id": "S47.action.2",
+          "visibleName": {
+            "tr": "Ayarlar",
+            "en": "Settings"
+          },
+          "role": "button",
+          "target": "S42"
+        }
+      ]
+    },
+    {
+      "screen": "S48",
+      "task": "T10",
+      "firstFocus": "preserve",
+      "headingTR": "İnternet yok",
+      "contentTR": [
+        "İnternet yok. Oyuna döndün.",
+        "Oyundaki ilerlemen korundu."
+      ],
+      "layout": "notice",
+      "actions": []
+    },
+    {
+      "screen": "S73",
+      "task": "T02",
+      "firstFocus": "heading",
+      "headingTR": "Canları doldur",
+      "contentTR": [
+        "5 can ekle",
+        "0 / 5 → 5 / 5 can",
+        "1.250 − 500 = 750 altın"
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S73.action.1",
+          "visibleName": {
+            "tr": "500 altın kullan",
+            "en": "Use 500 coins"
+          },
+          "role": "button",
+          "target": "S17"
+        },
+        {
+          "id": "S73.action.2",
+          "visibleName": {
+            "tr": "Vazgeç",
+            "en": "Cancel"
+          },
+          "role": "button",
+          "target": "S17"
+        }
+      ]
+    },
+    {
+      "screen": "S74",
+      "task": "T03",
+      "firstFocus": "heading",
+      "headingTR": "Altın yetmiyor",
+      "contentTR": [
+        "1 altın daha gerekiyor",
+        "Bakiyen    299 altın",
+        "5 hamle    300 altın"
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S74.action.1",
+          "visibleName": {
+            "tr": "Tura dön",
+            "en": "Return to round"
+          },
+          "role": "button",
+          "target": "S14"
+        },
+        {
+          "id": "S74.action.2",
+          "visibleName": {
+            "tr": "Dükkânı incele",
+            "en": "Browse shop"
+          },
+          "role": "button",
+          "target": "S36"
+        }
+      ]
+    },
+    {
+      "screen": "S75",
+      "task": "T08",
+      "firstFocus": "heading",
+      "headingTR": "Ustalık · Bölüm 3",
+      "contentTR": [
+        "Yardımsız oyna · Can harcanmaz"
+      ],
+      "layout": "board",
+      "actions": [
+        {
+          "id": "S75.action.3",
+          "visibleName": {
+            "tr": "Bırak",
+            "en": "Leave"
+          },
+          "role": "button",
+          "target": "S24"
+        }
+      ]
+    },
+    {
+      "screen": "S76",
+      "task": "T06",
+      "firstFocus": "heading",
+      "headingTR": "İnekler",
+      "contentTR": [
+        "Akçaağaç · Yayla sığırı",
+        "210. bölümde açılır",
+        "Gelişim ve yetenekler korunur"
+      ],
+      "layout": "look",
+      "actions": [
+        {
+          "id": "S76.action.1",
+          "visibleName": {
+            "tr": "Üzerinde dene",
+            "en": "Try on"
+          },
+          "role": "button",
+          "target": "S78"
+        },
+        {
+          "id": "S76.action.2",
+          "visibleName": {
+            "tr": "Dolaba dön",
+            "en": "Return to wardrobe"
+          },
+          "role": "button",
+          "target": "S31"
+        }
+      ]
+    },
+    {
+      "screen": "S77",
+      "task": "T06",
+      "firstFocus": "heading",
+      "headingTR": "Parça incele",
+      "contentTR": [
+        "Halkalı gezegen",
+        "Kulak süsü · 154. bölüm",
+        "Bir parmakla yatay çevir"
+      ],
+      "layout": "object",
+      "actions": [
+        {
+          "id": "S77.action.1",
+          "visibleName": {
+            "tr": "Mili’ye tak",
+            "en": "Equip on Mili"
+          },
+          "role": "button",
+          "target": "S78"
+        },
+        {
+          "id": "S77.action.2",
+          "visibleName": {
+            "tr": "Parçalara dön",
+            "en": "Return to items"
+          },
+          "role": "button",
+          "target": "S31"
+        }
+      ]
+    },
+    {
+      "screen": "S78",
+      "task": "T06",
+      "firstFocus": "heading",
+      "headingTR": "Kombini incele",
+      "contentTR": [
+        "Kayısı · Vadi koruyucusu",
+        "8 parça · 430 zafer"
+      ],
+      "layout": "look",
+      "actions": [
+        {
+          "id": "S78.action.1",
+          "visibleName": {
+            "tr": "Kaydet",
+            "en": "Save"
+          },
+          "role": "button",
+          "target": "S30"
+        },
+        {
+          "id": "S78.action.2",
+          "visibleName": {
+            "tr": "Vazgeç",
+            "en": "Cancel"
+          },
+          "role": "button",
+          "target": "S31"
+        },
+        {
+          "id": "S78.action.3",
+          "visibleName": {
+            "tr": "Kombine ekle",
+            "en": "Add to outfit"
+          },
+          "role": "button",
+          "target": "S59"
+        },
+        {
+          "id": "S78.action.4",
+          "visibleName": {
+            "tr": "Yakından bak",
+            "en": "Look closer"
+          },
+          "role": "button",
+          "target": "S88"
+        },
+        {
+          "id": "S78.action.6",
+          "visibleName": {
+            "tr": "Üzerinde incele",
+            "en": "View on Mili"
+          },
+          "role": "button",
+          "target": "S93"
+        }
+      ]
+    },
+    {
+      "screen": "S79",
+      "task": "T06",
+      "firstFocus": "heading",
+      "headingTR": "Sürü rehberi",
+      "contentTR": [
+        "Mili sürüye rehberlik ediyor",
+        "180 / 600 bölüm",
+        "Çift boynuz halkası ve kuyruk boncuğu"
+      ],
+      "layout": "growth",
+      "actions": [
+        {
+          "id": "S79.action.1",
+          "visibleName": {
+            "tr": "Gelişime dön",
+            "en": "Return to growth"
+          },
+          "role": "button",
+          "target": "S55"
+        },
+        {
+          "id": "S79.action.2",
+          "visibleName": {
+            "tr": "Dolabı aç",
+            "en": "Open wardrobe"
+          },
+          "role": "button",
+          "target": "S31"
+        }
+      ]
+    },
+    {
+      "screen": "S80",
+      "task": "T06",
+      "firstFocus": "heading",
+      "headingTR": "Vadi koruyucusu",
+      "contentTR": [
+        "Altın boynuzlar",
+        "360 / 600 bölüm",
+        "İki kuyruk boncuğu"
+      ],
+      "layout": "growth",
+      "actions": [
+        {
+          "id": "S80.action.1",
+          "visibleName": {
+            "tr": "Gelişime dön",
+            "en": "Return to growth"
+          },
+          "role": "button",
+          "target": "S55"
+        },
+        {
+          "id": "S80.action.2",
+          "visibleName": {
+            "tr": "Kombinleri gör",
+            "en": "View outfits"
+          },
+          "role": "button",
+          "target": "S87"
+        }
+      ]
+    },
+    {
+      "screen": "S81",
+      "task": "T06",
+      "firstFocus": "heading",
+      "headingTR": "Mandıra efsanesi",
+      "contentTR": [
+        "Güneş tacı açıldı",
+        "600 / 600 bölüm",
+        "Renkli halkalar ve üç kuyruk boncuğu"
+      ],
+      "layout": "growth",
+      "actions": [
+        {
+          "id": "S81.action.1",
+          "visibleName": {
+            "tr": "Tacı dene",
+            "en": "Try crown"
+          },
+          "role": "button",
+          "target": "S78"
+        },
+        {
+          "id": "S81.action.2",
+          "visibleName": {
+            "tr": "Ustalık turu",
+            "en": "Mastery round"
+          },
+          "role": "button",
+          "target": "S24"
+        },
+        {
+          "id": "S81.action.3",
+          "visibleName": {
+            "tr": "Gelişime dön",
+            "en": "Return to growth"
+          },
+          "role": "button",
+          "target": "S55"
+        }
+      ]
+    },
+    {
+      "screen": "S82",
+      "task": "T04",
+      "firstFocus": "heading",
+      "headingTR": "Bölüm alanları",
+      "contentTR": [
+        "Chapter 2 · Nane Serası",
+        "21 – 40. bölümler",
+        "0 / 5 görev tamamlandı"
+      ],
+      "layout": "world",
+      "actions": [
+        {
+          "id": "S82.action.1",
+          "visibleName": {
+            "tr": "Alanı incele",
+            "en": "Inspect area"
+          },
+          "role": "button",
+          "target": "S83"
+        },
+        {
+          "id": "S82.action.2",
+          "visibleName": {
+            "tr": "Haritaya dön",
+            "en": "Return to map"
+          },
+          "role": "button",
+          "target": "S54"
+        },
+        {
+          "id": "S82.action.3",
+          "visibleName": {
+            "tr": "Albümü aç",
+            "en": "Open album"
+          },
+          "role": "button",
+          "target": "S84"
+        }
+      ]
+    },
+    {
+      "screen": "S83",
+      "task": "T04",
+      "firstFocus": "heading",
+      "headingTR": "Alanı incele",
+      "contentTR": [
+        "Chapter 1 · Çilek Mandırası",
+        "3 / 5 görev tamamlandı",
+        "Çilekleri dik · 5 yıldız"
+      ],
+      "layout": "world",
+      "actions": [
+        {
+          "id": "S83.action.1",
+          "visibleName": {
+            "tr": "Görevlere git",
+            "en": "Go to tasks"
+          },
+          "role": "button",
+          "target": "S19"
+        },
+        {
+          "id": "S83.action.2",
+          "visibleName": {
+            "tr": "Alanlara dön",
+            "en": "Return to areas"
+          },
+          "role": "button",
+          "target": "S82"
+        }
+      ]
+    },
+    {
+      "screen": "S84",
+      "task": "T04",
+      "firstFocus": "heading",
+      "headingTR": "Alan albümü",
+      "contentTR": [
+        "Chapter 30 · Güneş Mandırası",
+        "150 görev · 600 yıldız",
+        "30 / 30 alan tamamlandı"
+      ],
+      "layout": "world",
+      "actions": [
+        {
+          "id": "S84.action.1",
+          "visibleName": {
+            "tr": "Alanları gez",
+            "en": "Explore areas"
+          },
+          "role": "button",
+          "target": "S82"
+        },
+        {
+          "id": "S84.action.2",
+          "visibleName": {
+            "tr": "Mandıraya dön",
+            "en": "Return to dairy"
+          },
+          "role": "button",
+          "target": "S05"
+        }
+      ]
+    },
+    {
+      "screen": "S85",
+      "task": "T09",
+      "firstFocus": "heading",
+      "headingTR": "Altın kesesi",
+      "contentTR": [
+        "600 altın",
+        "Tek seferlik paket",
+        "Fiyat Apple’dan alınır"
+      ],
+      "layout": "object",
+      "actions": [
+        {
+          "id": "S85.action.1",
+          "visibleName": {
+            "tr": "Fiyatı gör",
+            "en": "View price"
+          },
+          "role": "button",
+          "target": "S37"
+        },
+        {
+          "id": "S85.action.2",
+          "visibleName": {
+            "tr": "Dükkâna dön",
+            "en": "Return to shop"
+          },
+          "role": "button",
+          "target": "S36"
+        }
+      ]
+    },
+    {
+      "screen": "S86",
+      "task": "T09",
+      "firstFocus": "heading",
+      "headingTR": "Altın sandığı",
+      "contentTR": [
+        "1.800 altın",
+        "Tek seferlik paket",
+        "Fiyat Apple’dan alınır"
+      ],
+      "layout": "object",
+      "actions": [
+        {
+          "id": "S86.action.1",
+          "visibleName": {
+            "tr": "Fiyatı gör",
+            "en": "View price"
+          },
+          "role": "button",
+          "target": "S37"
+        },
+        {
+          "id": "S86.action.2",
+          "visibleName": {
+            "tr": "Dükkâna dön",
+            "en": "Return to shop"
+          },
+          "role": "button",
+          "target": "S36"
+        }
+      ]
+    },
+    {
+      "screen": "S87",
+      "task": "T06",
+      "firstFocus": "heading",
+      "headingTR": "Hazır kombinler",
+      "contentTR": [
+        "Yıldız gözlemcisi",
+        "8 parça ve Çimen",
+        "168. bölümde tamamlanır"
+      ],
+      "layout": "look",
+      "actions": [
+        {
+          "id": "S87.action.1",
+          "visibleName": {
+            "tr": "Kombini dene",
+            "en": "Try outfit"
+          },
+          "role": "button",
+          "target": "S78"
+        },
+        {
+          "id": "S87.action.2",
+          "visibleName": {
+            "tr": "Dolaba dön",
+            "en": "Return to wardrobe"
+          },
+          "role": "button",
+          "target": "S31"
+        }
+      ]
+    },
+    {
+      "screen": "S88",
+      "task": "T06",
+      "firstFocus": "heading",
+      "headingTR": "Takı ayrıntısı",
+      "contentTR": [
+        "Cep saati",
+        "Boyunluk · 541. bölüm",
+        "Kolye ucunu yakından gör"
+      ],
+      "layout": "object",
+      "actions": [
+        {
+          "id": "S88.action.1",
+          "visibleName": {
+            "tr": "Bütünü gör",
+            "en": "View all"
+          },
+          "role": "button",
+          "target": "S78"
+        },
+        {
+          "id": "S88.action.2",
+          "visibleName": {
+            "tr": "Dolaba dön",
+            "en": "Return to wardrobe"
+          },
+          "role": "button",
+          "target": "S31"
+        }
+      ]
+    },
+    {
+      "screen": "S89",
+      "task": "T06",
+      "firstFocus": "heading",
+      "headingTR": "Görsel yüklenemedi",
+      "contentTR": [
+        "Mili’nin seçimi duruyor",
+        "Yerel örnek görünüm",
+        "Tekrar deneyebilirsin"
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S89.action.1",
+          "visibleName": {
+            "tr": "Yeniden dene",
+            "en": "Retry"
+          },
+          "role": "button",
+          "target": "S78"
+        },
+        {
+          "id": "S89.action.2",
+          "visibleName": {
+            "tr": "Dolaba dön",
+            "en": "Return to wardrobe"
+          },
+          "role": "button",
+          "target": "S31"
+        }
+      ]
+    },
+    {
+      "screen": "S90",
+      "task": "T06",
+      "firstFocus": "heading",
+      "headingTR": "Mili’yi sev",
+      "contentTR": [
+        "Mili göz kırptı!",
+        "Eşiğe göre baş hareketi",
+        "Bekleme ve bakım cezası yok"
+      ],
+      "layout": "growth",
+      "actions": [
+        {
+          "id": "S90.action.1",
+          "visibleName": {
+            "tr": "Bahçeye dön",
+            "en": "Return to garden"
+          },
+          "role": "button",
+          "target": "S30"
+        },
+        {
+          "id": "S90.action.2",
+          "visibleName": {
+            "tr": "Dolabı aç",
+            "en": "Open wardrobe"
+          },
+          "role": "button",
+          "target": "S31"
+        }
+      ]
+    },
+    {
+      "screen": "S91",
+      "task": "T06",
+      "firstFocus": "heading",
+      "headingTR": "Takı kaplaması",
+      "contentTR": [
+        "Gül altın",
+        "86. zaferde açıldı",
+        "Yalnızca metal detaylar değişir"
+      ],
+      "layout": "object",
+      "actions": [
+        {
+          "id": "S91.action.1",
+          "visibleName": {
+            "tr": "Üzerinde dene",
+            "en": "Try on"
+          },
+          "role": "button",
+          "target": "S78"
+        },
+        {
+          "id": "S91.action.2",
+          "visibleName": {
+            "tr": "Vazgeç",
+            "en": "Cancel"
+          },
+          "role": "button",
+          "target": "S31"
+        }
+      ]
+    },
+    {
+      "screen": "S92",
+      "task": "T06",
+      "firstFocus": "heading",
+      "headingTR": "Hatıra kaidesi",
+      "contentTR": [
+        "Deniz kabuğu",
+        "180. zafer · Sürü rehberi",
+        "Kaide Mili ile birlikte gelişir"
+      ],
+      "layout": "look",
+      "actions": [
+        {
+          "id": "S92.action.1",
+          "visibleName": {
+            "tr": "Kaideyi göster",
+            "en": "Show stand"
+          },
+          "role": "button",
+          "target": "S30"
+        },
+        {
+          "id": "S92.action.2",
+          "visibleName": {
+            "tr": "Vazgeç",
+            "en": "Cancel"
+          },
+          "role": "button",
+          "target": "S31"
+        }
+      ]
+    },
+    {
+      "screen": "S93",
+      "task": "T06",
+      "firstFocus": "heading",
+      "headingTR": "Üzerinde incele",
+      "contentTR": [
+        "Halkalı gezegen",
+        "Kulak süsü · Yonca",
+        "Yakından incelemek için çevir"
+      ],
+      "layout": "look",
+      "actions": [
+        {
+          "id": "S93.action.1",
+          "visibleName": {
+            "tr": "Bütünü gör",
+            "en": "View all"
+          },
+          "role": "button",
+          "target": "S78"
+        },
+        {
+          "id": "S93.action.2",
+          "visibleName": {
+            "tr": "Tek parçaya geç",
+            "en": "View single item"
+          },
+          "role": "button",
+          "target": "S77"
+        }
+      ]
+    },
+    {
+      "screen": "S94",
+      "task": "T06",
+      "firstFocus": "heading",
+      "headingTR": "Mili’nin vitrini",
+      "contentTR": [
+        "Nova ve güneş tacı",
+        "600. zafer · Güneş sarayı",
+        "Gün ışığı kombini"
+      ],
+      "layout": "look",
+      "actions": [
+        {
+          "id": "S94.action.1",
+          "visibleName": {
+            "tr": "Dolaba dön",
+            "en": "Return to wardrobe"
+          },
+          "role": "button",
+          "target": "S31"
+        }
+      ]
+    },
+    {
+      "screen": "S95",
+      "task": "T10",
+      "firstFocus": "heading",
+      "headingTR": "Süt ambalajı",
+      "contentTR": [
+        "Süt ambalajını seç",
+        "Otomatik",
+        "Süt şişesi",
+        "Süt poşeti",
+        "Kutu süt"
+      ],
+      "layout": "packaging",
+      "actions": [
+        {
+          "id": "S95.action.1",
+          "visibleName": {
+            "tr": "Ayarlara dön",
+            "en": "Return to settings"
+          },
+          "role": "button",
+          "target": "S42"
+        }
+      ]
+    },
+    {
+      "screen": "S96",
+      "task": "T01",
+      "firstFocus": "heading",
+      "headingTR": "Poşetle ilk sipariş",
+      "contentTR": [
+        "Çilek hazır! Vanilyaları birleştir."
+      ],
+      "layout": "board",
+      "actions": [
+        {
+          "id": "S96.action.1",
+          "visibleName": {
+            "tr": "Ambalajı seç",
+            "en": "Choose container"
+          },
+          "role": "button",
+          "target": "S95"
+        }
+      ]
+    },
+    {
+      "screen": "S97",
+      "task": "T01",
+      "firstFocus": "heading",
+      "headingTR": "Kutu sütle ilk sipariş",
+      "contentTR": [
+        "Çilek hazır! Vanilyaları birleştir."
+      ],
+      "layout": "board",
+      "actions": [
+        {
+          "id": "S97.action.1",
+          "visibleName": {
+            "tr": "Ambalajı seç",
+            "en": "Choose container"
+          },
+          "role": "button",
+          "target": "S95"
+        }
+      ]
+    },
+    {
+      "screen": "S98",
+      "task": "T01",
+      "firstFocus": "heading",
+      "headingTR": "Ambalajlar açıldı!",
+      "contentTR": [
+        "Artık üç ambalaj da senin!",
+        "Süt şişesi",
+        "Süt poşeti",
+        "Kutu süt"
+      ],
+      "layout": "unlocked",
+      "actions": [
+        {
+          "id": "S98.action.1",
+          "visibleName": {
+            "tr": "Ambalajı seç",
+            "en": "Choose container"
+          },
+          "role": "button",
+          "target": "S95"
+        },
+        {
+          "id": "S98.action.2",
+          "visibleName": {
+            "tr": "Şimdi değil",
+            "en": "Not now"
+          },
+          "role": "button",
+          "target": "S05"
+        }
+      ]
+    },
+    {
+      "screen": "S99",
+      "task": "T07",
+      "firstFocus": "heading",
+      "headingTR": "Çilekli yoğurt",
+      "contentTR": [
+        "Chapter 1   ·   Bölüm 10",
+        "Süt, yoğurt, çilek",
+        "Çilek Mandırası",
+        "Parmağınla yatay çevir."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S99.action.1",
+          "visibleName": {
+            "tr": "Müzeye dön",
+            "en": "Return to museum"
+          },
+          "role": "button",
+          "target": "S26"
+        }
+      ]
+    },
+    {
+      "screen": "S100",
+      "task": "T07",
+      "firstFocus": "heading",
+      "headingTR": "İmza ürünü",
+      "contentTR": [
+        "Mili’nin özel yoğurt kupu",
+        "Chapter 1    ·    4 / 4",
+        "Mandıracı önlüğü açıldı!"
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S100.action.1",
+          "visibleName": {
+            "tr": "Kupu hazırla",
+            "en": "Prepare cup"
+          },
+          "role": "button",
+          "target": "S101"
+        },
+        {
+          "id": "S100.action.2",
+          "visibleName": {
+            "tr": "Kostüme bak",
+            "en": "View costume"
+          },
+          "role": "button",
+          "target": "S103"
+        },
+        {
+          "id": "S100.action.3",
+          "visibleName": {
+            "tr": "Sonra",
+            "en": "Later"
+          },
+          "role": "button",
+          "target": "S26"
+        }
+      ]
+    },
+    {
+      "screen": "S101",
+      "task": "T07",
+      "firstFocus": "heading",
+      "headingTR": "Kupu hazırla",
+      "contentTR": [
+        "Kaşığı hareket ettir.",
+        "Yatay sürükle veya dokun.",
+        "Karıştırma    ·    2 / 3"
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S101.action.1",
+          "visibleName": {
+            "tr": "Karıştır",
+            "en": "Stir"
+          },
+          "role": "button",
+          "target": "S102"
+        },
+        {
+          "id": "S101.action.2",
+          "visibleName": {
+            "tr": "Atla",
+            "en": "Skip"
+          },
+          "role": "button",
+          "target": "S26"
+        }
+      ]
+    },
+    {
+      "screen": "S102",
+      "task": "T07",
+      "firstFocus": "heading",
+      "headingTR": "Tadım zamanı",
+      "contentTR": [
+        "Çilek bıyığım nasıl olmuş?",
+        "Koleksiyon    ·    4 / 120"
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S102.action.1",
+          "visibleName": {
+            "tr": "Kostüme bak",
+            "en": "View costume"
+          },
+          "role": "button",
+          "target": "S103"
+        },
+        {
+          "id": "S102.action.2",
+          "visibleName": {
+            "tr": "Müzeye dön",
+            "en": "Return to museum"
+          },
+          "role": "button",
+          "target": "S26"
+        }
+      ]
+    },
+    {
+      "screen": "S103",
+      "task": "T07",
+      "firstFocus": "heading",
+      "headingTR": "Müze kostümü",
+      "contentTR": [
+        "Mandıracı önlüğü",
+        "Chapter 1     ·     Yoğurt",
+        "Ana kombinin korunur."
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S103.action.1",
+          "visibleName": {
+            "tr": "Tekrar tattır",
+            "en": "Taste again"
+          },
+          "role": "button",
+          "target": "S102"
+        },
+        {
+          "id": "S103.action.2",
+          "visibleName": {
+            "tr": "Müzeye dön",
+            "en": "Return to museum"
+          },
+          "role": "button",
+          "target": "S26"
+        }
+      ]
+    },
+    {
+      "screen": "S104",
+      "task": "T07",
+      "firstFocus": "heading",
+      "headingTR": "Sıradaki keşif",
+      "contentTR": [
+        "Özel kup · Bölüm 20",
+        "17 ilk zafer    ·    3 kaldı",
+        "Mili’ye mandıracı önlüğü"
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S104.action.1",
+          "visibleName": {
+            "tr": "Bölüm 18",
+            "en": "Level 18"
+          },
+          "role": "button",
+          "target": "S07"
+        },
+        {
+          "id": "S104.action.2",
+          "visibleName": {
+            "tr": "Müzeye dön",
+            "en": "Return to museum"
+          },
+          "role": "button",
+          "target": "S26"
+        }
+      ]
+    },
+    {
+      "screen": "S105",
+      "task": "T07",
+      "firstFocus": "heading",
+      "headingTR": "Mandıra müzesi",
+      "contentTR": [
+        "30 salon   ·   120 keşif",
+        "Chapter 1     Yoğurt   4/4",
+        "Chapter 2     Ayran   4/4",
+        "Chapter 3     Peynir   2/4"
+      ],
+      "layout": "sheet",
+      "actions": [
+        {
+          "id": "S105.action.1",
+          "visibleName": {
+            "tr": "Yoğurt salonu",
+            "en": "Yogurt room"
+          },
+          "role": "button",
+          "target": "S26"
+        },
+        {
+          "id": "S105.action.2",
+          "visibleName": {
+            "tr": "Mandıraya dön",
+            "en": "Return to dairy"
+          },
+          "role": "button",
+          "target": "S05"
+        }
+      ]
+    },
+    {
+      "screen": "S106",
+      "task": "T10",
+      "firstFocus": "heading",
+      "headingTR": "Görünüm ve yazı",
+      "contentTR": [
+        "Daha rahat bir pano",
+        "Yazı boyutu    %200",
+        "Görünüm    Koyu",
+        "Kontrastı artır    Açık",
+        "Hareketi azalt    Açık"
+      ],
+      "layout": "full",
+      "actions": [
+        {
+          "id": "S106.action.1",
+          "visibleName": {
+            "tr": "Pano önizlemesi",
+            "en": "Board preview"
+          },
+          "role": "button",
+          "target": "S108"
+        },
+        {
+          "id": "S106.action.2",
+          "visibleName": {
+            "tr": "Erişilebilirliğe dön",
+            "en": "Back to accessibility"
+          },
+          "role": "button",
+          "target": "S49"
+        }
+      ]
+    },
+    {
+      "screen": "S107",
+      "task": "T10",
+      "firstFocus": "heading",
+      "headingTR": "Ses ve altyazı",
+      "contentTR": [
+        "İlk sipariş",
+        "Altyazılar    Açık",
+        "Sesli betimleme    Açık",
+        "[Süt dökülüyor]"
+      ],
+      "layout": "full",
+      "actions": [
+        {
+          "id": "S107.action.1",
+          "visibleName": {
+            "tr": "Sahneyi oynat",
+            "en": "Play scene"
+          },
+          "role": "button",
+          "target": "S108"
+        },
+        {
+          "id": "S107.action.2",
+          "visibleName": {
+            "tr": "Erişilebilirliğe dön",
+            "en": "Back to accessibility"
+          },
+          "role": "button",
+          "target": "S49"
+        }
+      ]
+    },
+    {
+      "screen": "S108",
+      "task": "T10",
+      "firstFocus": "heading",
+      "headingTR": "Pano önizlemesi",
+      "contentTR": [
+        "İlk sipariş",
+        "Şişe 1   Seçili",
+        "Üstte iki vanilya",
+        "Şişe 3   Uygun hedef"
+      ],
+      "layout": "full",
+      "actions": [
+        {
+          "id": "S108.action.1",
+          "visibleName": {
+            "tr": "Sahneyi durdur",
+            "en": "Stop scene"
+          },
+          "role": "button",
+          "target": "S107"
+        },
+        {
+          "id": "S108.action.2",
+          "visibleName": {
+            "tr": "Erişilebilirliğe dön",
+            "en": "Back to accessibility"
+          },
+          "role": "button",
+          "target": "S49"
+        }
+      ]
+    }
+  ],
+  "screenPolicy": "Use localized visible action titles for accessibilityLabel and the first input label. Resolve live text, container, count, state, SKU and price. Exclude example routes and system outcomes. IDs are for QA only.",
+  "dynamicControls": {
+    "appearance": {
+      "screen": "S106",
+      "name": {
+        "tr": "Görünüm",
+        "en": "Appearance"
+      },
+      "role": "picker",
+      "choices": [
+        "system",
+        "light",
+        "dark"
+      ],
+      "value": "effectiveAppearance"
+    },
+    "textSize": {
+      "screen": "S106",
+      "name": {
+        "tr": "Yazı boyutu",
+        "en": "Text size"
+      },
+      "role": "picker",
+      "choices": [
+        "system",
+        "150%",
+        "200%"
+      ],
+      "value": "max(systemSize,chosenMinimum)"
+    },
+    "contrast": {
+      "screen": "S106",
+      "name": {
+        "tr": "Kontrastı artır",
+        "en": "Increase contrast"
+      },
+      "role": "toggle",
+      "value": "systemOrEnabled"
+    },
+    "motion": {
+      "screen": "S106",
+      "name": {
+        "tr": "Hareketi azalt",
+        "en": "Reduce motion"
+      },
+      "role": "toggle",
+      "value": "systemOrEnabled"
+    },
+    "captions": {
+      "screen": "S107",
+      "name": {
+        "tr": "Altyazılar",
+        "en": "Captions"
+      },
+      "role": "toggle",
+      "value": "systemOrEnabled"
+    },
+    "audioDescriptions": {
+      "screen": "S107",
+      "name": {
+        "tr": "Sesli betimlemeler",
+        "en": "Audio descriptions"
+      },
+      "role": "toggle",
+      "value": [
+        "systemOrEnabled",
+        "localLanguageAvailability"
+      ]
+    },
+    "container.{n}": {
+      "name": {
+        "tr": "{kap} {n}",
+        "en": "{container} {n}"
+      },
+      "value": [
+        "topToBottomRuns",
+        "freeSpace",
+        "seal",
+        "targetEligibility"
+      ],
+      "traits": [
+        "button",
+        "selectedIfSource"
+      ],
+      "activate": [
+        "select",
+        "deselect",
+        "pour"
+      ],
+      "invalid": "retain selection, moves and focus"
+    },
+    "rotate.{direction}": {
+      "name": {
+        "tr": "{object} öğesini {direction} çevir",
+        "en": "Turn {object} {direction}"
+      },
+      "value": [
+        "orientation"
+      ],
+      "stepDegrees": 45,
+      "alternative": [
+        "front",
+        "side",
+        "back",
+        "details"
+      ]
+    },
+    "wardrobe.{slot}.{id}": {
+      "name": {
+        "tr": "{slot} · {item}",
+        "en": "{slot} · {item}"
+      },
+      "value": [
+        "lockLevel",
+        "equipped",
+        "conflict"
+      ],
+      "activate": [
+        "preview",
+        "equip",
+        "cancel"
+      ]
+    },
+    "recipe.{id}": {
+      "name": {
+        "tr": "{chapter} · {product}",
+        "en": "{chapter} · {product}"
+      },
+      "value": [
+        "level",
+        "unlocked",
+        "ingredients",
+        "origin"
+      ],
+      "activate": [
+        "open",
+        "prepare",
+        "skip"
+      ]
+    },
+    "packaging.{mode}": {
+      "name": {
+        "tr": "{mode}",
+        "en": "{mode}"
+      },
+      "valuesTR": [
+        "Otomatik",
+        "Süt şişesi",
+        "Süt poşeti",
+        "Kutu süt"
+      ],
+      "valuesEN": [
+        "Automatic",
+        "Milk bottle",
+        "Milk pouch",
+        "Milk carton"
+      ],
+      "value": [
+        "effectiveContainer",
+        "selected",
+        "requiresLevel1"
+      ],
+      "activate": [
+        "choose"
+      ]
+    },
+    "task.{chapter}.{id}": {
+      "name": {
+        "tr": "{chapter} · {title}",
+        "en": "{chapter} · {title}"
+      },
+      "value": [
+        "stars",
+        "required",
+        "status"
+      ],
+      "activate": [
+        "review",
+        "confirm",
+        "cancel"
+      ]
+    },
+    "favorite.{slot}": {
+      "name": {
+        "tr": "{action} · Favori {slot}",
+        "en": "{action} · Favorite {slot}"
+      },
+      "value": [
+        "outfit",
+        "availability"
+      ],
+      "activate": [
+        "apply",
+        "save",
+        "cancel"
+      ]
+    },
+    "purchase.{productID}": {
+      "name": {
+        "tr": "{count} altın",
+        "en": "{count} coins"
+      },
+      "value": [
+        "displayPrice",
+        "availability",
+        "transactionState"
+      ],
+      "activate": [
+        "review",
+        "cancel"
+      ]
+    }
+  },
+  "appearance": {
+    "light": {
+      "text": "#15344B",
+      "surface": "#FFFFFF",
+      "action": "#006558",
+      "actionText": "#FFFFFF"
+    },
+    "dark": {
+      "text": "#F1F9FF",
+      "surface": "#122737",
+      "action": "#83EBCE",
+      "actionText": "#062B2A"
+    },
+    "highLight": {
+      "text": "#000000",
+      "surface": "#FFFFFF",
+      "action": "#003853",
+      "actionText": "#FFFFFF"
+    },
+    "highDark": {
+      "text": "#FFFFFF",
+      "surface": "#000000",
+      "action": "#8FFFE3",
+      "actionText": "#062B2A"
+    }
+  },
+  "preferences": {
+    "textScale": "system minimum, optional 150% or 200% floor",
+    "appearance": "system|light|dark",
+    "contrast": "system or increase",
+    "motion": "system or reduce",
+    "shape": "always",
+    "captions": "system or enable",
+    "audioDescriptions": "system or enable",
+    "voiceControl": "system",
+    "voiceOver": "system",
+    "reset": "keep accessibility preferences"
+  },
+  "media": {
+    "clock": "local event, no wall-clock progress",
+    "cancel": [
+      "skip",
+      "background",
+      "changeLocale",
+      "dismiss",
+      "newRevision",
+      "interrupt"
+    ],
+    "fallback": "local transcript, no remote voice, log unresolved device test",
+    "cues": [
+      {
+        "id": "welcome",
+        "examples": [
+          "S02"
+        ],
+        "description": {
+          "tr": "Mili mandıranın önünde gülümsüyor.",
+          "en": "Mili smiles in front of the dairy."
+        },
+        "caption": {
+          "tr": "Mili — Hoş geldin!",
+          "en": "Mili — Welcome!"
+        }
+      },
+      {
+        "id": "source",
+        "examples": [
+          "S09"
+        ],
+        "description": {
+          "tr": "{source} seçildi. Uygun hedefler {targets}.",
+          "en": "{source} selected. Available destinations {targets}."
+        },
+        "caption": {
+          "tr": "[Seçim sesi]",
+          "en": "[Selection sound]"
+        }
+      },
+      {
+        "id": "pour",
+        "examples": [
+          "S06",
+          "S10"
+        ],
+        "description": {
+          "tr": "{source} kabından {target} kabına {count} ölçü {flavor} geçti.",
+          "en": "{count} units of {flavor} move from {source} to {target}."
+        },
+        "caption": {
+          "tr": "[Süt dökülüyor]",
+          "en": "[Milk pours]"
+        }
+      },
+      {
+        "id": "seal",
+        "examples": [
+          "S13",
+          "S68"
+        ],
+        "description": {
+          "tr": "{target} kapandı. Dört ölçü {flavor}.",
+          "en": "{target} closes with four units of {flavor}."
+        },
+        "caption": {
+          "tr": "[Kap kapanıyor]",
+          "en": "[Container closes]"
+        }
+      },
+      {
+        "id": "hint",
+        "examples": [
+          "S11",
+          "S62"
+        ],
+        "description": {
+          "tr": "{source} seç, {target} hedefine dök.",
+          "en": "Select {source} and pour into {target}."
+        },
+        "caption": {
+          "tr": "İpucu",
+          "en": "Hint"
+        }
+      },
+      {
+        "id": "reward",
+        "examples": [
+          "S21",
+          "S28",
+          "S32",
+          "S39",
+          "S56",
+          "S71",
+          "S98"
+        ],
+        "description": {
+          "tr": "{reward} açıldı. Yeni toplam {total}.",
+          "en": "{reward} unlocked. New total {total}."
+        },
+        "caption": {
+          "tr": "[Başarı sesi]",
+          "en": "[Success sound]"
+        }
+      },
+      {
+        "id": "build",
+        "examples": [
+          "S20",
+          "S83"
+        ],
+        "description": {
+          "tr": "{area} alanına {object} eklendi. {progress} görev tamamlandı.",
+          "en": "{object} appears in {area}. {progress} tasks complete."
+        },
+        "caption": {
+          "tr": "[Görev tamamlandı]",
+          "en": "[Task complete]"
+        }
+      },
+      {
+        "id": "growth",
+        "examples": [
+          "S33",
+          "S61",
+          "S79",
+          "S80",
+          "S81"
+        ],
+        "description": {
+          "tr": "Mili artık {stage}. {change}.",
+          "en": "Mili is now {stage}. {change}."
+        },
+        "caption": {
+          "tr": "[Başarı sesi]",
+          "en": "[Success sound]"
+        }
+      },
+      {
+        "id": "pet",
+        "examples": [
+          "S90"
+        ],
+        "description": {
+          "tr": "Mili başını eğip göz kırpıyor.",
+          "en": "Mili nods and winks."
+        },
+        "caption": {
+          "tr": "[Mili mutlu]",
+          "en": "[Mili is happy]"
+        }
+      },
+      {
+        "id": "tasting",
+        "examples": [
+          "S101",
+          "S102"
+        ],
+        "description": {
+          "tr": "{product} hazır. Mili tadına bakıp gülümsüyor.",
+          "en": "{product} is ready. Mili takes a taste and smiles."
+        },
+        "caption": {
+          "tr": "Mili — {reply}",
+          "en": "Mili — {reply}"
+        }
+      },
+      {
+        "id": "final",
+        "examples": [
+          "S27",
+          "S84"
+        ],
+        "description": {
+          "tr": "{total} tamamlandı. {next}.",
+          "en": "{total} complete. {next}."
+        },
+        "caption": {
+          "tr": "[Kutlama sesi]",
+          "en": "[Celebration sound]"
+        }
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "task": "T01",
+      "feature": "voiceover",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T01",
+      "feature": "voice-control",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T01",
+      "feature": "larger-text",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T01",
+      "feature": "dark-interface",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T01",
+      "feature": "differentiate-without-color-alone",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T01",
+      "feature": "sufficient-contrast",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T01",
+      "feature": "reduced-motion",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T01",
+      "feature": "captions",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T01",
+      "feature": "audio-descriptions",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T02",
+      "feature": "voiceover",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T02",
+      "feature": "voice-control",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T02",
+      "feature": "larger-text",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T02",
+      "feature": "dark-interface",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T02",
+      "feature": "differentiate-without-color-alone",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T02",
+      "feature": "sufficient-contrast",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T02",
+      "feature": "reduced-motion",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T02",
+      "feature": "captions",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T02",
+      "feature": "audio-descriptions",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T03",
+      "feature": "voiceover",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T03",
+      "feature": "voice-control",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T03",
+      "feature": "larger-text",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T03",
+      "feature": "dark-interface",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T03",
+      "feature": "differentiate-without-color-alone",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T03",
+      "feature": "sufficient-contrast",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T03",
+      "feature": "reduced-motion",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T03",
+      "feature": "captions",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T03",
+      "feature": "audio-descriptions",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T04",
+      "feature": "voiceover",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T04",
+      "feature": "voice-control",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T04",
+      "feature": "larger-text",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T04",
+      "feature": "dark-interface",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T04",
+      "feature": "differentiate-without-color-alone",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T04",
+      "feature": "sufficient-contrast",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T04",
+      "feature": "reduced-motion",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T04",
+      "feature": "captions",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T04",
+      "feature": "audio-descriptions",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T05",
+      "feature": "voiceover",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T05",
+      "feature": "voice-control",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T05",
+      "feature": "larger-text",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T05",
+      "feature": "dark-interface",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T05",
+      "feature": "differentiate-without-color-alone",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T05",
+      "feature": "sufficient-contrast",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T05",
+      "feature": "reduced-motion",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T05",
+      "feature": "captions",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T05",
+      "feature": "audio-descriptions",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T06",
+      "feature": "voiceover",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T06",
+      "feature": "voice-control",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T06",
+      "feature": "larger-text",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T06",
+      "feature": "dark-interface",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T06",
+      "feature": "differentiate-without-color-alone",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T06",
+      "feature": "sufficient-contrast",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T06",
+      "feature": "reduced-motion",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T06",
+      "feature": "captions",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T06",
+      "feature": "audio-descriptions",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T07",
+      "feature": "voiceover",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T07",
+      "feature": "voice-control",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T07",
+      "feature": "larger-text",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T07",
+      "feature": "dark-interface",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T07",
+      "feature": "differentiate-without-color-alone",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T07",
+      "feature": "sufficient-contrast",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T07",
+      "feature": "reduced-motion",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T07",
+      "feature": "captions",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T07",
+      "feature": "audio-descriptions",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T08",
+      "feature": "voiceover",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T08",
+      "feature": "voice-control",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T08",
+      "feature": "larger-text",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T08",
+      "feature": "dark-interface",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T08",
+      "feature": "differentiate-without-color-alone",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T08",
+      "feature": "sufficient-contrast",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T08",
+      "feature": "reduced-motion",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T08",
+      "feature": "captions",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T08",
+      "feature": "audio-descriptions",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T09",
+      "feature": "voiceover",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T09",
+      "feature": "voice-control",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T09",
+      "feature": "larger-text",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T09",
+      "feature": "dark-interface",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T09",
+      "feature": "differentiate-without-color-alone",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T09",
+      "feature": "sufficient-contrast",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T09",
+      "feature": "reduced-motion",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T09",
+      "feature": "captions",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T09",
+      "feature": "audio-descriptions",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T10",
+      "feature": "voiceover",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T10",
+      "feature": "voice-control",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T10",
+      "feature": "larger-text",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T10",
+      "feature": "dark-interface",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T10",
+      "feature": "differentiate-without-color-alone",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T10",
+      "feature": "sufficient-contrast",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T10",
+      "feature": "reduced-motion",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T10",
+      "feature": "captions",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    },
+    {
+      "task": "T10",
+      "feature": "audio-descriptions",
+      "result": "pending",
+      "build": null,
+      "device": null,
+      "os": null,
+      "locale": null,
+      "proof": null
+    }
+  ]
+}

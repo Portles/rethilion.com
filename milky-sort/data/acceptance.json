@@ -845,5 +845,131 @@
     "then": "Yalnız ilgili yuva boş görünür. Sağlam kartlar ve ilerleme korunur",
     "scope": "implementation",
     "status": "planned"
+  },
+  {
+    "id": "Q95",
+    "screen": "S03",
+    "given": "iPhone · VoiceOver · T01–T10 · TR/EN",
+    "when": "Ekrana bakmadan başlık, durum, kaplar ve eylemler okunur. Odağı kaybetmeden oyna, pencereyi kapat ve kaldığın denemeye dön.",
+    "then": "Tüm yaygın görevlerde bağımsız tamamlama. Sürüm ve cihaz kanıtı ekle. Eksik testte beyan verme.",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q96",
+    "screen": "S08",
+    "given": "iPhone · Voice Control · T01–T10 · TR/EN",
+    "when": "Ekrana dokunmadan adlar ve numaralarla tüm etkin kontrolleri tetikle. Aynı adlı hedefleri ayır. Sürüklemenin yanında düğme sun.",
+    "then": "Tüm yaygın görevlerde bağımsız tamamlama. Sürüm ve cihaz kanıtı ekle. Eksik testte beyan verme.",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q97",
+    "screen": "S07",
+    "given": "iPhone · Larger Text · T01–T10 · TR/EN",
+    "when": "Varsayılan, %200, AX3 ve AX5 ile en dar genişlikte oyna. Satırlar uzasın, fiyat, onay ve kapatma kaybolmasın.",
+    "then": "Tüm yaygın görevlerde bağımsız tamamlama. Sürüm ve cihaz kanıtı ekle. Eksik testte beyan verme.",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q98",
+    "screen": "S01",
+    "given": "iPhone · Dark Interface · T01–T10 · TR/EN",
+    "when": "Açık ve koyu görünüm arasında ekran açıkken geç. Başlatma, pano, 3B arka plan, pencere ve hatalarda aydınlık parlamayı engelle.",
+    "then": "Tüm yaygın görevlerde bağımsız tamamlama. Sürüm ve cihaz kanıtı ekle. Eksik testte beyan verme.",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q99",
+    "screen": "S08",
+    "given": "iPhone · Differentiate Without Color Alone · T01–T10 · TR/EN",
+    "when": "Gri tonlarda yedi aromayı şekil ve adla ayır. Kaynak, hedef, kilit, başarı, hata ve zorluk metin veya farklı simge taşısın.",
+    "then": "Tüm yaygın görevlerde bağımsız tamamlama. Sürüm ve cihaz kanıtı ekle. Eksik testte beyan verme.",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q100",
+    "screen": "S08",
+    "given": "iPhone · Sufficient Contrast · T01–T10 · TR/EN",
+    "when": "Açık, koyu ve artırılmış kontrastta gerçek yüzeyi ölç. Metinde en az 4,5:1, büyük metin ve anlamlı grafiklerde en az 3:1. Saydamlığı azaltmayı da dene.",
+    "then": "Tüm yaygın görevlerde bağımsız tamamlama. Sürüm ve cihaz kanıtı ekle. Eksik testte beyan verme.",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q101",
+    "screen": "S10",
+    "given": "iPhone · Reduced Motion · T01–T10 · TR/EN",
+    "when": "Sistem tercihini hareket ortasında aç. Uçuş, dönme, parçacık, yakınlaşma ve otomatik kamera dursun. Sabit sonuç aynı kazancı göstersin.",
+    "then": "Tüm yaygın görevlerde bağımsız tamamlama. Sürüm ve cihaz kanıtı ekle. Eksik testte beyan verme.",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q102",
+    "screen": "S02",
+    "given": "iPhone · Captions · T01–T10 · TR/EN",
+    "when": "Sistem altyazısını açıp sesi kapat. Bütün konuşmalar ve anlamlı sesler aynı sahnede okunur. Atla, tekrar ve dil değişiminde eski satır kalmaz.",
+    "then": "Tüm yaygın görevlerde bağımsız tamamlama. Sürüm ve cihaz kanıtı ekle. Eksik testte beyan verme.",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q103",
+    "screen": "S03",
+    "given": "iPhone · Audio Descriptions · T01–T10 · TR/EN",
+    "when": "Sistem betimlemesiyle görmeden eğitim, görsel ipucu, ödül ve tadımı izle. Konuşma örtüşmesin. Atla ve kesinti sesi durdursun.",
+    "then": "Tüm yaygın görevlerde bağımsız tamamlama. Sürüm ve cihaz kanıtı ekle. Eksik testte beyan verme.",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q104",
+    "screen": "S108",
+    "given": "İlk üç kap ve onuncu ek kap",
+    "when": "Sesle veya dokunarak yanlış hedef, tekrar seçim, iptal ve doğru döküş",
+    "then": "İlk üçünde hak düşmez. Sonuncuda tek hamle ve tek sonuç duyurusu",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q105",
+    "screen": "S107",
+    "given": "Ağ ve yerel konuşma sesi yok",
+    "when": "Sahneyi başlat, kes, atla ve tekrar aç",
+    "then": "Metin erişilebilir. Eski anlatım başlamaz. Sesli betimleme kanıtı beklemede kalır",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q106",
+    "screen": "S38",
+    "given": "Satın alma veya Game Center etkin",
+    "when": "Vazgeç, çevrimdışına geç ve geciken sonucu gözle",
+    "then": "Çağıran öğeye dön. Çift bildirim, çift kredi veya istenmeyen gönderim yok",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q107",
+    "screen": "S101",
+    "given": "Tadım veya Mili hareketi sürüyor",
+    "when": "Hareketi Azalt ve kontrastı değiştir. Atla, geri dön",
+    "then": "Hareket durur. Odak görünür, kilit ve kombin aynı. Eski replik okunmaz",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q108",
+    "screen": "S49",
+    "given": "TR/EN ve en büyük metin",
+    "when": "Yazım hatasını, kapatmayı, geri açmayı ve ilerleme sıfırlamayı dene",
+    "then": "Kayıt hatasında son sağlam tercihler geri gelir. Erişim ayarları ilerlemeden bağımsızdır",
+    "scope": "implementation",
+    "status": "planned"
   }
 ]
