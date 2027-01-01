@@ -19,6 +19,7 @@ screens.html — filtrelenebilir geçişler
 artboards.html — düzenlenebilir HTML ve CSS tasarım yüzeyleri
 levels.html — çözüm adımları, statik veri
 guide, support, privacy, privacy-choices, terms, accessibility ve age-suitability — iki dilli oyuncu sayfaları
+library.html ve data/apple-models.json — 240 modeli ayrı ayrı USDZ veya GLB olarak üret
 chapters.html — 30 döndürülebilir alan, 150 görev, bölümler ve Mili bağlantıları
 mili.html — 6 evre, 20 tür görünümü, 8 kaplama, 6 kaide, 152 parça, 19 kombin, 2 altın paketi ve GLB / USDZ indirme
 data/fit-report.json — 3B parça testleri ve sınırları. Sütun sırası için data/fit-matrix.json ile data/mili.json dosyalarını birlikte kullan.

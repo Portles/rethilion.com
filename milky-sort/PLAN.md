@@ -4,7 +4,7 @@ iPhone için çevrimdışı bir süt sıralama bulmacası. Mili her yeni bölüm
 
 **Sürüm 1.0-plan.4 · 1 Ocak 2027 · Tasarım aşaması.** Bu dosya geliştirmenin başlangıç noktasıdır. Ekranların, içerik verisinin, metinlerin ve kabul senaryolarının tamamı aynı pakettedir. Uygulama, çevrimiçi servis, ücretli ürün ve mağaza kaydı oluşturulmadı.
 
-[Mili’yi giydir](mili.html) · [30 alanı gez](chapters.html) · [94 ekranı incele](screens.html#S05) · [600 bölümü incele](levels.html) · [Tasarım paketini indir](Milky-Sort.zip)
+[Mili’yi giydir](mili.html) · [240 modeli aç](library.html) · [30 alanı gez](chapters.html) · [94 ekranı incele](screens.html#S05) · [600 bölümü incele](levels.html) · [Tasarım paketini indir](Milky-Sort.zip)
 
 ## 01 · Kararlar ve kapsam
 
@@ -290,6 +290,10 @@ Aşağıdaki yollar önerilen dosya sınırlarıdır. Uygulama deposu oluştuğu
 | Commerce/PurchaseCoordinator.swift | Product ve Transaction.updates → doğrulama ve teslim | Uygulama boyunca tek tüketici, ekran kapansa da bekleyen teslimi koru |
 
 ### Mili ve alanların 3B aktarımı
+
+[Model kataloğu](library.html) ve [240 model tarifi](data/apple-models.json) ile 152 parça, 20 tür, 19 kombin, 6 büyüme evresi, 8 kaplama örneği, 2 ürün, 30 tamamlanmış Chapter ve 3 vitrin sahnesi oluşturulabilir. Her model için USDZ veya GLB seç. Dosya cihazda üretilir. file alanı dışa aktarılan yerel koleksiyondaki göreli yoldur. Katalogda HTTP dosya adresi olarak kullanma. Dosya aktarımı tarayıcının yerel Blob erişimine bağlıdır. Erişim engellenirse indirmeyi durdur, seçimi koru ve yeniden deneme sun. Chapter kayıtlarında wins, o bölüm grubunun son numarasıdır. O alanın tamamlanmasını A{alan}.5 belirler.
+
+Apple görüntüleyicisindeki malzemeleri gerçek iPhone’da web önizlemesiyle karşılaştır. macOS SceneKit testinde USDZ renkleri doğrusal Display P3 olarak yüklendi. Tür ve kaplama ana renklerini açık sRGB renk uzayıyla ata. Kamera yakın ve uzak kesme düzlemlerini metre cinsinden modelin sınırlarına göre belirle. Nova vitrininde 1,1 m uzaklık, 0,255 ortografik ölçek ve 0,01 m yakın kesme düzlemiyle gözler ve burun bütünüyle göründü. Bu değerleri farklı beden ve kadrajlarda yeniden hesapla.
 
 [Model arşivinin](Milky-Models.zip) kökündeki README.txt birim, bağlantı ve dışa aktarma tarifini içerir. Tarayıcı önizlemesi, paket içindeki WebGL 2 çizicisiyle çalışır. Native iPhone uygulaması için SceneKit çizim sınırı korunur. Gerekirse aynı modele MetalKit çizicisi bağlanır. GLB dosyalarını derleme öncesinde isimli düğüm ve dokuları koruyarak uygulamanın seçilen yerel biçimine dönüştür. USDZ tüm görünümü denetlemek içindir. GLB için doğrudan SceneKit yükleyicisi varsayma.
 
@@ -1301,7 +1305,7 @@ Son zaferden sonra elde edilebilen bir koleksiyon örneği göster. Kaide, gör�
 
 ## 18 · Kabul senaryoları
 
-[3B denetim raporu](data/fit-report.json) görünürlük, temas ve konum testlerini ayırır. İkili parça kapsaması tüm sekizli kombinasyonların denenmesi anlamına gelmez. [Deneme matrisi](data/fit-matrix.json) her yuvadan tek parça seçen 361 satır içerir. Altı evre ve 20 görünümle 43.320 kombin oluşur. Her birini ayrıntılı modelde 72, sadeleştirilmiş önizlemede 12 açıdan taradık. Toplam 3.638.880 görünümde sınır kırpılması görülmedi. Her takılı parça en az bir açıdan seçilebildi. Q40 içerik kontrolü geçti. 600 çözümde 12.063 geçerli döküş ve 120 doğru öncelikli aroma doğrulandı. Diğerleri uygulama üretildikten sonra çalıştırılacak testlerdir. Tasarım galerisini açmak bir cihaz testinin geçtiği anlamına gelmez.
+[3B denetim raporu](data/fit-report.json) görünürlük, temas ve konum testlerini ayırır. İkili parça kapsaması tüm sekizli kombinasyonların denenmesi anlamına gelmez. [Deneme matrisi](data/fit-matrix.json) her yuvadan tek parça seçen 361 satır içerir. Altı evre ve 20 görünümle 43.320 kombin oluşur. Her birini ayrıntılı modelde 72, sadeleştirilmiş önizlemede 12 açıdan taradık. Toplam 3.638.880 görünümde sınır kırpılması görülmedi. Her takılı parça en az bir açıdan seçilebildi. Sonrasında yedi elbisenin sırt şeridini düzelttik. Bu değişikliği altı evrede 798 kombin ve 57.456 ek görünümle kontrol ettik. Son 240 USDZ örneği Apple doğrulamasından ve macOS SceneKit ile çizim denemesinden geçti. Fiziksel iPhone ölçümleri bekliyor. Q40 içerik kontrolü geçti. 600 çözümde 12.063 geçerli döküş ve 120 doğru öncelikli aroma doğrulandı. Diğerleri uygulama üretildikten sonra çalıştırılacak testlerdir. Tasarım galerisini açmak bir cihaz testinin geçtiği anlamına gelmez.
 
 | Test | Koşul | Eylem | Beklenen |
 |---|---|---|---|

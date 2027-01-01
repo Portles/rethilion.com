@@ -6326,6 +6326,31 @@
       }
     ]
   },
+  "finalAdjustments": {
+    "before": "Ana görünürlük taramasının ardından yedi elbisenin sırt şeridi kumaşın yüzeyine taşındı.",
+    "garments": [
+      1,
+      3,
+      5,
+      7,
+      13,
+      17,
+      19
+    ],
+    "bodyCases": 6,
+    "combinationsPerBodyCase": 133,
+    "angles": 72,
+    "frames": 57456,
+    "clipped": 0,
+    "invisible": 0,
+    "contact": "Temas ve bağlantı testleri güncel şekillerle tekrarlandı."
+  },
+  "appleCatalog": {
+    "files": 240,
+    "arkitStrict": 240,
+    "macOSSceneKitLoadAndRender": 240,
+    "physicalIPhoneTested": false
+  },
   "contact": {
     "method": "Üçgen kesişim testi ve çevre kutuları. Takılı parça gövdeyle temas etmeli, yerdeki yan eşya ayrı kalmalı. Boyunluk ve kumaş ortak yüzeye oturur ve birbirine değebilir. Ayrı üründe 0,1 mm altındaki bağlantı aralıkları kabul edilir.",
     "bodyChecks": 18240,
@@ -6341,7 +6366,7 @@
   },
   "socketTransforms": {
     "tests": 3078,
-    "vertices": 11152548,
+    "vertices": 11155068,
     "maxErrorMetres": 1.0270297048035998e-08,
     "perSlot": {
       "hat": 114,

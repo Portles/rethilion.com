@@ -1,0 +1,4092 @@
+[
+  {
+    "file": "01-Vitrin/bay.usdz",
+    "title": "Deniz kabuğu ve Yulaf",
+    "wins": 180,
+    "state": {
+      "st": 3,
+      "b": 16,
+      "items": [
+        "hat4",
+        "neck4",
+        "ear4",
+        "prop4",
+        "dress4",
+        "wrist4",
+        "tail4",
+        "spec4"
+      ],
+      "wins": 180,
+      "stand": true,
+      "inspect": null
+    },
+    "index": 0,
+    "group": 1,
+    "art": "assets/studio/art-bay.webp",
+    "link": "mili.html#outfit-bay",
+    "note": "Vitrin"
+  },
+  {
+    "file": "01-Vitrin/orbit.usdz",
+    "title": "Halkalı gezegen ve Yonca",
+    "wins": 180,
+    "state": {
+      "st": 3,
+      "b": 6,
+      "items": [
+        "hat17",
+        "neck17",
+        "ear17",
+        "prop17",
+        "dress17",
+        "wrist17",
+        "tail17",
+        "spec17"
+      ],
+      "wins": 180,
+      "stand": false,
+      "inspect": "ear"
+    },
+    "index": 1,
+    "group": 1,
+    "art": "assets/studio/art-orbit.webp",
+    "link": "mili.html#outfit-orbit",
+    "note": "Vitrin"
+  },
+  {
+    "file": "01-Vitrin/gala.usdz",
+    "title": "Güneş sarayı ve Nova",
+    "wins": 600,
+    "state": {
+      "st": 5,
+      "b": 19,
+      "items": [
+        "hat16",
+        "neck16",
+        "ear16",
+        "prop16",
+        "dress16",
+        "wrist16",
+        "tail16",
+        "spec16"
+      ],
+      "wins": 600,
+      "stand": true,
+      "inspect": null
+    },
+    "index": 2,
+    "group": 1,
+    "art": "assets/studio/art-gala.webp",
+    "link": "mili.html#outfit-gala",
+    "note": "Vitrin"
+  },
+  {
+    "file": "02-Evreler/calf.usdz",
+    "title": "Buzağı",
+    "wins": 0,
+    "state": {
+      "st": 0,
+      "stand": true,
+      "items": [
+        "neck1"
+      ]
+    },
+    "index": 3,
+    "group": 2,
+    "art": "assets/studio/stage-calf.webp",
+    "link": "mili.html#base1",
+    "note": "Evreler"
+  },
+  {
+    "file": "02-Evreler/young.usdz",
+    "title": "Genç inek",
+    "wins": 20,
+    "state": {
+      "st": 1,
+      "stand": true,
+      "items": [
+        "neck1"
+      ]
+    },
+    "index": 4,
+    "group": 2,
+    "art": "assets/studio/stage-young.webp",
+    "link": "mili.html#base2",
+    "note": "Evreler"
+  },
+  {
+    "file": "02-Evreler/adult.usdz",
+    "title": "Yetişkin inek",
+    "wins": 60,
+    "state": {
+      "st": 2,
+      "stand": true,
+      "items": [
+        "neck1"
+      ]
+    },
+    "index": 5,
+    "group": 2,
+    "art": "assets/studio/stage-adult.webp",
+    "link": "mili.html#base3",
+    "note": "Evreler"
+  },
+  {
+    "file": "02-Evreler/guide.usdz",
+    "title": "Sürü rehberi",
+    "wins": 180,
+    "state": {
+      "st": 3,
+      "stand": true,
+      "items": [
+        "neck1"
+      ]
+    },
+    "index": 6,
+    "group": 2,
+    "art": "assets/studio/stage-guide.webp",
+    "link": "mili.html#base4",
+    "note": "Evreler"
+  },
+  {
+    "file": "02-Evreler/keeper.usdz",
+    "title": "Vadi koruyucusu",
+    "wins": 360,
+    "state": {
+      "st": 4,
+      "stand": true,
+      "items": [
+        "neck1"
+      ]
+    },
+    "index": 7,
+    "group": 2,
+    "art": "assets/studio/stage-keeper.webp",
+    "link": "mili.html#base5",
+    "note": "Evreler"
+  },
+  {
+    "file": "02-Evreler/legend.usdz",
+    "title": "Mandıra efsanesi",
+    "wins": 600,
+    "state": {
+      "st": 5,
+      "stand": true,
+      "items": [
+        "neck1"
+      ]
+    },
+    "index": 8,
+    "group": 2,
+    "art": "assets/studio/stage-legend.webp",
+    "link": "mili.html#base6",
+    "note": "Evreler"
+  },
+  {
+    "file": "03-Gorunumler/mili.usdz",
+    "title": "Mili",
+    "wins": 0,
+    "state": {
+      "st": 0,
+      "b": 0
+    },
+    "index": 9,
+    "group": 3,
+    "art": "assets/studio/breed-mili.webp",
+    "link": "mili.html#breed-mili",
+    "note": "İnekler"
+  },
+  {
+    "file": "03-Gorunumler/caramel.usdz",
+    "title": "Karamel",
+    "wins": 15,
+    "state": {
+      "st": 0,
+      "b": 1
+    },
+    "index": 10,
+    "group": 3,
+    "art": "assets/studio/breed-caramel.webp",
+    "link": "mili.html#breed-caramel",
+    "note": "İnekler"
+  },
+  {
+    "file": "03-Gorunumler/hazel.usdz",
+    "title": "Fındık",
+    "wins": 35,
+    "state": {
+      "st": 1,
+      "b": 2
+    },
+    "index": 11,
+    "group": 3,
+    "art": "assets/studio/breed-hazel.webp",
+    "link": "mili.html#breed-hazel",
+    "note": "İnekler"
+  },
+  {
+    "file": "03-Gorunumler/lilac.usdz",
+    "title": "Leylak",
+    "wins": 65,
+    "state": {
+      "st": 2,
+      "b": 3
+    },
+    "index": 12,
+    "group": 3,
+    "art": "assets/studio/breed-lilac.webp",
+    "link": "mili.html#breed-lilac",
+    "note": "İnekler"
+  },
+  {
+    "file": "03-Gorunumler/cocoa.usdz",
+    "title": "Trüf",
+    "wins": 95,
+    "state": {
+      "st": 2,
+      "b": 4
+    },
+    "index": 13,
+    "group": 3,
+    "art": "assets/studio/breed-cocoa.webp",
+    "link": "mili.html#breed-cocoa",
+    "note": "İnekler"
+  },
+  {
+    "file": "03-Gorunumler/luna.usdz",
+    "title": "Luna",
+    "wins": 130,
+    "state": {
+      "st": 2,
+      "b": 5
+    },
+    "index": 14,
+    "group": 3,
+    "art": "assets/studio/breed-luna.webp",
+    "link": "mili.html#breed-luna",
+    "note": "İnekler"
+  },
+  {
+    "file": "03-Gorunumler/clover.usdz",
+    "title": "Yonca",
+    "wins": 170,
+    "state": {
+      "st": 2,
+      "b": 6
+    },
+    "index": 15,
+    "group": 3,
+    "art": "assets/studio/breed-clover.webp",
+    "link": "mili.html#breed-clover",
+    "note": "İnekler"
+  },
+  {
+    "file": "03-Gorunumler/maple.usdz",
+    "title": "Akçaağaç",
+    "wins": 210,
+    "state": {
+      "st": 3,
+      "b": 7
+    },
+    "index": 16,
+    "group": 3,
+    "art": "assets/studio/breed-maple.webp",
+    "link": "mili.html#breed-maple",
+    "note": "İnekler"
+  },
+  {
+    "file": "03-Gorunumler/peach.usdz",
+    "title": "Şeftali",
+    "wins": 260,
+    "state": {
+      "st": 3,
+      "b": 8
+    },
+    "index": 17,
+    "group": 3,
+    "art": "assets/studio/breed-peach.webp",
+    "link": "mili.html#breed-peach",
+    "note": "İnekler"
+  },
+  {
+    "file": "03-Gorunumler/snow.usdz",
+    "title": "Kardelen",
+    "wins": 310,
+    "state": {
+      "st": 3,
+      "b": 9
+    },
+    "index": 18,
+    "group": 3,
+    "art": "assets/studio/breed-snow.webp",
+    "link": "mili.html#breed-snow",
+    "note": "İnekler"
+  },
+  {
+    "file": "03-Gorunumler/berry.usdz",
+    "title": "Böğürtlen",
+    "wins": 380,
+    "state": {
+      "st": 4,
+      "b": 10
+    },
+    "index": 19,
+    "group": 3,
+    "art": "assets/studio/breed-berry.webp",
+    "link": "mili.html#breed-berry",
+    "note": "İnekler"
+  },
+  {
+    "file": "03-Gorunumler/sun.usdz",
+    "title": "Güneş",
+    "wins": 470,
+    "state": {
+      "st": 4,
+      "b": 11
+    },
+    "index": 20,
+    "group": 3,
+    "art": "assets/studio/breed-sun.webp",
+    "link": "mili.html#breed-sun",
+    "note": "İnekler"
+  },
+  {
+    "file": "03-Gorunumler/meadow.usdz",
+    "title": "Çimen",
+    "wins": 104,
+    "state": {
+      "st": 2,
+      "b": 12
+    },
+    "index": 21,
+    "group": 3,
+    "art": "assets/studio/breed-meadow.webp",
+    "link": "mili.html#breed-meadow",
+    "note": "İnekler"
+  },
+  {
+    "file": "03-Gorunumler/pepper.usdz",
+    "title": "Biber",
+    "wins": 237,
+    "state": {
+      "st": 3,
+      "b": 13
+    },
+    "index": 22,
+    "group": 3,
+    "art": "assets/studio/breed-pepper.webp",
+    "link": "mili.html#breed-pepper",
+    "note": "İnekler"
+  },
+  {
+    "file": "03-Gorunumler/apricot.usdz",
+    "title": "Kayısı",
+    "wins": 413,
+    "state": {
+      "st": 4,
+      "b": 14
+    },
+    "index": 23,
+    "group": 3,
+    "art": "assets/studio/breed-apricot.webp",
+    "link": "mili.html#breed-apricot",
+    "note": "İnekler"
+  },
+  {
+    "file": "03-Gorunumler/dawn.usdz",
+    "title": "Tan",
+    "wins": 528,
+    "state": {
+      "st": 4,
+      "b": 15
+    },
+    "index": 24,
+    "group": 3,
+    "art": "assets/studio/breed-dawn.webp",
+    "link": "mili.html#breed-dawn",
+    "note": "İnekler"
+  },
+  {
+    "file": "03-Gorunumler/oat.usdz",
+    "title": "Yulaf",
+    "wins": 72,
+    "state": {
+      "st": 2,
+      "b": 16
+    },
+    "index": 25,
+    "group": 3,
+    "art": "assets/studio/breed-oat.webp",
+    "link": "mili.html#breed-oat",
+    "note": "İnekler"
+  },
+  {
+    "file": "03-Gorunumler/brook.usdz",
+    "title": "Dere",
+    "wins": 277,
+    "state": {
+      "st": 3,
+      "b": 17
+    },
+    "index": 26,
+    "group": 3,
+    "art": "assets/studio/breed-brook.webp",
+    "link": "mili.html#breed-brook",
+    "note": "İnekler"
+  },
+  {
+    "file": "03-Gorunumler/forest.usdz",
+    "title": "Kozalak",
+    "wins": 448,
+    "state": {
+      "st": 4,
+      "b": 18
+    },
+    "index": 27,
+    "group": 3,
+    "art": "assets/studio/breed-forest.webp",
+    "link": "mili.html#breed-forest",
+    "note": "İnekler"
+  },
+  {
+    "file": "03-Gorunumler/nova.usdz",
+    "title": "Nova",
+    "wins": 570,
+    "state": {
+      "st": 4,
+      "b": 19
+    },
+    "index": 28,
+    "group": 3,
+    "art": "assets/studio/breed-nova.webp",
+    "link": "mili.html#breed-nova",
+    "note": "İnekler"
+  },
+  {
+    "file": "04-Kombinler/set1.usdz",
+    "title": "Çilek sabahı",
+    "wins": 18,
+    "state": {
+      "st": 0,
+      "b": 0,
+      "items": [
+        "hat1",
+        "neck1",
+        "ear1",
+        "prop1",
+        "dress1",
+        "wrist1",
+        "tail1",
+        "spec1"
+      ],
+      "stand": true
+    },
+    "index": 29,
+    "group": 4,
+    "art": "assets/studio/set1.webp",
+    "link": "mili.html#figure-set1",
+    "note": "Kombinler"
+  },
+  {
+    "file": "04-Kombinler/set2.usdz",
+    "title": "Hasat günü",
+    "wins": 39,
+    "state": {
+      "st": 1,
+      "b": 1,
+      "items": [
+        "hat2",
+        "neck2",
+        "ear2",
+        "prop2",
+        "dress2",
+        "wrist2",
+        "tail2",
+        "spec2"
+      ],
+      "stand": true
+    },
+    "index": 30,
+    "group": 4,
+    "art": "assets/studio/set2.webp",
+    "link": "mili.html#figure-set2",
+    "note": "Kombinler"
+  },
+  {
+    "file": "04-Kombinler/set3.usdz",
+    "title": "Tatlı şef",
+    "wins": 72,
+    "state": {
+      "st": 2,
+      "b": 2,
+      "items": [
+        "hat3",
+        "neck3",
+        "ear3",
+        "prop3",
+        "dress3",
+        "wrist3",
+        "tail3",
+        "spec3"
+      ],
+      "stand": true
+    },
+    "index": 31,
+    "group": 4,
+    "art": "assets/studio/set3.webp",
+    "link": "mili.html#figure-set3",
+    "note": "Kombinler"
+  },
+  {
+    "file": "04-Kombinler/set4.usdz",
+    "title": "Süt bayramı",
+    "wins": 120,
+    "state": {
+      "st": 2,
+      "b": 3,
+      "items": [
+        "hat4",
+        "neck4",
+        "ear4",
+        "prop4",
+        "dress4",
+        "wrist4",
+        "tail4",
+        "spec4"
+      ],
+      "stand": true
+    },
+    "index": 32,
+    "group": 4,
+    "art": "assets/studio/set4.webp",
+    "link": "mili.html#figure-set4",
+    "note": "Kombinler"
+  },
+  {
+    "file": "04-Kombinler/set5.usdz",
+    "title": "Bal şöleni",
+    "wins": 248,
+    "state": {
+      "st": 3,
+      "b": 4,
+      "items": [
+        "hat5",
+        "neck5",
+        "ear8",
+        "prop5",
+        "dress5",
+        "wrist5",
+        "tail5",
+        "spec5"
+      ],
+      "stand": true
+    },
+    "index": 33,
+    "group": 4,
+    "art": "assets/studio/set5.webp",
+    "link": "mili.html#figure-set5",
+    "note": "Kombinler"
+  },
+  {
+    "file": "04-Kombinler/set6.usdz",
+    "title": "Dalgalar",
+    "wins": 572,
+    "state": {
+      "st": 4,
+      "b": 6,
+      "items": [
+        "hat7",
+        "neck6",
+        "ear10",
+        "prop15",
+        "dress6",
+        "wrist6",
+        "tail6",
+        "spec6"
+      ],
+      "stand": true
+    },
+    "index": 34,
+    "group": 4,
+    "art": "assets/studio/set6.webp",
+    "link": "mili.html#figure-set6",
+    "note": "Kombinler"
+  },
+  {
+    "file": "04-Kombinler/set7.usdz",
+    "title": "Kır gezisi",
+    "wins": 260,
+    "state": {
+      "st": 3,
+      "b": 8,
+      "items": [
+        "hat6",
+        "neck7",
+        "ear7",
+        "prop7",
+        "dress7",
+        "wrist7",
+        "tail7",
+        "spec7"
+      ],
+      "stand": true
+    },
+    "index": 35,
+    "group": 4,
+    "art": "assets/studio/set7.webp",
+    "link": "mili.html#figure-set7",
+    "note": "Kombinler"
+  },
+  {
+    "file": "04-Kombinler/set8.usdz",
+    "title": "Uçuş günü",
+    "wins": 324,
+    "state": {
+      "st": 3,
+      "b": 5,
+      "items": [
+        "hat10",
+        "neck8",
+        "ear6",
+        "prop8",
+        "dress8",
+        "wrist8",
+        "tail8",
+        "spec8"
+      ],
+      "stand": true
+    },
+    "index": 36,
+    "group": 4,
+    "art": "assets/studio/set8.webp",
+    "link": "mili.html#figure-set8",
+    "note": "Kombinler"
+  },
+  {
+    "file": "04-Kombinler/set9.usdz",
+    "title": "Mor vadi",
+    "wins": 380,
+    "state": {
+      "st": 4,
+      "b": 10,
+      "items": [
+        "hat8",
+        "neck9",
+        "ear9",
+        "prop9",
+        "dress9",
+        "wrist9",
+        "tail9",
+        "spec9"
+      ],
+      "stand": true
+    },
+    "index": 37,
+    "group": 4,
+    "art": "assets/studio/set9.webp",
+    "link": "mili.html#figure-set9",
+    "note": "Kombinler"
+  },
+  {
+    "file": "04-Kombinler/set10.usdz",
+    "title": "Yayla",
+    "wins": 460,
+    "state": {
+      "st": 4,
+      "b": 7,
+      "items": [
+        "hat13",
+        "neck10",
+        "ear5",
+        "prop10",
+        "dress10",
+        "wrist10",
+        "tail10",
+        "spec10"
+      ],
+      "stand": true
+    },
+    "index": 38,
+    "group": 4,
+    "art": "assets/studio/set10.webp",
+    "link": "mili.html#figure-set10",
+    "note": "Kombinler"
+  },
+  {
+    "file": "04-Kombinler/set11.usdz",
+    "title": "Kış bahçesi",
+    "wins": 470,
+    "state": {
+      "st": 4,
+      "b": 9,
+      "items": [
+        "hat11",
+        "neck12",
+        "ear13",
+        "prop11",
+        "dress11",
+        "wrist11",
+        "tail11",
+        "spec11"
+      ],
+      "stand": true
+    },
+    "index": 39,
+    "group": 4,
+    "art": "assets/studio/set11.webp",
+    "link": "mili.html#figure-set11",
+    "note": "Kombinler"
+  },
+  {
+    "file": "04-Kombinler/set12.usdz",
+    "title": "Yıldızlı gece",
+    "wins": 415,
+    "state": {
+      "st": 4,
+      "b": 5,
+      "items": [
+        "hat12",
+        "neck11",
+        "ear12",
+        "prop6",
+        "dress12",
+        "wrist12",
+        "tail12",
+        "spec12"
+      ],
+      "stand": true
+    },
+    "index": 40,
+    "group": 4,
+    "art": "assets/studio/set12.webp",
+    "link": "mili.html#figure-set12",
+    "note": "Kombinler"
+  },
+  {
+    "file": "04-Kombinler/set13.usdz",
+    "title": "Aşk mevsimi",
+    "wins": 475,
+    "state": {
+      "st": 4,
+      "b": 8,
+      "items": [
+        "hat9",
+        "neck13",
+        "ear11",
+        "prop13",
+        "dress13",
+        "wrist13",
+        "tail13",
+        "spec13"
+      ],
+      "stand": true
+    },
+    "index": 41,
+    "group": 4,
+    "art": "assets/studio/set13.webp",
+    "link": "mili.html#figure-set13",
+    "note": "Kombinler"
+  },
+  {
+    "file": "04-Kombinler/set14.usdz",
+    "title": "Kakao molası",
+    "wins": 522,
+    "state": {
+      "st": 4,
+      "b": 4,
+      "items": [
+        "hat14",
+        "neck14",
+        "ear14",
+        "prop14",
+        "dress14",
+        "wrist14",
+        "tail14",
+        "spec14"
+      ],
+      "stand": true
+    },
+    "index": 42,
+    "group": 4,
+    "art": "assets/studio/set14.webp",
+    "link": "mili.html#figure-set14",
+    "note": "Kombinler"
+  },
+  {
+    "file": "04-Kombinler/set15.usdz",
+    "title": "İnci tanesi",
+    "wins": 567,
+    "state": {
+      "st": 4,
+      "b": 3,
+      "items": [
+        "hat15",
+        "neck15",
+        "ear15",
+        "prop12",
+        "dress15",
+        "wrist15",
+        "tail15",
+        "spec15"
+      ],
+      "stand": true
+    },
+    "index": 43,
+    "group": 4,
+    "art": "assets/studio/set15.webp",
+    "link": "mili.html#figure-set15",
+    "note": "Kombinler"
+  },
+  {
+    "file": "04-Kombinler/set16.usdz",
+    "title": "Gün ışığı",
+    "wins": 600,
+    "state": {
+      "st": 5,
+      "b": 11,
+      "items": [
+        "hat16",
+        "neck16",
+        "ear16",
+        "prop16",
+        "dress16",
+        "wrist16",
+        "tail16",
+        "spec16"
+      ],
+      "stand": true
+    },
+    "index": 44,
+    "group": 4,
+    "art": "assets/studio/set16.webp",
+    "link": "mili.html#figure-set16",
+    "note": "Kombinler"
+  },
+  {
+    "file": "04-Kombinler/set17.usdz",
+    "title": "Yıldız gözlemcisi",
+    "wins": 168,
+    "state": {
+      "st": 2,
+      "b": 12,
+      "items": [
+        "hat17",
+        "neck17",
+        "ear17",
+        "prop17",
+        "dress17",
+        "wrist17",
+        "tail17",
+        "spec17"
+      ],
+      "stand": true
+    },
+    "index": 45,
+    "group": 4,
+    "art": "assets/studio/set17.webp",
+    "link": "mili.html#figure-set17",
+    "note": "Kombinler"
+  },
+  {
+    "file": "04-Kombinler/set18.usdz",
+    "title": "Bahar şenliği",
+    "wins": 307,
+    "state": {
+      "st": 3,
+      "b": 13,
+      "items": [
+        "hat18",
+        "neck18",
+        "ear18",
+        "prop18",
+        "dress18",
+        "wrist18",
+        "tail18",
+        "spec18"
+      ],
+      "stand": true
+    },
+    "index": 46,
+    "group": 4,
+    "art": "assets/studio/set18.webp",
+    "link": "mili.html#figure-set18",
+    "note": "Kombinler"
+  },
+  {
+    "file": "04-Kombinler/set19.usdz",
+    "title": "Saat kulesi",
+    "wins": 551,
+    "state": {
+      "st": 4,
+      "b": 14,
+      "items": [
+        "hat19",
+        "neck19",
+        "ear19",
+        "prop19",
+        "dress19",
+        "wrist19",
+        "tail19",
+        "spec19"
+      ],
+      "stand": true
+    },
+    "index": 47,
+    "group": 4,
+    "art": "assets/studio/set19.webp",
+    "link": "mili.html#figure-set19",
+    "note": "Kombinler"
+  },
+  {
+    "file": "05-Chapter/chapter-01.usdz",
+    "title": "Çilek Mandırası",
+    "wins": 20,
+    "state": {
+      "chapter": 1
+    },
+    "index": 48,
+    "group": 5,
+    "art": "assets/chapters/1.webp",
+    "link": "chapters.html#1",
+    "note": "Chapter 1 · 5 görev"
+  },
+  {
+    "file": "05-Chapter/chapter-02.usdz",
+    "title": "Nane Serası",
+    "wins": 40,
+    "state": {
+      "chapter": 2
+    },
+    "index": 49,
+    "group": 5,
+    "art": "assets/chapters/2.webp",
+    "link": "chapters.html#2",
+    "note": "Chapter 2 · 5 görev"
+  },
+  {
+    "file": "05-Chapter/chapter-03.usdz",
+    "title": "Vanilya İskelesi",
+    "wins": 60,
+    "state": {
+      "chapter": 3
+    },
+    "index": 50,
+    "group": 5,
+    "art": "assets/chapters/3.webp",
+    "link": "chapters.html#3",
+    "note": "Chapter 3 · 5 görev"
+  },
+  {
+    "file": "05-Chapter/chapter-04.usdz",
+    "title": "Kakao Değirmeni",
+    "wins": 80,
+    "state": {
+      "chapter": 4
+    },
+    "index": 51,
+    "group": 5,
+    "art": "assets/chapters/4.webp",
+    "link": "chapters.html#4",
+    "note": "Chapter 4 · 5 görev"
+  },
+  {
+    "file": "05-Chapter/chapter-05.usdz",
+    "title": "Yaban Mersini Yaylası",
+    "wins": 100,
+    "state": {
+      "chapter": 5
+    },
+    "index": 52,
+    "group": 5,
+    "art": "assets/chapters/5.webp",
+    "link": "chapters.html#5",
+    "note": "Chapter 5 · 5 görev"
+  },
+  {
+    "file": "05-Chapter/chapter-06.usdz",
+    "title": "Süt Bayramı",
+    "wins": 120,
+    "state": {
+      "chapter": 6
+    },
+    "index": 53,
+    "group": 5,
+    "art": "assets/chapters/6.webp",
+    "link": "chapters.html#6",
+    "note": "Chapter 6 · 5 görev"
+  },
+  {
+    "file": "05-Chapter/chapter-07.usdz",
+    "title": "Bal Bahçesi",
+    "wins": 140,
+    "state": {
+      "chapter": 7
+    },
+    "index": 54,
+    "group": 5,
+    "art": "assets/chapters/7.webp",
+    "link": "chapters.html#7",
+    "note": "Chapter 7 · 5 görev"
+  },
+  {
+    "file": "05-Chapter/chapter-08.usdz",
+    "title": "Limon Koyu",
+    "wins": 160,
+    "state": {
+      "chapter": 8
+    },
+    "index": 55,
+    "group": 5,
+    "art": "assets/chapters/8.webp",
+    "link": "chapters.html#8",
+    "note": "Chapter 8 · 5 görev"
+  },
+  {
+    "file": "05-Chapter/chapter-09.usdz",
+    "title": "Kiraz Yokuşu",
+    "wins": 180,
+    "state": {
+      "chapter": 9
+    },
+    "index": 56,
+    "group": 5,
+    "art": "assets/chapters/9.webp",
+    "link": "chapters.html#9",
+    "note": "Chapter 9 · 5 görev"
+  },
+  {
+    "file": "05-Chapter/chapter-10.usdz",
+    "title": "Bulut Gözlemevi",
+    "wins": 200,
+    "state": {
+      "chapter": 10
+    },
+    "index": 57,
+    "group": 5,
+    "art": "assets/chapters/10.webp",
+    "link": "chapters.html#10",
+    "note": "Chapter 10 · 5 görev"
+  },
+  {
+    "file": "05-Chapter/chapter-11.usdz",
+    "title": "Fındık Ormanı",
+    "wins": 220,
+    "state": {
+      "chapter": 11
+    },
+    "index": 58,
+    "group": 5,
+    "art": "assets/chapters/11.webp",
+    "link": "chapters.html#11",
+    "note": "Chapter 11 · 5 görev"
+  },
+  {
+    "file": "05-Chapter/chapter-12.usdz",
+    "title": "Karamel İstasyonu",
+    "wins": 240,
+    "state": {
+      "chapter": 12
+    },
+    "index": 59,
+    "group": 5,
+    "art": "assets/chapters/12.webp",
+    "link": "chapters.html#12",
+    "note": "Chapter 12 · 5 görev"
+  },
+  {
+    "file": "05-Chapter/chapter-13.usdz",
+    "title": "Şeftali Çiftliği",
+    "wins": 260,
+    "state": {
+      "chapter": 13
+    },
+    "index": 60,
+    "group": 5,
+    "art": "assets/chapters/13.webp",
+    "link": "chapters.html#13",
+    "note": "Chapter 13 · 5 görev"
+  },
+  {
+    "file": "05-Chapter/chapter-14.usdz",
+    "title": "Köpük Limanı",
+    "wins": 280,
+    "state": {
+      "chapter": 14
+    },
+    "index": 61,
+    "group": 5,
+    "art": "assets/chapters/14.webp",
+    "link": "chapters.html#14",
+    "note": "Chapter 14 · 5 görev"
+  },
+  {
+    "file": "05-Chapter/chapter-15.usdz",
+    "title": "Papatya Yaylası",
+    "wins": 300,
+    "state": {
+      "chapter": 15
+    },
+    "index": 62,
+    "group": 5,
+    "art": "assets/chapters/15.webp",
+    "link": "chapters.html#15",
+    "note": "Chapter 15 · 5 görev"
+  },
+  {
+    "file": "05-Chapter/chapter-16.usdz",
+    "title": "Çikolata Atölyesi",
+    "wins": 320,
+    "state": {
+      "chapter": 16
+    },
+    "index": 63,
+    "group": 5,
+    "art": "assets/chapters/16.webp",
+    "link": "chapters.html#16",
+    "note": "Chapter 16 · 5 görev"
+  },
+  {
+    "file": "05-Chapter/chapter-17.usdz",
+    "title": "Mercan Adası",
+    "wins": 340,
+    "state": {
+      "chapter": 17
+    },
+    "index": 64,
+    "group": 5,
+    "art": "assets/chapters/17.webp",
+    "link": "chapters.html#17",
+    "note": "Chapter 17 · 5 görev"
+  },
+  {
+    "file": "05-Chapter/chapter-18.usdz",
+    "title": "Lavanta Vadisi",
+    "wins": 360,
+    "state": {
+      "chapter": 18
+    },
+    "index": 65,
+    "group": 5,
+    "art": "assets/chapters/18.webp",
+    "link": "chapters.html#18",
+    "note": "Chapter 18 · 5 görev"
+  },
+  {
+    "file": "05-Chapter/chapter-19.usdz",
+    "title": "Kestane Pazarı",
+    "wins": 380,
+    "state": {
+      "chapter": 19
+    },
+    "index": 66,
+    "group": 5,
+    "art": "assets/chapters/19.webp",
+    "link": "chapters.html#19",
+    "note": "Chapter 19 · 5 görev"
+  },
+  {
+    "file": "05-Chapter/chapter-20.usdz",
+    "title": "Kuzey Işıkları",
+    "wins": 400,
+    "state": {
+      "chapter": 20
+    },
+    "index": 67,
+    "group": 5,
+    "art": "assets/chapters/20.webp",
+    "link": "chapters.html#20",
+    "note": "Chapter 20 · 5 görev"
+  },
+  {
+    "file": "05-Chapter/chapter-21.usdz",
+    "title": "Tarçın Fırını",
+    "wins": 420,
+    "state": {
+      "chapter": 21
+    },
+    "index": 68,
+    "group": 5,
+    "art": "assets/chapters/21.webp",
+    "link": "chapters.html#21",
+    "note": "Chapter 21 · 5 görev"
+  },
+  {
+    "file": "05-Chapter/chapter-22.usdz",
+    "title": "Badem Bahçesi",
+    "wins": 440,
+    "state": {
+      "chapter": 22
+    },
+    "index": 69,
+    "group": 5,
+    "art": "assets/chapters/22.webp",
+    "link": "chapters.html#22",
+    "note": "Chapter 22 · 5 görev"
+  },
+  {
+    "file": "05-Chapter/chapter-23.usdz",
+    "title": "Çiy Gölü",
+    "wins": 460,
+    "state": {
+      "chapter": 23
+    },
+    "index": 70,
+    "group": 5,
+    "art": "assets/chapters/23.webp",
+    "link": "chapters.html#23",
+    "note": "Chapter 23 · 5 görev"
+  },
+  {
+    "file": "05-Chapter/chapter-24.usdz",
+    "title": "Kır Çadırları",
+    "wins": 480,
+    "state": {
+      "chapter": 24
+    },
+    "index": 71,
+    "group": 5,
+    "art": "assets/chapters/24.webp",
+    "link": "chapters.html#24",
+    "note": "Chapter 24 · 5 görev"
+  },
+  {
+    "file": "05-Chapter/chapter-25.usdz",
+    "title": "Elma Tepesi",
+    "wins": 500,
+    "state": {
+      "chapter": 25
+    },
+    "index": 72,
+    "group": 5,
+    "art": "assets/chapters/25.webp",
+    "link": "chapters.html#25",
+    "note": "Chapter 25 · 5 görev"
+  },
+  {
+    "file": "05-Chapter/chapter-26.usdz",
+    "title": "Buz Kristali",
+    "wins": 520,
+    "state": {
+      "chapter": 26
+    },
+    "index": 73,
+    "group": 5,
+    "art": "assets/chapters/26.webp",
+    "link": "chapters.html#26",
+    "note": "Chapter 26 · 5 görev"
+  },
+  {
+    "file": "05-Chapter/chapter-27.usdz",
+    "title": "Kurabiye Köyü",
+    "wins": 540,
+    "state": {
+      "chapter": 27
+    },
+    "index": 74,
+    "group": 5,
+    "art": "assets/chapters/27.webp",
+    "link": "chapters.html#27",
+    "note": "Chapter 27 · 5 görev"
+  },
+  {
+    "file": "05-Chapter/chapter-28.usdz",
+    "title": "Gökkuşağı Parkı",
+    "wins": 560,
+    "state": {
+      "chapter": 28
+    },
+    "index": 75,
+    "group": 5,
+    "art": "assets/chapters/28.webp",
+    "link": "chapters.html#28",
+    "note": "Chapter 28 · 5 görev"
+  },
+  {
+    "file": "05-Chapter/chapter-29.usdz",
+    "title": "Saat Meydanı",
+    "wins": 580,
+    "state": {
+      "chapter": 29
+    },
+    "index": 76,
+    "group": 5,
+    "art": "assets/chapters/29.webp",
+    "link": "chapters.html#29",
+    "note": "Chapter 29 · 5 görev"
+  },
+  {
+    "file": "05-Chapter/chapter-30.usdz",
+    "title": "Güneş Mandırası",
+    "wins": 600,
+    "state": {
+      "chapter": 30
+    },
+    "index": 77,
+    "group": 5,
+    "art": "assets/chapters/30.webp",
+    "link": "chapters.html#30",
+    "note": "Chapter 30 · 5 görev"
+  },
+  {
+    "file": "06-Kaplamalar/original.usdz",
+    "title": "Altın",
+    "wins": 0,
+    "state": {
+      "st": 2,
+      "items": [
+        "neck1"
+      ],
+      "solo": true,
+      "finish": "original"
+    },
+    "index": 78,
+    "group": 6,
+    "art": "assets/studio/finish-original.webp",
+    "link": "mili.html#finish-original",
+    "note": "Kaplamalar"
+  },
+  {
+    "file": "06-Kaplamalar/silver.usdz",
+    "title": "Gümüş",
+    "wins": 48,
+    "state": {
+      "st": 2,
+      "items": [
+        "neck1"
+      ],
+      "solo": true,
+      "finish": "silver"
+    },
+    "index": 79,
+    "group": 6,
+    "art": "assets/studio/finish-silver.webp",
+    "link": "mili.html#finish-silver",
+    "note": "Kaplamalar"
+  },
+  {
+    "file": "06-Kaplamalar/rose.usdz",
+    "title": "Gül altın",
+    "wins": 86,
+    "state": {
+      "st": 2,
+      "items": [
+        "neck1"
+      ],
+      "solo": true,
+      "finish": "rose"
+    },
+    "index": 80,
+    "group": 6,
+    "art": "assets/studio/finish-rose.webp",
+    "link": "mili.html#finish-rose",
+    "note": "Kaplamalar"
+  },
+  {
+    "file": "06-Kaplamalar/copper.usdz",
+    "title": "Bakır",
+    "wins": 194,
+    "state": {
+      "st": 2,
+      "items": [
+        "neck1"
+      ],
+      "solo": true,
+      "finish": "copper"
+    },
+    "index": 81,
+    "group": 6,
+    "art": "assets/studio/finish-copper.webp",
+    "link": "mili.html#finish-copper",
+    "note": "Kaplamalar"
+  },
+  {
+    "file": "06-Kaplamalar/emerald.usdz",
+    "title": "Zümrüt",
+    "wins": 242,
+    "state": {
+      "st": 2,
+      "items": [
+        "neck1"
+      ],
+      "solo": true,
+      "finish": "emerald"
+    },
+    "index": 82,
+    "group": 6,
+    "art": "assets/studio/finish-emerald.webp",
+    "link": "mili.html#finish-emerald",
+    "note": "Kaplamalar"
+  },
+  {
+    "file": "06-Kaplamalar/sea.usdz",
+    "title": "Safir",
+    "wins": 333,
+    "state": {
+      "st": 2,
+      "items": [
+        "neck1"
+      ],
+      "solo": true,
+      "finish": "sea"
+    },
+    "index": 83,
+    "group": 6,
+    "art": "assets/studio/finish-sea.webp",
+    "link": "mili.html#finish-sea",
+    "note": "Kaplamalar"
+  },
+  {
+    "file": "06-Kaplamalar/plum.usdz",
+    "title": "Ametist",
+    "wins": 454,
+    "state": {
+      "st": 2,
+      "items": [
+        "neck1"
+      ],
+      "solo": true,
+      "finish": "plum"
+    },
+    "index": 84,
+    "group": 6,
+    "art": "assets/studio/finish-plum.webp",
+    "link": "mili.html#finish-plum",
+    "note": "Kaplamalar"
+  },
+  {
+    "file": "06-Kaplamalar/night.usdz",
+    "title": "Gece",
+    "wins": 555,
+    "state": {
+      "st": 2,
+      "items": [
+        "neck1"
+      ],
+      "solo": true,
+      "finish": "night"
+    },
+    "index": 85,
+    "group": 6,
+    "art": "assets/studio/finish-night.webp",
+    "link": "mili.html#finish-night",
+    "note": "Kaplamalar"
+  },
+  {
+    "file": "07-Altin/coins600.usdz",
+    "title": "600 altın",
+    "wins": null,
+    "state": {
+      "st": 2,
+      "items": [
+        "coins600"
+      ],
+      "solo": true
+    },
+    "index": 86,
+    "group": 7,
+    "art": "assets/studio/coins600.webp",
+    "link": "mili.html#coins600",
+    "note": "Altın"
+  },
+  {
+    "file": "07-Altin/coins1800.usdz",
+    "title": "1.800 altın",
+    "wins": null,
+    "state": {
+      "st": 2,
+      "items": [
+        "coins1800"
+      ],
+      "solo": true
+    },
+    "index": 87,
+    "group": 7,
+    "art": "assets/studio/coins1800.webp",
+    "link": "mili.html#coins1800",
+    "note": "Altın"
+  },
+  {
+    "file": "08-Parcalar/hat/hat1.usdz",
+    "title": "Çilek beresi",
+    "wins": 5,
+    "state": {
+      "st": 2,
+      "items": [
+        "hat1"
+      ],
+      "solo": true
+    },
+    "index": 88,
+    "group": 8,
+    "art": "assets/studio/hat1.webp",
+    "link": "mili.html#hat1",
+    "note": "Başlık"
+  },
+  {
+    "file": "08-Parcalar/hat/hat2.usdz",
+    "title": "Hasır şapka",
+    "wins": 20,
+    "state": {
+      "st": 2,
+      "items": [
+        "hat2"
+      ],
+      "solo": true
+    },
+    "index": 89,
+    "group": 8,
+    "art": "assets/studio/hat2.webp",
+    "link": "mili.html#hat2",
+    "note": "Başlık"
+  },
+  {
+    "file": "08-Parcalar/hat/hat3.usdz",
+    "title": "Şef şapkası",
+    "wins": 50,
+    "state": {
+      "st": 2,
+      "items": [
+        "hat3"
+      ],
+      "solo": true
+    },
+    "index": 90,
+    "group": 8,
+    "art": "assets/studio/hat3.webp",
+    "link": "mili.html#hat3",
+    "note": "Başlık"
+  },
+  {
+    "file": "08-Parcalar/hat/hat4.usdz",
+    "title": "Süt tacı",
+    "wins": 120,
+    "state": {
+      "st": 2,
+      "items": [
+        "hat4"
+      ],
+      "solo": true
+    },
+    "index": 91,
+    "group": 8,
+    "art": "assets/studio/hat4.webp",
+    "link": "mili.html#hat4",
+    "note": "Başlık"
+  },
+  {
+    "file": "08-Parcalar/hat/hat5.usdz",
+    "title": "Meşe palamudu",
+    "wins": 128,
+    "state": {
+      "st": 2,
+      "items": [
+        "hat5"
+      ],
+      "solo": true
+    },
+    "index": 92,
+    "group": 8,
+    "art": "assets/studio/hat5.webp",
+    "link": "mili.html#hat5",
+    "note": "Başlık"
+  },
+  {
+    "file": "08-Parcalar/hat/hat6.usdz",
+    "title": "Yağmur şapkası",
+    "wins": 161,
+    "state": {
+      "st": 2,
+      "items": [
+        "hat6"
+      ],
+      "solo": true
+    },
+    "index": 93,
+    "group": 8,
+    "art": "assets/studio/hat6.webp",
+    "link": "mili.html#hat6",
+    "note": "Başlık"
+  },
+  {
+    "file": "08-Parcalar/hat/hat7.usdz",
+    "title": "Denizci kasketi",
+    "wins": 202,
+    "state": {
+      "st": 2,
+      "items": [
+        "hat7"
+      ],
+      "solo": true
+    },
+    "index": 94,
+    "group": 8,
+    "art": "assets/studio/hat7.webp",
+    "link": "mili.html#hat7",
+    "note": "Başlık"
+  },
+  {
+    "file": "08-Parcalar/hat/hat8.usdz",
+    "title": "Ahududu kapüşon",
+    "wins": 235,
+    "state": {
+      "st": 2,
+      "items": [
+        "hat8"
+      ],
+      "solo": true
+    },
+    "index": 95,
+    "group": 8,
+    "art": "assets/studio/hat8.webp",
+    "link": "mili.html#hat8",
+    "note": "Başlık"
+  },
+  {
+    "file": "08-Parcalar/hat/hat9.usdz",
+    "title": "Köpük taç",
+    "wins": 276,
+    "state": {
+      "st": 2,
+      "items": [
+        "hat9"
+      ],
+      "solo": true
+    },
+    "index": 96,
+    "group": 8,
+    "art": "assets/studio/hat9.webp",
+    "link": "mili.html#hat9",
+    "note": "Başlık"
+  },
+  {
+    "file": "08-Parcalar/hat/hat10.usdz",
+    "title": "Gökyüzü pilotu",
+    "wins": 324,
+    "state": {
+      "st": 2,
+      "items": [
+        "hat10"
+      ],
+      "solo": true
+    },
+    "index": 97,
+    "group": 8,
+    "art": "assets/studio/hat10.webp",
+    "link": "mili.html#hat10",
+    "note": "Başlık"
+  },
+  {
+    "file": "08-Parcalar/hat/hat11.usdz",
+    "title": "Kışlık bere",
+    "wins": 370,
+    "state": {
+      "st": 2,
+      "items": [
+        "hat11"
+      ],
+      "solo": true
+    },
+    "index": 98,
+    "group": 8,
+    "art": "assets/studio/hat11.webp",
+    "link": "mili.html#hat11",
+    "note": "Başlık"
+  },
+  {
+    "file": "08-Parcalar/hat/hat12.usdz",
+    "title": "Lavanta büyücüsü",
+    "wins": 401,
+    "state": {
+      "st": 2,
+      "items": [
+        "hat12"
+      ],
+      "solo": true
+    },
+    "index": 99,
+    "group": 8,
+    "art": "assets/studio/hat12.webp",
+    "link": "mili.html#hat12",
+    "note": "Başlık"
+  },
+  {
+    "file": "08-Parcalar/hat/hat13.usdz",
+    "title": "Kır kovboyu",
+    "wins": 460,
+    "state": {
+      "st": 2,
+      "items": [
+        "hat13"
+      ],
+      "solo": true
+    },
+    "index": 100,
+    "group": 8,
+    "art": "assets/studio/hat13.webp",
+    "link": "mili.html#hat13",
+    "note": "Başlık"
+  },
+  {
+    "file": "08-Parcalar/hat/hat14.usdz",
+    "title": "Sirk silindiri",
+    "wins": 503,
+    "state": {
+      "st": 2,
+      "items": [
+        "hat14"
+      ],
+      "solo": true
+    },
+    "index": 101,
+    "group": 8,
+    "art": "assets/studio/hat14.webp",
+    "link": "mili.html#hat14",
+    "note": "Başlık"
+  },
+  {
+    "file": "08-Parcalar/hat/hat15.usdz",
+    "title": "Vadi çelengi",
+    "wins": 557,
+    "state": {
+      "st": 2,
+      "items": [
+        "hat15"
+      ],
+      "solo": true
+    },
+    "index": 102,
+    "group": 8,
+    "art": "assets/studio/hat15.webp",
+    "link": "mili.html#hat15",
+    "note": "Başlık"
+  },
+  {
+    "file": "08-Parcalar/hat/hat16.usdz",
+    "title": "Güneş tacı",
+    "wins": 600,
+    "state": {
+      "st": 2,
+      "items": [
+        "hat16"
+      ],
+      "solo": true
+    },
+    "index": 103,
+    "group": 8,
+    "art": "assets/studio/hat16.webp",
+    "link": "mili.html#hat16",
+    "note": "Başlık"
+  },
+  {
+    "file": "08-Parcalar/hat/hat17.usdz",
+    "title": "Yörünge beresi",
+    "wins": 149,
+    "state": {
+      "st": 2,
+      "items": [
+        "hat17"
+      ],
+      "solo": true
+    },
+    "index": 104,
+    "group": 8,
+    "art": "assets/studio/hat17.webp",
+    "link": "mili.html#hat17",
+    "note": "Başlık"
+  },
+  {
+    "file": "08-Parcalar/hat/hat18.usdz",
+    "title": "Kiraz baharı",
+    "wins": 286,
+    "state": {
+      "st": 2,
+      "items": [
+        "hat18"
+      ],
+      "solo": true
+    },
+    "index": 105,
+    "group": 8,
+    "art": "assets/studio/hat18.webp",
+    "link": "mili.html#hat18",
+    "note": "Başlık"
+  },
+  {
+    "file": "08-Parcalar/hat/hat19.usdz",
+    "title": "Usta saatçi",
+    "wins": 539,
+    "state": {
+      "st": 2,
+      "items": [
+        "hat19"
+      ],
+      "solo": true
+    },
+    "index": 106,
+    "group": 8,
+    "art": "assets/studio/hat19.webp",
+    "link": "mili.html#hat19",
+    "note": "Başlık"
+  },
+  {
+    "file": "08-Parcalar/neck/neck1.usdz",
+    "title": "Çıngırak",
+    "wins": 0,
+    "state": {
+      "st": 2,
+      "items": [
+        "neck1"
+      ],
+      "solo": true
+    },
+    "index": 107,
+    "group": 8,
+    "art": "assets/studio/neck1.webp",
+    "link": "mili.html#neck1",
+    "note": "Boyunluk"
+  },
+  {
+    "file": "08-Parcalar/neck/neck2.usdz",
+    "title": "Nane papyonu",
+    "wins": 10,
+    "state": {
+      "st": 2,
+      "items": [
+        "neck2"
+      ],
+      "solo": true
+    },
+    "index": 108,
+    "group": 8,
+    "art": "assets/studio/neck2.webp",
+    "link": "mili.html#neck2",
+    "note": "Boyunluk"
+  },
+  {
+    "file": "08-Parcalar/neck/neck3.usdz",
+    "title": "Puantiyeli fular",
+    "wins": 40,
+    "state": {
+      "st": 2,
+      "items": [
+        "neck3"
+      ],
+      "solo": true
+    },
+    "index": 109,
+    "group": 8,
+    "art": "assets/studio/neck3.webp",
+    "link": "mili.html#neck3",
+    "note": "Boyunluk"
+  },
+  {
+    "file": "08-Parcalar/neck/neck4.usdz",
+    "title": "Kalpli papyon",
+    "wins": 90,
+    "state": {
+      "st": 2,
+      "items": [
+        "neck4"
+      ],
+      "solo": true
+    },
+    "index": 110,
+    "group": 8,
+    "art": "assets/studio/neck4.webp",
+    "link": "mili.html#neck4",
+    "note": "Boyunluk"
+  },
+  {
+    "file": "08-Parcalar/neck/neck5.usdz",
+    "title": "İncili madalyon",
+    "wins": 135,
+    "state": {
+      "st": 2,
+      "items": [
+        "neck5"
+      ],
+      "solo": true
+    },
+    "index": 111,
+    "group": 8,
+    "art": "assets/studio/neck5.webp",
+    "link": "mili.html#neck5",
+    "note": "Boyunluk"
+  },
+  {
+    "file": "08-Parcalar/neck/neck6.usdz",
+    "title": "Deniz düğümü",
+    "wins": 167,
+    "state": {
+      "st": 2,
+      "items": [
+        "neck6"
+      ],
+      "solo": true
+    },
+    "index": 112,
+    "group": 8,
+    "art": "assets/studio/neck6.webp",
+    "link": "mili.html#neck6",
+    "note": "Boyunluk"
+  },
+  {
+    "file": "08-Parcalar/neck/neck7.usdz",
+    "title": "Kristal yıldız",
+    "wins": 207,
+    "state": {
+      "st": 2,
+      "items": [
+        "neck7"
+      ],
+      "solo": true
+    },
+    "index": 113,
+    "group": 8,
+    "art": "assets/studio/neck7.webp",
+    "link": "mili.html#neck7",
+    "note": "Boyunluk"
+  },
+  {
+    "file": "08-Parcalar/neck/neck8.usdz",
+    "title": "Kurdele kravat",
+    "wins": 240,
+    "state": {
+      "st": 2,
+      "items": [
+        "neck8"
+      ],
+      "solo": true
+    },
+    "index": 114,
+    "group": 8,
+    "art": "assets/studio/neck8.webp",
+    "link": "mili.html#neck8",
+    "note": "Boyunluk"
+  },
+  {
+    "file": "08-Parcalar/neck/neck9.usdz",
+    "title": "Atkı",
+    "wins": 281,
+    "state": {
+      "st": 2,
+      "items": [
+        "neck9"
+      ],
+      "solo": true
+    },
+    "index": 115,
+    "group": 8,
+    "art": "assets/studio/neck9.webp",
+    "link": "mili.html#neck9",
+    "note": "Boyunluk"
+  },
+  {
+    "file": "08-Parcalar/neck/neck10.usdz",
+    "title": "Papatyalı yaka",
+    "wins": 329,
+    "state": {
+      "st": 2,
+      "items": [
+        "neck10"
+      ],
+      "solo": true
+    },
+    "index": 116,
+    "group": 8,
+    "art": "assets/studio/neck10.webp",
+    "link": "mili.html#neck10",
+    "note": "Boyunluk"
+  },
+  {
+    "file": "08-Parcalar/neck/neck11.usdz",
+    "title": "İzci fuları",
+    "wins": 375,
+    "state": {
+      "st": 2,
+      "items": [
+        "neck11"
+      ],
+      "solo": true
+    },
+    "index": 117,
+    "group": 8,
+    "art": "assets/studio/neck11.webp",
+    "link": "mili.html#neck11",
+    "note": "Boyunluk"
+  },
+  {
+    "file": "08-Parcalar/neck/neck12.usdz",
+    "title": "Buz kolyesi",
+    "wins": 409,
+    "state": {
+      "st": 2,
+      "items": [
+        "neck12"
+      ],
+      "solo": true
+    },
+    "index": 118,
+    "group": 8,
+    "art": "assets/studio/neck12.webp",
+    "link": "mili.html#neck12",
+    "note": "Boyunluk"
+  },
+  {
+    "file": "08-Parcalar/neck/neck13.usdz",
+    "title": "Çift sıra inci",
+    "wins": 465,
+    "state": {
+      "st": 2,
+      "items": [
+        "neck13"
+      ],
+      "solo": true
+    },
+    "index": 119,
+    "group": 8,
+    "art": "assets/studio/neck13.webp",
+    "link": "mili.html#neck13",
+    "note": "Boyunluk"
+  },
+  {
+    "file": "08-Parcalar/neck/neck14.usdz",
+    "title": "Zümrüt broş",
+    "wins": 510,
+    "state": {
+      "st": 2,
+      "items": [
+        "neck14"
+      ],
+      "solo": true
+    },
+    "index": 120,
+    "group": 8,
+    "art": "assets/studio/neck14.webp",
+    "link": "mili.html#neck14",
+    "note": "Boyunluk"
+  },
+  {
+    "file": "08-Parcalar/neck/neck15.usdz",
+    "title": "Pusula",
+    "wins": 562,
+    "state": {
+      "st": 2,
+      "items": [
+        "neck15"
+      ],
+      "solo": true
+    },
+    "index": 121,
+    "group": 8,
+    "art": "assets/studio/neck15.webp",
+    "link": "mili.html#neck15",
+    "note": "Boyunluk"
+  },
+  {
+    "file": "08-Parcalar/neck/neck16.usdz",
+    "title": "Gün doğumu",
+    "wins": 596,
+    "state": {
+      "st": 2,
+      "items": [
+        "neck16"
+      ],
+      "solo": true
+    },
+    "index": 122,
+    "group": 8,
+    "art": "assets/studio/neck16.webp",
+    "link": "mili.html#neck16",
+    "note": "Boyunluk"
+  },
+  {
+    "file": "08-Parcalar/neck/neck17.usdz",
+    "title": "Satürn kolye",
+    "wins": 152,
+    "state": {
+      "st": 2,
+      "items": [
+        "neck17"
+      ],
+      "solo": true
+    },
+    "index": 123,
+    "group": 8,
+    "art": "assets/studio/neck17.webp",
+    "link": "mili.html#neck17",
+    "note": "Boyunluk"
+  },
+  {
+    "file": "08-Parcalar/neck/neck18.usdz",
+    "title": "Sakura gerdanlığı",
+    "wins": 289,
+    "state": {
+      "st": 2,
+      "items": [
+        "neck18"
+      ],
+      "solo": true
+    },
+    "index": 124,
+    "group": 8,
+    "art": "assets/studio/neck18.webp",
+    "link": "mili.html#neck18",
+    "note": "Boyunluk"
+  },
+  {
+    "file": "08-Parcalar/neck/neck19.usdz",
+    "title": "Cep saati",
+    "wins": 541,
+    "state": {
+      "st": 2,
+      "items": [
+        "neck19"
+      ],
+      "solo": true
+    },
+    "index": 125,
+    "group": 8,
+    "art": "assets/studio/neck19.webp",
+    "link": "mili.html#neck19",
+    "note": "Boyunluk"
+  },
+  {
+    "file": "08-Parcalar/ear/ear1.usdz",
+    "title": "Papatya",
+    "wins": 1,
+    "state": {
+      "st": 2,
+      "items": [
+        "ear1"
+      ],
+      "solo": true
+    },
+    "index": 126,
+    "group": 8,
+    "art": "assets/studio/ear1.webp",
+    "link": "mili.html#ear1",
+    "note": "Kulak süsü"
+  },
+  {
+    "file": "08-Parcalar/ear/ear2.usdz",
+    "title": "Çilek tokası",
+    "wins": 15,
+    "state": {
+      "st": 2,
+      "items": [
+        "ear2"
+      ],
+      "solo": true
+    },
+    "index": 127,
+    "group": 8,
+    "art": "assets/studio/ear2.webp",
+    "link": "mili.html#ear2",
+    "note": "Kulak süsü"
+  },
+  {
+    "file": "08-Parcalar/ear/ear3.usdz",
+    "title": "Kelebek",
+    "wins": 30,
+    "state": {
+      "st": 2,
+      "items": [
+        "ear3"
+      ],
+      "solo": true
+    },
+    "index": 128,
+    "group": 8,
+    "art": "assets/studio/ear3.webp",
+    "link": "mili.html#ear3",
+    "note": "Kulak süsü"
+  },
+  {
+    "file": "08-Parcalar/ear/ear4.usdz",
+    "title": "Yıldız broş",
+    "wins": 75,
+    "state": {
+      "st": 2,
+      "items": [
+        "ear4"
+      ],
+      "solo": true
+    },
+    "index": 129,
+    "group": 8,
+    "art": "assets/studio/ear4.webp",
+    "link": "mili.html#ear4",
+    "note": "Kulak süsü"
+  },
+  {
+    "file": "08-Parcalar/ear/ear5.usdz",
+    "title": "Kiraz çifti",
+    "wins": 140,
+    "state": {
+      "st": 2,
+      "items": [
+        "ear5"
+      ],
+      "solo": true
+    },
+    "index": 130,
+    "group": 8,
+    "art": "assets/studio/ear5.webp",
+    "link": "mili.html#ear5",
+    "note": "Kulak süsü"
+  },
+  {
+    "file": "08-Parcalar/ear/ear6.usdz",
+    "title": "İnci damla",
+    "wins": 172,
+    "state": {
+      "st": 2,
+      "items": [
+        "ear6"
+      ],
+      "solo": true
+    },
+    "index": 131,
+    "group": 8,
+    "art": "assets/studio/ear6.webp",
+    "link": "mili.html#ear6",
+    "note": "Kulak süsü"
+  },
+  {
+    "file": "08-Parcalar/ear/ear7.usdz",
+    "title": "Yonca",
+    "wins": 212,
+    "state": {
+      "st": 2,
+      "items": [
+        "ear7"
+      ],
+      "solo": true
+    },
+    "index": 132,
+    "group": 8,
+    "art": "assets/studio/ear7.webp",
+    "link": "mili.html#ear7",
+    "note": "Kulak süsü"
+  },
+  {
+    "file": "08-Parcalar/ear/ear8.usdz",
+    "title": "Bal arısı",
+    "wins": 248,
+    "state": {
+      "st": 2,
+      "items": [
+        "ear8"
+      ],
+      "solo": true
+    },
+    "index": 133,
+    "group": 8,
+    "art": "assets/studio/ear8.webp",
+    "link": "mili.html#ear8",
+    "note": "Kulak süsü"
+  },
+  {
+    "file": "08-Parcalar/ear/ear9.usdz",
+    "title": "Zambak",
+    "wins": 285,
+    "state": {
+      "st": 2,
+      "items": [
+        "ear9"
+      ],
+      "solo": true
+    },
+    "index": 134,
+    "group": 8,
+    "art": "assets/studio/ear9.webp",
+    "link": "mili.html#ear9",
+    "note": "Kulak süsü"
+  },
+  {
+    "file": "08-Parcalar/ear/ear10.usdz",
+    "title": "Deniz yıldızı",
+    "wins": 334,
+    "state": {
+      "st": 2,
+      "items": [
+        "ear10"
+      ],
+      "solo": true
+    },
+    "index": 135,
+    "group": 8,
+    "art": "assets/studio/ear10.webp",
+    "link": "mili.html#ear10",
+    "note": "Kulak süsü"
+  },
+  {
+    "file": "08-Parcalar/ear/ear11.usdz",
+    "title": "Kırmızı gül",
+    "wins": 380,
+    "state": {
+      "st": 2,
+      "items": [
+        "ear11"
+      ],
+      "solo": true
+    },
+    "index": 136,
+    "group": 8,
+    "art": "assets/studio/ear11.webp",
+    "link": "mili.html#ear11",
+    "note": "Kulak süsü"
+  },
+  {
+    "file": "08-Parcalar/ear/ear12.usdz",
+    "title": "Ay küpe",
+    "wins": 415,
+    "state": {
+      "st": 2,
+      "items": [
+        "ear12"
+      ],
+      "solo": true
+    },
+    "index": 137,
+    "group": 8,
+    "art": "assets/studio/ear12.webp",
+    "link": "mili.html#ear12",
+    "note": "Kulak süsü"
+  },
+  {
+    "file": "08-Parcalar/ear/ear13.usdz",
+    "title": "Kar tanesi",
+    "wins": 470,
+    "state": {
+      "st": 2,
+      "items": [
+        "ear13"
+      ],
+      "solo": true
+    },
+    "index": 138,
+    "group": 8,
+    "art": "assets/studio/ear13.webp",
+    "link": "mili.html#ear13",
+    "note": "Kulak süsü"
+  },
+  {
+    "file": "08-Parcalar/ear/ear14.usdz",
+    "title": "Mor fiyonk",
+    "wins": 516,
+    "state": {
+      "st": 2,
+      "items": [
+        "ear14"
+      ],
+      "solo": true
+    },
+    "index": 139,
+    "group": 8,
+    "art": "assets/studio/ear14.webp",
+    "link": "mili.html#ear14",
+    "note": "Kulak süsü"
+  },
+  {
+    "file": "08-Parcalar/ear/ear15.usdz",
+    "title": "Safir küpe",
+    "wins": 567,
+    "state": {
+      "st": 2,
+      "items": [
+        "ear15"
+      ],
+      "solo": true
+    },
+    "index": 140,
+    "group": 8,
+    "art": "assets/studio/ear15.webp",
+    "link": "mili.html#ear15",
+    "note": "Kulak süsü"
+  },
+  {
+    "file": "08-Parcalar/ear/ear16.usdz",
+    "title": "Işık perisi",
+    "wins": 597,
+    "state": {
+      "st": 2,
+      "items": [
+        "ear16"
+      ],
+      "solo": true
+    },
+    "index": 141,
+    "group": 8,
+    "art": "assets/studio/ear16.webp",
+    "link": "mili.html#ear16",
+    "note": "Kulak süsü"
+  },
+  {
+    "file": "08-Parcalar/ear/ear17.usdz",
+    "title": "Halkalı gezegen",
+    "wins": 154,
+    "state": {
+      "st": 2,
+      "items": [
+        "ear17"
+      ],
+      "solo": true
+    },
+    "index": 142,
+    "group": 8,
+    "art": "assets/studio/ear17.webp",
+    "link": "mili.html#ear17",
+    "note": "Kulak süsü"
+  },
+  {
+    "file": "08-Parcalar/ear/ear18.usdz",
+    "title": "Bahar çiçeği",
+    "wins": 293,
+    "state": {
+      "st": 2,
+      "items": [
+        "ear18"
+      ],
+      "solo": true
+    },
+    "index": 143,
+    "group": 8,
+    "art": "assets/studio/ear18.webp",
+    "link": "mili.html#ear18",
+    "note": "Kulak süsü"
+  },
+  {
+    "file": "08-Parcalar/ear/ear19.usdz",
+    "title": "Bakır çark",
+    "wins": 543,
+    "state": {
+      "st": 2,
+      "items": [
+        "ear19"
+      ],
+      "solo": true
+    },
+    "index": 144,
+    "group": 8,
+    "art": "assets/studio/ear19.webp",
+    "link": "mili.html#ear19",
+    "note": "Kulak süsü"
+  },
+  {
+    "file": "08-Parcalar/prop/prop1.usdz",
+    "title": "Çilekli süt",
+    "wins": 3,
+    "state": {
+      "st": 2,
+      "items": [
+        "prop1"
+      ],
+      "solo": true
+    },
+    "index": 145,
+    "group": 8,
+    "art": "assets/studio/prop1.webp",
+    "link": "mili.html#prop1",
+    "note": "Yan eşya"
+  },
+  {
+    "file": "08-Parcalar/prop/prop2.usdz",
+    "title": "Sulama kabı",
+    "wins": 25,
+    "state": {
+      "st": 2,
+      "items": [
+        "prop2"
+      ],
+      "solo": true
+    },
+    "index": 146,
+    "group": 8,
+    "art": "assets/studio/prop2.webp",
+    "link": "mili.html#prop2",
+    "note": "Yan eşya"
+  },
+  {
+    "file": "08-Parcalar/prop/prop3.usdz",
+    "title": "Piknik sepeti",
+    "wins": 60,
+    "state": {
+      "st": 2,
+      "items": [
+        "prop3"
+      ],
+      "solo": true
+    },
+    "index": 147,
+    "group": 8,
+    "art": "assets/studio/prop3.webp",
+    "link": "mili.html#prop3",
+    "note": "Yan eşya"
+  },
+  {
+    "file": "08-Parcalar/prop/prop4.usdz",
+    "title": "Kutlama pastası",
+    "wins": 105,
+    "state": {
+      "st": 2,
+      "items": [
+        "prop4"
+      ],
+      "solo": true
+    },
+    "index": 148,
+    "group": 8,
+    "art": "assets/studio/prop4.webp",
+    "link": "mili.html#prop4",
+    "note": "Yan eşya"
+  },
+  {
+    "file": "08-Parcalar/prop/prop5.usdz",
+    "title": "Çiçek saksısı",
+    "wins": 146,
+    "state": {
+      "st": 2,
+      "items": [
+        "prop5"
+      ],
+      "solo": true
+    },
+    "index": 149,
+    "group": 8,
+    "art": "assets/studio/prop5.webp",
+    "link": "mili.html#prop5",
+    "note": "Yan eşya"
+  },
+  {
+    "file": "08-Parcalar/prop/prop6.usdz",
+    "title": "Fener",
+    "wins": 177,
+    "state": {
+      "st": 2,
+      "items": [
+        "prop6"
+      ],
+      "solo": true
+    },
+    "index": 150,
+    "group": 8,
+    "art": "assets/studio/prop6.webp",
+    "link": "mili.html#prop6",
+    "note": "Yan eşya"
+  },
+  {
+    "file": "08-Parcalar/prop/prop7.usdz",
+    "title": "Dondurma",
+    "wins": 216,
+    "state": {
+      "st": 2,
+      "items": [
+        "prop7"
+      ],
+      "solo": true
+    },
+    "index": 151,
+    "group": 8,
+    "art": "assets/studio/prop7.webp",
+    "link": "mili.html#prop7",
+    "note": "Yan eşya"
+  },
+  {
+    "file": "08-Parcalar/prop/prop8.usdz",
+    "title": "Kamera",
+    "wins": 252,
+    "state": {
+      "st": 2,
+      "items": [
+        "prop8"
+      ],
+      "solo": true
+    },
+    "index": 152,
+    "group": 8,
+    "art": "assets/studio/prop8.webp",
+    "link": "mili.html#prop8",
+    "note": "Yan eşya"
+  },
+  {
+    "file": "08-Parcalar/prop/prop9.usdz",
+    "title": "Deniz topu",
+    "wins": 291,
+    "state": {
+      "st": 2,
+      "items": [
+        "prop9"
+      ],
+      "solo": true
+    },
+    "index": 153,
+    "group": 8,
+    "art": "assets/studio/prop9.webp",
+    "link": "mili.html#prop9",
+    "note": "Yan eşya"
+  },
+  {
+    "file": "08-Parcalar/prop/prop10.usdz",
+    "title": "Mantar ev",
+    "wins": 340,
+    "state": {
+      "st": 2,
+      "items": [
+        "prop10"
+      ],
+      "solo": true
+    },
+    "index": 154,
+    "group": 8,
+    "art": "assets/studio/prop10.webp",
+    "link": "mili.html#prop10",
+    "note": "Yan eşya"
+  },
+  {
+    "file": "08-Parcalar/prop/prop11.usdz",
+    "title": "Kardan adam",
+    "wins": 385,
+    "state": {
+      "st": 2,
+      "items": [
+        "prop11"
+      ],
+      "solo": true
+    },
+    "index": 155,
+    "group": 8,
+    "art": "assets/studio/prop11.webp",
+    "link": "mili.html#prop11",
+    "note": "Yan eşya"
+  },
+  {
+    "file": "08-Parcalar/prop/prop12.usdz",
+    "title": "Hediye kutusu",
+    "wins": 420,
+    "state": {
+      "st": 2,
+      "items": [
+        "prop12"
+      ],
+      "solo": true
+    },
+    "index": 156,
+    "group": 8,
+    "art": "assets/studio/prop12.webp",
+    "link": "mili.html#prop12",
+    "note": "Yan eşya"
+  },
+  {
+    "file": "08-Parcalar/prop/prop13.usdz",
+    "title": "Kalp balonu",
+    "wins": 475,
+    "state": {
+      "st": 2,
+      "items": [
+        "prop13"
+      ],
+      "solo": true
+    },
+    "index": 157,
+    "group": 8,
+    "art": "assets/studio/prop13.webp",
+    "link": "mili.html#prop13",
+    "note": "Yan eşya"
+  },
+  {
+    "file": "08-Parcalar/prop/prop14.usdz",
+    "title": "Kakao kupası",
+    "wins": 522,
+    "state": {
+      "st": 2,
+      "items": [
+        "prop14"
+      ],
+      "solo": true
+    },
+    "index": 158,
+    "group": 8,
+    "art": "assets/studio/prop14.webp",
+    "link": "mili.html#prop14",
+    "note": "Yan eşya"
+  },
+  {
+    "file": "08-Parcalar/prop/prop15.usdz",
+    "title": "Küçük yelkenli",
+    "wins": 572,
+    "state": {
+      "st": 2,
+      "items": [
+        "prop15"
+      ],
+      "solo": true
+    },
+    "index": 159,
+    "group": 8,
+    "art": "assets/studio/prop15.webp",
+    "link": "mili.html#prop15",
+    "note": "Yan eşya"
+  },
+  {
+    "file": "08-Parcalar/prop/prop16.usdz",
+    "title": "Altın kupa",
+    "wins": 598,
+    "state": {
+      "st": 2,
+      "items": [
+        "prop16"
+      ],
+      "solo": true
+    },
+    "index": 160,
+    "group": 8,
+    "art": "assets/studio/prop16.webp",
+    "link": "mili.html#prop16",
+    "note": "Yan eşya"
+  },
+  {
+    "file": "08-Parcalar/prop/prop17.usdz",
+    "title": "Gözlem roketi",
+    "wins": 157,
+    "state": {
+      "st": 2,
+      "items": [
+        "prop17"
+      ],
+      "solo": true
+    },
+    "index": 161,
+    "group": 8,
+    "art": "assets/studio/prop17.webp",
+    "link": "mili.html#prop17",
+    "note": "Yan eşya"
+  },
+  {
+    "file": "08-Parcalar/prop/prop18.usdz",
+    "title": "Çiçekli fincan",
+    "wins": 295,
+    "state": {
+      "st": 2,
+      "items": [
+        "prop18"
+      ],
+      "solo": true
+    },
+    "index": 162,
+    "group": 8,
+    "art": "assets/studio/prop18.webp",
+    "link": "mili.html#prop18",
+    "note": "Yan eşya"
+  },
+  {
+    "file": "08-Parcalar/prop/prop19.usdz",
+    "title": "Masa saati",
+    "wins": 545,
+    "state": {
+      "st": 2,
+      "items": [
+        "prop19"
+      ],
+      "solo": true
+    },
+    "index": 163,
+    "group": 8,
+    "art": "assets/studio/prop19.webp",
+    "link": "mili.html#prop19",
+    "note": "Yan eşya"
+  },
+  {
+    "file": "08-Parcalar/dress/dress1.usdz",
+    "title": "Çiftçi salopeti",
+    "wins": 6,
+    "state": {
+      "st": 2,
+      "items": [
+        "dress1"
+      ],
+      "solo": true
+    },
+    "index": 164,
+    "group": 8,
+    "art": "assets/studio/dress1.webp",
+    "link": "mili.html#dress1",
+    "note": "Kıyafet"
+  },
+  {
+    "file": "08-Parcalar/dress/dress2.usdz",
+    "title": "Yağmurluk",
+    "wins": 22,
+    "state": {
+      "st": 2,
+      "items": [
+        "dress2"
+      ],
+      "solo": true
+    },
+    "index": 165,
+    "group": 8,
+    "art": "assets/studio/dress2.webp",
+    "link": "mili.html#dress2",
+    "note": "Kıyafet"
+  },
+  {
+    "file": "08-Parcalar/dress/dress3.usdz",
+    "title": "Sütçü önlüğü",
+    "wins": 45,
+    "state": {
+      "st": 2,
+      "items": [
+        "dress3"
+      ],
+      "solo": true
+    },
+    "index": 166,
+    "group": 8,
+    "art": "assets/studio/dress3.webp",
+    "link": "mili.html#dress3",
+    "note": "Kıyafet"
+  },
+  {
+    "file": "08-Parcalar/dress/dress4.usdz",
+    "title": "Pötikare elbise",
+    "wins": 80,
+    "state": {
+      "st": 2,
+      "items": [
+        "dress4"
+      ],
+      "solo": true
+    },
+    "index": 167,
+    "group": 8,
+    "art": "assets/studio/dress4.webp",
+    "link": "mili.html#dress4",
+    "note": "Kıyafet"
+  },
+  {
+    "file": "08-Parcalar/dress/dress5.usdz",
+    "title": "Arıcı tulumu",
+    "wins": 122,
+    "state": {
+      "st": 2,
+      "items": [
+        "dress5"
+      ],
+      "solo": true
+    },
+    "index": 168,
+    "group": 8,
+    "art": "assets/studio/dress5.webp",
+    "link": "mili.html#dress5",
+    "note": "Kıyafet"
+  },
+  {
+    "file": "08-Parcalar/dress/dress6.usdz",
+    "title": "Denizci bluz",
+    "wins": 150,
+    "state": {
+      "st": 2,
+      "items": [
+        "dress6"
+      ],
+      "solo": true
+    },
+    "index": 169,
+    "group": 8,
+    "art": "assets/studio/dress6.webp",
+    "link": "mili.html#dress6",
+    "note": "Kıyafet"
+  },
+  {
+    "file": "08-Parcalar/dress/dress7.usdz",
+    "title": "Nar çiçeği hırka",
+    "wins": 183,
+    "state": {
+      "st": 2,
+      "items": [
+        "dress7"
+      ],
+      "solo": true
+    },
+    "index": 170,
+    "group": 8,
+    "art": "assets/studio/dress7.webp",
+    "link": "mili.html#dress7",
+    "note": "Kıyafet"
+  },
+  {
+    "file": "08-Parcalar/dress/dress8.usdz",
+    "title": "Spor forması",
+    "wins": 222,
+    "state": {
+      "st": 2,
+      "items": [
+        "dress8"
+      ],
+      "solo": true
+    },
+    "index": 171,
+    "group": 8,
+    "art": "assets/studio/dress8.webp",
+    "link": "mili.html#dress8",
+    "note": "Kıyafet"
+  },
+  {
+    "file": "08-Parcalar/dress/dress9.usdz",
+    "title": "Lavanta elbise",
+    "wins": 258,
+    "state": {
+      "st": 2,
+      "items": [
+        "dress9"
+      ],
+      "solo": true
+    },
+    "index": 172,
+    "group": 8,
+    "art": "assets/studio/dress9.webp",
+    "link": "mili.html#dress9",
+    "note": "Kıyafet"
+  },
+  {
+    "file": "08-Parcalar/dress/dress10.usdz",
+    "title": "Çoban yeleği",
+    "wins": 299,
+    "state": {
+      "st": 2,
+      "items": [
+        "dress10"
+      ],
+      "solo": true
+    },
+    "index": 173,
+    "group": 8,
+    "art": "assets/studio/dress10.webp",
+    "link": "mili.html#dress10",
+    "note": "Kıyafet"
+  },
+  {
+    "file": "08-Parcalar/dress/dress11.usdz",
+    "title": "Buz pateni kostümü",
+    "wins": 345,
+    "state": {
+      "st": 2,
+      "items": [
+        "dress11"
+      ],
+      "solo": true
+    },
+    "index": 174,
+    "group": 8,
+    "art": "assets/studio/dress11.webp",
+    "link": "mili.html#dress11",
+    "note": "Kıyafet"
+  },
+  {
+    "file": "08-Parcalar/dress/dress12.usdz",
+    "title": "Bahçıvan önlüğü",
+    "wins": 390,
+    "state": {
+      "st": 2,
+      "items": [
+        "dress12"
+      ],
+      "solo": true
+    },
+    "index": 175,
+    "group": 8,
+    "art": "assets/studio/dress12.webp",
+    "link": "mili.html#dress12",
+    "note": "Kıyafet"
+  },
+  {
+    "file": "08-Parcalar/dress/dress13.usdz",
+    "title": "Ahududu kaban",
+    "wins": 430,
+    "state": {
+      "st": 2,
+      "items": [
+        "dress13"
+      ],
+      "solo": true
+    },
+    "index": 176,
+    "group": 8,
+    "art": "assets/studio/dress13.webp",
+    "link": "mili.html#dress13",
+    "note": "Kıyafet"
+  },
+  {
+    "file": "08-Parcalar/dress/dress14.usdz",
+    "title": "Şef ceketi",
+    "wins": 480,
+    "state": {
+      "st": 2,
+      "items": [
+        "dress14"
+      ],
+      "solo": true
+    },
+    "index": 177,
+    "group": 8,
+    "art": "assets/studio/dress14.webp",
+    "link": "mili.html#dress14",
+    "note": "Kıyafet"
+  },
+  {
+    "file": "08-Parcalar/dress/dress15.usdz",
+    "title": "Gece elbisesi",
+    "wins": 530,
+    "state": {
+      "st": 2,
+      "items": [
+        "dress15"
+      ],
+      "solo": true
+    },
+    "index": 178,
+    "group": 8,
+    "art": "assets/studio/dress15.webp",
+    "link": "mili.html#dress15",
+    "note": "Kıyafet"
+  },
+  {
+    "file": "08-Parcalar/dress/dress16.usdz",
+    "title": "Festival kostümü",
+    "wins": 580,
+    "state": {
+      "st": 2,
+      "items": [
+        "dress16"
+      ],
+      "solo": true
+    },
+    "index": 179,
+    "group": 8,
+    "art": "assets/studio/dress16.webp",
+    "link": "mili.html#dress16",
+    "note": "Kıyafet"
+  },
+  {
+    "file": "08-Parcalar/dress/dress17.usdz",
+    "title": "Kozmik tulum",
+    "wins": 160,
+    "state": {
+      "st": 2,
+      "items": [
+        "dress17"
+      ],
+      "solo": true
+    },
+    "index": 180,
+    "group": 8,
+    "art": "assets/studio/dress17.webp",
+    "link": "mili.html#dress17",
+    "note": "Kıyafet"
+  },
+  {
+    "file": "08-Parcalar/dress/dress18.usdz",
+    "title": "Bahar eteği",
+    "wins": 298,
+    "state": {
+      "st": 2,
+      "items": [
+        "dress18"
+      ],
+      "solo": true
+    },
+    "index": 181,
+    "group": 8,
+    "art": "assets/studio/dress18.webp",
+    "link": "mili.html#dress18",
+    "note": "Kıyafet"
+  },
+  {
+    "file": "08-Parcalar/dress/dress19.usdz",
+    "title": "Saatçi yeleği",
+    "wins": 547,
+    "state": {
+      "st": 2,
+      "items": [
+        "dress19"
+      ],
+      "solo": true
+    },
+    "index": 182,
+    "group": 8,
+    "art": "assets/studio/dress19.webp",
+    "link": "mili.html#dress19",
+    "note": "Kıyafet"
+  },
+  {
+    "file": "08-Parcalar/wrist/wrist1.usdz",
+    "title": "Çilek boncukları",
+    "wins": 8,
+    "state": {
+      "st": 2,
+      "items": [
+        "wrist1"
+      ],
+      "solo": true
+    },
+    "index": 183,
+    "group": 8,
+    "art": "assets/studio/wrist1.webp",
+    "link": "mili.html#wrist1",
+    "note": "Bileklik"
+  },
+  {
+    "file": "08-Parcalar/wrist/wrist2.usdz",
+    "title": "Deri kordon",
+    "wins": 29,
+    "state": {
+      "st": 2,
+      "items": [
+        "wrist2"
+      ],
+      "solo": true
+    },
+    "index": 184,
+    "group": 8,
+    "art": "assets/studio/wrist2.webp",
+    "link": "mili.html#wrist2",
+    "note": "Bileklik"
+  },
+  {
+    "file": "08-Parcalar/wrist/wrist3.usdz",
+    "title": "Papatya bilekliği",
+    "wins": 55,
+    "state": {
+      "st": 2,
+      "items": [
+        "wrist3"
+      ],
+      "solo": true
+    },
+    "index": 185,
+    "group": 8,
+    "art": "assets/studio/wrist3.webp",
+    "link": "mili.html#wrist3",
+    "note": "Bileklik"
+  },
+  {
+    "file": "08-Parcalar/wrist/wrist4.usdz",
+    "title": "Süt saati",
+    "wins": 93,
+    "state": {
+      "st": 2,
+      "items": [
+        "wrist4"
+      ],
+      "solo": true
+    },
+    "index": 186,
+    "group": 8,
+    "art": "assets/studio/wrist4.webp",
+    "link": "mili.html#wrist4",
+    "note": "Bileklik"
+  },
+  {
+    "file": "08-Parcalar/wrist/wrist5.usdz",
+    "title": "Deniz incileri",
+    "wins": 125,
+    "state": {
+      "st": 2,
+      "items": [
+        "wrist5"
+      ],
+      "solo": true
+    },
+    "index": 187,
+    "group": 8,
+    "art": "assets/studio/wrist5.webp",
+    "link": "mili.html#wrist5",
+    "note": "Bileklik"
+  },
+  {
+    "file": "08-Parcalar/wrist/wrist6.usdz",
+    "title": "Spor bilekliği",
+    "wins": 155,
+    "state": {
+      "st": 2,
+      "items": [
+        "wrist6"
+      ],
+      "solo": true
+    },
+    "index": 188,
+    "group": 8,
+    "art": "assets/studio/wrist6.webp",
+    "link": "mili.html#wrist6",
+    "note": "Bileklik"
+  },
+  {
+    "file": "08-Parcalar/wrist/wrist7.usdz",
+    "title": "Nane boncukları",
+    "wins": 187,
+    "state": {
+      "st": 2,
+      "items": [
+        "wrist7"
+      ],
+      "solo": true
+    },
+    "index": 189,
+    "group": 8,
+    "art": "assets/studio/wrist7.webp",
+    "link": "mili.html#wrist7",
+    "note": "Bileklik"
+  },
+  {
+    "file": "08-Parcalar/wrist/wrist8.usdz",
+    "title": "Kır saati",
+    "wins": 225,
+    "state": {
+      "st": 2,
+      "items": [
+        "wrist8"
+      ],
+      "solo": true
+    },
+    "index": 190,
+    "group": 8,
+    "art": "assets/studio/wrist8.webp",
+    "link": "mili.html#wrist8",
+    "note": "Bileklik"
+  },
+  {
+    "file": "08-Parcalar/wrist/wrist9.usdz",
+    "title": "Kiraz bilezik",
+    "wins": 264,
+    "state": {
+      "st": 2,
+      "items": [
+        "wrist9"
+      ],
+      "solo": true
+    },
+    "index": 191,
+    "group": 8,
+    "art": "assets/studio/wrist9.webp",
+    "link": "mili.html#wrist9",
+    "note": "Bileklik"
+  },
+  {
+    "file": "08-Parcalar/wrist/wrist10.usdz",
+    "title": "Altın zincir",
+    "wins": 303,
+    "state": {
+      "st": 2,
+      "items": [
+        "wrist10"
+      ],
+      "solo": true
+    },
+    "index": 192,
+    "group": 8,
+    "art": "assets/studio/wrist10.webp",
+    "link": "mili.html#wrist10",
+    "note": "Bileklik"
+  },
+  {
+    "file": "08-Parcalar/wrist/wrist11.usdz",
+    "title": "Kar kristali",
+    "wins": 351,
+    "state": {
+      "st": 2,
+      "items": [
+        "wrist11"
+      ],
+      "solo": true
+    },
+    "index": 193,
+    "group": 8,
+    "art": "assets/studio/wrist11.webp",
+    "link": "mili.html#wrist11",
+    "note": "Bileklik"
+  },
+  {
+    "file": "08-Parcalar/wrist/wrist12.usdz",
+    "title": "Lavanta örgü",
+    "wins": 395,
+    "state": {
+      "st": 2,
+      "items": [
+        "wrist12"
+      ],
+      "solo": true
+    },
+    "index": 194,
+    "group": 8,
+    "art": "assets/studio/wrist12.webp",
+    "link": "mili.html#wrist12",
+    "note": "Bileklik"
+  },
+  {
+    "file": "08-Parcalar/wrist/wrist13.usdz",
+    "title": "Çiçek çemberi",
+    "wins": 438,
+    "state": {
+      "st": 2,
+      "items": [
+        "wrist13"
+      ],
+      "solo": true
+    },
+    "index": 195,
+    "group": 8,
+    "art": "assets/studio/wrist13.webp",
+    "link": "mili.html#wrist13",
+    "note": "Bileklik"
+  },
+  {
+    "file": "08-Parcalar/wrist/wrist14.usdz",
+    "title": "Kakao saati",
+    "wins": 485,
+    "state": {
+      "st": 2,
+      "items": [
+        "wrist14"
+      ],
+      "solo": true
+    },
+    "index": 196,
+    "group": 8,
+    "art": "assets/studio/wrist14.webp",
+    "link": "mili.html#wrist14",
+    "note": "Bileklik"
+  },
+  {
+    "file": "08-Parcalar/wrist/wrist15.usdz",
+    "title": "Gökkuşağı",
+    "wins": 535,
+    "state": {
+      "st": 2,
+      "items": [
+        "wrist15"
+      ],
+      "solo": true
+    },
+    "index": 197,
+    "group": 8,
+    "art": "assets/studio/wrist15.webp",
+    "link": "mili.html#wrist15",
+    "note": "Bileklik"
+  },
+  {
+    "file": "08-Parcalar/wrist/wrist16.usdz",
+    "title": "Kutup yıldızı",
+    "wins": 585,
+    "state": {
+      "st": 2,
+      "items": [
+        "wrist16"
+      ],
+      "solo": true
+    },
+    "index": 198,
+    "group": 8,
+    "art": "assets/studio/wrist16.webp",
+    "link": "mili.html#wrist16",
+    "note": "Bileklik"
+  },
+  {
+    "file": "08-Parcalar/wrist/wrist17.usdz",
+    "title": "Yörünge bilekliği",
+    "wins": 163,
+    "state": {
+      "st": 2,
+      "items": [
+        "wrist17"
+      ],
+      "solo": true
+    },
+    "index": 199,
+    "group": 8,
+    "art": "assets/studio/wrist17.webp",
+    "link": "mili.html#wrist17",
+    "note": "Bileklik"
+  },
+  {
+    "file": "08-Parcalar/wrist/wrist18.usdz",
+    "title": "Çiçekli saten",
+    "wins": 301,
+    "state": {
+      "st": 2,
+      "items": [
+        "wrist18"
+      ],
+      "solo": true
+    },
+    "index": 200,
+    "group": 8,
+    "art": "assets/studio/wrist18.webp",
+    "link": "mili.html#wrist18",
+    "note": "Bileklik"
+  },
+  {
+    "file": "08-Parcalar/wrist/wrist19.usdz",
+    "title": "Dişli kordon",
+    "wins": 549,
+    "state": {
+      "st": 2,
+      "items": [
+        "wrist19"
+      ],
+      "solo": true
+    },
+    "index": 201,
+    "group": 8,
+    "art": "assets/studio/wrist19.webp",
+    "link": "mili.html#wrist19",
+    "note": "Bileklik"
+  },
+  {
+    "file": "08-Parcalar/tail/tail1.usdz",
+    "title": "Kırmızı fiyonk",
+    "wins": 12,
+    "state": {
+      "st": 2,
+      "items": [
+        "tail1"
+      ],
+      "solo": true
+    },
+    "index": 202,
+    "group": 8,
+    "art": "assets/studio/tail1.webp",
+    "link": "mili.html#tail1",
+    "note": "Kuyruk süsü"
+  },
+  {
+    "file": "08-Parcalar/tail/tail2.usdz",
+    "title": "Altın halka",
+    "wins": 34,
+    "state": {
+      "st": 2,
+      "items": [
+        "tail2"
+      ],
+      "solo": true
+    },
+    "index": 203,
+    "group": 8,
+    "art": "assets/studio/tail2.webp",
+    "link": "mili.html#tail2",
+    "note": "Kuyruk süsü"
+  },
+  {
+    "file": "08-Parcalar/tail/tail3.usdz",
+    "title": "Kiraz püskül",
+    "wins": 68,
+    "state": {
+      "st": 2,
+      "items": [
+        "tail3"
+      ],
+      "solo": true
+    },
+    "index": 204,
+    "group": 8,
+    "art": "assets/studio/tail3.webp",
+    "link": "mili.html#tail3",
+    "note": "Kuyruk süsü"
+  },
+  {
+    "file": "08-Parcalar/tail/tail4.usdz",
+    "title": "Papatya demeti",
+    "wins": 100,
+    "state": {
+      "st": 2,
+      "items": [
+        "tail4"
+      ],
+      "solo": true
+    },
+    "index": 205,
+    "group": 8,
+    "art": "assets/studio/tail4.webp",
+    "link": "mili.html#tail4",
+    "note": "Kuyruk süsü"
+  },
+  {
+    "file": "08-Parcalar/tail/tail5.usdz",
+    "title": "Çift zil",
+    "wins": 131,
+    "state": {
+      "st": 2,
+      "items": [
+        "tail5"
+      ],
+      "solo": true
+    },
+    "index": 206,
+    "group": 8,
+    "art": "assets/studio/tail5.webp",
+    "link": "mili.html#tail5",
+    "note": "Kuyruk süsü"
+  },
+  {
+    "file": "08-Parcalar/tail/tail6.usdz",
+    "title": "Yelken düğümü",
+    "wins": 158,
+    "state": {
+      "st": 2,
+      "items": [
+        "tail6"
+      ],
+      "solo": true
+    },
+    "index": 207,
+    "group": 8,
+    "art": "assets/studio/tail6.webp",
+    "link": "mili.html#tail6",
+    "note": "Kuyruk süsü"
+  },
+  {
+    "file": "08-Parcalar/tail/tail7.usdz",
+    "title": "Mavi tüy",
+    "wins": 190,
+    "state": {
+      "st": 2,
+      "items": [
+        "tail7"
+      ],
+      "solo": true
+    },
+    "index": 208,
+    "group": 8,
+    "art": "assets/studio/tail7.webp",
+    "link": "mili.html#tail7",
+    "note": "Kuyruk süsü"
+  },
+  {
+    "file": "08-Parcalar/tail/tail8.usdz",
+    "title": "Parlak boncuk",
+    "wins": 230,
+    "state": {
+      "st": 2,
+      "items": [
+        "tail8"
+      ],
+      "solo": true
+    },
+    "index": 209,
+    "group": 8,
+    "art": "assets/studio/tail8.webp",
+    "link": "mili.html#tail8",
+    "note": "Kuyruk süsü"
+  },
+  {
+    "file": "08-Parcalar/tail/tail9.usdz",
+    "title": "Kır çiçeği",
+    "wins": 268,
+    "state": {
+      "st": 2,
+      "items": [
+        "tail9"
+      ],
+      "solo": true
+    },
+    "index": 210,
+    "group": 8,
+    "art": "assets/studio/tail9.webp",
+    "link": "mili.html#tail9",
+    "note": "Kuyruk süsü"
+  },
+  {
+    "file": "08-Parcalar/tail/tail10.usdz",
+    "title": "İpek kurdele",
+    "wins": 315,
+    "state": {
+      "st": 2,
+      "items": [
+        "tail10"
+      ],
+      "solo": true
+    },
+    "index": 211,
+    "group": 8,
+    "art": "assets/studio/tail10.webp",
+    "link": "mili.html#tail10",
+    "note": "Kuyruk süsü"
+  },
+  {
+    "file": "08-Parcalar/tail/tail11.usdz",
+    "title": "Kış püskülü",
+    "wins": 356,
+    "state": {
+      "st": 2,
+      "items": [
+        "tail11"
+      ],
+      "solo": true
+    },
+    "index": 212,
+    "group": 8,
+    "art": "assets/studio/tail11.webp",
+    "link": "mili.html#tail11",
+    "note": "Kuyruk süsü"
+  },
+  {
+    "file": "08-Parcalar/tail/tail12.usdz",
+    "title": "Ay damlası",
+    "wins": 405,
+    "state": {
+      "st": 2,
+      "items": [
+        "tail12"
+      ],
+      "solo": true
+    },
+    "index": 213,
+    "group": 8,
+    "art": "assets/studio/tail12.webp",
+    "link": "mili.html#tail12",
+    "note": "Kuyruk süsü"
+  },
+  {
+    "file": "08-Parcalar/tail/tail13.usdz",
+    "title": "Kelebek tokası",
+    "wins": 445,
+    "state": {
+      "st": 2,
+      "items": [
+        "tail13"
+      ],
+      "solo": true
+    },
+    "index": 214,
+    "group": 8,
+    "art": "assets/studio/tail13.webp",
+    "link": "mili.html#tail13",
+    "note": "Kuyruk süsü"
+  },
+  {
+    "file": "08-Parcalar/tail/tail14.usdz",
+    "title": "Bal petekleri",
+    "wins": 490,
+    "state": {
+      "st": 2,
+      "items": [
+        "tail14"
+      ],
+      "solo": true
+    },
+    "index": 215,
+    "group": 8,
+    "art": "assets/studio/tail14.webp",
+    "link": "mili.html#tail14",
+    "note": "Kuyruk süsü"
+  },
+  {
+    "file": "08-Parcalar/tail/tail15.usdz",
+    "title": "Şeker tüyü",
+    "wins": 540,
+    "state": {
+      "st": 2,
+      "items": [
+        "tail15"
+      ],
+      "solo": true
+    },
+    "index": 216,
+    "group": 8,
+    "art": "assets/studio/tail15.webp",
+    "link": "mili.html#tail15",
+    "note": "Kuyruk süsü"
+  },
+  {
+    "file": "08-Parcalar/tail/tail16.usdz",
+    "title": "Güneş mührü",
+    "wins": 590,
+    "state": {
+      "st": 2,
+      "items": [
+        "tail16"
+      ],
+      "solo": true
+    },
+    "index": 217,
+    "group": 8,
+    "art": "assets/studio/tail16.webp",
+    "link": "mili.html#tail16",
+    "note": "Kuyruk süsü"
+  },
+  {
+    "file": "08-Parcalar/tail/tail17.usdz",
+    "title": "Kuyruklu yıldız",
+    "wins": 166,
+    "state": {
+      "st": 2,
+      "items": [
+        "tail17"
+      ],
+      "solo": true
+    },
+    "index": 218,
+    "group": 8,
+    "art": "assets/studio/tail17.webp",
+    "link": "mili.html#tail17",
+    "note": "Kuyruk süsü"
+  },
+  {
+    "file": "08-Parcalar/tail/tail18.usdz",
+    "title": "Pembe dal",
+    "wins": 305,
+    "state": {
+      "st": 2,
+      "items": [
+        "tail18"
+      ],
+      "solo": true
+    },
+    "index": 219,
+    "group": 8,
+    "art": "assets/studio/tail18.webp",
+    "link": "mili.html#tail18",
+    "note": "Kuyruk süsü"
+  },
+  {
+    "file": "08-Parcalar/tail/tail19.usdz",
+    "title": "Çark rozeti",
+    "wins": 550,
+    "state": {
+      "st": 2,
+      "items": [
+        "tail19"
+      ],
+      "solo": true
+    },
+    "index": 220,
+    "group": 8,
+    "art": "assets/studio/tail19.webp",
+    "link": "mili.html#tail19",
+    "note": "Kuyruk süsü"
+  },
+  {
+    "file": "08-Parcalar/spec/spec1.usdz",
+    "title": "Bal gözlük",
+    "wins": 18,
+    "state": {
+      "st": 2,
+      "items": [
+        "spec1"
+      ],
+      "solo": true
+    },
+    "index": 221,
+    "group": 8,
+    "art": "assets/studio/spec1.webp",
+    "link": "mili.html#spec1",
+    "note": "Gözlük"
+  },
+  {
+    "file": "08-Parcalar/spec/spec2.usdz",
+    "title": "Deniz mavisi",
+    "wins": 39,
+    "state": {
+      "st": 2,
+      "items": [
+        "spec2"
+      ],
+      "solo": true
+    },
+    "index": 222,
+    "group": 8,
+    "art": "assets/studio/spec2.webp",
+    "link": "mili.html#spec2",
+    "note": "Gözlük"
+  },
+  {
+    "file": "08-Parcalar/spec/spec3.usdz",
+    "title": "Kalpli çerçeve",
+    "wins": 72,
+    "state": {
+      "st": 2,
+      "items": [
+        "spec3"
+      ],
+      "solo": true
+    },
+    "index": 223,
+    "group": 8,
+    "art": "assets/studio/spec3.webp",
+    "link": "mili.html#spec3",
+    "note": "Gözlük"
+  },
+  {
+    "file": "08-Parcalar/spec/spec4.usdz",
+    "title": "Yuvarlak pembe",
+    "wins": 112,
+    "state": {
+      "st": 2,
+      "items": [
+        "spec4"
+      ],
+      "solo": true
+    },
+    "index": 224,
+    "group": 8,
+    "art": "assets/studio/spec4.webp",
+    "link": "mili.html#spec4",
+    "note": "Gözlük"
+  },
+  {
+    "file": "08-Parcalar/spec/spec5.usdz",
+    "title": "Pilot gözlüğü",
+    "wins": 138,
+    "state": {
+      "st": 2,
+      "items": [
+        "spec5"
+      ],
+      "solo": true
+    },
+    "index": 225,
+    "group": 8,
+    "art": "assets/studio/spec5.webp",
+    "link": "mili.html#spec5",
+    "note": "Gözlük"
+  },
+  {
+    "file": "08-Parcalar/spec/spec6.usdz",
+    "title": "Kedi gözü",
+    "wins": 164,
+    "state": {
+      "st": 2,
+      "items": [
+        "spec6"
+      ],
+      "solo": true
+    },
+    "index": 226,
+    "group": 8,
+    "art": "assets/studio/spec6.webp",
+    "link": "mili.html#spec6",
+    "note": "Gözlük"
+  },
+  {
+    "file": "08-Parcalar/spec/spec7.usdz",
+    "title": "Yıldız köşeleri",
+    "wins": 196,
+    "state": {
+      "st": 2,
+      "items": [
+        "spec7"
+      ],
+      "solo": true
+    },
+    "index": 227,
+    "group": 8,
+    "art": "assets/studio/spec7.webp",
+    "link": "mili.html#spec7",
+    "note": "Gözlük"
+  },
+  {
+    "file": "08-Parcalar/spec/spec8.usdz",
+    "title": "İnci beyazı",
+    "wins": 241,
+    "state": {
+      "st": 2,
+      "items": [
+        "spec8"
+      ],
+      "solo": true
+    },
+    "index": 228,
+    "group": 8,
+    "art": "assets/studio/spec8.webp",
+    "link": "mili.html#spec8",
+    "note": "Gözlük"
+  },
+  {
+    "file": "08-Parcalar/spec/spec9.usdz",
+    "title": "İnce altın",
+    "wins": 272,
+    "state": {
+      "st": 2,
+      "items": [
+        "spec9"
+      ],
+      "solo": true
+    },
+    "index": 229,
+    "group": 8,
+    "art": "assets/studio/spec9.webp",
+    "link": "mili.html#spec9",
+    "note": "Gözlük"
+  },
+  {
+    "file": "08-Parcalar/spec/spec10.usdz",
+    "title": "Mor altıgen",
+    "wins": 320,
+    "state": {
+      "st": 2,
+      "items": [
+        "spec10"
+      ],
+      "solo": true
+    },
+    "index": 230,
+    "group": 8,
+    "art": "assets/studio/spec10.webp",
+    "link": "mili.html#spec10",
+    "note": "Gözlük"
+  },
+  {
+    "file": "08-Parcalar/spec/spec11.usdz",
+    "title": "Kayak gözlüğü",
+    "wins": 365,
+    "state": {
+      "st": 2,
+      "items": [
+        "spec11"
+      ],
+      "solo": true
+    },
+    "index": 231,
+    "group": 8,
+    "art": "assets/studio/spec11.webp",
+    "link": "mili.html#spec11",
+    "note": "Gözlük"
+  },
+  {
+    "file": "08-Parcalar/spec/spec12.usdz",
+    "title": "Gül renkli",
+    "wins": 410,
+    "state": {
+      "st": 2,
+      "items": [
+        "spec12"
+      ],
+      "solo": true
+    },
+    "index": 232,
+    "group": 8,
+    "art": "assets/studio/spec12.webp",
+    "link": "mili.html#spec12",
+    "note": "Gözlük"
+  },
+  {
+    "file": "08-Parcalar/spec/spec13.usdz",
+    "title": "Fıstık yeşili",
+    "wins": 450,
+    "state": {
+      "st": 2,
+      "items": [
+        "spec13"
+      ],
+      "solo": true
+    },
+    "index": 233,
+    "group": 8,
+    "art": "assets/studio/spec13.webp",
+    "link": "mili.html#spec13",
+    "note": "Gözlük"
+  },
+  {
+    "file": "08-Parcalar/spec/spec14.usdz",
+    "title": "Çift köprü",
+    "wins": 495,
+    "state": {
+      "st": 2,
+      "items": [
+        "spec14"
+      ],
+      "solo": true
+    },
+    "index": 234,
+    "group": 8,
+    "art": "assets/studio/spec14.webp",
+    "link": "mili.html#spec14",
+    "note": "Gözlük"
+  },
+  {
+    "file": "08-Parcalar/spec/spec15.usdz",
+    "title": "Siyah retro",
+    "wins": 548,
+    "state": {
+      "st": 2,
+      "items": [
+        "spec15"
+      ],
+      "solo": true
+    },
+    "index": 235,
+    "group": 8,
+    "art": "assets/studio/spec15.webp",
+    "link": "mili.html#spec15",
+    "note": "Gözlük"
+  },
+  {
+    "file": "08-Parcalar/spec/spec16.usdz",
+    "title": "Kutlama gözlüğü",
+    "wins": 595,
+    "state": {
+      "st": 2,
+      "items": [
+        "spec16"
+      ],
+      "solo": true
+    },
+    "index": 236,
+    "group": 8,
+    "art": "assets/studio/spec16.webp",
+    "link": "mili.html#spec16",
+    "note": "Gözlük"
+  },
+  {
+    "file": "08-Parcalar/spec/spec17.usdz",
+    "title": "Gece gözlüğü",
+    "wins": 168,
+    "state": {
+      "st": 2,
+      "items": [
+        "spec17"
+      ],
+      "solo": true
+    },
+    "index": 237,
+    "group": 8,
+    "art": "assets/studio/spec17.webp",
+    "link": "mili.html#spec17",
+    "note": "Gözlük"
+  },
+  {
+    "file": "08-Parcalar/spec/spec18.usdz",
+    "title": "Sakura gözlük",
+    "wins": 307,
+    "state": {
+      "st": 2,
+      "items": [
+        "spec18"
+      ],
+      "solo": true
+    },
+    "index": 238,
+    "group": 8,
+    "art": "assets/studio/spec18.webp",
+    "link": "mili.html#spec18",
+    "note": "Gözlük"
+  },
+  {
+    "file": "08-Parcalar/spec/spec19.usdz",
+    "title": "Pirincin ışıltısı",
+    "wins": 551,
+    "state": {
+      "st": 2,
+      "items": [
+        "spec19"
+      ],
+      "solo": true
+    },
+    "index": 239,
+    "group": 8,
+    "art": "assets/studio/spec19.webp",
+    "link": "mili.html#spec19",
+    "note": "Gözlük"
+  }
+]
