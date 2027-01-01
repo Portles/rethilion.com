@@ -245,5 +245,32 @@
     "gate": "completedLevelIDs.contains(1) after committed campaign win, ignore legacy choice until eligible",
     "reset": "return to auto and lock manual selection",
     "writes": "Serialize changes and publish committed preference only. Do not snapshot the resolved region or mutate the attempt."
+  },
+  "tasteAtlas": {
+    "catalog": "data/tastes.json",
+    "state": "derived, no independent reward write",
+    "owner": "GameRepository actor",
+    "presenter": "@MainActor",
+    "unlock": "completedLevelIDs.contains(card.atLevel) in active progressionEpoch",
+    "legacyIDs": "Rn.j",
+    "look": "look-n when Rn.4 unlocked, museum only",
+    "slotsWritten": [],
+    "gatesExcluded": [
+      "construction",
+      "specialOrderBonus",
+      "mastery",
+      "purchase",
+      "gesture"
+    ],
+    "renderGuard": [
+      "requestID",
+      "progressionEpoch",
+      "revision",
+      "roomID",
+      "cardID"
+    ],
+    "fallback": "local poster then text",
+    "onCancel": "discard presentation and reset pose",
+    "onReset": "derive from empty completedLevelIDs"
   }
 }

@@ -2,9 +2,9 @@
 
 iPhone için çevrimdışı bir süt sıralama bulmacası. Mili her yeni bölümle büyür. Mandırayı kur, görünümünü tasarla ve kişisel rekorlarını geliştir.
 
-**Sürüm 1.0-plan.6 · 1 Ocak 2027 · Tasarım aşaması.** Bu dosya geliştirmenin başlangıç noktasıdır. Ekranların, içerik verisinin, metinlerin ve kabul senaryolarının tamamı aynı pakettedir. Uygulama, çevrimiçi servis, ücretli ürün ve mağaza kaydı oluşturulmadı.
+**Sürüm 1.0-plan.7 · 1 Ocak 2027 · Tasarım aşaması.** Bu dosya geliştirmenin başlangıç noktasıdır. Ekranların, içerik verisinin, metinlerin ve kabul senaryolarının tamamı aynı pakettedir. Uygulama, çevrimiçi servis, ücretli ürün ve mağaza kaydı oluşturulmadı.
 
-[Mili’yi giydir](mili.html) · [240 modeli aç](library.html) · [30 alanı gez](chapters.html) · [Ambalajı seç](screens.html#S95) · [98 ekranı incele](screens.html#S05) · [600 bölümü incele](levels.html) · [Tasarım paketini indir](Milky-Sort.zip)
+[Mili’yi giydir](mili.html) · [240 modeli aç](library.html) · [30 alanı gez](chapters.html) · [Ambalajı seç](screens.html#S95) · [Lezzet Atlası](tastes.html) · [105 ekranı incele](screens.html#S05) · [600 bölümü incele](levels.html) · [Tasarım paketini indir](Milky-Sort.zip)
 
 ## 01 · Kararlar ve kapsam
 
@@ -32,7 +32,7 @@ iPhone için çevrimdışı bir süt sıralama bulmacası. Mili her yeni bölüm
 | Giriş yapılan bölüm | Açılan içerik | Yüzey |
 |---|---|---|
 | 1–3 | Eğitim, görev listesi, ikinci boş şişe | S02–S06, S19 |
-| 4–6 | Seri, özel sipariş, ek şişe, tarifler, dükkân | S22, S51, S26, S36 |
+| 4–6 | Seri, özel sipariş, ek şişe, Atlas, dükkân | S22, S51, S26, S36 |
 | İlk galibiyet | Papatya, iki ambalaj ve ücretsiz Ustalık tekrarı | S68, S98, S95, S31, S24 |
 | 10, 40 ve 90 farklı zafer | Üç ayrı yardım yeteneği | S58, S62 |
 | 20 ve 60 farklı zafer | Genç ve yetişkin görünümü | S33, S61 |
@@ -134,7 +134,56 @@ Başlangıçta 5 can, 500 altın, 0 yıldız, 2 ek şişe ve 3 kayıtlı ipucu b
 - İlk normal, zor ve usta geçişler sırasıyla 50, 75, 100 altın ve birer yıldız getirir. Seri **4. bölümde** başlar. Kesintisiz galibiyet sayısını sakla. Sadece bonus basamağını üçte sınırla. Art arda bir, iki ve en az üç zaferde sırasıyla +10, +20, +30 altın ver. Kesin kayıp sıfırlar.
 - Altınla bir ipucu 100, bir devam 300, mevcut canı 5’e tamamlama 500 tutar. Dolum onayında kaç can ekleneceğini yaz. Bakiye yetersizse vazgeç ve paketleri incele seçenekleri çıkabilir. Otomatik ürün seçme.
 - Her 20 bölümlük grubun 5. zaferi bir ipucu, 10. zaferi 100 altın, 20. zaferi ek şişe verir. Hak, ilgili mutlak bölüm numarasıyla S28’de bekler. İnternet ve son kullanım süresi yok. 600 ilk galibiyetin temel getirisi 33.750 altın, 30 sandık 6.000, bütün özel siparişler 3.000, kayıpsız seri 17.880 ve 30 teslimat ödemesi 3.000. 500 başlangıç altınıyla birlikte satın alımsız ve harcamasız üst örnek 64.130 altındır.
-- Tarif defteri her beşinci ilk galibiyette sıradaki tarifi verir. Her alanda köpük, krema, dondurma, smoothie sırası ile 30 set ve 120 kart. Her setin çerçevesi sabittir. Şansa bağlı satış yoktur.
+- Her beşinci ana bölümün ilk zaferi Mili’nin Lezzet Atlası’na bir ürün ekler. Özel siparişte aroma sırasını kaçıran oyuncu da kartı kazanır. Ek altın ayrı bir koşuldur.
+
+### Mili’nin Lezzet Atlası {#lezzet-atlasi}
+
+[3B müzeyi gez](tastes.html) · [120 ürün ve 30 görünüm](data/tastes.json) · [Ekran akışını incele](screens.html#S26) · [Düzenlenebilir modeller](Milky-Models.zip)
+
+**İlk salon.** Mandıradan Atlas’a gir. Chapter 1’in ilk dört bölümünde dört boş kaide ve ilk hedef görünür. Beşinci bölümün zaferi kayda geçince sade yoğurt ilk kaideye yerleşir. 10’da çilekli, 15’te ballı yoğurt, 20’de Mili’nin özel kupu ve mandıracı önlüğü açılır. Kilitli kaideye dokunmak yalnız hedefi ve kalan bölüm sayısını gösterir. Bir ürünün ayrıntısında ana malzemeler, esin kaynağı ve kazanıldığı bölüm bulunur. Ürünleri yatay sürükleyerek 360° çevir. Salonlar arasında oklarla, seçim listesiyle veya salon kataloğundan gez. İleri ve geri döndürme düğmelerini VoiceOver’a adlandırılmış olarak ver. S05 ve S23 → S26 → S99 veya S104, tüm salonlar S105. Salonun tamamlanması, dördüncü kartla görünen rozettir.
+
+**Ödül ve geri dönüş.** S13 sonucundan bir imza açıldığında S100’e geçilebilir. Hazırla → S101 → S102 → S103. Oyuncu S100’de doğrudan kostüme bakabilir veya çıkabilir. S101’de yatay kaydırma ya da üç düğme basışı sunumu tamamlar. Karıştırmada kaşık döner, dilimlemede bıçak iner, üst üste koymada son kat yerleşir. Diğer hareketler sos, kalıp veya süs ekler. S102’de Mili ürünü tadar ve salona özel repliğini söyler. Kapatma, arka plana geçiş, durdurma veya hareketi azaltma ödülü, canı, seriyi ve bakiyeyi değiştirmez. Üründen tekrar oynatılabilir. Son salonda S27’ye ve mevcut görev listesine dönüşü koru. Sunum, sonraki bölümün önünü kapatamaz.
+
+**Kayıt.** Katalog sürümü 1. Rn.j için n 1…30, j 1…4. Eşik 20 × (n − 1) + 5 × j. Eski tarifin Rn.j kimliğini ve çerçevesini koru. Adı kayıt anahtarı yapma. Aktif progressionEpoch içindeki doğrulanmış completedLevelIDs kümesinde ilgili bölüm varsa kart açıktır. Dördüncü kart look-n müze görünümünü de açar. Alan inşası, görev yıldızları ve internet koşul değildir. Ustalık, tekrar giriş ve eski kayıt geçişi yeni ödeme yapmaz. 17 geçişte 3 kart ve 0 kostüm, 20’de 4 ve 1, 600’de 120 ve 30. S66 sonrasında yeni dönemde kilitleri baştan türet. Önceki dönemin ekonomik teslimatlarını ikinci kez verme.
+
+**Görünüm.** S103’te kostüm tek bir müze görünümüdür. Şapka başın, önlük gövdenin bağlantı noktasını izler. Mili’nin evresi kayıtlı ilerlemeden gelir. Normal dolap, tür, favoriler, yetenekler ve 152 parçanın eşikleri korunur. Önizleme kapatıldığında ana kombin geri gelir. Web sayacı geçicidir ve tüm içeriği incelemek için 600’den başlar. Üretimde bu kontrolü çıkar. Yerel 3B kaynaklar Milky-Models.zip içindeki src/food.js, src/tastes.js ve data/tastes.json dosyalarındadır. 240 modelin ayrı indirme kataloğu mevcut kapsamını korur. Atlas modelleri işlemsel üretilir.
+
+**iPhone sınırı.** GameRepository actor zaferi tek yerel işlemde kalıcılaştırır. Yazım başarısızsa önceki revizyon ve kilitleri koru, S04 üzerinden yeniden dene. Salt okunur değer kopyasını @MainActor üzerindeki Atlas ekranına ver. Bir kart eksik, yinelenmiş veya hatalıysa o yuvada açıklamalı boş kaide göster. Kayıt dosyasını değiştirme. Aynı anda yalnız açık salonu veya seçilen modeli yükle. SceneKit düğümlerini ana aktörde bağla. Geç tamamlanan işte istek kimliği, revizyon, dönem ve kart hâlâ eşleşmelidir. Çıkışta yükleme görevini iptal et, Mili’nin duruşunu geri al, sahneyi ve doku başvurularını bırak. Görsel kaynak veya 3B bağlam kaybında yerel WebP ve metinle devam et. Hareketi Azalt seçiliyse sabit pozlar, metin ve dokunma adımları yeterli. iPhone’da düşük bellek, arka plan, ekran okuyucu ve fiziksel aygıtta süre ölçümünü ayrıca doğrula.
+
+**Salon haritası.** Satırlar dört kartı kilit sırasıyla verir. Adlar ve malzeme listeleri oyun içi yorumlardır. Esin bağlantıları kültürel bağlam içindir. Kurmaca çeşitlerde kaynak olarak Mili’nin atölyesi gösterilir. Ürün ekranını açmak dış kaynağa istek göndermez.
+
+| Salon | Ürünler ve ilk zaferler | Sunum | Mili kostümü |
+|---|---|---|---|
+| [1 · Yoğurt](tastes.html#room-1) · [Esin](https://goturkiye.com/gastronomy/blog/9-best-turkish-yogurt-dishes) | [5 · Sade yoğurt](tastes.html#R1.1)<br>[10 · Çilekli yoğurt](tastes.html#R1.2)<br>[15 · Ballı yoğurt](tastes.html#R1.3)<br>[20 · Mili’nin özel yoğurt kupu](tastes.html#R1.4) | Karıştır | [Mandıracı önlüğü](tastes.html#look-1) |
+| [2 · Ayran](tastes.html#room-2) · [Esin](https://goturkiye.com/gastronomy/blog/6-must-try-traditional-turkish-drinks) | [25 · Köpüklü ayran](tastes.html#R2.1)<br>[30 · Naneli ayran](tastes.html#R2.2)<br>[35 · Yayık ayranı](tastes.html#R2.3)<br>[40 · Bahçe ayranı](tastes.html#R2.4) | Karıştır | [Nane yeşili önlük](tastes.html#look-2) |
+| [3 · Peynir](tastes.html#room-3) · [Esin](https://agriculture.ec.europa.eu/farming/geographical-indications-and-quality-schemes/geographical-indications-food-and-drink/mozzarella-di-bufala-campana-pdo_en) | [45 · Beyaz peynir](tastes.html#R3.1)<br>[50 · Kaşar](tastes.html#R3.2)<br>[55 · Mozzarella](tastes.html#R3.3)<br>[60 · Delikli teker peyniri](tastes.html#R3.4) | Dilimle | [Peynir ustası şapkası](tastes.html#look-3) |
+| [4 · Tereyağı](tastes.html#room-4) | [65 · Tuzsuz tereyağı](tastes.html#R4.1)<br>[70 · Tuzlu tereyağı](tastes.html#R4.2)<br>[75 · Otlu tereyağı](tastes.html#R4.3)<br>[80 · Bal çiçeği tereyağı](tastes.html#R4.4) | Şekillendir | [Yayık ustası önlüğü](tastes.html#look-4) |
+| [5 · Dondurma](tastes.html#room-5) · [Esin](https://www.italia.it/en/italy/things-to-do/artisan-ice-cream) | [85 · Vanilyalı dondurma](tastes.html#R5.1)<br>[90 · Çikolatalı dondurma](tastes.html#R5.2)<br>[95 · Fıstıklı dondurma](tastes.html#R5.3)<br>[100 · Yayla külahı](tastes.html#R5.4) | Üst üste koy | [Külah şapka](tastes.html#look-5) |
+| [6 · Kaymak](tastes.html#room-6) · [Esin](https://goturkiye.com/culturaljourneys/phrygian-way) | [105 · Sade kaymak](tastes.html#R6.1)<br>[110 · Ballı kaymak](tastes.html#R6.2)<br>[115 · Cevizli kaymak](tastes.html#R6.3)<br>[120 · Bayram kaymağı](tastes.html#R6.4) | Sos dök | [Bayram önlüğü](tastes.html#look-6) |
+| [7 · Sütlü tatlılar](tastes.html#room-7) · [Esin](https://goturkiye.com/tr/tastepeler/blog/denemeniz-gereken-10-turk-tatlisi) | [125 · Sütlaç](tastes.html#R7.1)<br>[130 · Muhallebi](tastes.html#R7.2)<br>[135 · Kazandibi](tastes.html#R7.3)<br>[140 · Ballı supangle](tastes.html#R7.4) | Süsle | [Bal peteği önlüğü](tastes.html#look-7) |
+| [8 · Krema](tastes.html#room-8) | [145 · Pastacı kreması](tastes.html#R8.1)<br>[150 · Krem şanti](tastes.html#R8.2)<br>[155 · Limon kreması](tastes.html#R8.3)<br>[160 · Köpük bulutu](tastes.html#R8.4) | Karıştır | [Krema ustası bonesi](tastes.html#look-8) |
+| [9 · Kefir](tastes.html#room-9) · [Esin](https://link.springer.com/article/10.1186/s43014-025-00351-y) | [165 · Sade kefir](tastes.html#R9.1)<br>[170 · Çilekli kefir](tastes.html#R9.2)<br>[175 · Şeftalili kefir](tastes.html#R9.3)<br>[180 · Kirazlı kefir](tastes.html#R9.4) | Karıştır | [Kirazlı önlük](tastes.html#look-9) |
+| [10 · Çikolata](tastes.html#room-10) · [Esin](https://www.italia.it/en/piedmont/turin/things-to-do/turin-and-its-chocolate) | [185 · Sütlü çikolata](tastes.html#R10.1)<br>[190 · Beyaz çikolata](tastes.html#R10.2)<br>[195 · Fındık dolgulu çikolata](tastes.html#R10.3)<br>[200 · Yıldız çikolata](tastes.html#R10.4) | Şekillendir | [Çikolatacı kostümü](tastes.html#look-10) |
+| [11 · İtalyan peynirleri](tastes.html#room-11) · [Esin](https://backend.parmigianoreggiano.com/uploads/Guidelines_USA_REV_07_2025_2d46353a68.pdf#page=3) | [205 · Parmesan](tastes.html#R11.1)<br>[210 · Ricotta](tastes.html#R11.2)<br>[215 · Burrata](tastes.html#R11.3)<br>[220 · Otlu provolone](tastes.html#R11.4) | Dilimle | [İtalyan şef şapkası](tastes.html#look-11) |
+| [12 · Fransız peynirleri](tastes.html#room-12) · [Esin](https://www.france.fr/en/article/french-cheese-yes-please/) | [225 · Brie](tastes.html#R12.1)<br>[230 · Camembert](tastes.html#R12.2)<br>[235 · Rokfor](tastes.html#R12.3)<br>[240 · Mimolette tekeri](tastes.html#R12.4) | Dilimle | [Peynirci beresi](tastes.html#look-12) |
+| [13 · Milkshake](tastes.html#room-13) | [245 · Muzlu milkshake](tastes.html#R13.1)<br>[250 · Çilekli milkshake](tastes.html#R13.2)<br>[255 · Karamelli milkshake](tastes.html#R13.3)<br>[260 · Şeftalili milkshake](tastes.html#R13.4) | Karıştır | [Şeftali önlüğü](tastes.html#look-13) |
+| [14 · Cheesecake](tastes.html#room-14) · [Esin](https://sansebastianturismoa.eus/comer-beber/5001-recetas-con-sabor-a-donostia/) | [265 · Limonlu cheesecake](tastes.html#R14.1)<br>[270 · Frambuazlı cheesecake](tastes.html#R14.2)<br>[275 · San Sebastian cheesecake](tastes.html#R14.3)<br>[280 · Liman cheesecake’i](tastes.html#R14.4) | Sos dök | [Pastacı önlüğü](tastes.html#look-14) |
+| [15 · Kahveli sütler](tastes.html#room-15) · [Esin](https://www.italia.it/en/italy/things-to-do/traditional-italian-breakfast-in-6-italian-cities) | [285 · Latte](tastes.html#R15.1)<br>[290 · Cappuccino](tastes.html#R15.2)<br>[295 · Mocha](tastes.html#R15.3)<br>[300 · Papatya latte](tastes.html#R15.4) | Süsle | [Barista kıyafeti](tastes.html#look-15) |
+| [16 · Ganaj](tastes.html#room-16) | [305 · Bitter ganaj](tastes.html#R16.1)<br>[310 · Beyaz ganaj](tastes.html#R16.2)<br>[315 · Fındıklı ganaj](tastes.html#R16.3)<br>[320 · Kadife trüf](tastes.html#R16.4) | Sos dök | [Trüf ustası önlüğü](tastes.html#look-16) |
+| [17 · Panna cotta](tastes.html#room-17) · [Esin](https://www.piemonteitalia.eu/it/in-evidenza/dolce-piemonte) | [325 · Vanilyalı panna cotta](tastes.html#R17.1)<br>[330 · Hindistan cevizli panna cotta](tastes.html#R17.2)<br>[335 · Mangolu panna cotta](tastes.html#R17.3)<br>[340 · Ada panna cotta’sı](tastes.html#R17.4) | Sos dök | [Mercan önlüğü](tastes.html#look-17) |
+| [18 · Süt karameli](tastes.html#room-18) · [Esin](https://www.argentina.travel/novedades/dulce-de-leche-argentino-el-manjar-nacional-que-debes-probar) | [345 · Sade süt karameli](tastes.html#R18.1)<br>[350 · Tuzlu süt karameli](tastes.html#R18.2)<br>[355 · Kakaolu süt karameli](tastes.html#R18.3)<br>[360 · Vadi karameli](tastes.html#R18.4) | Karıştır | [Lavanta önlüğü](tastes.html#look-18) |
+| [19 · Sıcak çikolata](tastes.html#room-19) | [365 · Klasik sıcak çikolata](tastes.html#R19.1)<br>[370 · Tarçınlı sıcak çikolata](tastes.html#R19.2)<br>[375 · Beyaz sıcak çikolata](tastes.html#R19.3)<br>[380 · Kestaneli sıcak çikolata](tastes.html#R19.4) | Karıştır | [Kışlık kafe önlüğü](tastes.html#look-19) |
+| [20 · Sütlü buzlar](tastes.html#room-20) | [385 · Muzlu süt buzu](tastes.html#R20.1)<br>[390 · Çilekli süt buzu](tastes.html#R20.2)<br>[395 · Kakaolu süt buzu](tastes.html#R20.3)<br>[400 · Kutup ışığı buzu](tastes.html#R20.4) | Şekillendir | [Kutup bonesi](tastes.html#look-20) |
+| [21 · Fırın sütlaç](tastes.html#room-21) · [Esin](https://goturkiye.com/branding/press-releases/taste-atlass-list-of-notable-turkish-desserts-that-you-should-not-miss) | [405 · Kızarmış sütlaç](tastes.html#R21.1)<br>[410 · Tarçınlı sütlaç](tastes.html#R21.2)<br>[415 · Fındıklı sütlaç](tastes.html#R21.3)<br>[420 · Fırıncının sütlacı](tastes.html#R21.4) | Süsle | [Fırıncı önlüğü](tastes.html#look-21) |
+| [22 · Keşkül](tastes.html#room-22) | [425 · Bademli keşkül](tastes.html#R22.1)<br>[430 · Fıstıklı keşkül](tastes.html#R22.2)<br>[435 · Hindistan cevizli keşkül](tastes.html#R22.3)<br>[440 · Bahçe keşkülü](tastes.html#R22.4) | Süsle | [Badem çiçeği önlüğü](tastes.html#look-22) |
+| [23 · Mus](tastes.html#room-23) | [445 · Çikolata musu](tastes.html#R23.1)<br>[450 · Vanilya musu](tastes.html#R23.2)<br>[455 · Armut musu](tastes.html#R23.3)<br>[460 · Göl köpüğü](tastes.html#R23.4) | Karıştır | [Göl mavisi bone](tastes.html#look-23) |
+| [24 · Sütlü krep](tastes.html#room-24) · [Esin](https://www.france.fr/fr/article/5-minutes-pour-tout-savoir-sur-les-crepes-bretonnes/) | [465 · İnce krep](tastes.html#R24.1)<br>[470 · Ballı krep](tastes.html#R24.2)<br>[475 · Muzlu krep](tastes.html#R24.3)<br>[480 · Kır meyveli krep](tastes.html#R24.4) | Üst üste koy | [Kamp aşçısı önlüğü](tastes.html#look-24) |
+| [25 · Sütlü tart](tastes.html#room-25) | [485 · Elmalı sütlü tart](tastes.html#R25.1)<br>[490 · Armutlu sütlü tart](tastes.html#R25.2)<br>[495 · Tarçınlı sütlü tart](tastes.html#R25.3)<br>[500 · Tepe tartı](tastes.html#R25.4) | Dilimle | [Elmalı şef şapkası](tastes.html#look-25) |
+| [26 · Donmuş yoğurt](tastes.html#room-26) | [505 · Sade donmuş yoğurt](tastes.html#R26.1)<br>[510 · Mangolu donmuş yoğurt](tastes.html#R26.2)<br>[515 · Üzümlü donmuş yoğurt](tastes.html#R26.3)<br>[520 · Kristal kup](tastes.html#R26.4) | Üst üste koy | [Kristal bone](tastes.html#look-26) |
+| [27 · Tereyağlı kurabiye](tastes.html#room-27) | [525 · Vanilyalı kurabiye](tastes.html#R27.1)<br>[530 · Kakaolu kurabiye](tastes.html#R27.2)<br>[535 · Fındıklı kurabiye](tastes.html#R27.3)<br>[540 · Köy kurabiyesi](tastes.html#R27.4) | Şekillendir | [Kurabiyeci önlüğü](tastes.html#look-27) |
+| [28 · Puding](tastes.html#room-28) | [545 · Muzlu puding](tastes.html#R28.1)<br>[550 · Çilekli puding](tastes.html#R28.2)<br>[555 · Çikolatalı puding](tastes.html#R28.3)<br>[560 · Gökkuşağı pudingi](tastes.html#R28.4) | Sos dök | [Gökkuşağı önlüğü](tastes.html#look-28) |
+| [29 · Sütlü waffle](tastes.html#room-29) · [Esin](https://www.visit.brussels/en/visitors/where-to-eat/waffles) | [565 · Ballı waffle](tastes.html#R29.1)<br>[570 · Muzlu waffle](tastes.html#R29.2)<br>[575 · Çikolatalı waffle](tastes.html#R29.3)<br>[580 · Dutlu waffle](tastes.html#R29.4) | Süsle | [Saatçi önlüğü](tastes.html#look-29) |
+| [30 · Kremalı pastalar](tastes.html#room-30) | [585 · Çilekli pasta](tastes.html#R30.1)<br>[590 · Çikolatalı pasta](tastes.html#R30.2)<br>[595 · Ballı pasta](tastes.html#R30.3)<br>[600 · Güneş kutlama pastası](tastes.html#R30.4) | Süsle | [Güneş pastacısı tacı](tastes.html#look-30) |
 
 **Altın harcaması.** S36 → S50 ipucu alımı 100 altın karşılığında stoku bir artırır. S17 → S73 dolumu 500 altına en çok beş cana tamamlar. Onay anında doğal dolum olduysa önce güncel canı göster ve değişen tutar veya fayda için yeniden onay al. Zaten beş can varsa ödeme alma. S14 devamı yalnız bir kez 300 altına beş hamle verir. Bakiye yetersizse S74 eksik tutarı gösterir. İptalde işlem yapılmaz. Dükkândan dönmek otomatik devam veya ödeme başlatmaz. Bakiyeyi ve yararı aynı yerel işlemle değiştir. Her komutun kimliği benzersizdir. Çift dokunuş veya geç yanıt aynı komutu ikinci kez işletemez.
 
@@ -243,7 +292,7 @@ S31 ve S77 aynı taslağı paylaşır. Metal detayı bulunmayan bir parçada bu 
 
 **Kutlama sırası.** Her ilk zafer tek işlemde pano, ödüller ve gelişim kaydını oluşturur. Ekranda önce sonuç, sonra varsa büyüme, parça ve yetenek tek birleşik kartta görünür. Atla kalıcı hakları değiştirmez. Mili’nin arka planı karaktersizdir. Sahneye tek gövde yerleştir, ardından seçili parçaları sekiz yerel bağlantı noktasına tak. Küçük evrede şapka yüze değmez. Yeni gövde yüklenene kadar eskisini göster. Hızlı değişiklikte eski yükleme sonucunu görmezden gel. Her kombin için yeni sahne kurma.
 
-**Şahsi hedefler.** S23, S25 ve S28’de teslimat, tarif ve büyüme sayacı göster. Diğer oyuncular yerine kişinin kendi geçmişini kullan. Ödül ekranı ağ sorgusu yapmaz. Süresiz hedefleri bölüm sayısından türet.
+**Şahsi hedefler.** S23, S25 ve S28’de teslimat, keşif ve büyüme sayacı göster. Diğer oyuncular yerine kişinin kendi geçmişini kullan. Ödül ekranı ağ sorgusu yapmaz. Süresiz hedefleri bölüm sayısından türet.
 
 ## 07 · Tasarım ve erişilebilirlik
 
@@ -407,7 +456,7 @@ Bağlantı matrislerini merkezlenmiş vitrin modellerine uygulama. Giydirilmiş 
 3. Görüntüleme skor göndermez. S44’te gösterilen Apple oyuncusuna ve yerel toplamına onay geldikten sonra [GKLeaderboard.submitScore](https://developer.apple.com/documentation/gamekit/gkleaderboard) çağır. Gönderimden önce etkin oyuncu ve kayıt sürümünü tekrar doğrula. Oturum değişirse eski isteği bırak. Kimlik veya takma adı oyun kaydına yazma.
 4. Ağ döndüğünde otomatik gönderim veya eski isteği kör tekrar yok. Kesinleşmeyen yanıtta Apple sıralamasını sonraki açık istekte denetle. Apple’ın kabul ettiği puanı uygulama yerel sıfırlamayla silemez. Yerel kaydı değiştirilmiş cihazlarda güvenilir puan doğrulaması sınırlıdır. Sunucusuz yarışa ekonomik ödül bağlama.
 
-**Kayıt ayrımı.** İlk kurulumda progressionEpoch = 1. S66 tek yerel işlemde sayacı artırır. Yıldız ve tamamlanan görevler, seri, tarif, Mili ve kişisel rekorlar bu döneme bağlıdır. Yeni dönemde aynı bölümün ilk zaferi yine bir yıldız verir. Görev harcaması yalnız o dönemin yıldızlarını kullanır. Altın, stok, can ve dolum zamanı ile parasal ödül anahtarları dönemden bağımsızdır. Ana bölümün temel ödülü, varsa sipariş ve seri bonuslarını ilk ekonomik kapanışta tek paket olarak kaydet. Sıfırlama sonrası aynı paket tekrar kazanılamaz. Alan sandığını alan kimliğiyle, teslimatı mutlak bölüm kimliğiyle koru. Henüz alınmayan teslimatı S28’de sakla. Yeni dönemde eski ipucu, satın alma arayüzü veya tur yanıtı ekrana uygulanmaz. Geç gelen doğrulanmış Apple işlemi dönemden bağımsız olarak cüzdana ulaşır.
+**Kayıt ayrımı.** İlk kurulumda progressionEpoch = 1. S66 tek yerel işlemde sayacı artırır. Yıldız ve tamamlanan görevler, seri, Atlas, Mili ve kişisel rekorlar bu döneme bağlıdır. Yeni dönemde aynı bölümün ilk zaferi yine bir yıldız verir. Görev harcaması yalnız o dönemin yıldızlarını kullanır. Altın, stok, can ve dolum zamanı ile parasal ödül anahtarları dönemden bağımsızdır. Ana bölümün temel ödülü, varsa sipariş ve seri bonuslarını ilk ekonomik kapanışta tek paket olarak kaydet. Sıfırlama sonrası aynı paket tekrar kazanılamaz. Alan sandığını alan kimliğiyle, teslimatı mutlak bölüm kimliğiyle koru. Henüz alınmayan teslimatı S28’de sakla. Yeni dönemde eski ipucu, satın alma arayüzü veya tur yanıtı ekrana uygulanmaz. Geç gelen doğrulanmış Apple işlemi dönemden bağımsız olarak cüzdana ulaşır.
 
 **Sıfırlama.** S45 → S65 → S66 → S67. Etkin turu önce kapat. Sistem ödeme ekranı açıkken veya yerel yazım sürerken aynı anda sıfırlama yapma. Ask to Buy yanıtı ya da internet bekleme. İki adımlı yerel onaydan sonra ana ilerleme, yıldızlar, görevler, Mili, favoriler ve yerel skorlar temizlenir. Altın, stok, ödeme kaydı ve önceden tüketilmiş ekonomik ödüller korunur. Kayıt hatasında tamamını geri al. Uygulamayı kaldırmak farklıdır. Cihazdaki tüm verilerin kaybına yol açabilir. Cihazlar arası kayıt aktarımı veya özel yedekleme yoktur. Bu cihazda birden fazla kişi oynarsa yerel rekor ortaktır. Gönderim öncesi hangi Game Center oyuncusuna yazılacağını açıkça göster.
 
@@ -441,7 +490,7 @@ Ağ trafiğini temiz kurulumdan itibaren kayıt altına al. Her veri için amaç
 |---|---|---|
 | A · Ürün ve sanat | Mekanik, hedef cihaz, pazar, isim ve ürün onayı, ilk üç pano, ilk alan katmanları, ses ve lisans kaydı | Eğitimin gözlem testi ve özgünlük incelemesi |
 | B · İlk çalışan akış | S01–S13, S95–S98, saf pano modeli, kayıt ve geri alma, çizim denemesi | İlk bölüm, geçersiz hedef, zorla kapatma ve devam testi |
-| C · İçerik ve ekonomi | 600 pano, 30 alan, 150 görev, seri, can ve tarifler | Otomatik çözüm tekrarı, zaman sınırları, çift ödül önleme |
+| C · İçerik ve ekonomi | 600 pano, 30 alan, 150 görev, seri, can, Atlas ve S99–S105 | Otomatik çözüm tekrarı, zaman sınırları, çift ödül önleme |
 | D · Mili ve Ustalık | Altı evre, sekiz yuva, dolap, favoriler, yardımlar, yerel rekor ve Game Center | Uçak modu, iki farklı Apple oyuncusu, oturum değişimi ve iptal |
 | E · Ticaret | StoreKit ürünleri, defter, bildirimler ve destek | Test mağazasında eksiksiz işlem matrisi |
 | F · Dağıtım | Yerelleştirme, erişilebilirlik, TestFlight, gizlilik raporu, gerçek görüntüler ve inceleme bilgisi | Aşağıdaki listede tüm zorunlu maddelerin kanıtı ve sürüm sahibinin onayı |
@@ -464,7 +513,7 @@ Renkli süt sıralama oyunu
 zeka,mantık,sıralama,aroma,çilek,çiftlik,mandıra,dökme,katman,rahatlatıcı
 
 **Açıklama**<br>
-Çilekli sütü vanilyadan ayır, her kapta tek aroma topla ve yıldızlarınla mandıranı inşa et. 600 bölümü, tarifleri ve kişisel rekor turlarını internet olmadan oyna.
+Çilekli sütü vanilyadan ayır, her kapta tek aroma topla ve yıldızlarınla mandıranı inşa et. 600 bölümü çevrimdışı oyna. Lezzet Atlası’nda 120 ürünü keşfet ve Mili’ye 30 müze kostümü kazandır.
 
 İlk zaferinde Mili bir papatya kazanır. Artık şişe, poşet veya kutu sütle oynayabilirsin. Onu büyüt, aksesuarları birleştir, üç favori görünüm sakla ve ana turda sana yardımcı olacak yeteneğini seç. Bütün parçalar oynayarak açılır.
 
@@ -485,7 +534,7 @@ Play offline and raise Mili. From her first daisy to a sparkling crown, every ne
 sort,pour,logic,farm,layer,brain,strawberry,dairy,relaxing,flavor,matching
 
 **Açıklama**<br>
-Separate strawberry and vanilla milk, sort one flavor into each container and use stars to build your dairy. Play all 600 levels, collect recipes and improve personal bests without internet.
+Separate strawberry and vanilla milk, sort one flavor into each container and use stars to build your dairy. Play all 600 levels, discover 120 treats and unlock 30 museum costumes for Mili offline.
 
 After your first win, choose milk bottles, pouches or cartons. Give Mili her first daisy, watch her grow, mix accessories, save three favorite outfits and choose a skill to help you in the main levels. Every item unlocks through play.
 
@@ -523,7 +572,7 @@ Maddeler tamamlanmış iş iddiası taşımaz. Her biri için sürüm, sorumlu, 
 
 ☐ **G06 · SDK** — O gün izin verilen Xcode ve iOS SDK ikilisini Apple’ın Upcoming Requirements sayfasıyla karşılaştır. Yerel 27.2 kurulumu yayıma uygunluğu tek başına kanıtlamaz.
 
-☐ **G07 · İçerik** — 600 bölüm, 30 alan, altı evre, 20 görünüm, 8 kaplama, 6 kaide, 152 parça ve bütün sahneleri paketle. İlk açılışı uçak modunda yap, ilk ve son bölümü ağsız doğrula.
+☐ **G07 · İçerik** — 600 bölüm, 30 alan, altı evre, 20 görünüm, 8 kaplama, 6 kaide, 152 parça, 120 keşif, 30 müze kostümü ve bütün sahneleri paketle. İlk açılışı uçak modunda yap, ilk ve son bölümü ağsız doğrula.
 
 ☐ **G08 · Yerelleştirme** — String Catalog, çoğul kuralları, sayı, fiyat, saat, ses ve ekran okuyucu metinlerini Türkçe ve İngilizceyle kontrol et. Eksik anahtar bırakma.
 
@@ -547,7 +596,7 @@ Maddeler tamamlanmış iş iddiası taşımaz. Her biri için sürüm, sorumlu, 
 
 ☐ **G18 · Uyum** — Şifreleme kullanımı ve dağıtım bölgelerine göre ihracat sorularını gerçek ikiliyle değerlendir. Üçüncü taraf içerik hakları ve bölgesel izin belgelerini gerekiyorsa sağla.
 
-☐ **G19 · Kalite** — Q01–Q84 matrisinin her satırına yapı, cihaz, işletim sistemi, tarih, sonuç ve kanıt ekle. Kritik sorun kalmadığını doğrula.
+☐ **G19 · Kalite** — Q01–Q94 matrisinin her satırına yapı, cihaz, işletim sistemi, tarih, sonuç ve kanıt ekle. Kritik sorun kalmadığını doğrula.
 
 ☐ **G20 · Arşiv öncesi** — Sürüm yapılandırması, üretim adresleri, imza, simgeler, semboller, gizli veri taraması, çökme raporu ve dağıtım doğrulamasını tamamla. Burada yükleme yetkisi yok.
 
@@ -641,7 +690,7 @@ Tek dokunuşla sıradaki bölüme eriş. Tek aktif deneme varsa ana düğme Deva
 
 **İstisna** — Kilitli özellik açılma bölümünü söyler. Sıralama bağlanamazsa bu ekranda kal.
 
-[Bölüm 18 → S07](screens.html#S07) · [Görevler → S19](screens.html#S19) · [Hedefler → S23](screens.html#S23) · [Mili → S30](screens.html#S30) · [Ustalık → S24](screens.html#S24) · [Sıralama → S34](screens.html#S34) · [Dükkân → S36](screens.html#S36) · [Ayarlar → S42](screens.html#S42) · [Profil → S29](screens.html#S29) · [Canlar → S17](screens.html#S17) · [Ödüller → S28](screens.html#S28) · [Tarifler → S26](screens.html#S26)
+[Bölüm 18 → S07](screens.html#S07) · [Görevler → S19](screens.html#S19) · [Hedefler → S23](screens.html#S23) · [Mili → S30](screens.html#S30) · [Ustalık → S24](screens.html#S24) · [Sıralama → S34](screens.html#S34) · [Dükkân → S36](screens.html#S36) · [Ayarlar → S42](screens.html#S42) · [Profil → S29](screens.html#S29) · [Canlar → S17](screens.html#S17) · [Ödüller → S28](screens.html#S28) · [Atlas → S26](screens.html#S26)
 
 #### [S06 · İlk döküş](screens.html#S06)
 
@@ -705,7 +754,7 @@ Kazanımı göster ve sıradaki hedefi öner. Örnek normal tur ödülü. İlk z
 
 **İstisna** — Eğitimde seri satırı gizlidir. Kapatmak yazılmış ödülü silmez, yeniden göstermek tekrarlamaz.
 
-[Mandıraya dön → S05](screens.html#S05) · [Görev yap → S19](screens.html#S19) · [Seriyi gör → S22](screens.html#S22) · [Son bölüm → S27](screens.html#S27) · [Mili büyüdü → S33](screens.html#S33) · [Yeni eşya → S32](screens.html#S32) · [180. zafer → S79](screens.html#S79) · [360. zafer → S80](screens.html#S80)
+[Mandıraya dön → S05](screens.html#S05) · [Görev yap → S19](screens.html#S19) · [Seriyi gör → S22](screens.html#S22) · [Son bölüm → S27](screens.html#S27) · [Mili büyüdü → S33](screens.html#S33) · [Yeni eşya → S32](screens.html#S32) · [180. zafer → S79](screens.html#S79) · [360. zafer → S80](screens.html#S80) · [İmza ürünü açıldı → S100](screens.html#S100)
 
 #### [S14 · Hamlen bitti](screens.html#S14)
 
@@ -837,13 +886,13 @@ Kayıp riskini ve galibiyet bonusunu göster. Bölüm 4 ile başlar. Kesintisiz 
 
 [Oyna → S07](screens.html#S07) · [Mandıraya dön → S05](screens.html#S05)
 
-#### [S26 · Tarif defteri](screens.html#S26)
+#### [S26 · Lezzet Atlası](screens.html#S26)
 
-Tekrarsız koleksiyonu sergile. Her beşinci yeni galibiyet sıradaki tarifi açar. Dört tarifte tek rozet.
+Mili’nin müzesinde dört ürünü incele. 5, 10, 15 ve 20. bölümlerin ilk zaferleri, dört ürün ve tek kostüm.
 
-**İstisna** — Tekrar ve ustalık turunda yeni tarif verilmez. Ödül için ağ gerekmez.
+**İstisna** — Sonucu henüz yazılmayan keşif kapalı kalır. Ustalık kart vermez.
 
-[Bölüm oyna → S07](screens.html#S07) · [Mandıraya dön → S05](screens.html#S05)
+[Çilekli yoğurt → S99](screens.html#S99) · [Tüm salonlar → S105](screens.html#S105) · [Kilitli ürün → S104](screens.html#S104) · [Mandıraya dön → S05](screens.html#S05)
 
 #### [S17 · Canların](screens.html#S17)
 
@@ -855,11 +904,11 @@ Tekrarsız koleksiyonu sergile. Her beşinci yeni galibiyet sıradaki tarifi aç
 
 #### [S23 · Çiftlik hedefleri](screens.html#S23)
 
-Süresiz yerel hedefleri göster. İlk geçiş sayısından ve tariflerden türet. Saat veya dönem bitişi yok.
+Süresiz yerel hedefleri göster. İlk geçiş sayısından ve keşiflerden türet. Saat veya dönem bitişi yok.
 
 **İstisna** — Sayaç görüntüsü eskiyse kayıt revizyonundan yenile.
 
-[Gelişime bak → S55](screens.html#S55) · [Teslimat yolu → S25](screens.html#S25) · [Tarif defteri → S26](screens.html#S26) · [Mandıraya dön → S05](screens.html#S05)
+[Gelişime bak → S55](screens.html#S55) · [Teslimat yolu → S25](screens.html#S25) · [Lezzet Atlası → S26](screens.html#S26) · [Mandıraya dön → S05](screens.html#S05)
 
 #### [S25 · Teslimat yolu](screens.html#S25)
 
@@ -1397,6 +1446,64 @@ Son zaferden sonra elde edilebilen bir koleksiyon örneği göster. Kaide, gör�
 
 [Dolaba dön → S31](screens.html#S31) · [Alan albümü → S84](screens.html#S84) · [Sıradaki görev → S54](screens.html#S54)
 
+### Lezzet Atlası
+
+#### [S99 · Çilekli yoğurt](screens.html#S99)
+
+Kazanılan bir ürünü her açıdan göster. Kart R1.2, ilk geçişten sonra tekrar incelenebilir.
+
+**İstisna** — Sahne açılamazsa yerel görsel ve metni koru.
+
+[Müzeye dön → S26](screens.html#S26) · [20. bölümden sonra → S100](screens.html#S100)
+
+#### [S100 · İmza ürünü](screens.html#S100)
+
+Dördüncü keşfi ve Mili kostümünü birlikte göster. Bölüm 20 zaferi kaydedilince dördüncü kart ve kostüm birlikte açılır.
+
+**İstisna** — Atlamak kostümü ve ürünü geri almaz. Tamamlanmış görev gerekmez.
+
+[Kupu hazırla → S101](screens.html#S101) · [Kostüme bak → S103](screens.html#S103) · [Sonra → S26](screens.html#S26)
+
+#### [S101 · Kupu hazırla](screens.html#S101)
+
+İsteğe bağlı karıştırma hareketini göster. Üç dokunuş ya da yatay sürükleme sonunda tadım. Performans ölçülmez.
+
+**İstisna** — Yarım kalan sunum silinir. Hareketi Azalt ile üç adımlı sabit görseller.
+
+[Karıştır → S102](screens.html#S102) · [Atla → S26](screens.html#S26)
+
+#### [S102 · Tadım zamanı](screens.html#S102)
+
+Mili’nin ürüne özel tepkisini göster. Kısa tadım bir kez oynar. Anlatımı ekranda tut.
+
+**İstisna** — Ses ve hareket kapalıyken tepki yalnız yazıyla verilir.
+
+[Kostüme bak → S103](screens.html#S103) · [Müzeye dön → S26](screens.html#S26)
+
+#### [S103 · Müze kostümü](screens.html#S103)
+
+Kostümü ana kombinden ayrı olarak göster. Önlük ve şapka müzeye özel tam görünüm. Normal yuva veya favorilere yazılmaz.
+
+**İstisna** — Kapatınca Mili’nin önceki görünümü devam eder.
+
+[Tekrar tattır → S102](screens.html#S102) · [Müzeye dön → S26](screens.html#S26)
+
+#### [S104 · Sıradaki keşif](screens.html#S104)
+
+Kilitli ürünü ve eşiği açıkla. Sonuç kaydedilene kadar ürün ve görünüm kilitli.
+
+**İstisna** — Tekrar veya Ustalık skoru keşif açmaz. Kayda hata gelirse S04.
+
+[Bölüm 18 → S07](screens.html#S07) · [Müzeye dön → S26](screens.html#S26)
+
+#### [S105 · Mandıra müzesi](screens.html#S105)
+
+İlerleme ile dolan salonlara göz at. Her salonda dört kaide. Yön düğmeleri ile salonu değiştir, ürüne dokun.
+
+**İstisna** — 3B kullanılamıyorsa aynı sırayla küçük görselleri sun.
+
+[Yoğurt salonu → S26](screens.html#S26) · [Mandıraya dön → S05](screens.html#S05)
+
 
 
 ## 18 · Kabul senaryoları
@@ -1489,3 +1596,13 @@ Son zaferden sonra elde edilebilen bir koleksiyon örneği göster. Kaide, gör�
 | [Q82](screens.html#S98) | İlk zafer yazımı başarısız | Hata göster, yazmayı yeniden dene, ardından Ustalık modunda tekrar oyna | Onaydan önce kilit açılmaz. Tek zafer kaydı ve ödül. Tekrar oynama yeni hak üretmez |
 | [Q83](screens.html#S95) | Kutu seçilmiş, ilk bölüm tamamlanmış | Bölgeyi değiştir, ilerlemeyi sıfırla ve yeniden aç | Sıfırlamaya kadar kutu korunur. Yeni başlangıçta yalnız güncel bölge ambalajı açık |
 | [Q84](screens.html#S95) | Eski kayıtta geçerli poşet tercihi var | Bölüm 1 tamamlanmış ve tamamlanmamış kayıtları yükselt | İlk kayıtta poşet ve üç seçenek, ikinci kayıtta yalnız otomatik görünüm. Diğer tercihleri koru |
+| [Q85](screens.html#S26) | 0…600 geçerli bölüm | Her ilk zaferden sonra Atlas’ı yeniden aç | Her beşinci bölümde tekil Rn.j, her 20’de bir look-n. 600’de 120 kart ve 30 görünüm |
+| [Q86](screens.html#S104) | 19 ilk zafer ve yazma hatası | 20. bölümü bitir, S04 ardından yeniden dene | Yazımdan önce kilitli, başarıdan sonra tek kart ve kostüm. Kayıtta tekrar ödeme yok |
+| [Q87](screens.html#S100) | A1.5 eksik, özel sipariş sırası yanlış | 20. bölümü kazan | R1.4 ve look-1 açık. Özel sipariş altını verilmez, yıldız harcanmaz |
+| [Q88](screens.html#S101) | İmza açık | Hazırlığı atla, yarıda kapat, tekrar başlat | Kazanım korunur. Animasyon durur ve yeni denemede baştan başlar |
+| [Q89](screens.html#S102) | Hareketi Azalt ve VoiceOver | Altı hareketi üç dokunuşla bitir | Ürüne özgü metin okunur. Zorunlu sürükleme yok |
+| [Q90](screens.html#S103) | Özel kombin ve favoriler kayıtlı | 30 görünümü incele ve kapat | Evresi doğru, giyim baş ve gövdeyle hareket eder. Dolapta yeni yuva hakkı, favori veya tür değişikliği yok |
+| [Q91](screens.html#S105) | İnternet yok | 30 salonu gez, 3B bağlamını kaybet, döndürme düğmesine dön | Yerel görseller ve erişilebilir kartlar çalışır. Ağ veya mağaza çağrısı yok |
+| [Q92](screens.html#S99) | Eski kayıtta 17 zafer ve eski R1.1–R1.3 | Geçişi ve Ustalığı iki kez çalıştır | Üç yeni etiket doğru kimlikle görünür. Kostüm, yıldız ve para eklenmez |
+| [Q93](screens.html#S26) | 600 zaferden sonra sıfırlama | Eski model yüklemesi geç ulaşır | Kilitler kapalı. Eski yanıt reddedilir. 20’ye yeniden gelince haklar açılır, eski ödemeler tekrarlanmaz |
+| [Q94](screens.html#S105) | Hatalı katalog veya eksik dosya | Çakışan kimlik, yanlış eşik ve kayıp WebP dene | Yalnız ilgili yuva boş görünür. Sağlam kartlar ve ilerleme korunur |

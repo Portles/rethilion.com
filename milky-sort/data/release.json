@@ -44,7 +44,7 @@
   {
     "id": "G07",
     "area": "İçerik",
-    "criterion": "600 bölüm, 30 alan, altı evre, 20 görünüm, 8 kaplama, 6 kaide, 152 parça ve bütün sahneleri paketle. İlk açılışı uçak modunda yap, ilk ve son bölümü ağsız doğrula.",
+    "criterion": "600 bölüm, 30 alan, altı evre, 20 görünüm, 8 kaplama, 6 kaide, 152 parça, 120 keşif, 30 müze kostümü ve bütün sahneleri paketle. İlk açılışı uçak modunda yap, ilk ve son bölümü ağsız doğrula.",
     "status": "pending",
     "evidence": null
   },
@@ -128,7 +128,7 @@
   {
     "id": "G19",
     "area": "Kalite",
-    "criterion": "Q01–Q84 matrisinin her satırına yapı, cihaz, işletim sistemi, tarih, sonuç ve kanıt ekle. Kritik sorun kalmadığını doğrula.",
+    "criterion": "Q01–Q94 matrisinin her satırına yapı, cihaz, işletim sistemi, tarih, sonuç ve kanıt ekle. Kritik sorun kalmadığını doğrula.",
     "status": "pending",
     "evidence": null
   },

@@ -755,5 +755,95 @@
     "then": "İlk kayıtta poşet ve üç seçenek, ikinci kayıtta yalnız otomatik görünüm. Diğer tercihleri koru",
     "scope": "implementation",
     "status": "planned"
+  },
+  {
+    "id": "Q85",
+    "screen": "S26",
+    "given": "0…600 geçerli bölüm",
+    "when": "Her ilk zaferden sonra Atlas’ı yeniden aç",
+    "then": "Her beşinci bölümde tekil Rn.j, her 20’de bir look-n. 600’de 120 kart ve 30 görünüm",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q86",
+    "screen": "S104",
+    "given": "19 ilk zafer ve yazma hatası",
+    "when": "20. bölümü bitir, S04 ardından yeniden dene",
+    "then": "Yazımdan önce kilitli, başarıdan sonra tek kart ve kostüm. Kayıtta tekrar ödeme yok",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q87",
+    "screen": "S100",
+    "given": "A1.5 eksik, özel sipariş sırası yanlış",
+    "when": "20. bölümü kazan",
+    "then": "R1.4 ve look-1 açık. Özel sipariş altını verilmez, yıldız harcanmaz",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q88",
+    "screen": "S101",
+    "given": "İmza açık",
+    "when": "Hazırlığı atla, yarıda kapat, tekrar başlat",
+    "then": "Kazanım korunur. Animasyon durur ve yeni denemede baştan başlar",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q89",
+    "screen": "S102",
+    "given": "Hareketi Azalt ve VoiceOver",
+    "when": "Altı hareketi üç dokunuşla bitir",
+    "then": "Ürüne özgü metin okunur. Zorunlu sürükleme yok",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q90",
+    "screen": "S103",
+    "given": "Özel kombin ve favoriler kayıtlı",
+    "when": "30 görünümü incele ve kapat",
+    "then": "Evresi doğru, giyim baş ve gövdeyle hareket eder. Dolapta yeni yuva hakkı, favori veya tür değişikliği yok",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q91",
+    "screen": "S105",
+    "given": "İnternet yok",
+    "when": "30 salonu gez, 3B bağlamını kaybet, döndürme düğmesine dön",
+    "then": "Yerel görseller ve erişilebilir kartlar çalışır. Ağ veya mağaza çağrısı yok",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q92",
+    "screen": "S99",
+    "given": "Eski kayıtta 17 zafer ve eski R1.1–R1.3",
+    "when": "Geçişi ve Ustalığı iki kez çalıştır",
+    "then": "Üç yeni etiket doğru kimlikle görünür. Kostüm, yıldız ve para eklenmez",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q93",
+    "screen": "S26",
+    "given": "600 zaferden sonra sıfırlama",
+    "when": "Eski model yüklemesi geç ulaşır",
+    "then": "Kilitler kapalı. Eski yanıt reddedilir. 20’ye yeniden gelince haklar açılır, eski ödemeler tekrarlanmaz",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q94",
+    "screen": "S105",
+    "given": "Hatalı katalog veya eksik dosya",
+    "when": "Çakışan kimlik, yanlış eşik ve kayıp WebP dene",
+    "then": "Yalnız ilgili yuva boş görünür. Sağlam kartlar ve ilerleme korunur",
+    "scope": "implementation",
+    "status": "planned"
   }
 ]

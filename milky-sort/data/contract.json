@@ -1,5 +1,5 @@
 {
-  "version": "1.0-plan.6",
+  "version": "1.0-plan.7",
   "status": "proposed",
   "platform": {
     "deviceFamily": [
@@ -199,5 +199,22 @@
       "SceneKit and MetalKit capture parity"
     ]
   },
-  "packaging": "data/packaging.json"
+  "packaging": "data/packaging.json",
+  "tasteAtlas": {
+    "catalog": "data/tastes.json",
+    "rooms": 30,
+    "cards": 120,
+    "looks": 30,
+    "thresholds": [
+      5,
+      10,
+      15,
+      20
+    ],
+    "unlock": "current epoch committed campaign firstClear(levelID)",
+    "requiresTasks": false,
+    "requiresNetwork": false,
+    "currencyDelta": 0,
+    "optionalPresentation": true
+  }
 }

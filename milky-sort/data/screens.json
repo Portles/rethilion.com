@@ -188,7 +188,7 @@
         "target": "S28"
       },
       {
-        "label": "Tarifler",
+        "label": "Atlas",
         "target": "S26"
       }
     ],
@@ -653,6 +653,11 @@
         "label": "360. zafer",
         "target": "S80",
         "exampleOnly": true
+      },
+      {
+        "label": "İmza ürünü açıldı",
+        "target": "S100",
+        "exampleOnly": true
       }
     ],
     "commit": "Örnek normal tur ödülü. İlk zaferi ve ilgili defter kayıtlarını tek işlemde yaz. Son hamlede zafer önceliklidir.",
@@ -678,7 +683,8 @@
         "Mili büyüdü",
         "Yeni eşya",
         "180. zafer",
-        "360. zafer"
+        "360. zafer",
+        "İmza ürünü açıldı"
       ],
       "art": "screens/S13-pouch.webp"
     },
@@ -701,7 +707,8 @@
         "Mili büyüdü",
         "Yeni eşya",
         "180. zafer",
-        "360. zafer"
+        "360. zafer",
+        "İmza ürünü açıldı"
       ],
       "art": "screens/S13-carton.webp"
     }
@@ -1257,29 +1264,39 @@
   {
     "id": "S26",
     "group": "Mandıra",
-    "title": "Tarif defteri",
-    "purpose": "Tekrarsız koleksiyonu sergile.",
-    "illustration": "crate",
-    "lead": "Çilek serisi    ·    3 / 4",
+    "title": "Lezzet Atlası",
+    "purpose": "Mili’nin müzesinde dört ürünü incele.",
+    "illustration": "tastes/R1.2",
+    "lead": "Chapter 1    ·    Yoğurt    3 / 4",
     "rows": [
-      "✓  Köpük    ✓  Krema",
-      "✓  Dondurma    ◇  Smoothie",
-      "Sonraki tarif   ·   Bölüm 20"
+      "Sade    ✓",
+      "Çilekli    ✓",
+      "Ballı    ✓",
+      "Özel kup    Bölüm 20"
     ],
     "actions": [
       {
-        "label": "Bölüm oyna",
-        "target": "S07"
+        "label": "Çilekli yoğurt",
+        "target": "S99"
+      },
+      {
+        "label": "Tüm salonlar",
+        "target": "S105"
+      },
+      {
+        "label": "Kilitli ürün",
+        "target": "S104"
       },
       {
         "label": "Mandıraya dön",
         "target": "S05"
       }
     ],
-    "commit": "Her beşinci yeni galibiyet sıradaki tarifi açar. Dört tarifte tek rozet.",
-    "edge": "Tekrar ve ustalık turunda yeni tarif verilmez. Ödül için ağ gerekmez.",
+    "commit": "5, 10, 15 ve 20. bölümlerin ilk zaferleri, dört ürün ve tek kostüm.",
+    "edge": "Sonucu henüz yazılmayan keşif kapalı kalır. Ustalık kart vermez.",
     "layout": "full",
-    "art": "screens/S26.webp"
+    "art": "screens/S26.webp",
+    "preview": "tastes.html?wins=17#room-1"
   },
   {
     "id": "S39",
@@ -1561,7 +1578,7 @@
     "lead": "Çevrimdışı hedeflerin",
     "rows": [
       "Mili     17 / 20",
-      "Çilek tarifleri     3 / 4",
+      "Yoğurt keşifleri     3 / 4",
       "Teslimatlar     17 / 20"
     ],
     "actions": [
@@ -1574,7 +1591,7 @@
         "target": "S25"
       },
       {
-        "label": "Tarif defteri",
+        "label": "Lezzet Atlası",
         "target": "S26"
       },
       {
@@ -1582,7 +1599,7 @@
         "target": "S05"
       }
     ],
-    "commit": "İlk geçiş sayısından ve tariflerden türet. Saat veya dönem bitişi yok.",
+    "commit": "İlk geçiş sayısından ve keşiflerden türet. Saat veya dönem bitişi yok.",
     "edge": "Sayaç görüntüsü eskiyse kayıt revizyonundan yenile.",
     "layout": "full",
     "art": "screens/S23.webp"
@@ -3777,5 +3794,200 @@
     "edge": "İptal tercihi değiştirmez, kilitleri kapatmaz ve ödülü yinelemez. Bu ekranı galeriden açmak bölüm kazanmak sayılmaz.",
     "layout": "unlocked",
     "art": "screens/S98.webp"
+  },
+  {
+    "id": "S99",
+    "group": "Lezzet Atlası",
+    "title": "Çilekli yoğurt",
+    "purpose": "Kazanılan bir ürünü her açıdan göster.",
+    "illustration": "tastes/R1.2",
+    "lead": "Chapter 1   ·   Bölüm 10",
+    "rows": [
+      "Süt, yoğurt, çilek",
+      "Çilek Mandırası",
+      "Parmağınla yatay çevir."
+    ],
+    "actions": [
+      {
+        "label": "Müzeye dön",
+        "target": "S26"
+      },
+      {
+        "label": "20. bölümden sonra",
+        "target": "S100",
+        "exampleOnly": true
+      }
+    ],
+    "commit": "Kart R1.2, ilk geçişten sonra tekrar incelenebilir.",
+    "edge": "Sahne açılamazsa yerel görsel ve metni koru.",
+    "layout": "sheet",
+    "art": "screens/S99.webp",
+    "preview": "tastes.html?wins=10#R1.2"
+  },
+  {
+    "id": "S100",
+    "group": "Lezzet Atlası",
+    "title": "İmza ürünü",
+    "purpose": "Dördüncü keşfi ve Mili kostümünü birlikte göster.",
+    "illustration": "tastes/R1.4",
+    "lead": "Mili’nin özel yoğurt kupu",
+    "rows": [
+      "Chapter 1    ·    4 / 4",
+      "Mandıracı önlüğü açıldı!"
+    ],
+    "actions": [
+      {
+        "label": "Kupu hazırla",
+        "target": "S101"
+      },
+      {
+        "label": "Kostüme bak",
+        "target": "S103"
+      },
+      {
+        "label": "Sonra",
+        "target": "S26"
+      }
+    ],
+    "commit": "Bölüm 20 zaferi kaydedilince dördüncü kart ve kostüm birlikte açılır.",
+    "edge": "Atlamak kostümü ve ürünü geri almaz. Tamamlanmış görev gerekmez.",
+    "layout": "sheet",
+    "art": "screens/S100.webp",
+    "preview": "tastes.html?wins=20#R1.4"
+  },
+  {
+    "id": "S101",
+    "group": "Lezzet Atlası",
+    "title": "Kupu hazırla",
+    "purpose": "İsteğe bağlı karıştırma hareketini göster.",
+    "illustration": "tastes/R1.4",
+    "lead": "Kaşığı hareket ettir.",
+    "rows": [
+      "Yatay sürükle veya dokun.",
+      "Karıştırma    ·    2 / 3"
+    ],
+    "actions": [
+      {
+        "label": "Karıştır",
+        "target": "S102"
+      },
+      {
+        "label": "Atla",
+        "target": "S26"
+      }
+    ],
+    "commit": "Üç dokunuş ya da yatay sürükleme sonunda tadım. Performans ölçülmez.",
+    "edge": "Yarım kalan sunum silinir. Hareketi Azalt ile üç adımlı sabit görseller.",
+    "layout": "sheet",
+    "art": "screens/S101.webp",
+    "preview": "tastes.html?wins=20&step=prepare#R1.4"
+  },
+  {
+    "id": "S102",
+    "group": "Lezzet Atlası",
+    "title": "Tadım zamanı",
+    "purpose": "Mili’nin ürüne özel tepkisini göster.",
+    "illustration": "tastes/look-1",
+    "lead": "Çilek bıyığım nasıl olmuş?",
+    "rows": [
+      "Koleksiyon    ·    4 / 120"
+    ],
+    "actions": [
+      {
+        "label": "Kostüme bak",
+        "target": "S103"
+      },
+      {
+        "label": "Müzeye dön",
+        "target": "S26"
+      }
+    ],
+    "commit": "Kısa tadım bir kez oynar. Anlatımı ekranda tut.",
+    "edge": "Ses ve hareket kapalıyken tepki yalnız yazıyla verilir.",
+    "layout": "sheet",
+    "art": "screens/S102.webp",
+    "preview": "tastes.html?wins=20&step=taste#look-1"
+  },
+  {
+    "id": "S103",
+    "group": "Lezzet Atlası",
+    "title": "Müze kostümü",
+    "purpose": "Kostümü ana kombinden ayrı olarak göster.",
+    "illustration": "tastes/look-1",
+    "lead": "Mandıracı önlüğü",
+    "rows": [
+      "Chapter 1     ·     Yoğurt",
+      "Ana kombinin korunur."
+    ],
+    "actions": [
+      {
+        "label": "Tekrar tattır",
+        "target": "S102"
+      },
+      {
+        "label": "Müzeye dön",
+        "target": "S26"
+      }
+    ],
+    "commit": "Önlük ve şapka müzeye özel tam görünüm. Normal yuva veya favorilere yazılmaz.",
+    "edge": "Kapatınca Mili’nin önceki görünümü devam eder.",
+    "layout": "sheet",
+    "art": "screens/S103.webp",
+    "preview": "tastes.html?wins=20#look-1"
+  },
+  {
+    "id": "S104",
+    "group": "Lezzet Atlası",
+    "title": "Sıradaki keşif",
+    "purpose": "Kilitli ürünü ve eşiği açıkla.",
+    "illustration": "tastes/R1.4",
+    "lead": "Özel kup · Bölüm 20",
+    "rows": [
+      "17 ilk zafer    ·    3 kaldı",
+      "Mili’ye mandıracı önlüğü"
+    ],
+    "actions": [
+      {
+        "label": "Bölüm 18",
+        "target": "S07"
+      },
+      {
+        "label": "Müzeye dön",
+        "target": "S26"
+      }
+    ],
+    "commit": "Sonuç kaydedilene kadar ürün ve görünüm kilitli.",
+    "edge": "Tekrar veya Ustalık skoru keşif açmaz. Kayda hata gelirse S04.",
+    "layout": "sheet",
+    "art": "screens/S104.webp",
+    "preview": "tastes.html?wins=17#R1.4"
+  },
+  {
+    "id": "S105",
+    "group": "Lezzet Atlası",
+    "title": "Mandıra müzesi",
+    "purpose": "İlerleme ile dolan salonlara göz at.",
+    "illustration": "tastes/R5.4",
+    "lead": "30 salon   ·   120 keşif",
+    "rows": [
+      "Chapter 1     Yoğurt   4/4",
+      "Chapter 2     Ayran   4/4",
+      "Chapter 3     Peynir   2/4"
+    ],
+    "actions": [
+      {
+        "label": "Yoğurt salonu",
+        "target": "S26"
+      },
+      {
+        "label": "Mandıraya dön",
+        "target": "S05"
+      }
+    ],
+    "commit": "Her salonda dört kaide. Yön düğmeleri ile salonu değiştir, ürüne dokun.",
+    "edge": "3B kullanılamıyorsa aynı sırayla küçük görselleri sun.",
+    "layout": "sheet",
+    "art": "screens/S105.webp",
+    "preview": "tastes.html?wins=50#salonlar"
   }
 ]

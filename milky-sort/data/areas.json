@@ -53,26 +53,50 @@
       {
         "id": "R1.1",
         "atLevel": 5,
-        "label": "Çilek · Köpük",
-        "frameColor": "C"
+        "label": "Sade yoğurt",
+        "frameColor": "C",
+        "form": "cup",
+        "flavor": "plain",
+        "tint": "#fff2cf",
+        "ingredients": "Süt, yoğurt",
+        "signature": false,
+        "asset": "assets/tastes/R1.1.webp"
       },
       {
         "id": "R1.2",
         "atLevel": 10,
-        "label": "Çilek · Krema",
-        "frameColor": "C"
+        "label": "Çilekli yoğurt",
+        "frameColor": "C",
+        "form": "cup",
+        "flavor": "berry",
+        "tint": "#ef425b",
+        "ingredients": "Süt, yoğurt, çilek",
+        "signature": false,
+        "asset": "assets/tastes/R1.2.webp"
       },
       {
         "id": "R1.3",
         "atLevel": 15,
-        "label": "Çilek · Dondurma",
-        "frameColor": "C"
+        "label": "Ballı yoğurt",
+        "frameColor": "C",
+        "form": "cup",
+        "flavor": "honey",
+        "tint": "#ffa718",
+        "ingredients": "Süt, yoğurt, bal",
+        "signature": false,
+        "asset": "assets/tastes/R1.3.webp"
       },
       {
         "id": "R1.4",
         "atLevel": 20,
-        "label": "Çilek · Smoothie",
-        "frameColor": "C"
+        "label": "Mili’nin özel yoğurt kupu",
+        "frameColor": "C",
+        "form": "cup",
+        "flavor": "mix",
+        "tint": "#fc5682",
+        "ingredients": "Süt, yoğurt, çilek, yaban mersini",
+        "signature": true,
+        "asset": "assets/tastes/R1.4.webp"
       }
     ]
   },
@@ -130,26 +154,50 @@
       {
         "id": "R2.1",
         "atLevel": 25,
-        "label": "Nane · Köpük",
-        "frameColor": "N"
+        "label": "Köpüklü ayran",
+        "frameColor": "N",
+        "form": "glass",
+        "flavor": "foam",
+        "tint": "#fffff3",
+        "ingredients": "Yoğurt, su, tuz",
+        "signature": false,
+        "asset": "assets/tastes/R2.1.webp"
       },
       {
         "id": "R2.2",
         "atLevel": 30,
-        "label": "Nane · Krema",
-        "frameColor": "N"
+        "label": "Naneli ayran",
+        "frameColor": "N",
+        "form": "glass",
+        "flavor": "mint",
+        "tint": "#48b385",
+        "ingredients": "Yoğurt, su, tuz, nane",
+        "signature": false,
+        "asset": "assets/tastes/R2.2.webp"
       },
       {
         "id": "R2.3",
         "atLevel": 35,
-        "label": "Nane · Dondurma",
-        "frameColor": "N"
+        "label": "Yayık ayranı",
+        "frameColor": "N",
+        "form": "glass",
+        "flavor": "plain",
+        "tint": "#fff2cf",
+        "ingredients": "Yoğurt, su, tuz",
+        "signature": false,
+        "asset": "assets/tastes/R2.3.webp"
       },
       {
         "id": "R2.4",
         "atLevel": 40,
-        "label": "Nane · Smoothie",
-        "frameColor": "N"
+        "label": "Bahçe ayranı",
+        "frameColor": "N",
+        "form": "glass",
+        "flavor": "herb",
+        "tint": "#6dbd47",
+        "ingredients": "Yoğurt, su, tuz, dereotu, nane",
+        "signature": true,
+        "asset": "assets/tastes/R2.4.webp"
       }
     ]
   },
@@ -207,26 +255,50 @@
       {
         "id": "R3.1",
         "atLevel": 45,
-        "label": "Vanilya · Köpük",
-        "frameColor": "V"
+        "label": "Beyaz peynir",
+        "frameColor": "V",
+        "form": "cheese",
+        "flavor": "white",
+        "tint": "#fffbe4",
+        "ingredients": "Süt, tuz",
+        "signature": false,
+        "asset": "assets/tastes/R3.1.webp"
       },
       {
         "id": "R3.2",
         "atLevel": 50,
-        "label": "Vanilya · Krema",
-        "frameColor": "V"
+        "label": "Kaşar",
+        "frameColor": "V",
+        "form": "cheese",
+        "flavor": "gold",
+        "tint": "#ffbd38",
+        "ingredients": "Süt, tuz",
+        "signature": false,
+        "asset": "assets/tastes/R3.2.webp"
       },
       {
         "id": "R3.3",
         "atLevel": 55,
-        "label": "Vanilya · Dondurma",
-        "frameColor": "V"
+        "label": "Mozzarella",
+        "frameColor": "V",
+        "form": "cheese",
+        "flavor": "ball",
+        "tint": "#ffffe2",
+        "ingredients": "Süt, tuz",
+        "signature": false,
+        "asset": "assets/tastes/R3.3.webp"
       },
       {
         "id": "R3.4",
         "atLevel": 60,
-        "label": "Vanilya · Smoothie",
-        "frameColor": "V"
+        "label": "Delikli teker peyniri",
+        "frameColor": "V",
+        "form": "cheese",
+        "flavor": "holes",
+        "tint": "#ffbb29",
+        "ingredients": "Süt, tuz",
+        "signature": true,
+        "asset": "assets/tastes/R3.4.webp"
       }
     ]
   },
@@ -284,26 +356,50 @@
       {
         "id": "R4.1",
         "atLevel": 65,
-        "label": "Kakao · Köpük",
-        "frameColor": "K"
+        "label": "Tuzsuz tereyağı",
+        "frameColor": "K",
+        "form": "butter",
+        "flavor": "plain",
+        "tint": "#fff2cf",
+        "ingredients": "Süt kreması",
+        "signature": false,
+        "asset": "assets/tastes/R4.1.webp"
       },
       {
         "id": "R4.2",
         "atLevel": 70,
-        "label": "Kakao · Krema",
-        "frameColor": "K"
+        "label": "Tuzlu tereyağı",
+        "frameColor": "K",
+        "form": "butter",
+        "flavor": "salt",
+        "tint": "#ffe180",
+        "ingredients": "Süt kreması, tuz",
+        "signature": false,
+        "asset": "assets/tastes/R4.2.webp"
       },
       {
         "id": "R4.3",
         "atLevel": 75,
-        "label": "Kakao · Dondurma",
-        "frameColor": "K"
+        "label": "Otlu tereyağı",
+        "frameColor": "K",
+        "form": "butter",
+        "flavor": "herb",
+        "tint": "#6dbd47",
+        "ingredients": "Süt kreması, dereotu, nane",
+        "signature": false,
+        "asset": "assets/tastes/R4.3.webp"
       },
       {
         "id": "R4.4",
         "atLevel": 80,
-        "label": "Kakao · Smoothie",
-        "frameColor": "K"
+        "label": "Bal çiçeği tereyağı",
+        "frameColor": "K",
+        "form": "butter",
+        "flavor": "honey",
+        "tint": "#ffa718",
+        "ingredients": "Süt kreması, bal",
+        "signature": true,
+        "asset": "assets/tastes/R4.4.webp"
       }
     ]
   },
@@ -361,26 +457,50 @@
       {
         "id": "R5.1",
         "atLevel": 85,
-        "label": "Yaban mersini · Köpük",
-        "frameColor": "M"
+        "label": "Vanilyalı dondurma",
+        "frameColor": "M",
+        "form": "cone",
+        "flavor": "vanilla",
+        "tint": "#ffe5a2",
+        "ingredients": "Süt, krema, şeker, vanilya",
+        "signature": false,
+        "asset": "assets/tastes/R5.1.webp"
       },
       {
         "id": "R5.2",
         "atLevel": 90,
-        "label": "Yaban mersini · Krema",
-        "frameColor": "M"
+        "label": "Çikolatalı dondurma",
+        "frameColor": "M",
+        "form": "cone",
+        "flavor": "cocoa",
+        "tint": "#763927",
+        "ingredients": "Süt, krema, şeker, kakao",
+        "signature": false,
+        "asset": "assets/tastes/R5.2.webp"
       },
       {
         "id": "R5.3",
         "atLevel": 95,
-        "label": "Yaban mersini · Dondurma",
-        "frameColor": "M"
+        "label": "Fıstıklı dondurma",
+        "frameColor": "M",
+        "form": "cone",
+        "flavor": "pista",
+        "tint": "#92bf3c",
+        "ingredients": "Süt, krema, şeker, Antep fıstığı",
+        "signature": false,
+        "asset": "assets/tastes/R5.3.webp"
       },
       {
         "id": "R5.4",
         "atLevel": 100,
-        "label": "Yaban mersini · Smoothie",
-        "frameColor": "M"
+        "label": "Yayla külahı",
+        "frameColor": "M",
+        "form": "cone",
+        "flavor": "blue",
+        "tint": "#5350b5",
+        "ingredients": "Süt, krema, şeker, yaban mersini",
+        "signature": true,
+        "asset": "assets/tastes/R5.4.webp"
       }
     ]
   },
@@ -438,26 +558,50 @@
       {
         "id": "R6.1",
         "atLevel": 105,
-        "label": "Süt · Köpük",
-        "frameColor": "V"
+        "label": "Sade kaymak",
+        "frameColor": "V",
+        "form": "cup",
+        "flavor": "plain",
+        "tint": "#fff2cf",
+        "ingredients": "Süt, kaymak",
+        "signature": false,
+        "asset": "assets/tastes/R6.1.webp"
       },
       {
         "id": "R6.2",
         "atLevel": 110,
-        "label": "Süt · Krema",
-        "frameColor": "V"
+        "label": "Ballı kaymak",
+        "frameColor": "V",
+        "form": "cup",
+        "flavor": "honey",
+        "tint": "#ffa718",
+        "ingredients": "Süt, kaymak, bal",
+        "signature": false,
+        "asset": "assets/tastes/R6.2.webp"
       },
       {
         "id": "R6.3",
         "atLevel": 115,
-        "label": "Süt · Dondurma",
-        "frameColor": "V"
+        "label": "Cevizli kaymak",
+        "frameColor": "V",
+        "form": "cup",
+        "flavor": "nut",
+        "tint": "#b06a37",
+        "ingredients": "Süt, kaymak, ceviz",
+        "signature": false,
+        "asset": "assets/tastes/R6.3.webp"
       },
       {
         "id": "R6.4",
         "atLevel": 120,
-        "label": "Süt · Smoothie",
-        "frameColor": "V"
+        "label": "Bayram kaymağı",
+        "frameColor": "V",
+        "form": "cup",
+        "flavor": "pista",
+        "tint": "#92bf3c",
+        "ingredients": "Süt, kaymak, bal, Antep fıstığı",
+        "signature": true,
+        "asset": "assets/tastes/R6.4.webp"
       }
     ]
   },
@@ -515,26 +659,50 @@
       {
         "id": "R7.1",
         "atLevel": 125,
-        "label": "Bal · Köpük",
-        "frameColor": "V"
+        "label": "Sütlaç",
+        "frameColor": "V",
+        "form": "bowl",
+        "flavor": "rice",
+        "tint": "#ffe8bb",
+        "ingredients": "Süt, şeker, pirinç",
+        "signature": false,
+        "asset": "assets/tastes/R7.1.webp"
       },
       {
         "id": "R7.2",
         "atLevel": 130,
-        "label": "Bal · Krema",
-        "frameColor": "V"
+        "label": "Muhallebi",
+        "frameColor": "V",
+        "form": "bowl",
+        "flavor": "starch",
+        "tint": "#fff7d5",
+        "ingredients": "Süt, şeker, nişasta",
+        "signature": false,
+        "asset": "assets/tastes/R7.2.webp"
       },
       {
         "id": "R7.3",
         "atLevel": 135,
-        "label": "Bal · Dondurma",
-        "frameColor": "V"
+        "label": "Kazandibi",
+        "frameColor": "V",
+        "form": "bowl",
+        "flavor": "burn",
+        "tint": "#964821",
+        "ingredients": "Süt, şeker, pirinç unu",
+        "signature": false,
+        "asset": "assets/tastes/R7.3.webp"
       },
       {
         "id": "R7.4",
         "atLevel": 140,
-        "label": "Bal · Smoothie",
-        "frameColor": "V"
+        "label": "Ballı supangle",
+        "frameColor": "V",
+        "form": "bowl",
+        "flavor": "choc",
+        "tint": "#572c24",
+        "ingredients": "Süt, kakao, nişasta, bal, çikolata",
+        "signature": true,
+        "asset": "assets/tastes/R7.4.webp"
       }
     ]
   },
@@ -592,26 +760,50 @@
       {
         "id": "R8.1",
         "atLevel": 145,
-        "label": "Limon · Köpük",
-        "frameColor": "P"
+        "label": "Pastacı kreması",
+        "frameColor": "P",
+        "form": "whip",
+        "flavor": "custard",
+        "tint": "#ffe57d",
+        "ingredients": "Süt, yumurta, nişasta, şeker",
+        "signature": false,
+        "asset": "assets/tastes/R8.1.webp"
       },
       {
         "id": "R8.2",
         "atLevel": 150,
-        "label": "Limon · Krema",
-        "frameColor": "P"
+        "label": "Krem şanti",
+        "frameColor": "P",
+        "form": "whip",
+        "flavor": "plain",
+        "tint": "#fff2cf",
+        "ingredients": "Süt kreması, şeker",
+        "signature": false,
+        "asset": "assets/tastes/R8.2.webp"
       },
       {
         "id": "R8.3",
         "atLevel": 155,
-        "label": "Limon · Dondurma",
-        "frameColor": "P"
+        "label": "Limon kreması",
+        "frameColor": "P",
+        "form": "whip",
+        "flavor": "lemon",
+        "tint": "#ffdf17",
+        "ingredients": "Süt kreması, şeker, limon",
+        "signature": false,
+        "asset": "assets/tastes/R8.3.webp"
       },
       {
         "id": "R8.4",
         "atLevel": 160,
-        "label": "Limon · Smoothie",
-        "frameColor": "P"
+        "label": "Köpük bulutu",
+        "frameColor": "P",
+        "form": "whip",
+        "flavor": "mix",
+        "tint": "#fc5682",
+        "ingredients": "Süt kreması, şeker, çilek, yaban mersini",
+        "signature": true,
+        "asset": "assets/tastes/R8.4.webp"
       }
     ]
   },
@@ -669,26 +861,50 @@
       {
         "id": "R9.1",
         "atLevel": 165,
-        "label": "Kiraz · Köpük",
-        "frameColor": "C"
+        "label": "Sade kefir",
+        "frameColor": "C",
+        "form": "glass",
+        "flavor": "plain",
+        "tint": "#fff2cf",
+        "ingredients": "Süt kefiri",
+        "signature": false,
+        "asset": "assets/tastes/R9.1.webp"
       },
       {
         "id": "R9.2",
         "atLevel": 170,
-        "label": "Kiraz · Krema",
-        "frameColor": "C"
+        "label": "Çilekli kefir",
+        "frameColor": "C",
+        "form": "glass",
+        "flavor": "berry",
+        "tint": "#ef425b",
+        "ingredients": "Süt kefiri, çilek",
+        "signature": false,
+        "asset": "assets/tastes/R9.2.webp"
       },
       {
         "id": "R9.3",
         "atLevel": 175,
-        "label": "Kiraz · Dondurma",
-        "frameColor": "C"
+        "label": "Şeftalili kefir",
+        "frameColor": "C",
+        "form": "glass",
+        "flavor": "peach",
+        "tint": "#ff9141",
+        "ingredients": "Süt kefiri, şeftali",
+        "signature": false,
+        "asset": "assets/tastes/R9.3.webp"
       },
       {
         "id": "R9.4",
         "atLevel": 180,
-        "label": "Kiraz · Smoothie",
-        "frameColor": "C"
+        "label": "Kirazlı kefir",
+        "frameColor": "C",
+        "form": "glass",
+        "flavor": "cherry",
+        "tint": "#c31348",
+        "ingredients": "Süt kefiri, kiraz",
+        "signature": true,
+        "asset": "assets/tastes/R9.4.webp"
       }
     ]
   },
@@ -746,26 +962,50 @@
       {
         "id": "R10.1",
         "atLevel": 185,
-        "label": "Yıldız meyvesi · Köpük",
-        "frameColor": "M"
+        "label": "Sütlü çikolata",
+        "frameColor": "M",
+        "form": "bar",
+        "flavor": "cocoa",
+        "tint": "#763927",
+        "ingredients": "Süt tozu, kakao yağı, şeker, kakao",
+        "signature": false,
+        "asset": "assets/tastes/R10.1.webp"
       },
       {
         "id": "R10.2",
         "atLevel": 190,
-        "label": "Yıldız meyvesi · Krema",
-        "frameColor": "M"
+        "label": "Beyaz çikolata",
+        "frameColor": "M",
+        "form": "bar",
+        "flavor": "white",
+        "tint": "#fffbe4",
+        "ingredients": "Süt tozu, kakao yağı, şeker",
+        "signature": false,
+        "asset": "assets/tastes/R10.2.webp"
       },
       {
         "id": "R10.3",
         "atLevel": 195,
-        "label": "Yıldız meyvesi · Dondurma",
-        "frameColor": "M"
+        "label": "Fındık dolgulu çikolata",
+        "frameColor": "M",
+        "form": "bar",
+        "flavor": "hazel",
+        "tint": "#aa5125",
+        "ingredients": "Süt tozu, kakao yağı, şeker, fındık, kakao",
+        "signature": false,
+        "asset": "assets/tastes/R10.3.webp"
       },
       {
         "id": "R10.4",
         "atLevel": 200,
-        "label": "Yıldız meyvesi · Smoothie",
-        "frameColor": "M"
+        "label": "Yıldız çikolata",
+        "frameColor": "M",
+        "form": "bar",
+        "flavor": "choc",
+        "tint": "#572c24",
+        "ingredients": "Süt tozu, kakao yağı, kakao, şeker",
+        "signature": true,
+        "asset": "assets/tastes/R10.4.webp"
       }
     ]
   },
@@ -823,26 +1063,50 @@
       {
         "id": "R11.1",
         "atLevel": 205,
-        "label": "Fındık · Köpük",
-        "frameColor": "K"
+        "label": "Parmesan",
+        "frameColor": "K",
+        "form": "cheese",
+        "flavor": "gold",
+        "tint": "#ffbd38",
+        "ingredients": "Süt",
+        "signature": false,
+        "asset": "assets/tastes/R11.1.webp"
       },
       {
         "id": "R11.2",
         "atLevel": 210,
-        "label": "Fındık · Krema",
-        "frameColor": "K"
+        "label": "Ricotta",
+        "frameColor": "K",
+        "form": "cheese",
+        "flavor": "plain",
+        "tint": "#fff2cf",
+        "ingredients": "Peynir altı suyu, süt",
+        "signature": false,
+        "asset": "assets/tastes/R11.2.webp"
       },
       {
         "id": "R11.3",
         "atLevel": 215,
-        "label": "Fındık · Dondurma",
-        "frameColor": "K"
+        "label": "Burrata",
+        "frameColor": "K",
+        "form": "cheese",
+        "flavor": "cream",
+        "tint": "#ffffdf",
+        "ingredients": "Süt, krema",
+        "signature": false,
+        "asset": "assets/tastes/R11.3.webp"
       },
       {
         "id": "R11.4",
         "atLevel": 220,
-        "label": "Fındık · Smoothie",
-        "frameColor": "K"
+        "label": "Otlu provolone",
+        "frameColor": "K",
+        "form": "cheese",
+        "flavor": "herb",
+        "tint": "#6dbd47",
+        "ingredients": "Süt, dereotu, nane",
+        "signature": true,
+        "asset": "assets/tastes/R11.4.webp"
       }
     ]
   },
@@ -900,26 +1164,50 @@
       {
         "id": "R12.1",
         "atLevel": 225,
-        "label": "Karamel · Köpük",
-        "frameColor": "V"
+        "label": "Brie",
+        "frameColor": "V",
+        "form": "cheese",
+        "flavor": "white",
+        "tint": "#fffbe4",
+        "ingredients": "Süt, tuz",
+        "signature": false,
+        "asset": "assets/tastes/R12.1.webp"
       },
       {
         "id": "R12.2",
         "atLevel": 230,
-        "label": "Karamel · Krema",
-        "frameColor": "V"
+        "label": "Camembert",
+        "frameColor": "V",
+        "form": "cheese",
+        "flavor": "plain",
+        "tint": "#fff2cf",
+        "ingredients": "Süt, tuz",
+        "signature": false,
+        "asset": "assets/tastes/R12.2.webp"
       },
       {
         "id": "R12.3",
         "atLevel": 235,
-        "label": "Karamel · Dondurma",
-        "frameColor": "V"
+        "label": "Rokfor",
+        "frameColor": "V",
+        "form": "cheese",
+        "flavor": "vein",
+        "tint": "#e0e5ce",
+        "ingredients": "Koyun sütü, tuz",
+        "signature": false,
+        "asset": "assets/tastes/R12.3.webp"
       },
       {
         "id": "R12.4",
         "atLevel": 240,
-        "label": "Karamel · Smoothie",
-        "frameColor": "V"
+        "label": "Mimolette tekeri",
+        "frameColor": "V",
+        "form": "cheese",
+        "flavor": "orange",
+        "tint": "#f88718",
+        "ingredients": "Süt, tuz",
+        "signature": true,
+        "asset": "assets/tastes/R12.4.webp"
       }
     ]
   },
@@ -977,26 +1265,50 @@
       {
         "id": "R13.1",
         "atLevel": 245,
-        "label": "Şeftali · Köpük",
-        "frameColor": "P"
+        "label": "Muzlu milkshake",
+        "frameColor": "P",
+        "form": "shake",
+        "flavor": "banana",
+        "tint": "#ffd33e",
+        "ingredients": "Süt, dondurma, muz",
+        "signature": false,
+        "asset": "assets/tastes/R13.1.webp"
       },
       {
         "id": "R13.2",
         "atLevel": 250,
-        "label": "Şeftali · Krema",
-        "frameColor": "P"
+        "label": "Çilekli milkshake",
+        "frameColor": "P",
+        "form": "shake",
+        "flavor": "berry",
+        "tint": "#ef425b",
+        "ingredients": "Süt, dondurma, çilek",
+        "signature": false,
+        "asset": "assets/tastes/R13.2.webp"
       },
       {
         "id": "R13.3",
         "atLevel": 255,
-        "label": "Şeftali · Dondurma",
-        "frameColor": "P"
+        "label": "Karamelli milkshake",
+        "frameColor": "P",
+        "form": "shake",
+        "flavor": "caramel",
+        "tint": "#dd7020",
+        "ingredients": "Süt, dondurma, karamel",
+        "signature": false,
+        "asset": "assets/tastes/R13.3.webp"
       },
       {
         "id": "R13.4",
         "atLevel": 260,
-        "label": "Şeftali · Smoothie",
-        "frameColor": "P"
+        "label": "Şeftalili milkshake",
+        "frameColor": "P",
+        "form": "shake",
+        "flavor": "peach",
+        "tint": "#ff9141",
+        "ingredients": "Süt, dondurma, şeftali",
+        "signature": true,
+        "asset": "assets/tastes/R13.4.webp"
       }
     ]
   },
@@ -1054,26 +1366,50 @@
       {
         "id": "R14.1",
         "atLevel": 265,
-        "label": "Köpük · Köpük",
-        "frameColor": "M"
+        "label": "Limonlu cheesecake",
+        "frameColor": "M",
+        "form": "cake",
+        "flavor": "lemon",
+        "tint": "#ffdf17",
+        "ingredients": "Krem peynir, yumurta, şeker, limon",
+        "signature": false,
+        "asset": "assets/tastes/R14.1.webp"
       },
       {
         "id": "R14.2",
         "atLevel": 270,
-        "label": "Köpük · Krema",
-        "frameColor": "M"
+        "label": "Frambuazlı cheesecake",
+        "frameColor": "M",
+        "form": "cake",
+        "flavor": "rasp",
+        "tint": "#de1759",
+        "ingredients": "Krem peynir, yumurta, şeker, frambuaz",
+        "signature": false,
+        "asset": "assets/tastes/R14.2.webp"
       },
       {
         "id": "R14.3",
         "atLevel": 275,
-        "label": "Köpük · Dondurma",
-        "frameColor": "M"
+        "label": "San Sebastian cheesecake",
+        "frameColor": "M",
+        "form": "cake",
+        "flavor": "burnt",
+        "tint": "#b95b20",
+        "ingredients": "Krem peynir, yumurta, şeker",
+        "signature": false,
+        "asset": "assets/tastes/R14.3.webp"
       },
       {
         "id": "R14.4",
         "atLevel": 280,
-        "label": "Köpük · Smoothie",
-        "frameColor": "M"
+        "label": "Liman cheesecake’i",
+        "frameColor": "M",
+        "form": "cake",
+        "flavor": "blue",
+        "tint": "#5350b5",
+        "ingredients": "Krem peynir, yumurta, şeker, yaban mersini",
+        "signature": true,
+        "asset": "assets/tastes/R14.4.webp"
       }
     ]
   },
@@ -1131,26 +1467,50 @@
       {
         "id": "R15.1",
         "atLevel": 285,
-        "label": "Papatya · Köpük",
-        "frameColor": "N"
+        "label": "Latte",
+        "frameColor": "N",
+        "form": "mug",
+        "flavor": "coffee",
+        "tint": "#ae6233",
+        "ingredients": "Süt, kahve",
+        "signature": false,
+        "asset": "assets/tastes/R15.1.webp"
       },
       {
         "id": "R15.2",
         "atLevel": 290,
-        "label": "Papatya · Krema",
-        "frameColor": "N"
+        "label": "Cappuccino",
+        "frameColor": "N",
+        "form": "mug",
+        "flavor": "foam",
+        "tint": "#fffff3",
+        "ingredients": "Süt, kahve",
+        "signature": false,
+        "asset": "assets/tastes/R15.2.webp"
       },
       {
         "id": "R15.3",
         "atLevel": 295,
-        "label": "Papatya · Dondurma",
-        "frameColor": "N"
+        "label": "Mocha",
+        "frameColor": "N",
+        "form": "mug",
+        "flavor": "cocoa",
+        "tint": "#763927",
+        "ingredients": "Süt, kahve, kakao",
+        "signature": false,
+        "asset": "assets/tastes/R15.3.webp"
       },
       {
         "id": "R15.4",
         "atLevel": 300,
-        "label": "Papatya · Smoothie",
-        "frameColor": "N"
+        "label": "Papatya latte",
+        "frameColor": "N",
+        "form": "mug",
+        "flavor": "vanilla",
+        "tint": "#ffe5a2",
+        "ingredients": "Süt, kahve, vanilya",
+        "signature": true,
+        "asset": "assets/tastes/R15.4.webp"
       }
     ]
   },
@@ -1208,26 +1568,50 @@
       {
         "id": "R16.1",
         "atLevel": 305,
-        "label": "Çikolata · Köpük",
-        "frameColor": "K"
+        "label": "Bitter ganaj",
+        "frameColor": "K",
+        "form": "truffle",
+        "flavor": "cocoa",
+        "tint": "#763927",
+        "ingredients": "Çikolata, süt kreması, kakao",
+        "signature": false,
+        "asset": "assets/tastes/R16.1.webp"
       },
       {
         "id": "R16.2",
         "atLevel": 310,
-        "label": "Çikolata · Krema",
-        "frameColor": "K"
+        "label": "Beyaz ganaj",
+        "frameColor": "K",
+        "form": "truffle",
+        "flavor": "white",
+        "tint": "#fffbe4",
+        "ingredients": "Çikolata, süt kreması",
+        "signature": false,
+        "asset": "assets/tastes/R16.2.webp"
       },
       {
         "id": "R16.3",
         "atLevel": 315,
-        "label": "Çikolata · Dondurma",
-        "frameColor": "K"
+        "label": "Fındıklı ganaj",
+        "frameColor": "K",
+        "form": "truffle",
+        "flavor": "hazel",
+        "tint": "#aa5125",
+        "ingredients": "Çikolata, süt kreması, fındık, kakao",
+        "signature": false,
+        "asset": "assets/tastes/R16.3.webp"
       },
       {
         "id": "R16.4",
         "atLevel": 320,
-        "label": "Çikolata · Smoothie",
-        "frameColor": "K"
+        "label": "Kadife trüf",
+        "frameColor": "K",
+        "form": "truffle",
+        "flavor": "rasp",
+        "tint": "#de1759",
+        "ingredients": "Çikolata, süt kreması, frambuaz",
+        "signature": true,
+        "asset": "assets/tastes/R16.4.webp"
       }
     ]
   },
@@ -1285,26 +1669,50 @@
       {
         "id": "R17.1",
         "atLevel": 325,
-        "label": "Hindistan cevizi · Köpük",
-        "frameColor": "V"
+        "label": "Vanilyalı panna cotta",
+        "frameColor": "V",
+        "form": "flan",
+        "flavor": "vanilla",
+        "tint": "#ffe5a2",
+        "ingredients": "Süt kreması, şeker, jelatin, vanilya",
+        "signature": false,
+        "asset": "assets/tastes/R17.1.webp"
       },
       {
         "id": "R17.2",
         "atLevel": 330,
-        "label": "Hindistan cevizi · Krema",
-        "frameColor": "V"
+        "label": "Hindistan cevizli panna cotta",
+        "frameColor": "V",
+        "form": "flan",
+        "flavor": "coconut",
+        "tint": "#ffffff",
+        "ingredients": "Süt kreması, şeker, jelatin, Hindistan cevizi",
+        "signature": false,
+        "asset": "assets/tastes/R17.2.webp"
       },
       {
         "id": "R17.3",
         "atLevel": 335,
-        "label": "Hindistan cevizi · Dondurma",
-        "frameColor": "V"
+        "label": "Mangolu panna cotta",
+        "frameColor": "V",
+        "form": "flan",
+        "flavor": "mango",
+        "tint": "#ffb509",
+        "ingredients": "Süt kreması, şeker, jelatin, mango",
+        "signature": false,
+        "asset": "assets/tastes/R17.3.webp"
       },
       {
         "id": "R17.4",
         "atLevel": 340,
-        "label": "Hindistan cevizi · Smoothie",
-        "frameColor": "V"
+        "label": "Ada panna cotta’sı",
+        "frameColor": "V",
+        "form": "flan",
+        "flavor": "berry",
+        "tint": "#ef425b",
+        "ingredients": "Süt kreması, şeker, jelatin, çilek",
+        "signature": true,
+        "asset": "assets/tastes/R17.4.webp"
       }
     ]
   },
@@ -1362,26 +1770,50 @@
       {
         "id": "R18.1",
         "atLevel": 345,
-        "label": "Lavanta · Köpük",
-        "frameColor": "U"
+        "label": "Sade süt karameli",
+        "frameColor": "U",
+        "form": "jar",
+        "flavor": "caramel",
+        "tint": "#dd7020",
+        "ingredients": "Süt, şeker",
+        "signature": false,
+        "asset": "assets/tastes/R18.1.webp"
       },
       {
         "id": "R18.2",
         "atLevel": 350,
-        "label": "Lavanta · Krema",
-        "frameColor": "U"
+        "label": "Tuzlu süt karameli",
+        "frameColor": "U",
+        "form": "jar",
+        "flavor": "salt",
+        "tint": "#ffe180",
+        "ingredients": "Süt, şeker, tuz",
+        "signature": false,
+        "asset": "assets/tastes/R18.2.webp"
       },
       {
         "id": "R18.3",
         "atLevel": 355,
-        "label": "Lavanta · Dondurma",
-        "frameColor": "U"
+        "label": "Kakaolu süt karameli",
+        "frameColor": "U",
+        "form": "jar",
+        "flavor": "cocoa",
+        "tint": "#763927",
+        "ingredients": "Süt, şeker, kakao",
+        "signature": false,
+        "asset": "assets/tastes/R18.3.webp"
       },
       {
         "id": "R18.4",
         "atLevel": 360,
-        "label": "Lavanta · Smoothie",
-        "frameColor": "U"
+        "label": "Vadi karameli",
+        "frameColor": "U",
+        "form": "jar",
+        "flavor": "nut",
+        "tint": "#b06a37",
+        "ingredients": "Süt, şeker, ceviz",
+        "signature": true,
+        "asset": "assets/tastes/R18.4.webp"
       }
     ]
   },
@@ -1439,26 +1871,50 @@
       {
         "id": "R19.1",
         "atLevel": 365,
-        "label": "Kestane · Köpük",
-        "frameColor": "K"
+        "label": "Klasik sıcak çikolata",
+        "frameColor": "K",
+        "form": "mug",
+        "flavor": "cocoa",
+        "tint": "#763927",
+        "ingredients": "Süt, çikolata, kakao",
+        "signature": false,
+        "asset": "assets/tastes/R19.1.webp"
       },
       {
         "id": "R19.2",
         "atLevel": 370,
-        "label": "Kestane · Krema",
-        "frameColor": "K"
+        "label": "Tarçınlı sıcak çikolata",
+        "frameColor": "K",
+        "form": "mug",
+        "flavor": "cinnamon",
+        "tint": "#b95a26",
+        "ingredients": "Süt, çikolata, tarçın",
+        "signature": false,
+        "asset": "assets/tastes/R19.2.webp"
       },
       {
         "id": "R19.3",
         "atLevel": 375,
-        "label": "Kestane · Dondurma",
-        "frameColor": "K"
+        "label": "Beyaz sıcak çikolata",
+        "frameColor": "K",
+        "form": "mug",
+        "flavor": "white",
+        "tint": "#fffbe4",
+        "ingredients": "Süt, çikolata",
+        "signature": false,
+        "asset": "assets/tastes/R19.3.webp"
       },
       {
         "id": "R19.4",
         "atLevel": 380,
-        "label": "Kestane · Smoothie",
-        "frameColor": "K"
+        "label": "Kestaneli sıcak çikolata",
+        "frameColor": "K",
+        "form": "mug",
+        "flavor": "chestnut",
+        "tint": "#8a3726",
+        "ingredients": "Süt, çikolata, kestane",
+        "signature": true,
+        "asset": "assets/tastes/R19.4.webp"
       }
     ]
   },
@@ -1516,26 +1972,50 @@
       {
         "id": "R20.1",
         "atLevel": 385,
-        "label": "Kutup böğürtleni · Köpük",
-        "frameColor": "U"
+        "label": "Muzlu süt buzu",
+        "frameColor": "U",
+        "form": "pop",
+        "flavor": "banana",
+        "tint": "#ffd33e",
+        "ingredients": "Süt, şeker, muz",
+        "signature": false,
+        "asset": "assets/tastes/R20.1.webp"
       },
       {
         "id": "R20.2",
         "atLevel": 390,
-        "label": "Kutup böğürtleni · Krema",
-        "frameColor": "U"
+        "label": "Çilekli süt buzu",
+        "frameColor": "U",
+        "form": "pop",
+        "flavor": "berry",
+        "tint": "#ef425b",
+        "ingredients": "Süt, şeker, çilek",
+        "signature": false,
+        "asset": "assets/tastes/R20.2.webp"
       },
       {
         "id": "R20.3",
         "atLevel": 395,
-        "label": "Kutup böğürtleni · Dondurma",
-        "frameColor": "U"
+        "label": "Kakaolu süt buzu",
+        "frameColor": "U",
+        "form": "pop",
+        "flavor": "cocoa",
+        "tint": "#763927",
+        "ingredients": "Süt, şeker, kakao",
+        "signature": false,
+        "asset": "assets/tastes/R20.3.webp"
       },
       {
         "id": "R20.4",
         "atLevel": 400,
-        "label": "Kutup böğürtleni · Smoothie",
-        "frameColor": "U"
+        "label": "Kutup ışığı buzu",
+        "frameColor": "U",
+        "form": "pop",
+        "flavor": "blue",
+        "tint": "#5350b5",
+        "ingredients": "Süt, şeker, yaban mersini",
+        "signature": true,
+        "asset": "assets/tastes/R20.4.webp"
       }
     ]
   },
@@ -1593,26 +2073,50 @@
       {
         "id": "R21.1",
         "atLevel": 405,
-        "label": "Tarçın · Köpük",
-        "frameColor": "K"
+        "label": "Kızarmış sütlaç",
+        "frameColor": "K",
+        "form": "bowl",
+        "flavor": "burnt",
+        "tint": "#b95b20",
+        "ingredients": "Süt, pirinç, şeker",
+        "signature": false,
+        "asset": "assets/tastes/R21.1.webp"
       },
       {
         "id": "R21.2",
         "atLevel": 410,
-        "label": "Tarçın · Krema",
-        "frameColor": "K"
+        "label": "Tarçınlı sütlaç",
+        "frameColor": "K",
+        "form": "bowl",
+        "flavor": "cinnamon",
+        "tint": "#b95a26",
+        "ingredients": "Süt, pirinç, şeker, tarçın",
+        "signature": false,
+        "asset": "assets/tastes/R21.2.webp"
       },
       {
         "id": "R21.3",
         "atLevel": 415,
-        "label": "Tarçın · Dondurma",
-        "frameColor": "K"
+        "label": "Fındıklı sütlaç",
+        "frameColor": "K",
+        "form": "bowl",
+        "flavor": "hazel",
+        "tint": "#aa5125",
+        "ingredients": "Süt, pirinç, şeker, fındık, kakao",
+        "signature": false,
+        "asset": "assets/tastes/R21.3.webp"
       },
       {
         "id": "R21.4",
         "atLevel": 420,
-        "label": "Tarçın · Smoothie",
-        "frameColor": "K"
+        "label": "Fırıncının sütlacı",
+        "frameColor": "K",
+        "form": "bowl",
+        "flavor": "pista",
+        "tint": "#92bf3c",
+        "ingredients": "Süt, pirinç, şeker, Antep fıstığı",
+        "signature": true,
+        "asset": "assets/tastes/R21.4.webp"
       }
     ]
   },
@@ -1670,26 +2174,50 @@
       {
         "id": "R22.1",
         "atLevel": 425,
-        "label": "Badem · Köpük",
-        "frameColor": "V"
+        "label": "Bademli keşkül",
+        "frameColor": "V",
+        "form": "bowl",
+        "flavor": "plain",
+        "tint": "#fff2cf",
+        "ingredients": "Süt, badem, pirinç unu, şeker",
+        "signature": false,
+        "asset": "assets/tastes/R22.1.webp"
       },
       {
         "id": "R22.2",
         "atLevel": 430,
-        "label": "Badem · Krema",
-        "frameColor": "V"
+        "label": "Fıstıklı keşkül",
+        "frameColor": "V",
+        "form": "bowl",
+        "flavor": "pista",
+        "tint": "#92bf3c",
+        "ingredients": "Süt, badem, pirinç unu, şeker, Antep fıstığı",
+        "signature": false,
+        "asset": "assets/tastes/R22.2.webp"
       },
       {
         "id": "R22.3",
         "atLevel": 435,
-        "label": "Badem · Dondurma",
-        "frameColor": "V"
+        "label": "Hindistan cevizli keşkül",
+        "frameColor": "V",
+        "form": "bowl",
+        "flavor": "coconut",
+        "tint": "#ffffff",
+        "ingredients": "Süt, badem, pirinç unu, şeker, Hindistan cevizi",
+        "signature": false,
+        "asset": "assets/tastes/R22.3.webp"
       },
       {
         "id": "R22.4",
         "atLevel": 440,
-        "label": "Badem · Smoothie",
-        "frameColor": "V"
+        "label": "Bahçe keşkülü",
+        "frameColor": "V",
+        "form": "bowl",
+        "flavor": "cherry",
+        "tint": "#c31348",
+        "ingredients": "Süt, badem, pirinç unu, şeker, kiraz",
+        "signature": true,
+        "asset": "assets/tastes/R22.4.webp"
       }
     ]
   },
@@ -1747,26 +2275,50 @@
       {
         "id": "R23.1",
         "atLevel": 445,
-        "label": "Armut · Köpük",
-        "frameColor": "N"
+        "label": "Çikolata musu",
+        "frameColor": "N",
+        "form": "whip",
+        "flavor": "cocoa",
+        "tint": "#763927",
+        "ingredients": "Süt kreması, şeker, kakao",
+        "signature": false,
+        "asset": "assets/tastes/R23.1.webp"
       },
       {
         "id": "R23.2",
         "atLevel": 450,
-        "label": "Armut · Krema",
-        "frameColor": "N"
+        "label": "Vanilya musu",
+        "frameColor": "N",
+        "form": "whip",
+        "flavor": "vanilla",
+        "tint": "#ffe5a2",
+        "ingredients": "Süt kreması, şeker, vanilya",
+        "signature": false,
+        "asset": "assets/tastes/R23.2.webp"
       },
       {
         "id": "R23.3",
         "atLevel": 455,
-        "label": "Armut · Dondurma",
-        "frameColor": "N"
+        "label": "Armut musu",
+        "frameColor": "N",
+        "form": "whip",
+        "flavor": "pear",
+        "tint": "#b9d748",
+        "ingredients": "Süt kreması, şeker, armut",
+        "signature": false,
+        "asset": "assets/tastes/R23.3.webp"
       },
       {
         "id": "R23.4",
         "atLevel": 460,
-        "label": "Armut · Smoothie",
-        "frameColor": "N"
+        "label": "Göl köpüğü",
+        "frameColor": "N",
+        "form": "whip",
+        "flavor": "blue",
+        "tint": "#5350b5",
+        "ingredients": "Süt kreması, şeker, yaban mersini",
+        "signature": true,
+        "asset": "assets/tastes/R23.4.webp"
       }
     ]
   },
@@ -1824,26 +2376,50 @@
       {
         "id": "R24.1",
         "atLevel": 465,
-        "label": "Kır meyvesi · Köpük",
-        "frameColor": "M"
+        "label": "İnce krep",
+        "frameColor": "M",
+        "form": "pancake",
+        "flavor": "plain",
+        "tint": "#fff2cf",
+        "ingredients": "Süt, un, yumurta, tereyağı",
+        "signature": false,
+        "asset": "assets/tastes/R24.1.webp"
       },
       {
         "id": "R24.2",
         "atLevel": 470,
-        "label": "Kır meyvesi · Krema",
-        "frameColor": "M"
+        "label": "Ballı krep",
+        "frameColor": "M",
+        "form": "pancake",
+        "flavor": "honey",
+        "tint": "#ffa718",
+        "ingredients": "Süt, un, yumurta, tereyağı, bal",
+        "signature": false,
+        "asset": "assets/tastes/R24.2.webp"
       },
       {
         "id": "R24.3",
         "atLevel": 475,
-        "label": "Kır meyvesi · Dondurma",
-        "frameColor": "M"
+        "label": "Muzlu krep",
+        "frameColor": "M",
+        "form": "pancake",
+        "flavor": "banana",
+        "tint": "#ffd33e",
+        "ingredients": "Süt, un, yumurta, tereyağı, muz",
+        "signature": false,
+        "asset": "assets/tastes/R24.3.webp"
       },
       {
         "id": "R24.4",
         "atLevel": 480,
-        "label": "Kır meyvesi · Smoothie",
-        "frameColor": "M"
+        "label": "Kır meyveli krep",
+        "frameColor": "M",
+        "form": "pancake",
+        "flavor": "mix",
+        "tint": "#fc5682",
+        "ingredients": "Süt, un, yumurta, tereyağı, çilek, yaban mersini",
+        "signature": true,
+        "asset": "assets/tastes/R24.4.webp"
       }
     ]
   },
@@ -1901,26 +2477,50 @@
       {
         "id": "R25.1",
         "atLevel": 485,
-        "label": "Elma · Köpük",
-        "frameColor": "C"
+        "label": "Elmalı sütlü tart",
+        "frameColor": "C",
+        "form": "tart",
+        "flavor": "apple",
+        "tint": "#d73321",
+        "ingredients": "Süt, yumurta, un, tereyağı, elma",
+        "signature": false,
+        "asset": "assets/tastes/R25.1.webp"
       },
       {
         "id": "R25.2",
         "atLevel": 490,
-        "label": "Elma · Krema",
-        "frameColor": "C"
+        "label": "Armutlu sütlü tart",
+        "frameColor": "C",
+        "form": "tart",
+        "flavor": "pear",
+        "tint": "#b9d748",
+        "ingredients": "Süt, yumurta, un, tereyağı, armut",
+        "signature": false,
+        "asset": "assets/tastes/R25.2.webp"
       },
       {
         "id": "R25.3",
         "atLevel": 495,
-        "label": "Elma · Dondurma",
-        "frameColor": "C"
+        "label": "Tarçınlı sütlü tart",
+        "frameColor": "C",
+        "form": "tart",
+        "flavor": "cinnamon",
+        "tint": "#b95a26",
+        "ingredients": "Süt, yumurta, un, tereyağı, tarçın",
+        "signature": false,
+        "asset": "assets/tastes/R25.3.webp"
       },
       {
         "id": "R25.4",
         "atLevel": 500,
-        "label": "Elma · Smoothie",
-        "frameColor": "C"
+        "label": "Tepe tartı",
+        "frameColor": "C",
+        "form": "tart",
+        "flavor": "caramel",
+        "tint": "#dd7020",
+        "ingredients": "Süt, yumurta, un, tereyağı, karamel",
+        "signature": true,
+        "asset": "assets/tastes/R25.4.webp"
       }
     ]
   },
@@ -1978,26 +2578,50 @@
       {
         "id": "R26.1",
         "atLevel": 505,
-        "label": "Buz üzümü · Köpük",
-        "frameColor": "U"
+        "label": "Sade donmuş yoğurt",
+        "frameColor": "U",
+        "form": "whip",
+        "flavor": "plain",
+        "tint": "#fff2cf",
+        "ingredients": "Yoğurt, şeker",
+        "signature": false,
+        "asset": "assets/tastes/R26.1.webp"
       },
       {
         "id": "R26.2",
         "atLevel": 510,
-        "label": "Buz üzümü · Krema",
-        "frameColor": "U"
+        "label": "Mangolu donmuş yoğurt",
+        "frameColor": "U",
+        "form": "whip",
+        "flavor": "mango",
+        "tint": "#ffb509",
+        "ingredients": "Yoğurt, şeker, mango",
+        "signature": false,
+        "asset": "assets/tastes/R26.2.webp"
       },
       {
         "id": "R26.3",
         "atLevel": 515,
-        "label": "Buz üzümü · Dondurma",
-        "frameColor": "U"
+        "label": "Üzümlü donmuş yoğurt",
+        "frameColor": "U",
+        "form": "whip",
+        "flavor": "grape",
+        "tint": "#8932ad",
+        "ingredients": "Yoğurt, şeker, üzüm",
+        "signature": false,
+        "asset": "assets/tastes/R26.3.webp"
       },
       {
         "id": "R26.4",
         "atLevel": 520,
-        "label": "Buz üzümü · Smoothie",
-        "frameColor": "U"
+        "label": "Kristal kup",
+        "frameColor": "U",
+        "form": "whip",
+        "flavor": "blue",
+        "tint": "#5350b5",
+        "ingredients": "Yoğurt, şeker, yaban mersini",
+        "signature": true,
+        "asset": "assets/tastes/R26.4.webp"
       }
     ]
   },
@@ -2055,26 +2679,50 @@
       {
         "id": "R27.1",
         "atLevel": 525,
-        "label": "Kurabiye · Köpük",
-        "frameColor": "K"
+        "label": "Vanilyalı kurabiye",
+        "frameColor": "K",
+        "form": "cookie",
+        "flavor": "vanilla",
+        "tint": "#ffe5a2",
+        "ingredients": "Tereyağı, un, şeker, vanilya",
+        "signature": false,
+        "asset": "assets/tastes/R27.1.webp"
       },
       {
         "id": "R27.2",
         "atLevel": 530,
-        "label": "Kurabiye · Krema",
-        "frameColor": "K"
+        "label": "Kakaolu kurabiye",
+        "frameColor": "K",
+        "form": "cookie",
+        "flavor": "cocoa",
+        "tint": "#763927",
+        "ingredients": "Tereyağı, un, şeker, kakao",
+        "signature": false,
+        "asset": "assets/tastes/R27.2.webp"
       },
       {
         "id": "R27.3",
         "atLevel": 535,
-        "label": "Kurabiye · Dondurma",
-        "frameColor": "K"
+        "label": "Fındıklı kurabiye",
+        "frameColor": "K",
+        "form": "cookie",
+        "flavor": "hazel",
+        "tint": "#aa5125",
+        "ingredients": "Tereyağı, un, şeker, fındık, kakao",
+        "signature": false,
+        "asset": "assets/tastes/R27.3.webp"
       },
       {
         "id": "R27.4",
         "atLevel": 540,
-        "label": "Kurabiye · Smoothie",
-        "frameColor": "K"
+        "label": "Köy kurabiyesi",
+        "frameColor": "K",
+        "form": "cookie",
+        "flavor": "choc",
+        "tint": "#572c24",
+        "ingredients": "Tereyağı, un, şeker, çikolata",
+        "signature": true,
+        "asset": "assets/tastes/R27.4.webp"
       }
     ]
   },
@@ -2132,26 +2780,50 @@
       {
         "id": "R28.1",
         "atLevel": 545,
-        "label": "Meyve · Köpük",
-        "frameColor": "P"
+        "label": "Muzlu puding",
+        "frameColor": "P",
+        "form": "flan",
+        "flavor": "banana",
+        "tint": "#ffd33e",
+        "ingredients": "Süt, nişasta, şeker, muz",
+        "signature": false,
+        "asset": "assets/tastes/R28.1.webp"
       },
       {
         "id": "R28.2",
         "atLevel": 550,
-        "label": "Meyve · Krema",
-        "frameColor": "P"
+        "label": "Çilekli puding",
+        "frameColor": "P",
+        "form": "flan",
+        "flavor": "berry",
+        "tint": "#ef425b",
+        "ingredients": "Süt, nişasta, şeker, çilek",
+        "signature": false,
+        "asset": "assets/tastes/R28.2.webp"
       },
       {
         "id": "R28.3",
         "atLevel": 555,
-        "label": "Meyve · Dondurma",
-        "frameColor": "P"
+        "label": "Çikolatalı puding",
+        "frameColor": "P",
+        "form": "flan",
+        "flavor": "cocoa",
+        "tint": "#763927",
+        "ingredients": "Süt, nişasta, şeker, kakao",
+        "signature": false,
+        "asset": "assets/tastes/R28.3.webp"
       },
       {
         "id": "R28.4",
         "atLevel": 560,
-        "label": "Meyve · Smoothie",
-        "frameColor": "P"
+        "label": "Gökkuşağı pudingi",
+        "frameColor": "P",
+        "form": "flan",
+        "flavor": "mix",
+        "tint": "#fc5682",
+        "ingredients": "Süt, nişasta, şeker, çilek, yaban mersini",
+        "signature": true,
+        "asset": "assets/tastes/R28.4.webp"
       }
     ]
   },
@@ -2209,26 +2881,50 @@
       {
         "id": "R29.1",
         "atLevel": 565,
-        "label": "Dut · Köpük",
-        "frameColor": "U"
+        "label": "Ballı waffle",
+        "frameColor": "U",
+        "form": "waffle",
+        "flavor": "honey",
+        "tint": "#ffa718",
+        "ingredients": "Süt, un, yumurta, tereyağı, bal",
+        "signature": false,
+        "asset": "assets/tastes/R29.1.webp"
       },
       {
         "id": "R29.2",
         "atLevel": 570,
-        "label": "Dut · Krema",
-        "frameColor": "U"
+        "label": "Muzlu waffle",
+        "frameColor": "U",
+        "form": "waffle",
+        "flavor": "banana",
+        "tint": "#ffd33e",
+        "ingredients": "Süt, un, yumurta, tereyağı, muz",
+        "signature": false,
+        "asset": "assets/tastes/R29.2.webp"
       },
       {
         "id": "R29.3",
         "atLevel": 575,
-        "label": "Dut · Dondurma",
-        "frameColor": "U"
+        "label": "Çikolatalı waffle",
+        "frameColor": "U",
+        "form": "waffle",
+        "flavor": "cocoa",
+        "tint": "#763927",
+        "ingredients": "Süt, un, yumurta, tereyağı, kakao",
+        "signature": false,
+        "asset": "assets/tastes/R29.3.webp"
       },
       {
         "id": "R29.4",
         "atLevel": 580,
-        "label": "Dut · Smoothie",
-        "frameColor": "U"
+        "label": "Dutlu waffle",
+        "frameColor": "U",
+        "form": "waffle",
+        "flavor": "mulberry",
+        "tint": "#65205a",
+        "ingredients": "Süt, un, yumurta, tereyağı, dut",
+        "signature": true,
+        "asset": "assets/tastes/R29.4.webp"
       }
     ]
   },
@@ -2286,26 +2982,50 @@
       {
         "id": "R30.1",
         "atLevel": 585,
-        "label": "Güneş balı · Köpük",
-        "frameColor": "V"
+        "label": "Çilekli pasta",
+        "frameColor": "V",
+        "form": "cake",
+        "flavor": "berry",
+        "tint": "#ef425b",
+        "ingredients": "Süt kreması, un, yumurta, şeker, çilek",
+        "signature": false,
+        "asset": "assets/tastes/R30.1.webp"
       },
       {
         "id": "R30.2",
         "atLevel": 590,
-        "label": "Güneş balı · Krema",
-        "frameColor": "V"
+        "label": "Çikolatalı pasta",
+        "frameColor": "V",
+        "form": "cake",
+        "flavor": "cocoa",
+        "tint": "#763927",
+        "ingredients": "Süt kreması, un, yumurta, şeker, kakao",
+        "signature": false,
+        "asset": "assets/tastes/R30.2.webp"
       },
       {
         "id": "R30.3",
         "atLevel": 595,
-        "label": "Güneş balı · Dondurma",
-        "frameColor": "V"
+        "label": "Ballı pasta",
+        "frameColor": "V",
+        "form": "cake",
+        "flavor": "honey",
+        "tint": "#ffa718",
+        "ingredients": "Süt kreması, un, yumurta, şeker, bal",
+        "signature": false,
+        "asset": "assets/tastes/R30.3.webp"
       },
       {
         "id": "R30.4",
         "atLevel": 600,
-        "label": "Güneş balı · Smoothie",
-        "frameColor": "V"
+        "label": "Güneş kutlama pastası",
+        "frameColor": "V",
+        "form": "cake",
+        "flavor": "mix",
+        "tint": "#fc5682",
+        "ingredients": "Süt kreması, un, yumurta, şeker, çilek, yaban mersini",
+        "signature": true,
+        "asset": "assets/tastes/R30.4.webp"
       }
     ]
   }
