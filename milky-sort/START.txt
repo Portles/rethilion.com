@@ -1,4 +1,4 @@
-MILKY SORT | Üretim devri | 1.0-plan.2
+MILKY SORT | Üretim devri | 1.0-plan.3
 
 Uygulama çalışmasına ancak kullanıcı geliştirmeye başlamayı istediğinde geç.
 Bu klasörün çevrimdışı girişi index.html. Ana kayıt PLAN.md veya plan.html.

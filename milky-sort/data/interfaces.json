@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "authority": "device",
   "backendRoutes": [],
   "services": [
@@ -20,17 +20,23 @@
   ],
   "invariants": [
     "write balance and verified transaction key atomically before finish",
-    "one active ability per new campaign attempt",
+    "zero or one unlocked ability per campaign attempt",
     "no automatic submit on reconnect",
     "return to origin on failure or cancel",
     "a local reset preserves economic grants, consumables and transaction keys"
   ],
   "returnPaths": {
+    "shopExit": {
+      "S05": "S05",
+      "S74": "S14",
+      "S73": "S17"
+    },
     "shopPack": "S36",
     "historyCheck": "S41",
     "leaderboard": [
       "S05",
-      "S24"
+      "S24",
+      "S71"
     ],
     "externalHelp": "S47"
   },
@@ -39,7 +45,8 @@
     "mastery"
   ],
   "snapshotExample": {
-    "schemaVersion": 2,
+    "schemaVersion": 3,
+    "progressionEpoch": 1,
     "revision": 42,
     "completedLevelIDs": [
       1,
@@ -96,6 +103,10 @@
     "settledPurchases": [],
     "attempt": {
       "attemptID": "example-18",
+      "progressionEpoch": 1,
+      "boardRevision": 0,
+      "hasEverPoured": false,
+      "extraBottleState": "none",
       "mode": "campaign",
       "levelID": 18,
       "board": [
@@ -124,14 +135,69 @@
     "skill": "SkillID?",
     "favorites": "three optional Outfit values",
     "settledPurchases": "unique (environment,Transaction.id)",
-    "origin": "ephemeral local route, selection, attempt, revision",
+    "progressionEpoch": "positive counter, increment on confirmed local reset",
+    "boardRevision": "monotonic revision per attempt",
+    "hasEverPoured": "sticky true after first committed pour",
+    "extraBottleState": "none | selected | spent, spent survives undo",
+    "origin": "ephemeral request ID, route, selection, offset, attempt, epoch and revision",
     "masteryBests": "levelID -> Int; no player identity stored"
   },
-  "idempotency": [
-    "campaign + levelID",
-    "taskID",
-    "delivery + absolute level",
-    "storeEnvironment + transactionID",
-    "mastery + levelID + max(previous,current)"
-  ]
+  "idempotency": {
+    "progression": [
+      "progressionEpoch + firstClear + levelID",
+      "progressionEpoch + task + taskID",
+      "progressionEpoch + mastery + levelID (upsert MAX)"
+    ],
+    "economy": [
+      "initialGrant",
+      "levelRewards + levelID (bundle of base, streak, order)",
+      "areaChest + areaID",
+      "delivery + absoluteLevelID (earned then claimed)",
+      "spend + commandID",
+      "extraBottle + attemptID",
+      "lostLife + attemptID",
+      "continue + attemptID",
+      "storeEnvironment + transactionID"
+    ]
+  },
+  "reset": {
+    "blockedWhile": [
+      "activeAttempt",
+      "presentedPaymentSheet",
+      "localWriteInFlight"
+    ],
+    "notBlockedBy": [
+      "pendingApproval",
+      "offline"
+    ],
+    "clear": [
+      "completedLevelIDs",
+      "wallet.stars",
+      "completedTasks",
+      "streak",
+      "recipes",
+      "mili",
+      "masteryBests"
+    ],
+    "retain": [
+      "wallet.coins",
+      "wallet.lives",
+      "wallet.regenAt",
+      "wallet.bottle",
+      "wallet.hint",
+      "economicLedger",
+      "settledPurchases",
+      "unclaimedDeliveries",
+      "settings"
+    ],
+    "next": "increment progressionEpoch, apply initial outfit and reopen level 1 with tutorial protection"
+  },
+  "servicePolicy": {
+    "prePresentationReadTimeoutSeconds": 8,
+    "systemSheetTimeoutSeconds": null,
+    "purchasePending": "no grant, no persistent pending state, release UI, allow reset",
+    "historyCheck": "read only, never purchase",
+    "leaderboardDismissal": "observe presentation change on iOS 18+, use dismissal delegate on iOS 17",
+    "lateVerifiedDelivery": "economic ledger, independent of progressionEpoch"
+  }
 }

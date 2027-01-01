@@ -2,9 +2,9 @@
 
 iPhone için çevrimdışı bir süt sıralama bulmacası. Mili her yeni bölümle büyür. Mandırayı kur, görünümünü tasarla ve kişisel rekorlarını geliştir.
 
-**Sürüm 1.0-plan.2 · 1 Ocak 2027 · Tasarım aşaması.** Bu dosya geliştirmenin başlangıç noktasıdır. Ekranların, içerik verisinin, metinlerin ve kabul senaryolarının tamamı aynı pakettedir. Uygulama, çevrimiçi servis, ücretli ürün ve mağaza kaydı oluşturulmadı.
+**Sürüm 1.0-plan.3 · 1 Ocak 2027 · Tasarım aşaması.** Bu dosya geliştirmenin başlangıç noktasıdır. Ekranların, içerik verisinin, metinlerin ve kabul senaryolarının tamamı aynı pakettedir. Uygulama, çevrimiçi servis, ücretli ürün ve mağaza kaydı oluşturulmadı.
 
-[Mili’yi giydir](mili.html) · [72 ekranı incele](screens.html#S05) · [120 bölümü incele](levels.html) · [Tasarım paketini indir](Milky-Sort.zip)
+[Mili’yi giydir](mili.html) · [75 ekranı incele](screens.html#S05) · [120 bölümü incele](levels.html) · [Tasarım paketini indir](Milky-Sort.zip)
 
 ## 01 · Kararlar ve kapsam
 
@@ -23,7 +23,7 @@ iPhone için çevrimdışı bir süt sıralama bulmacası. Mili her yeni bölüm
 ## 02 · İlk beş dakika
 
 1. S01 kaydı denetler. İlk giriş S02’de Mili oyuncuyu karşılar. Üye olmadan başla. İzin isteme. S03’te sadece doğru kaynak ve hedefi vurgula.
-2. Bölüm 1’de soldaki şişeden boş şişeye iki vanilya, ortadan sola iki çilek, ortadan son şişeye iki vanilya aktar. İlk şişe tamamlandığında kapak, ikincide zil ve yıldız görünür. S68’te 1 yıldız ve 50 altın ver. İlk kazançtan sonra bakiye 550 altın olur. Mili için ilk papatya açılır. İstersen hemen dolaba geç, istersen sonraki bölüme devam et.
+2. Bölüm 1’de soldaki şişeden boş şişeye iki vanilya, ortadan sola iki çilek, ortadan son şişeye iki vanilya aktar. İlk şişe tamamlandığında kapak, ikincide zil ve yıldız görünür. S68’te 1 yıldız ve 50 altın ver. Yeni kurulumda ilk kazançtan sonra bakiye 550 altın olur. Sıfırlama sonrası daha önce alınmış ekonomik ödülleri tekrar verme. Mili için ilk papatya açılır. İstersen hemen dolaba geç, istersen sonraki bölüme devam et.
 3. S05’te ilk görevin 2 yıldız istediğini göster. Bölüm 2 tamamlandığında ikinci yıldızı kazanıp S19’dan taş yolu döşe. İkinci oyundan sonra 600 altın ve görev harcaması sonrası 0 yıldız kalır.
 4. Üçüncü bölüm nane aromasını ve iki boş şişeyi öğretir. Dördüncüde seri başlar. Beşincide ek şişe seçimi ve çilek siparişi açılır. İlk özel siparişi kaçıran oyuncu yine ilerler.
 5. Sonraki oturumda sırasıyla bekleyen sonuç, kesintiye uğrayan tur ve ana ekranı değerlendir. Aynı anda tek katman aç. Duyuru, satın alma veya hediye penceresini açılışa yığma.
@@ -45,7 +45,7 @@ iPhone için çevrimdışı bir süt sıralama bulmacası. Mili her yeni bölüm
 
 **Aktarım.** Üstteki aynı aroma grubunun boyu ile hedefteki boşluğun küçüğü kadar dök. Tek geçerli aktarım bir hamledir. Örneğin CNNN → VVN işlemi CNN ve VVNN üretir. Alt katman asla taşınmaz. Kalan hamle 0 olmadan önce girdi alınır. Kaynak ve hedef aynı olamaz.
 
-**Kesin işlem sırası.** Tur ve pano sürümünü sınayıp şişeleri değiştir. İlk döküşse varsa ek şişe tüketimini aynı işlemde yaz. Kaynak, hedef, kalan hamle, ilk kapak ve geri alma geçmişini kaydet. Tüm şişeler bittiyse zaferi aynı işlemde yaz. Aksi halde hamle biterse devam uygunluğunu, hamle varsa çıkmazı kontrol et. Görsel efektler bu sonucun üzerine oynar. Kayıt hatasında önceki anlık görüntü ve tüm haklar korunur.
+**Kesin işlem sırası.** Tur ve pano sürümünü sınayıp şişeleri değiştir. İlk döküşse varsa ek şişe tüketimini aynı işlemde yaz. İlk geçerli döküşte hasEverPoured doğru, seçili ek şişe durumu spent olur. Geri alma bu iki alanı, araçların tüketimini veya harcanmış altını geri çevirmez. Geçmiş boşalsa da ikinci şişe seçilemez. Her döküş ve geri alma boardRevision değerini artırır, eski ipucu yanıtı atılır. Kaynak, hedef, kalan hamle, ilk kapak ve geri alma geçmişini kaydet. Tüm şişeler bittiyse zaferi aynı işlemde yaz. Aksi halde hamle biterse devam uygunluğunu, hamle varsa çıkmazı kontrol et. Görsel efektler bu sonucun üzerine oynar. Kayıt hatasında önceki anlık görüntü ve tüm haklar korunur.
 
 **Özel sipariş.** Her beşinci bölümün sipariş rozeti ilk kapatılması istenen aromayı gösterir. O aromayı önce bitirip bölümü kazanmak 25 altın ekler. Yanlış ilk kapak kazanmayı engellemez. Geri alma, ilk kapak bilgisini de geri alır. Tekrar oynama ek altın üretmez. Bölüm 5’in örnek çözümünde çilek, 20’de vanilya ilk kapanır.
 
@@ -88,14 +88,16 @@ Her yirmilik grup bir alanı finanse eder. Görev sırasını bozma. Yıldız bi
 
 ## 05 · Can, ekonomi ve kazanım
 
-Başlangıçta 5 can, 500 altın, 0 yıldız, 2 ek şişe ve 3 kayıtlı ipucu bulunur. Tek aktif deneme vardır. Başlarken en az bir can gerekir. Can, ilk geçerli hamleden sonra vazgeçilmiş veya kesin kaybedilmişse bir kez düşer. İlk bölüm korumalıdır. Sistem kesintisi ve onay öncesi iptal kayıp sayılmaz. Kapatıp açma aynı denemeyi sürdürür.
+Başlangıçta 5 can, 500 altın, 0 yıldız, 2 ek şişe ve 3 kayıtlı ipucu bulunur. Tek aktif deneme vardır. Başlarken en az bir can gerekir. Can, ilk geçerli hamleden sonra vazgeçilmiş veya kesin kaybedilmişse bir kez düşer. İlk bölüm korumalıdır ve sıfırlamadan sonra can kalmasa da oynanabilir. Sistem kesintisi ve onay öncesi iptal kayıp sayılmaz. Kapatıp açma aynı denemeyi sürdürür.
 
 - İlk eksilmede sıradaki canın zamanı 30 dakika sonrasıdır. Sonraki kayıp mevcut sayacı sıfırlamaz. Geçen tam aralıkları bir defada ekle. Tam kapasitede sayacı temizle. Dolum 5’i geçemez.
 - Oturum içinde tekdüze saat, yeniden açılışta saklı son geçerli zaman kullan. Geri alınan saatte kalan süreyi artırma, ikinci kez can üretme. Yerel saatin ileri alınmasına karşı tam güvence yoktur. Ustalıkta can veya süreye bağlı sıralama avantajı yoktur.
-- İlk normal, zor ve usta geçişler sırasıyla 50, 75, 100 altın ve birer yıldız getirir. Seri **4. bölümde** başlar. Art arda bir, iki ve en az üç zaferde sırasıyla +10, +20, +30 altın ver. Kesin kayıp sıfırlar.
+- İlk normal, zor ve usta geçişler sırasıyla 50, 75, 100 altın ve birer yıldız getirir. Seri **4. bölümde** başlar. Kesintisiz galibiyet sayısını sakla. Sadece bonus basamağını üçte sınırla. Art arda bir, iki ve en az üç zaferde sırasıyla +10, +20, +30 altın ver. Kesin kayıp sıfırlar.
 - Altınla bir ipucu 100, bir devam 300, mevcut canı 5’e tamamlama 500 tutar. Dolum onayında kaç can ekleneceğini yaz. Bakiye yetersizse vazgeç ve paketleri incele seçenekleri çıkabilir. Otomatik ürün seçme.
 - Her 20 bölümlük grubun 5. zaferi bir ipucu, 10. zaferi 100 altın, 20. zaferi ek şişe verir. Hak, ilgili mutlak bölüm numarasıyla S28’de bekler. İnternet ve son kullanım süresi yok. İlk 120 galibiyetin temel getirisi 6.750 altın, altı sandık 1.200, bütün özel siparişler 600, kayıpsız seri 3.480, altı teslimat ödemesi 600. Başlangıç dahil harcamasız üst örnek 13.130 altındır.
 - Tarif defteri her beşinci ilk galibiyette sıradaki tarifi verir. Her alanda köpük, krema, dondurma, smoothie sırası ile altı set ve 24 kart. Her setin çerçevesi sabittir. Şansa bağlı satış yoktur.
+
+**Altın harcaması.** S36 → S50 ipucu alımı 100 altın karşılığında stoku bir artırır. S17 → S73 dolumu 500 altına en çok beş cana tamamlar. Onay anında doğal dolum olduysa önce güncel canı göster ve değişen tutar veya fayda için yeniden onay al. Zaten beş can varsa ödeme alma. S14 devamı yalnız bir kez 300 altına beş hamle verir. Bakiye yetersizse S74 eksik tutarı gösterir. İptalde işlem yapılmaz. Dükkândan dönmek otomatik devam veya ödeme başlatmaz. Bakiyeyi ve yararı aynı yerel işlemle değiştir. Her komutun kimliği benzersizdir. Çift dokunuş veya geç yanıt aynı komutu ikinci kez işletemez.
 
 **Tekrar güvenliği.** Her ekonomik hareketin kaynak ve işlem kimliğini sakla. Ödüller cihazdaki kalıcı defterde yalnız bir kez işlenir. Görev yıldızları ilerleme sıfırlanırsa yeni ilerleme için yeniden kazanılabilir. Önceden alınan altın, ücretsiz başlangıç stoğu, sandık ve teslimat eşyaları ikinci kez verilmez.
 
@@ -136,7 +138,7 @@ Başlangıçta 5 can, 500 altın, 0 yıldız, 2 ek şişe ve 3 kayıtlı ipucu b
 
 ## 07 · Tasarım ve erişilebilirlik
 
-[Görsel galeri](screens.html#S05) 390 × 844 pt örnek yüzeyler ve 2× çıktılardan oluşur. Her biri bağımsız bir durumdur. İlgili kontrolün sonucunu yan panelden seç. Bazı bağlantılar senaryo atlamasıdır. Örneğin S08’den S13’e gitmek uygulamada kazanma düğmesi oluşturmaz. S38, Apple’ın ödeme ekranından sonraki dalları anlatır. Örnek fiyat alanı uygulamada doğrudan yerel fiyatla değiştirilir.
+[Görsel galeri](screens.html#S05) 390 × 844 pt örnek yüzeyler ve 2× çıktılardan oluşur. Her biri bağımsız bir durumdur. İlgili kontrolün sonucunu yan panelden seç. Bazı bağlantılar senaryo atlamasıdır. Örneğin S08’den S13’e gitmek uygulamada kazanma düğmesi oluşturmaz. S38, Apple’ın ödeme ekranından sonraki dalları anlatır. Örnek fiyat alanı uygulamada doğrudan yerel fiyatla değiştirilir. S34, S35, S44, S46 ve S70 tek bir Game Center isteğinin dönüş noktasını taşır. Başarılı kapanış, iptal, giriş kısıtı ve ağ hatası aynı yerel ekrana döner. Galerideki örnek dönüşleri yönlendirme tablosu olarak kullanma. S48 yalnız kısa bir erişilebilir bildirimdir.
 
 - Mandıra açık gökyüzü, krem seramik, çilek rengi çatı ve deniz mavisi kapıdan oluşur. Mili yönlendirmede konuşur. Oyun sırasında rafta hareketli karakter yok. Üst şerit profil, can, altın, yıldız ve ayarlar. Alt şerit dükkân, ustalık, mandıra, Mili ve hedefler. Görev ile sonraki bölüm sağ başparmak erişiminde.
 - Pano koyu mavi, cam kenarı parlak ve şeffaf. Sıvı mat, ölçü sınırında açık elips. Üç şişeye kadar tek raf, 4–8 için iki, 9–10 için üç raf. Dengeli dağıt, kalanları üstten doldur. 320 pt genişlikte 16 pt kenar ve 8 pt aralıkla dörtlü satır 66 pt hedef bırakır. Düşey alan daralınca cam boyunu küçült, hedefi 44 pt altına düşürme.
@@ -185,38 +187,42 @@ Aşağıdaki yollar önerilen dosya sınırlarıdır. Uygulama deposu oluştuğu
 
 ## 09 · Çevrimdışı kayıt ve Game Center
 
-[Örnekler ve alan tipleri](data/interfaces.json) ile [kural değerleri](data/contract.json) aynı sürüme bağlıdır. Her kayıtta şema sürümü, profil kapsamı ve artan revizyon bulunur. Boş dizgi geçerli boş kaptır. Eksik kap, bilinmeyen aroma, negatif tutar, yinelenen bölüm, eksik görev, kapasite aşımı, bozuk işlem ve ilerideki şema sürümünü varsayılanla sessizce geçme. Yüklenemeyen kopyayı koru. Göçü ayrı işlemde uygula ve tekrar açarak sınamadan önceki kopyayı kaldırma.
+[Örnekler ve alan tipleri](data/interfaces.json) ile [kural değerleri](data/contract.json) aynı sürüme bağlıdır. Her kayıtta şema sürümü, yerel ilerleme dönemi ve artan revizyon bulunur. Gerçek Apple kimliği, işlem anahtarı veya oyuncu adı örnek veriye konmaz. Boş dizgi geçerli boş kaptır. Eksik kap, bilinmeyen aroma, negatif tutar, yinelenen bölüm, eksik görev, kapasite aşımı, bozuk işlem ve ilerideki şema sürümünü varsayılanla sessizce geçme. Yüklenemeyen kopyayı koru. Göçü ayrı işlemde uygula ve tekrar açarak sınamadan önceki kopyayı kaldırma.
+
+**Kurtarma.** S04’te önce kayıtların sürümünü ve bütünlüğünü salt okunur denetle. Son sağlam ilerleme kopyası güncel harcama ve teslim defterinin üzerine yazılamaz. Yıldızları kurtarılan dönemin tamamlanan bölümleri ve görev maliyetlerinden türet. Altın, teslimatlar ve stok için ayrı korunan, doğrulanmış en son ekonomik defter esas alınır. Geçerli defter yoksa bozuk kopyayı sakla ve ekonomik yazımları durdur. Kullanıcıya yeniden deneme ve destek sun. Apple işlem geçmişinden harcanmamış bakiyeyi tahmin etme. S41 → Kontrol et yalnız alınmış işlemleri ve bitmemiş teslimleri doğrular. Yeni ürün satın almaz. Çevrimdışı dönüş S41’dir.
 
 **Açılış ve saklama.** İlk kurulumdan 120. bölüme kadar her bölüm, ses, model, doku ve yardım metni imzalı pakette bulunur. Gerekli indirme, uzak ayar, üyelik, özel API ve sunucu yok. Ana ekran yalnız yerel kaydı bekler. Açılışta zorunlu Game Center veya ürün isteği başlatma. Teklif ve skorlar için dış URL ile deneme bağlantısı gönderme.
 
-**Dönüş kuralı.** Her dış işlem başlamadan önce en yakın yerel ekranı, seçimi, kaydırma konumunu, deneme kimliğini ve revizyonu sakla. Ağ açıkça yoksa sistem akışını sunma. Erişim görünse de hizmet başarısız olabilir. Fiyat ve tablo okuması en çok 8 saniye bekler. Hata, iptal ve erişim kısıtında giriş kilidini kaldırıp saklanan yerel rotaya dön. S48 kısa, erişilebilir ve kendiliğinden kaybolan mesajdır. İkinci bir onay veya çıkış ekranı açma. Sistem ödeme onayı ve bekleyen teslimlere 8 saniyelik iptal uygulama.
+**Dönüş kuralı.** Her dış işlem başlamadan önce en yakın yerel ekranı, seçimi, kaydırma konumunu, deneme kimliğini ve revizyonu sakla. Ağ açıkça yoksa sistem akışını sunma. Erişim görünse de hizmet başarısız olabilir. Sunum öncesi fiyat ve tablo okuması en çok 8 saniye bekler. Bu süre sistem girişine, açık Game Center veya ödeme ekranına uygulanmaz. Hata, iptal ve erişim kısıtında giriş kilidini kaldırıp saklanan yerel rotaya dön. S48 kısa, erişilebilir ve kendiliğinden kaybolan mesajdır. İkinci bir onay veya çıkış ekranı açma. Sistem ödeme onayı ve bekleyen teslimlere 8 saniyelik iptal uygulama.
 
 | Tetikleyici | Ağ olmadığında | Değişmeyen durum |
 |---|---|---|
 | S36 → ücretli paket veya S37 → ödeme | Dükkâna geri dön. Ürün ayrıntısını kapat. | Yerel alışveriş ve envanter kullanılabilir. |
 | S41 → işlem kontrolü | Yerel işlem geçmişinde kal. | Ödeme kaydı ve ulaşan doğrulanmış teslimler korunur. |
-| S05 veya S24 → Game Center | Mandıraya ya da kişisel deftere dön. | En iyi puanlar ve tur korunur. |
+| S05, S24 veya S71 → Game Center | Sırasıyla mandıraya, kişisel deftere veya yeni rekor sonucuna dön. | En iyi puanlar ve tur korunur. |
 | S47 → harici yardım | Paketlenmiş rehber ve kopyalanabilir adresler kalır. | Mesaj gönderildi bildirimi verilmez. |
 
-**Ustalık.** Geçilmiş her ana bölüm S24’ten tekrar oynanabilir. Giriş ve çıkış ücretsiz, sınırsız, çevrimdışı. Başlangıç dizilimi ile hamle sınırı özgün bölümden gelir. Yetenek, ipucu, geri alma, ek şişe, ücretli devam ve can maliyeti yoktur. Yıldız, seri, tarif, teslimat ve Mili ilerlemez. Başarısızlık eski puanı korur. Aktif ana denemeyi silmeden önce oyuncuyu ona geri yönlendir.
+**Ustalık.** S24 → S64 → S75 yolunda yardımsız oynanır. İlk veya daha iyi skor S71’e, eşit ya da düşük skor özetle S24’e döner. Geçilmiş her ana bölüm S24’ten tekrar oynanabilir. Giriş ve çıkış ücretsiz, sınırsız, çevrimdışı. Başlangıç dizilimi ile hamle sınırı özgün bölümden gelir. Yetenek, ipucu, geri alma, ek şişe, ücretli devam ve can maliyeti yoktur. Yıldız, seri, tarif, teslimat ve Mili ilerlemez. Başarısızlık eski puanı korur. Aktif ana denemeyi silmeden önce oyuncuyu ona geri yönlendir.
 
 **Hesap.** Bitirilen Ustalık turu için 100 + kalan hamle × 10 + varsa doğru ilk özel sipariş için 25 puan. Her bölümde yalnız en iyi sonuç tutulur. Toplam bu 120 en iyinin toplamıdır. 150 puanlı bölümü 140 ile bitirmek toplamı değiştirmez. 160 ile bitirmek 10 ekler. Doğrulanmış çözümlerle erişilebilir azami toplam 19.020. Bölüm paketi ve puanlama değişirse tablo sürümünü yeniden değerlendir.
 
-**Game Center.** App Store Connect’te önerilen com.rethilion.milkysort.mastery.v1 klasik liderlik tablosu, Ustalık / Mastery, tam sayı, büyük puan üstte, en iyi puan, tüm zamanlar, 0–19.020. Sıfırı gönderme. Game Center yetkisini ve sürümle ilişkisini doğrula. Apple tablosu dışında çevrimiçi sıralama veya sahte liste yok. [Apple liderlik tablosu ayarları](https://developer.apple.com/help/app-store-connect/configure-game-center/manage-leaderboards/)
+**Game Center.** App Store Connect’te önerilen com.rethilion.milkysort.mastery.v1 klasik liderlik tablosu, Ustalık / Mastery, tam sayı, büyük puan üstte, en iyi puan, tüm zamanlar, 0–19.020. Sıfırı gönderme. Game Center yetkisini ve sürümle ilişkisini doğrula. [İlk Game Center bileşenini uygulama sürümüyle aynı inceleme gönderiminde ilişkilendir](https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/submit-game-center-components). Apple tablosu dışında çevrimiçi sıralama veya sahte liste yok. [Apple liderlik tablosu ayarları](https://developer.apple.com/help/app-store-connect/configure-game-center/manage-leaderboards/)
 
 1. Bağlantı isteyen açık bir eylemde GKLocalPlayer.local.authenticateHandler kur. Birden fazla geri çağrıya hazır ol. Sistem girişini izinli ve görünür bir ekran üzerinden sun. İptal, kısıt, yetkisiz hesap veya ağ kaybında kaynak görünümü koru. [GameKit oyuncu doğrulaması](https://developer.apple.com/documentation/gamekit/authenticating-a-player)
-2. iOS 18 ve üstünde [GKAccessPoint.trigger](https://developer.apple.com/documentation/gamekit/gkaccesspoint/trigger(leaderboardid:playerscope:timescope:handler:)) ile tabloyu aç. iOS 17’de sınırlı uyumluluk dalı olarak [GKGameCenterViewController](https://developer.apple.com/documentation/gamekit/gkgamecenterviewcontroller) ve kapanış delegesini kullan. Bu denetleyici iOS 26 SDK’sında kullanımdan kaldırılma işareti aldı. Görünürlüğü ve başarısız dönüşleri cihazda sına.
+2. iOS 18 ve üstünde [GKAccessPoint.trigger](https://developer.apple.com/documentation/gamekit/gkaccesspoint/trigger(leaderboardid:playerscope:timescope:handler:)) ile tabloyu aç. iOS 17’de sınırlı uyumluluk dalı olarak [GKGameCenterViewController](https://developer.apple.com/documentation/gamekit/gkgamecenterviewcontroller) ve kapanış delegesini kullan. Bu denetleyici iOS 26 SDK’sında kullanımdan kaldırılma işareti aldı. iOS 18 ve sonrasında trigger geri çağrısı sunum yapıldığını bildirir. Kapanışı bununla belirleme. [isPresentingGameCenter](https://developer.apple.com/documentation/gamekit/gkaccesspoint/ispresentinggamecenter) değerinin doğru ardından yanlış olması ve sahne yaşam döngüsüyle dönüşü cihazda sına. Ana aktörde tek sunum yap, kaynak görünümü altta koru. Dönüşte gözlemi kaldır. İstek kimliği veya oturum değişirse geç yanıtla gezinme yapma.
 3. Görüntüleme skor göndermez. S44’te gösterilen Apple oyuncusuna ve yerel toplamına onay geldikten sonra [GKLeaderboard.submitScore](https://developer.apple.com/documentation/gamekit/gkleaderboard) çağır. Gönderimden önce etkin oyuncu ve kayıt sürümünü tekrar doğrula. Oturum değişirse eski isteği bırak. Kimlik veya takma adı oyun kaydına yazma.
 4. Ağ döndüğünde otomatik gönderim veya eski isteği kör tekrar yok. Kesinleşmeyen yanıtta Apple sıralamasını sonraki açık istekte denetle. Apple’ın kabul ettiği puanı uygulama yerel sıfırlamayla silemez. Yerel kaydı değiştirilmiş cihazlarda güvenilir puan doğrulaması sınırlıdır. Sunucusuz yarışa ekonomik ödül bağlama.
 
-**Sıfırlama.** S45 → S65 → S66 → S67. Deneme ve sonuçlanmamış ödeme varken ertele. İki adımlı yerel onaydan sonra ana ilerleme, yıldızlar, görevler, Mili, favoriler ve yerel skorlar temizlenir. Altın, stok, ödeme kaydı ve önceden tüketilmiş ekonomik ödüller korunur. Kayıt hatasında tamamını geri al. Uygulamayı kaldırmak farklıdır. Cihazdaki tüm verilerin kaybına yol açabilir. Cihazlar arası kayıt aktarımı veya özel yedekleme yoktur. Bu cihazda birden fazla kişi oynarsa yerel rekor ortaktır. Gönderim öncesi hangi Game Center oyuncusuna yazılacağını açıkça göster.
+**Kayıt ayrımı.** İlk kurulumda progressionEpoch = 1. S66 tek yerel işlemde sayacı artırır. Yıldız ve tamamlanan görevler, seri, tarif, Mili ve kişisel rekorlar bu döneme bağlıdır. Yeni dönemde aynı bölümün ilk zaferi yine bir yıldız verir. Görev harcaması yalnız o dönemin yıldızlarını kullanır. Altın, stok, can ve dolum zamanı ile parasal ödül anahtarları dönemden bağımsızdır. Ana bölümün temel ödülü, varsa sipariş ve seri bonuslarını ilk ekonomik kapanışta tek paket olarak kaydet. Sıfırlama sonrası aynı paket tekrar kazanılamaz. Alan sandığını alan kimliğiyle, teslimatı mutlak bölüm kimliğiyle koru. Henüz alınmayan teslimatı S28’de sakla. Yeni dönemde eski ipucu, satın alma arayüzü veya tur yanıtı ekrana uygulanmaz. Geç gelen doğrulanmış Apple işlemi dönemden bağımsız olarak cüzdana ulaşır.
+
+**Sıfırlama.** S45 → S65 → S66 → S67. Etkin turu önce kapat. Sistem ödeme ekranı açıkken veya yerel yazım sürerken aynı anda sıfırlama yapma. Ask to Buy yanıtı ya da internet bekleme. İki adımlı yerel onaydan sonra ana ilerleme, yıldızlar, görevler, Mili, favoriler ve yerel skorlar temizlenir. Altın, stok, ödeme kaydı ve önceden tüketilmiş ekonomik ödüller korunur. Kayıt hatasında tamamını geri al. Uygulamayı kaldırmak farklıdır. Cihazdaki tüm verilerin kaybına yol açabilir. Cihazlar arası kayıt aktarımı veya özel yedekleme yoktur. Bu cihazda birden fazla kişi oynarsa yerel rekor ortaktır. Gönderim öncesi hangi Game Center oyuncusuna yazılacağını açıkça göster.
 
 ## 10 · StoreKit ve iş modeli
 
-Ücretsiz indirme ve iki isteğe bağlı tüketilebilir ürün önerisi. Ürünler [contract.json](data/contract.json) içinde, kimlikler taslaktır. Paket 1 “600 altın / 600 coins”, paket 2 “1.800 altın / 1,800 coins”. Ürün açıklaması “Mandıra dükkânında kullanmak için 600 oyun altını.” ve “1,800 game coins to use in the dairy shop.” Miktarları ve dili ilgili ürüne uyarla. Fiyat noktaları ve ülke kapsamı sahibi tarafından belirlenecek. Fiyatı sabit metinle üretme.
+Ücretsiz indirme ve iki isteğe bağlı tüketilebilir ürün önerisi. Ürünler [contract.json](data/contract.json) içinde, kimlikler taslaktır. Paket 1 “600 altın / 600 coins”, paket 2 “1.800 altın / 1,800 coins”. İki dildeki açıklamalar [ürün kayıtlarında](data/contract.json). [Apple alan sınırları](https://developer.apple.com/help/app-store-connect/reference/in-app-purchases-and-subscriptions/in-app-purchase-information/) gereği görünen ad 2–30, açıklama en çok 45 karakterdir. Fiyat noktaları ve ülke kapsamı sahibi tarafından belirlenecek. Fiyatı sabit metinle üretme.
 
 1. S36 yerel dükkândır. İpucu, can ve devam için cihazda altın kullanılabilir. App Store paketlerine geçildiğinde ürünleri yükle, gerçek Product.displayPrice göster. Fiyat bulunmazsa satış açma. Game Center oturumu satın alma koşulu değildir.
-2. Kullanıcı onayı öncesi bağlantı yoksa S36’ya dön. Apple sayfası açıldıktan sonra ağ kesilirse sistem sunumunu zorla kapatma. Kontrol geri geldiğinde dükkâna dön. Ödeme gerçekleşmedi sözü verme. Ask to Buy onayında veya belirsiz sonuçta ikinci satın alma önerme.
+2. Kullanıcı onayı öncesi bağlantı yoksa S36’ya dön. Apple sayfası açıldıktan sonra ağ kesilirse sistem sunumunu zorla kapatma. Kontrol geri geldiğinde dükkâna dön. Ödeme gerçekleşmedi sözü verme. Belirsiz sonuçta ikinci satın alma önerme. [Apple’ın Ask to Buy rehberine](https://developer.apple.com/documentation/storekit/testing-ask-to-buy-in-the-sandbox-environment) göre ret bildirimi gelmeyebilir. StoreKit .pending döndürdüğünde S40 ile henüz altın eklenmediğini bir kez bildirip S36’ya dön. Bekleme durumu, borç, kalıcı engel veya S41’de hayalî işlem oluşturma. Daha sonra işlem gelirse doğrulama yolunu kullan.
 3. Yalnız doğrulanmış StoreKit 2 işlemi için uygulama, ortam, ürün kimliği, miktar ve iptal durumunu denetle. Ortam ve işlem kimliği benzersizdir. Kredi ile teslim kaydını aynı yerel veritabanı işleminde yaz. Kalıcı başarıdan sonra finish çağır. Doğrulama veya yazma hatasında kredi ve finish yok. Aynı işlem yeniden gelirse ikinci kredi vermeden teslimi tamamla. [Apple işlem rehberi](https://developer.apple.com/documentation/storekit/finishing-a-transaction)
 4. Açılışta arayüzü bekletmeden bir [Transaction.updates](https://developer.apple.com/documentation/storekit/transaction/updates) dinleyicisi ve [unfinished](https://developer.apple.com/documentation/storekit/transaction/unfinished) taraması ile teslimleri aynı yazıcıya aktar. Ekran iptali doğrulanmış teslimi yutmaz. Geri gelen bağlantıda kendiliğinden yeni ödeme başlatma. Ücretli altının süresi dolmaz. Oyun silinirse tüketilebilir bakiye geri getirilemeyebilir. Satın almadan önce açıkça göster. Sunucu olmadığı için eksiksiz iade bildirimi ve cihazlar arası uzlaşma garantisi yoktur.
 5. Ürün başına Sandbox başarı, vazgeçme, Ask to Buy, ağ kaybı, doğrulanamayan yanıt, geç teslim, iade ve tekrar kurulum kanıtı hazırla. Fiyatı, makbuzu ve bağlı profili karşılaştır. [App Review 3.1.1](https://developer.apple.com/app-store/review/guidelines/)
@@ -337,7 +343,7 @@ Maddeler tamamlanmış iş iddiası taşımaz. Her biri için sürüm, sorumlu, 
 
 ☐ **G13 · Yaş** — Apple anketinde Game Center sıralaması, kullanıcı etkileşimi, kontroller ve erişilebilen web içeriğini gerçek sürüme göre cevapla. Bölgesel sonuçları kontrol et.
 
-☐ **G14 · Game Center** — Klasik Ustalık tablosunu oluştur, yüksek puan ve azalan sıra seç. Kimlik, aralık, yerelleştirme, sürüm ilişkisi, inceleme ve iki oyunculu test kanıtını doğrula.
+☐ **G14 · Game Center** — Klasik Ustalık tablosunu oluştur, yüksek puan ve azalan sıra seç. İlk tabloyu sürümle aynı inceleme gönderimine bağla. Kimlik, aralık, yerelleştirme, sürüm ilişkisi, inceleme ve iki oyunculu test kanıtını doğrula.
 
 ☐ **G15 · Ticaret** — İki ürünün kimlik, tür, yerel başlık, açıklama, vergi kategorisi, satış ülkesi, fiyatı ve inceleme görselini doğrula. İlk ürünleri ilk sürümle ilişkilendir.
 
@@ -347,7 +353,7 @@ Maddeler tamamlanmış iş iddiası taşımaz. Her biri için sürüm, sorumlu, 
 
 ☐ **G18 · Uyum** — Şifreleme kullanımı ve dağıtım bölgelerine göre ihracat sorularını gerçek ikiliyle değerlendir. Üçüncü taraf içerik hakları ve bölgesel izin belgelerini gerekiyorsa sağla.
 
-☐ **G19 · Kalite** — Q01–Q40 matrisinin her satırına yapı, cihaz, işletim sistemi, tarih, sonuç ve kanıt ekle. Kritik sorun kalmadığını doğrula.
+☐ **G19 · Kalite** — Q01–Q50 matrisinin her satırına yapı, cihaz, işletim sistemi, tarih, sonuç ve kanıt ekle. Kritik sorun kalmadığını doğrula.
 
 ☐ **G20 · Arşiv öncesi** — Sürüm yapılandırması, üretim adresleri, imza, simgeler, semboller, gizli veri taraması, çökme raporu ve dağıtım doğrulamasını tamamla. Burada yükleme yetkisi yok.
 
@@ -417,7 +423,7 @@ Altı dokunuşla iki aromayı öğret. Bölüm 1 rotası 1→3, 2→1, 2→3. He
 
 #### [S04 · Kayıt açılamadı](screens.html#S04)
 
-İlerlemeyi sessizce sıfırlamadan kurtar. Bozuk dosyayı karantinaya al, doğrulanan yedeği yükle. Başarılı kurtarmada makbuzları ve tur kimliğini uzlaştır.
+İlerlemeyi sessizce sıfırlamadan kurtar. Bozuk dosyayı karantinaya al, doğrulanan yedeği yükle. Eski ilerleme kopyası güncel ekonomik defteri değiştirmez. Başarılı kurtarmada teslimleri ve tur kimliğini uzlaştır.
 
 **İstisna** — Daha yeni şema varsa yazma yapma, destek ve sürüm bilgisi sun. İptalde dosyalar kalır.
 
@@ -425,7 +431,7 @@ Altı dokunuşla iki aromayı öğret. Bölüm 1 rotası 1→3, 2→1, 2→3. He
 
 #### [S68 · İlk siparişin!](screens.html#S68)
 
-İlk galibiyeti yeni ödül ve görev hedefiyle bağla. Bölüm 1 ilk galibiyetinde bakiye 550 altın ve 1 yıldız. Seri görünmez. Papatya otomatik olarak dolaba eklenir. S05 tasarımı bölüm 18 için örnektir.
+İlk galibiyeti yeni ödül ve görev hedefiyle bağla. Temiz kurulumda ilk galibiyet sonrası 550 altın ve 1 yıldız. Sıfırlama sonrası bir yıldız ver, daha önce kazanılan altını ve ödül satırını tekrarlama. Seri görünmez. Papatya otomatik olarak dolaba eklenir. S05 tasarımı bölüm 18 için örnektir.
 
 **İstisna** — Kapanıp açılırsa aynı bölümü tekrar ödüllendirme. İlk görev düğmesi bölüm 2 açıldığında görünür.
 
@@ -439,7 +445,7 @@ Tek dokunuşla sıradaki bölüme eriş. Tek aktif deneme varsa ana düğme Deva
 
 **İstisna** — Kilitli özellik açılma bölümünü söyler. Sıralama bağlanamazsa bu ekranda kal.
 
-[Bölüm 18 → S07](screens.html#S07) · [Görevler → S19](screens.html#S19) · [Hedefler → S23](screens.html#S23) · [Mili → S30](screens.html#S30) · [Sıralama → S34](screens.html#S34) · [Dükkân → S36](screens.html#S36) · [Ayarlar → S42](screens.html#S42) · [Profil → S29](screens.html#S29) · [Canlar → S17](screens.html#S17) · [Ödüller → S28](screens.html#S28) · [Albüm → S26](screens.html#S26)
+[Bölüm 18 → S07](screens.html#S07) · [Görevler → S19](screens.html#S19) · [Hedefler → S23](screens.html#S23) · [Mili → S30](screens.html#S30) · [Ustalık → S24](screens.html#S24) · [Sıralama → S34](screens.html#S34) · [Dükkân → S36](screens.html#S36) · [Ayarlar → S42](screens.html#S42) · [Profil → S29](screens.html#S29) · [Canlar → S17](screens.html#S17) · [Ödüller → S28](screens.html#S28) · [Tarifler → S26](screens.html#S26)
 
 #### [S06 · İlk döküş](screens.html#S06)
 
@@ -477,7 +483,7 @@ Uyumlu hedefleri göster. 3 numara yükselir. 5 ve 6 numara uygundur. Aynı kayn
 
 İki ölçünün tek hamle olduğunu göster. 3→5 sonucunda CM ve NN kalır. 14 hamle. Geri al son döküşü ve hamleyi iade eder, ücretsiz hak turda bir, İkinci şans ile iki.
 
-**İstisna** — Eşya iadesi veya ikinci ödül üretme. Hak bitince kontrolü devre dışı bırak.
+**İstisna** — Geçmiş boşalsa da ilk döküş ve şişe tüketimi kalıcıdır. Eşya iadesi veya ikinci ödül üretme. Hak bitince kontrolü devre dışı bırak.
 
 [Geri al → S08](screens.html#S08) · [Bölümü bitir → S13](screens.html#S13) · [Duraklat → S12](screens.html#S12)
 
@@ -511,7 +517,7 @@ Kazanımı göster ve sıradaki hedefi öner. Örnek normal tur ödülü. İlk z
 
 **İstisna** — Yetersiz bakiye otomatik satın alma başlatmaz. İkinci bitiş veya çözümsüzlük S15/S16.
 
-[300 altın harca → S08](screens.html#S08) · [Vazgeç → S15](screens.html#S15) · [Bakiye eksik → S50](screens.html#S50)
+[300 altın harca → S08](screens.html#S08) · [Vazgeç → S15](screens.html#S15) · [Bakiye eksik → S74](screens.html#S74) · [Geri alma hakkı → S08](screens.html#S08)
 
 #### [S15 · Turu bırak?](screens.html#S15)
 
@@ -569,6 +575,14 @@ Yedinci kabı da erişilebilir göster. Kaynağın ilk geçerli döküşü rezer
 
 [Siparişi tamamla → S13](screens.html#S13) · [Mola → S12](screens.html#S12) · [Hazırlık → S07](screens.html#S07)
 
+#### [S74 · Altın yetmiyor](screens.html#S74)
+
+Yetersiz bakiyede turu ve seçenekleri koru. Açık denemeye dokunma. Dükkânı kapatınca S14’e dön. Yeterli bakiye oluşsa da devamı yeniden onaylat.
+
+**İstisna** — İptal veya bağlantı hatası yeni satın alma tetiklemez. Yerel dükkân kilitliyse yalnız tura dönüşü göster.
+
+[Tura dön → S14](screens.html#S14) · [Dükkânı incele → S36](screens.html#S36)
+
 ### Mandıra
 
 #### [S19 · Çilek Mandırası](screens.html#S19)
@@ -605,7 +619,7 @@ Tamamlanan alanları ve sıradaki hedefi göster. Aktif alan sırayla açılır.
 
 #### [S22 · Köpük serisi](screens.html#S22)
 
-Kayıp riskini ve galibiyet bonusunu göster. Bölüm 4 ile başlar. İlk kez geçilen bölüm seriyi en çok üçe yükseltir.
+Kayıp riskini ve galibiyet bonusunu göster. Bölüm 4 ile başlar. Kesintisiz seriyi say, bonusu üçüncü basamakta sabitle.
 
 **İstisna** — Devam satın alma seriyi korur. Kesin kayıp seriyi sıfırlar. Alıştırma etkilemez.
 
@@ -625,7 +639,7 @@ Tekrarsız koleksiyonu sergile. Her beşinci yeni galibiyet sıradaki tarifi aç
 
 **İstisna** — Sayaç dolduysa para düşme. Hiç bitmiş bölüm yoksa öğretici açıktır.
 
-[Dolumu incele → S50](screens.html#S50) · [Ustalık turu → S24](screens.html#S24) · [Bekle → S05](screens.html#S05)
+[Dolumu incele → S73](screens.html#S73) · [Ustalık turu → S24](screens.html#S24) · [Bekle → S05](screens.html#S05)
 
 #### [S23 · Çiftlik hedefleri](screens.html#S23)
 
@@ -687,7 +701,7 @@ Tekil teslimi ve son bakiyeyi göster. Doğrulanmış işlem ve altın bu iPhone
 
 #### [S50 · Altın kullan](screens.html#S50)
 
-Harcama öncesi toplamı ve kalanı göster. Ürün, can veya devam kaynağından miktar ve dönüş yolu alınır. Bakiye eksikse sadece inceleme ve iptal.
+Harcama öncesi toplamı ve kalanı göster. Yalnız S36 ipucu seçimi. 100 altını düş ve bir ipucu ekle. İptalde S36 aynı bakiyeyle açılır. Bakiye eksikse sadece inceleme ve iptal.
 
 **İstisna** — Fiyat veya sürüm değişirse güncelle ve yeniden onay iste. Otomatik Apple ödemesi açma.
 
@@ -695,11 +709,11 @@ Harcama öncesi toplamı ve kalanı göster. Ürün, can veya devam kaynağında
 
 #### [S36 · Dükkân](screens.html#S36)
 
-Yerel eşya ve çevrimiçi ödemeyi ayır. Yerel sekme ağsız çalışır. Apple fiyatları yalnız bağlantı ile ürünler yüklenince görünür.
+Yerel eşya ve çevrimiçi ödemeyi ayır. Yerel sekme ağsız çalışır. Apple fiyatları yalnız bağlantı ile ürünler yüklenince görünür. Normal girişte S05, S74 üzerinden girişte S14, S73 üzerinden girişte S17 dükkânın kapanış hedefidir. İçerideki işlem veya bağlantı hatası bu hedefi değiştirmez. Yeni harcama için onay gerekir.
 
 **İstisna** — Bağlantısız paket dokunuşu dükkâna geri döner. Yerel alışveriş açık kalır.
 
-[İpucu al → S50](screens.html#S50) · [Paketleri incele → S37](screens.html#S37) · [İşlemler → S41](screens.html#S41) · [İnternet yok → S48](screens.html#S48) · [Geri → S05](screens.html#S05)
+[İpucu al → S50](screens.html#S50) · [Paketleri incele → S37](screens.html#S37) · [İşlemler → S41](screens.html#S41) · [İnternet yok → S48](screens.html#S48) · [Geri → S05](screens.html#S05) · [Tura geri dön → S14](screens.html#S14) · [Canlara geri dön → S17](screens.html#S17)
 
 #### [S37 · 600 altın](screens.html#S37)
 
@@ -713,21 +727,21 @@ Tek kullanımlık ödeme niyetini doğrula. Product.displayPrice göster. 1.800 
 
 Apple sistem sayfasından gelen sonucu yönet. Apple sayfası bir sistem yüzeyi. Doğrulanmış işlem gelirse bağlantı kesilmiş olsa bile tek teslim yapılır.
 
-**İstisna** — İptal sessiz geri döner. Ağ kaybında sonuç belirsizse yeniden satın alma önerme.
+**İstisna** — Kaynak ödeme ise S36’ya, teslim denetimi ise S41’e geri dön. Ağ kaybında sonuç belirsizse yeniden satın alma önerme.
 
-[Doğrulandı → S39](screens.html#S39) · [Onay bekliyor → S40](screens.html#S40) · [İptal → S36](screens.html#S36) · [Hata → S41](screens.html#S41) · [Ağ kesildi → S48](screens.html#S48)
+[Doğrulandı → S39](screens.html#S39) · [İstek iletildi → S40](screens.html#S40) · [İptal → S36](screens.html#S36) · [Hata → S41](screens.html#S41) · [Ağ kesildi → S48](screens.html#S48)
 
-#### [S40 · Onay bekleniyor](screens.html#S40)
+#### [S40 · İstek iletildi](screens.html#S40)
 
-Gecikmeli ödeme ile iptali ayır. Ask to Buy veya bekleyen işlem hak üretmez. Sistem güncellemesi yerel doğrulama yoluna girer.
+Apple isteğinden sonra oyuncuyu doğrudan dükkâna döndür. Tek seferlik bilgi. .pending sonucu altın vermez, sürekli bekleme durumu veya işlem satırı oluşturmaz. Sıfırlamayı engelleme.
 
-**İstisna** — Ekranı kapatmak bekleyen işlemi iptal etmez. Açılışta unfinished işlemlerini kontrol et.
+**İstisna** — Ret bildirimi gelmeyebilir. Sonradan doğrulanan işlemi tek kez teslim et.
 
-[Dükkâna dön → S36](screens.html#S36) · [İşlemler → S41](screens.html#S41)
+[Dükkâna dön → S36](screens.html#S36)
 
 #### [S41 · İşlem geçmişi](screens.html#S41)
 
-Geç ve eksik teslimi incele. Geçmiş yerel defterden gelir. Kontrol düğmesi yeni bir satın alma açmaz.
+Geç ve eksik teslimi incele. Geçmiş yerel defterden gelir. Kontrol düğmesi yeni bir satın alma açmaz. Ask to Buy isteklerini listeleme. Doğrulanamayan teslimde teknik hata ve yeniden deneme göster.
 
 **İstisna** — Doğrulanamayan işlem bitirilmez. İnternet yoksa geçmişe geri dön.
 
@@ -740,6 +754,14 @@ Geç ve eksik teslimi incele. Geçmiş yerel defterden gelir. Kontrol düğmesi 
 **İstisna** — Tüketilebilir ürünün her iadesinin cihaza ulaşacağını varsayma. Bakiye otomatik eksiye düşmez.
 
 [İşlemlere dön → S41](screens.html#S41) · [Destek → S47](screens.html#S47)
+
+#### [S73 · Canları doldur](screens.html#S73)
+
+Onaydan hemen önce dolumu ve tutarı doğrula. S17’de kaç can eksikse beşe tamamla. Örnek sıfır can içindir. Onay ve iptal sonrası sayaçları yeniden oku.
+
+**İstisna** — Sayaç dolmuşsa para düşme. Miktar değiştiyse yeniden onay al. Paket almadan önce ayrı kullanıcı eylemi gerekir.
+
+[500 altın kullan → S17](screens.html#S17) · [Vazgeç → S17](screens.html#S17) · [Yetersiz bakiye → S36](screens.html#S36)
 
 ### Ayarlar
 
@@ -779,13 +801,13 @@ Yerel kaydın sınırlarını belirt. Kayıt türü ve sürümünü göster. Ağ
 
 Silinecek ve korunacak kayıtları ayır. Sadece ilerleme, kombinler, kişisel rekorlar ve görevleri sıfırla. Yerel ekonomik defteri ayrı tut.
 
-**İstisna** — Aktif tur veya tamamlanmamış ödeme varsa sıfırlamayı ertele.
+**İstisna** — Aktif tur, açık Apple ödeme ekranı veya yerel yazım sürüyorsa ertele. Aile onayı, ret bildirimi veya internet bekleme.
 
 [Vazgeç → S45](screens.html#S45) · [Devam → S66](screens.html#S66)
 
 #### [S66 · Son onay](screens.html#S66)
 
-Geri alınamayan ilerleme kaybını teyit et. Tek yerel işlemle ilerlemeyi sıfırla. Tek seferlik ekonomik ödül anahtarlarını koru.
+Geri alınamayan ilerleme kaybını teyit et. İlerleme dönemini artır ve yıldızları sıfırla. Altın, stok, can sayacı, kalıcı ödül ve işlem anahtarlarını koru. Hata halinde dönem de geri alınır.
 
 **İstisna** — Hata veya iptalde önceki kayıt değişmez. Apple hizmetine silme komutu gitmez.
 
@@ -813,7 +835,7 @@ Bağlantı isteyen işlemi kapatıp geldiği ekrana dön. S48 bir bildirimdir. Y
 
 **İstisna** — Apple onayı başladıysa ödeme iptal edildi deme. Sistem sayfasını zorla kapatma. Tekrar bağlanınca kendiliğinden ödeme veya puan gönderme.
 
-[Dükkân örneği → S36](screens.html#S36) · [Mandıra örneği → S05](screens.html#S05) · [Defter örneği → S24](screens.html#S24) · [İşlem geçmişi → S41](screens.html#S41) · [Yardım → S47](screens.html#S47)
+[Dükkân örneği → S36](screens.html#S36) · [Mandıra örneği → S05](screens.html#S05) · [Defter örneği → S24](screens.html#S24) · [Rekor örneği → S71](screens.html#S71) · [İşlem geçmişi → S41](screens.html#S41) · [Yardım → S47](screens.html#S47)
 
 ### Mili
 
@@ -925,11 +947,11 @@ Bitmiş bölümleri ücretsiz ve eşit şartlarda tekrarla. Yerel kişisel en iy
 
 #### [S64 · Ustalık turu](screens.html#S64)
 
-Yardımları kapatıp tur kurallarını göster. Örnekte tamamlanmış sonuca geçilir. Gerçek akış S08 pano düzenini araçsız, ustalık başlığıyla kullanır.
+Yardımları kapatıp tur kurallarını göster. Özgün pano ve sınırıyla Ustalık denemesi oluştur. S75’te araçları gösterme.
 
 **İstisna** — Kayıp ve bırakmada eski rekor kalır. Ücretli devam, ödül, seri ve Mili ilerlemesi yok.
 
-[Başla → S71](screens.html#S71) · [Vazgeç → S24](screens.html#S24)
+[Başla → S75](screens.html#S75) · [Vazgeç → S24](screens.html#S24)
 
 #### [S71 · Yeni rekor!](screens.html#S71)
 
@@ -943,7 +965,7 @@ Sadece iyileşen bölüm farkını ekle. Kalıcı rekor her bölümde en yüksek
 
 Apple’ın sıralamasını oyuncu isteğiyle aç. Bu yerel bilgilendirme kartı bağlantı varken görünür. Sıralama için GameKit oturum ve kısıt kontrolü yapılır.
 
-**İstisna** — Çevrimdışıysa kartı açmadan önceki ekranda kal. Veri yokken sahte sıralama gösterme.
+**İstisna** — Çevrimdışıysa kartı açmadan önceki ekranda kal. Veri yokken sahte sıralama gösterme. Kapanışta S05, S24 veya S71’den hangisi çağırdıysa ona dön.
 
 [Sıralamayı aç → S35](screens.html#S35) · [Puanımı gönder → S44](screens.html#S44) · [Geri → S05](screens.html#S05) · [İnternet yok → S48](screens.html#S48)
 
@@ -951,23 +973,23 @@ Apple’ın sıralamasını oyuncu isteğiyle aç. Bu yerel bilgilendirme kartı
 
 GameKit’in yerel sistem sunumunun sınırını göster. Bu bir geçiş çizimidir. Gerçek sıralama Apple arayüzünde açılır. Başarıyla kapandığında çağıran ekrana dön.
 
-**İstisna** — İptalde tekrar giriş isteme. Hesap yoksa yerel oyunu koru.
+**İstisna** — İptalde tekrar giriş isteme. Hesap yoksa yerel oyunu koru. Kapanışta S05, S24 veya S71’den hangisi çağırdıysa ona dön.
 
 [Kapat → S05](screens.html#S05) · [Oturum yok → S46](screens.html#S46) · [Bağlantı kesildi → S48](screens.html#S48)
 
 #### [S44 · Puan gönder?](screens.html#S44)
 
-Doğrulanmış Game Center oyuncusunu onayla. Sistem takma adını ve toplamı göster. Gönderimden hemen önce aynı oyuncu ve aynı revizyonu doğrula.
+Doğrulanmış Game Center oyuncusunu onayla. Sistem takma adını ve toplamı göster. İptal veya bağlantı kaybında S05, S24 ya da S71 kaynağına dön. Gönderimden hemen önce aynı oyuncu ve aynı revizyonu doğrula.
 
-**İstisna** — Farklı hesaba otomatik aktarım veya yerel tekrar kuyruğu yok. Sonuç belirsizse yeniden sorgula.
+**İstisna** — Farklı hesaba otomatik aktarım veya yerel tekrar kuyruğu yok. Sonuç belirsizse yeniden sorgula. Kapanışta S05, S24 veya S71’den hangisi çağırdıysa ona dön.
 
-[Onayla → S70](screens.html#S70) · [Vazgeç → S05](screens.html#S05) · [Hesap değişti → S46](screens.html#S46)
+[Onayla → S70](screens.html#S70) · [Vazgeç → S05](screens.html#S05) · [Hesap değişti → S46](screens.html#S46) · [İnternet yok → S48](screens.html#S48)
 
 #### [S46 · Sıralama kapandı](screens.html#S46)
 
 İptal veya hesap kısıtında oyuncuyu geri götür. Sistem akışından çıkınca açan yerel ekrana dön. Neden görünürse erişilebilir kısa bildirim ver.
 
-**İstisna** — Hesap değişiminde eski oyuncunun callback sonucunu yok say. Yeniden giriş yalnız açık komutla.
+**İstisna** — Hesap değişiminde eski oyuncunun callback sonucunu yok say. Yeniden giriş yalnız açık komutla. Kapanışta S05, S24 veya S71’den hangisi çağırdıysa ona dön.
 
 [Önceki ekran → S05](screens.html#S05) · [Yerel defter → S24](screens.html#S24)
 
@@ -975,9 +997,17 @@ Doğrulanmış Game Center oyuncusunu onayla. Sistem takma adını ve toplamı g
 
 GameKit yanıtı ile yerel puanı ayır. İşlem sonucu pozitifse onay ver. Sıra numarası yalnız Game Center’dan gelir.
 
-**İstisna** — Hata veya zaman aşımında başarı gösterme. Yeni ödül verme.
+**İstisna** — Hata veya zaman aşımında başarı gösterme. Yeni ödül verme. Kapanışta S05, S24 veya S71’den hangisi çağırdıysa ona dön.
 
-[Sıralamaya bak → S35](screens.html#S35) · [Kapat → S24](screens.html#S24)
+[Sıralamaya bak → S35](screens.html#S35) · [Kapat → S24](screens.html#S24) · [İnternet yok → S48](screens.html#S48)
+
+#### [S75 · Ustalık · Bölüm 3](screens.html#S75)
+
+Çevrimdışı rekorda eşit koşullu panoyu göster. NVNC, VVCN, CVCN ve iki boş kap. 16 hamlede başla. 10 döküş ve 6 kalan hamle 160 puan getirir. Bitişte yalnız daha yüksek yerel sonucu yaz.
+
+**İstisna** — Yeniden açılışta aynı tur ve pano. Bırakma ya da kayıp, canı ve kişisel en iyiyi değiştirmez. Yardım, ek hamle ve ücretli devam yok.
+
+[Yeni rekor → S71](screens.html#S71) · [Eski rekor korundu → S24](screens.html#S24) · [Bırak → S24](screens.html#S24)
 
 
 
@@ -1025,5 +1055,15 @@ Q40 içerik kontrolü geçti. 120 çözümde 1.992 geçerli döküş ve 24 doğr
 | [Q36](screens.html#S61) | 59 zafer, kayıt hatası | 60. zaferi kaydet ve yeniden dene | Başarılı işlemde tek evre ve tek sepet |
 | [Q37](screens.html#S58) | 10, 40 ve 90 farklı zafer | Yeteneği değiştir, ana tur ve ustalık aç | Ana tur tek beceri alır, ustalık hiç almaz |
 | [Q38](screens.html#S59) | 120 zafer, üç dolu yuva | Üzerine yazmayı iptal et | Kombinler ve önceki kıyafet korunur |
-| [Q39](screens.html#S66) | Yerel sıfırlama | İptal ve sonra onay | İptalde kayıp yok, onayda cüzdan ve işlem defteri korunur |
+| [Q39](screens.html#S66) | 8 yıldız, açık tur yok, yerel sıfırlama | İptal ve sonra onay | İptalde değişim yok. Onayda yıldız 8’den 0’a iner, altın, can sayacı, stok ve ödeme defteri korunur |
 | [Q40](screens.html#S08) | Tüm 120 tahta | Çözümleri sırayla uygula | Her biri limit içinde, 24 özel sipariş ve 19.020 azami ustalık puanı |
+| [Q41](screens.html#S40) | Apple isteği iletildi, ret bildirimi yok | Çevrimdışı sıfırla ve yeniden aç | Sıfırlama çalışır. Kalıcı bekleme, hayalî işlem ve kredi yok |
+| [Q42](screens.html#S40) | Aile onayından önce sıfırla | 600 altın onayı sonradan iki kez ulaşır | Tek teslim ve finish, yeni ilerleme değişmez |
+| [Q43](screens.html#S66) | İlk iki bölüm ve A1.1 önceden bitmiş | Sıfırla, iki bölümü geç, A1.1’i yap | Yıldız 0 → 2 → 0. Aynı altın veya başlangıç stoğu tekrar verilmez |
+| [Q44](screens.html#S53) | Ek şişeyi seç, ilk döküşü yap | Geri al, kapat, aç ve bırak | Bir şişe ve bir can eksilir. Geçmiş boşken de tekrar şişe seçilemez |
+| [Q45](screens.html#S71) | S05, S24 ve S71 üzerinden ayrı ayrı giriş | Ağ yok, iptal, hesap değişimi, okuma zaman aşımı ve kapanış | Her seferinde aynı kaynağa dön. Kayıt ve puan korunur |
+| [Q46](screens.html#S73) | 0 can ve 1.250 altın | İptal et, yeniden aç ve iki kez onayla | İptalde değişmez. Onayda 5 can ve 750 altın. Zaten dolmuşsa ücret yok |
+| [Q47](screens.html#S74) | Kalan 0 hamle, 299 altın ve kanıtlı devam | Dükkânı aç, çevrimdışı pakete dokun, geri dön | S36 ardından S14. Aynı tur, bakiye ve hamle. Otomatik işlem yok |
+| [Q48](screens.html#S75) | Ustalık 3, 320 puan ve 0 can | İlkinde bırak, tekrar gir ve 10 döküşte bitir | İlkinde 320, başarıda 480. Yardım ve devam yok. Can ve Mili değişmez |
+| [Q49](screens.html#S04) | Eski ilerleme kopyası, sağlam güncel ekonomik defter | Önce iptal et, sonra kurtar | İptalde veri kaybı yok. Güncel bakiye ve teslim anahtarları korunur |
+| [Q50](screens.html#S41) | Kontrol sırasında ağ kaybı | Aynı teslimi iki kez al ve tekrar kontrol et | Geçmişe geri dön. Yeni satın alma ve çift kredi yok |

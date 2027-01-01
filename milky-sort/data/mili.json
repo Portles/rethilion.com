@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "progress": "count(distinct campaignFirstClear.levelID)",
+  "version": 3,
+  "progress": "count(distinct levelID in current progressionEpoch campaign first clears)",
   "stages": [
     {
       "id": "calf",
@@ -87,7 +87,36 @@
       ]
     }
   ],
-  "anchorFormat": "x%, y%, width% of 724x724 sprite. hat bottom, neck top, ear center, prop bottom. Multiply width by item.scale.",
+  "anchorFormat": "x%, y%, width% of 724x724 sprite. Multiply width by item.scale. Apply translate% of scaled item and rotation around its center as in mili.css.",
+  "anchorOrder": [
+    "hat",
+    "neck",
+    "ear",
+    "prop"
+  ],
+  "transformBySlot": {
+    "hat": [
+      -50,
+      -100,
+      0
+    ],
+    "neck": [
+      -50,
+      -9,
+      0
+    ],
+    "ear": [
+      -50,
+      -50,
+      -14
+    ],
+    "prop": [
+      -50,
+      -73,
+      0
+    ]
+  },
+  "transformFormat": "translateX%, translateY%, rotate degrees",
   "slots": {
     "hat": "Başlık",
     "neck": "Boyunluk",

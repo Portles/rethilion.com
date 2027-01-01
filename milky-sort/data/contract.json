@@ -1,5 +1,5 @@
 {
-  "version": "1.0-plan.2",
+  "version": "1.0-plan.3",
   "status": "proposed",
   "platform": {
     "deviceFamily": [
@@ -120,7 +120,18 @@
     "boosts": false,
     "formula": "sum(bestPerLevel(100+10*remainingMoves+25*orderMet))",
     "usesOriginalLimit": true,
-    "automaticSubmission": false
+    "automaticSubmission": false,
+    "localizations": {
+      "tr": {
+        "title": "Ustalık",
+        "suffix": " puan"
+      },
+      "en": {
+        "title": "Mastery",
+        "singularSuffix": " point",
+        "pluralSuffix": " points"
+      }
+    }
   },
   "products": [
     {
@@ -130,7 +141,11 @@
       "price": "Product.displayPrice",
       "state": "draft",
       "tr": "600 altın",
-      "en": "600 coins"
+      "en": "600 coins",
+      "description": {
+        "tr": "Mandıra dükkânı için 600 altın.",
+        "en": "600 coins for the dairy shop."
+      }
     },
     {
       "id": "com.rethilion.milkysort.coins.1800",
@@ -138,8 +153,12 @@
       "quantity": 1800,
       "price": "Product.displayPrice",
       "state": "draft",
-      "tr": "1800 altın",
-      "en": "1800 coins"
+      "tr": "1.800 altın",
+      "en": "1,800 coins",
+      "description": {
+        "tr": "Mandıra dükkânı için 1.800 altın.",
+        "en": "1,800 coins for the dairy shop."
+      }
     }
   ]
 }

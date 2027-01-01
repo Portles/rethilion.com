@@ -344,9 +344,9 @@
   {
     "id": "Q39",
     "screen": "S66",
-    "given": "Yerel sıfırlama",
+    "given": "8 yıldız, açık tur yok, yerel sıfırlama",
     "when": "İptal ve sonra onay",
-    "then": "İptalde kayıp yok, onayda cüzdan ve işlem defteri korunur",
+    "then": "İptalde değişim yok. Onayda yıldız 8’den 0’a iner, altın, can sayacı, stok ve ödeme defteri korunur",
     "scope": "implementation",
     "status": "planned"
   },
@@ -359,5 +359,95 @@
     "scope": "content",
     "status": "passed-content-only",
     "evidence": "All 120 stored solutions replayed, 1992 valid transfers, all 24 requested first flavors matched. Mastery maximum 19020. No iOS build involved."
+  },
+  {
+    "id": "Q41",
+    "screen": "S40",
+    "given": "Apple isteği iletildi, ret bildirimi yok",
+    "when": "Çevrimdışı sıfırla ve yeniden aç",
+    "then": "Sıfırlama çalışır. Kalıcı bekleme, hayalî işlem ve kredi yok",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q42",
+    "screen": "S40",
+    "given": "Aile onayından önce sıfırla",
+    "when": "600 altın onayı sonradan iki kez ulaşır",
+    "then": "Tek teslim ve finish, yeni ilerleme değişmez",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q43",
+    "screen": "S66",
+    "given": "İlk iki bölüm ve A1.1 önceden bitmiş",
+    "when": "Sıfırla, iki bölümü geç, A1.1’i yap",
+    "then": "Yıldız 0 → 2 → 0. Aynı altın veya başlangıç stoğu tekrar verilmez",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q44",
+    "screen": "S53",
+    "given": "Ek şişeyi seç, ilk döküşü yap",
+    "when": "Geri al, kapat, aç ve bırak",
+    "then": "Bir şişe ve bir can eksilir. Geçmiş boşken de tekrar şişe seçilemez",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q45",
+    "screen": "S71",
+    "given": "S05, S24 ve S71 üzerinden ayrı ayrı giriş",
+    "when": "Ağ yok, iptal, hesap değişimi, okuma zaman aşımı ve kapanış",
+    "then": "Her seferinde aynı kaynağa dön. Kayıt ve puan korunur",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q46",
+    "screen": "S73",
+    "given": "0 can ve 1.250 altın",
+    "when": "İptal et, yeniden aç ve iki kez onayla",
+    "then": "İptalde değişmez. Onayda 5 can ve 750 altın. Zaten dolmuşsa ücret yok",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q47",
+    "screen": "S74",
+    "given": "Kalan 0 hamle, 299 altın ve kanıtlı devam",
+    "when": "Dükkânı aç, çevrimdışı pakete dokun, geri dön",
+    "then": "S36 ardından S14. Aynı tur, bakiye ve hamle. Otomatik işlem yok",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q48",
+    "screen": "S75",
+    "given": "Ustalık 3, 320 puan ve 0 can",
+    "when": "İlkinde bırak, tekrar gir ve 10 döküşte bitir",
+    "then": "İlkinde 320, başarıda 480. Yardım ve devam yok. Can ve Mili değişmez",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q49",
+    "screen": "S04",
+    "given": "Eski ilerleme kopyası, sağlam güncel ekonomik defter",
+    "when": "Önce iptal et, sonra kurtar",
+    "then": "İptalde veri kaybı yok. Güncel bakiye ve teslim anahtarları korunur",
+    "scope": "implementation",
+    "status": "planned"
+  },
+  {
+    "id": "Q50",
+    "screen": "S41",
+    "given": "Kontrol sırasında ağ kaybı",
+    "when": "Aynı teslimi iki kez al ve tekrar kontrol et",
+    "then": "Geçmişe geri dön. Yeni satın alma ve çift kredi yok",
+    "scope": "implementation",
+    "status": "planned"
   }
 ]

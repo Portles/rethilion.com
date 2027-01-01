@@ -10,19 +10,23 @@
     "actions": [
       {
         "label": "İlk açılış",
-        "target": "S02"
+        "target": "S02",
+        "exampleOnly": true
       },
       {
         "label": "Kayıt hazır",
-        "target": "S05"
+        "target": "S05",
+        "exampleOnly": true
       },
       {
         "label": "Kayıt sorunu",
-        "target": "S04"
+        "target": "S04",
+        "exampleOnly": true
       },
       {
         "label": "Yarım kalan tur",
-        "target": "S12"
+        "target": "S12",
+        "exampleOnly": true
       }
     ],
     "commit": "Yerel sürüm, son sağlam kayıt ve bekleyen tur aynı açılışta okunur. Sistem Launch Screen sabit, burası uygulama içindeki yükleme görünümüdür.",
@@ -99,7 +103,7 @@
         "target": "S47"
       }
     ],
-    "commit": "Bozuk dosyayı karantinaya al, doğrulanan yedeği yükle. Başarılı kurtarmada makbuzları ve tur kimliğini uzlaştır.",
+    "commit": "Bozuk dosyayı karantinaya al, doğrulanan yedeği yükle. Eski ilerleme kopyası güncel ekonomik defteri değiştirmez. Başarılı kurtarmada teslimleri ve tur kimliğini uzlaştır.",
     "edge": "Daha yeni şema varsa yazma yapma, destek ve sürüm bilgisi sun. İptalde dosyalar kalır.",
     "layout": "sheet",
     "art": "screens/S04.webp"
@@ -130,6 +134,10 @@
         "target": "S30"
       },
       {
+        "label": "Ustalık",
+        "target": "S24"
+      },
+      {
         "label": "Sıralama",
         "target": "S34"
       },
@@ -154,7 +162,7 @@
         "target": "S28"
       },
       {
-        "label": "Albüm",
+        "label": "Tarifler",
         "target": "S26"
       }
     ],
@@ -209,7 +217,8 @@
       },
       {
         "label": "Can bitti",
-        "target": "S17"
+        "target": "S17",
+        "exampleOnly": true
       },
       {
         "label": "Ek şişe seç",
@@ -221,7 +230,8 @@
       },
       {
         "label": "Özel sipariş",
-        "target": "S69"
+        "target": "S69",
+        "exampleOnly": true
       }
     ],
     "commit": "Başlatırken tek tur kimliği ayır. Seçilen eşyayı ve can yeterliliğini ilk geçerli döküşte tekrar denetle.",
@@ -318,7 +328,7 @@
       }
     ],
     "commit": "3→5 sonucunda CM ve NN kalır. 14 hamle. Geri al son döküşü ve hamleyi iade eder, ücretsiz hak turda bir, İkinci şans ile iki.",
-    "edge": "Eşya iadesi veya ikinci ödül üretme. Hak bitince kontrolü devre dışı bırak.",
+    "edge": "Geçmiş boşalsa da ilk döküş ve şişe tüketimi kalıcıdır. Eşya iadesi veya ikinci ödül üretme. Hak bitince kontrolü devre dışı bırak.",
     "layout": "board",
     "art": "screens/S10.webp"
   },
@@ -405,15 +415,18 @@
       },
       {
         "label": "Son bölüm",
-        "target": "S27"
+        "target": "S27",
+        "exampleOnly": true
       },
       {
         "label": "Mili büyüdü",
-        "target": "S33"
+        "target": "S33",
+        "exampleOnly": true
       },
       {
         "label": "Yeni eşya",
-        "target": "S32"
+        "target": "S32",
+        "exampleOnly": true
       }
     ],
     "commit": "Örnek normal tur ödülü. İlk zaferi ve ilgili defter kayıtlarını tek işlemde yaz. Son hamlede zafer önceliklidir.",
@@ -443,7 +456,12 @@
       },
       {
         "label": "Bakiye eksik",
-        "target": "S50"
+        "target": "S74",
+        "exampleOnly": true
+      },
+      {
+        "label": "Geri alma hakkı",
+        "target": "S08"
       }
     ],
     "commit": "Sadece çözülebilir uzatmada ve kullanılmadıysa sun. 300 altın ve +5 hamle aynı işlemde.",
@@ -649,7 +667,8 @@
       },
       {
         "label": "Son görev örneği",
-        "target": "S21"
+        "target": "S21",
+        "exampleOnly": true
       }
     ],
     "commit": "Görevden sonra ilgili dekor katmanını aç. Atla animasyonu kapatır.",
@@ -732,7 +751,7 @@
         "target": "S05"
       }
     ],
-    "commit": "Bölüm 4 ile başlar. İlk kez geçilen bölüm seriyi en çok üçe yükseltir.",
+    "commit": "Bölüm 4 ile başlar. Kesintisiz seriyi say, bonusu üçüncü basamakta sabitle.",
     "edge": "Devam satın alma seriyi korur. Kesin kayıp seriyi sıfırlar. Alıştırma etkilemez.",
     "layout": "sheet",
     "art": "screens/S22.webp"
@@ -835,14 +854,15 @@
       },
       {
         "label": "Altın eksik",
-        "target": "S36"
+        "target": "S36",
+        "exampleOnly": true
       },
       {
         "label": "İptal",
         "target": "S36"
       }
     ],
-    "commit": "Ürün, can veya devam kaynağından miktar ve dönüş yolu alınır. Bakiye eksikse sadece inceleme ve iptal.",
+    "commit": "Yalnız S36 ipucu seçimi. 100 altını düş ve bir ipucu ekle. İptalde S36 aynı bakiyeyle açılır. Bakiye eksikse sadece inceleme ve iptal.",
     "edge": "Fiyat veya sürüm değişirse güncelle ve yeniden onay iste. Otomatik Apple ödemesi açma.",
     "layout": "sheet",
     "art": "screens/S50.webp"
@@ -868,7 +888,7 @@
         "target": "S31"
       }
     ],
-    "commit": "Bölüm 1 ilk galibiyetinde bakiye 550 altın ve 1 yıldız. Seri görünmez. Papatya otomatik olarak dolaba eklenir. S05 tasarımı bölüm 18 için örnektir.",
+    "commit": "Temiz kurulumda ilk galibiyet sonrası 550 altın ve 1 yıldız. Sıfırlama sonrası bir yıldız ver, daha önce kazanılan altını ve ödül satırını tekrarlama. Seri görünmez. Papatya otomatik olarak dolaba eklenir. S05 tasarımı bölüm 18 için örnektir.",
     "edge": "Kapanıp açılırsa aynı bölümü tekrar ödüllendirme. İlk görev düğmesi bölüm 2 açıldığında görünür.",
     "layout": "sheet",
     "art": "screens/S68.webp"
@@ -914,7 +934,7 @@
     "actions": [
       {
         "label": "Dolumu incele",
-        "target": "S50"
+        "target": "S73"
       },
       {
         "label": "Ustalık turu",
@@ -1505,14 +1525,14 @@
     "actions": [
       {
         "label": "Başla",
-        "target": "S71"
+        "target": "S75"
       },
       {
         "label": "Vazgeç",
         "target": "S24"
       }
     ],
-    "commit": "Örnekte tamamlanmış sonuca geçilir. Gerçek akış S08 pano düzenini araçsız, ustalık başlığıyla kullanır.",
+    "commit": "Özgün pano ve sınırıyla Ustalık denemesi oluştur. S75’te araçları gösterme.",
     "edge": "Kayıp ve bırakmada eski rekor kalır. Ücretli devam, ödül, seri ve Mili ilerlemesi yok.",
     "layout": "sheet",
     "art": "screens/S64.webp"
@@ -1570,13 +1590,22 @@
       },
       {
         "label": "İnternet yok",
-        "target": "S48"
+        "target": "S48",
+        "exampleOnly": true
       }
     ],
     "commit": "Bu yerel bilgilendirme kartı bağlantı varken görünür. Sıralama için GameKit oturum ve kısıt kontrolü yapılır.",
-    "edge": "Çevrimdışıysa kartı açmadan önceki ekranda kal. Veri yokken sahte sıralama gösterme.",
+    "edge": "Çevrimdışıysa kartı açmadan önceki ekranda kal. Veri yokken sahte sıralama gösterme. Kapanışta S05, S24 veya S71’den hangisi çağırdıysa ona dön.",
     "layout": "sheet",
-    "art": "screens/S34.webp"
+    "art": "screens/S34.webp",
+    "returnTo": {
+      "source": "leaderboardOrigin",
+      "allowed": [
+        "S05",
+        "S24",
+        "S71"
+      ]
+    }
   },
   {
     "id": "S35",
@@ -1596,17 +1625,27 @@
       },
       {
         "label": "Oturum yok",
-        "target": "S46"
+        "target": "S46",
+        "exampleOnly": true
       },
       {
         "label": "Bağlantı kesildi",
-        "target": "S48"
+        "target": "S48",
+        "exampleOnly": true
       }
     ],
     "commit": "Bu bir geçiş çizimidir. Gerçek sıralama Apple arayüzünde açılır. Başarıyla kapandığında çağıran ekrana dön.",
-    "edge": "İptalde tekrar giriş isteme. Hesap yoksa yerel oyunu koru.",
+    "edge": "İptalde tekrar giriş isteme. Hesap yoksa yerel oyunu koru. Kapanışta S05, S24 veya S71’den hangisi çağırdıysa ona dön.",
     "layout": "sheet",
-    "art": "screens/S35.webp"
+    "art": "screens/S35.webp",
+    "returnTo": {
+      "source": "leaderboardOrigin",
+      "allowed": [
+        "S05",
+        "S24",
+        "S71"
+      ]
+    }
   },
   {
     "id": "S44",
@@ -1616,7 +1655,7 @@
     "illustration": "cup",
     "lead": "480 puanı paylaş",
     "rows": [
-      "Etkin Game Center oyuncusu",
+      "Oyuncu    Örnek takma ad",
       "Yalnız bu tablonun puanı gönderilir."
     ],
     "actions": [
@@ -1630,13 +1669,27 @@
       },
       {
         "label": "Hesap değişti",
-        "target": "S46"
+        "target": "S46",
+        "exampleOnly": true
+      },
+      {
+        "label": "İnternet yok",
+        "target": "S48",
+        "exampleOnly": true
       }
     ],
-    "commit": "Sistem takma adını ve toplamı göster. Gönderimden hemen önce aynı oyuncu ve aynı revizyonu doğrula.",
-    "edge": "Farklı hesaba otomatik aktarım veya yerel tekrar kuyruğu yok. Sonuç belirsizse yeniden sorgula.",
+    "commit": "Sistem takma adını ve toplamı göster. İptal veya bağlantı kaybında S05, S24 ya da S71 kaynağına dön. Gönderimden hemen önce aynı oyuncu ve aynı revizyonu doğrula.",
+    "edge": "Farklı hesaba otomatik aktarım veya yerel tekrar kuyruğu yok. Sonuç belirsizse yeniden sorgula. Kapanışta S05, S24 veya S71’den hangisi çağırdıysa ona dön.",
     "layout": "sheet",
-    "art": "screens/S44.webp"
+    "art": "screens/S44.webp",
+    "returnTo": {
+      "source": "leaderboardOrigin",
+      "allowed": [
+        "S05",
+        "S24",
+        "S71"
+      ]
+    }
   },
   {
     "id": "S46",
@@ -1659,9 +1712,17 @@
       }
     ],
     "commit": "Sistem akışından çıkınca açan yerel ekrana dön. Neden görünürse erişilebilir kısa bildirim ver.",
-    "edge": "Hesap değişiminde eski oyuncunun callback sonucunu yok say. Yeniden giriş yalnız açık komutla.",
+    "edge": "Hesap değişiminde eski oyuncunun callback sonucunu yok say. Yeniden giriş yalnız açık komutla. Kapanışta S05, S24 veya S71’den hangisi çağırdıysa ona dön.",
     "layout": "sheet",
-    "art": "screens/S46.webp"
+    "art": "screens/S46.webp",
+    "returnTo": {
+      "source": "leaderboardOrigin",
+      "allowed": [
+        "S05",
+        "S24",
+        "S71"
+      ]
+    }
   },
   {
     "id": "S70",
@@ -1681,12 +1742,25 @@
       {
         "label": "Kapat",
         "target": "S24"
+      },
+      {
+        "label": "İnternet yok",
+        "target": "S48",
+        "exampleOnly": true
       }
     ],
     "commit": "İşlem sonucu pozitifse onay ver. Sıra numarası yalnız Game Center’dan gelir.",
-    "edge": "Hata veya zaman aşımında başarı gösterme. Yeni ödül verme.",
+    "edge": "Hata veya zaman aşımında başarı gösterme. Yeni ödül verme. Kapanışta S05, S24 veya S71’den hangisi çağırdıysa ona dön.",
     "layout": "sheet",
-    "art": "screens/S70.webp"
+    "art": "screens/S70.webp",
+    "returnTo": {
+      "source": "leaderboardOrigin",
+      "allowed": [
+        "S05",
+        "S24",
+        "S71"
+      ]
+    }
   },
   {
     "id": "S36",
@@ -1715,17 +1789,36 @@
       },
       {
         "label": "İnternet yok",
-        "target": "S48"
+        "target": "S48",
+        "exampleOnly": true
       },
       {
         "label": "Geri",
         "target": "S05"
+      },
+      {
+        "label": "Tura geri dön",
+        "target": "S14",
+        "exampleOnly": true
+      },
+      {
+        "label": "Canlara geri dön",
+        "target": "S17",
+        "exampleOnly": true
       }
     ],
-    "commit": "Yerel sekme ağsız çalışır. Apple fiyatları yalnız bağlantı ile ürünler yüklenince görünür.",
+    "commit": "Yerel sekme ağsız çalışır. Apple fiyatları yalnız bağlantı ile ürünler yüklenince görünür. Normal girişte S05, S74 üzerinden girişte S14, S73 üzerinden girişte S17 dükkânın kapanış hedefidir. İçerideki işlem veya bağlantı hatası bu hedefi değiştirmez. Yeni harcama için onay gerekir.",
     "edge": "Bağlantısız paket dokunuşu dükkâna geri döner. Yerel alışveriş açık kalır.",
     "layout": "full",
-    "art": "screens/S36.webp"
+    "art": "screens/S36.webp",
+    "returnTo": {
+      "source": "shopOrigin",
+      "allowed": [
+        "S05",
+        "S14",
+        "S17"
+      ]
+    }
   },
   {
     "id": "S37",
@@ -1750,7 +1843,8 @@
       },
       {
         "label": "Bağlantı yok",
-        "target": "S48"
+        "target": "S48",
+        "exampleOnly": true
       }
     ],
     "commit": "Product.displayPrice göster. 1.800 paketi aynı şablonu kullanır. Ödeme öncesi ağı ve ürün kimliğini tekrar kontrol et.",
@@ -1771,52 +1865,60 @@
     "actions": [
       {
         "label": "Doğrulandı",
-        "target": "S39"
+        "target": "S39",
+        "exampleOnly": true
       },
       {
-        "label": "Onay bekliyor",
-        "target": "S40"
+        "label": "İstek iletildi",
+        "target": "S40",
+        "exampleOnly": true
       },
       {
         "label": "İptal",
-        "target": "S36"
+        "target": "S36",
+        "exampleOnly": true
       },
       {
         "label": "Hata",
-        "target": "S41"
+        "target": "S41",
+        "exampleOnly": true
       },
       {
         "label": "Ağ kesildi",
-        "target": "S48"
+        "target": "S48",
+        "exampleOnly": true
       }
     ],
     "commit": "Apple sayfası bir sistem yüzeyi. Doğrulanmış işlem gelirse bağlantı kesilmiş olsa bile tek teslim yapılır.",
-    "edge": "İptal sessiz geri döner. Ağ kaybında sonuç belirsizse yeniden satın alma önerme.",
+    "edge": "Kaynak ödeme ise S36’ya, teslim denetimi ise S41’e geri dön. Ağ kaybında sonuç belirsizse yeniden satın alma önerme.",
     "layout": "sheet",
-    "art": "screens/S38.webp"
+    "art": "screens/S38.webp",
+    "returnTo": {
+      "source": "storeOrigin",
+      "allowed": [
+        "S36",
+        "S41"
+      ]
+    }
   },
   {
     "id": "S40",
     "group": "Dükkân",
-    "title": "Onay bekleniyor",
-    "purpose": "Gecikmeli ödeme ile iptali ayır.",
+    "title": "İstek iletildi",
+    "purpose": "Apple isteğinden sonra oyuncuyu doğrudan dükkâna döndür.",
     "illustration": "gift",
     "lead": "Henüz altın eklenmedi.",
     "rows": [
-      "Onay geldiğinde işlem otomatik denetlenir."
+      "Onay gelirse altın daha sonra eklenir."
     ],
     "actions": [
       {
         "label": "Dükkâna dön",
         "target": "S36"
-      },
-      {
-        "label": "İşlemler",
-        "target": "S41"
       }
     ],
-    "commit": "Ask to Buy veya bekleyen işlem hak üretmez. Sistem güncellemesi yerel doğrulama yoluna girer.",
-    "edge": "Ekranı kapatmak bekleyen işlemi iptal etmez. Açılışta unfinished işlemlerini kontrol et.",
+    "commit": "Tek seferlik bilgi. .pending sonucu altın vermez, sürekli bekleme durumu veya işlem satırı oluşturmaz. Sıfırlamayı engelleme.",
+    "edge": "Ret bildirimi gelmeyebilir. Sonradan doğrulanan işlemi tek kez teslim et.",
     "layout": "sheet",
     "art": "screens/S40.webp"
   },
@@ -1828,8 +1930,8 @@
     "illustration": "coin",
     "lead": "Bu cihazdaki işlemler",
     "rows": [
-      "600 altın    Kontrol bekliyor",
-      "Apple yanıtını almadan tekrar satın alma."
+      "600 altın    Teslim edildi",
+      "Sorun varsa teslimi kontrol et."
     ],
     "actions": [
       {
@@ -1846,14 +1948,15 @@
       },
       {
         "label": "İnternet yok",
-        "target": "S48"
+        "target": "S48",
+        "exampleOnly": true
       },
       {
         "label": "Geri",
         "target": "S36"
       }
     ],
-    "commit": "Geçmiş yerel defterden gelir. Kontrol düğmesi yeni bir satın alma açmaz.",
+    "commit": "Geçmiş yerel defterden gelir. Kontrol düğmesi yeni bir satın alma açmaz. Ask to Buy isteklerini listeleme. Doğrulanamayan teslimde teknik hata ve yeniden deneme göster.",
     "edge": "Doğrulanamayan işlem bitirilmez. İnternet yoksa geçmişe geri dön.",
     "layout": "sheet",
     "art": "screens/S41.webp"
@@ -2006,7 +2109,7 @@
       }
     ],
     "commit": "Sadece ilerleme, kombinler, kişisel rekorlar ve görevleri sıfırla. Yerel ekonomik defteri ayrı tut.",
-    "edge": "Aktif tur veya tamamlanmamış ödeme varsa sıfırlamayı ertele.",
+    "edge": "Aktif tur, açık Apple ödeme ekranı veya yerel yazım sürüyorsa ertele. Aile onayı, ret bildirimi veya internet bekleme.",
     "layout": "sheet",
     "art": "screens/S65.webp"
   },
@@ -2030,7 +2133,7 @@
         "target": "S67"
       }
     ],
-    "commit": "Tek yerel işlemle ilerlemeyi sıfırla. Tek seferlik ekonomik ödül anahtarlarını koru.",
+    "commit": "İlerleme dönemini artır ve yıldızları sıfırla. Altın, stok, can sayacı, kalıcı ödül ve işlem anahtarlarını koru. Hata halinde dönem de geri alınır.",
     "edge": "Hata veya iptalde önceki kayıt değişmez. Apple hizmetine silme komutu gitmez.",
     "layout": "sheet",
     "art": "screens/S66.webp"
@@ -2084,7 +2187,8 @@
       },
       {
         "label": "İnternet yok",
-        "target": "S48"
+        "target": "S48",
+        "exampleOnly": true
       }
     ],
     "commit": "S03 yardım örneği salt okunur. E-posta veya dış web bağlantısı yalnız açık istekle denenir.",
@@ -2105,28 +2209,124 @@
     "actions": [
       {
         "label": "Dükkân örneği",
-        "target": "S36"
+        "target": "S36",
+        "exampleOnly": true
       },
       {
         "label": "Mandıra örneği",
-        "target": "S05"
+        "target": "S05",
+        "exampleOnly": true
       },
       {
         "label": "Defter örneği",
-        "target": "S24"
+        "target": "S24",
+        "exampleOnly": true
+      },
+      {
+        "label": "Rekor örneği",
+        "target": "S71",
+        "exampleOnly": true
       },
       {
         "label": "İşlem geçmişi",
-        "target": "S41"
+        "target": "S41",
+        "exampleOnly": true
       },
       {
         "label": "Yardım",
-        "target": "S47"
+        "target": "S47",
+        "exampleOnly": true
       }
     ],
     "commit": "S48 bir bildirimdir. Yeni ekran ekleme. Saklanan yerel dönüş noktasına otomatik dön ve kısa mesajı seslendir.",
     "edge": "Apple onayı başladıysa ödeme iptal edildi deme. Sistem sayfasını zorla kapatma. Tekrar bağlanınca kendiliğinden ödeme veya puan gönderme.",
     "layout": "notice",
     "art": "screens/S48.webp"
+  },
+  {
+    "id": "S73",
+    "group": "Dükkân",
+    "title": "Canları doldur",
+    "purpose": "Onaydan hemen önce dolumu ve tutarı doğrula.",
+    "illustration": "heart",
+    "lead": "5 can ekle",
+    "rows": [
+      "0 / 5 → 5 / 5 can",
+      "1.250 − 500 = 750 altın"
+    ],
+    "actions": [
+      {
+        "label": "500 altın kullan",
+        "target": "S17"
+      },
+      {
+        "label": "Vazgeç",
+        "target": "S17"
+      },
+      {
+        "label": "Yetersiz bakiye",
+        "target": "S36",
+        "exampleOnly": true
+      }
+    ],
+    "commit": "S17’de kaç can eksikse beşe tamamla. Örnek sıfır can içindir. Onay ve iptal sonrası sayaçları yeniden oku.",
+    "edge": "Sayaç dolmuşsa para düşme. Miktar değiştiyse yeniden onay al. Paket almadan önce ayrı kullanıcı eylemi gerekir.",
+    "layout": "sheet",
+    "art": "screens/S73.webp"
+  },
+  {
+    "id": "S74",
+    "group": "Şişeler",
+    "title": "Altın yetmiyor",
+    "purpose": "Yetersiz bakiyede turu ve seçenekleri koru.",
+    "illustration": "coin",
+    "lead": "1 altın daha gerekiyor",
+    "rows": [
+      "Bakiyen    299 altın",
+      "5 hamle    300 altın"
+    ],
+    "actions": [
+      {
+        "label": "Tura dön",
+        "target": "S14"
+      },
+      {
+        "label": "Dükkânı incele",
+        "target": "S36"
+      }
+    ],
+    "commit": "Açık denemeye dokunma. Dükkânı kapatınca S14’e dön. Yeterli bakiye oluşsa da devamı yeniden onaylat.",
+    "edge": "İptal veya bağlantı hatası yeni satın alma tetiklemez. Yerel dükkân kilitliyse yalnız tura dönüşü göster.",
+    "layout": "sheet",
+    "art": "screens/S74.webp"
+  },
+  {
+    "id": "S75",
+    "group": "Ustalık ve Game Center",
+    "title": "Ustalık · Bölüm 3",
+    "purpose": "Çevrimdışı rekorda eşit koşullu panoyu göster.",
+    "illustration": "cup",
+    "lead": "Yardımsız oyna · Can harcanmaz",
+    "rows": [],
+    "actions": [
+      {
+        "label": "Yeni rekor",
+        "target": "S71",
+        "exampleOnly": true
+      },
+      {
+        "label": "Eski rekor korundu",
+        "target": "S24",
+        "exampleOnly": true
+      },
+      {
+        "label": "Bırak",
+        "target": "S24"
+      }
+    ],
+    "commit": "NVNC, VVCN, CVCN ve iki boş kap. 16 hamlede başla. 10 döküş ve 6 kalan hamle 160 puan getirir. Bitişte yalnız daha yüksek yerel sonucu yaz.",
+    "edge": "Yeniden açılışta aynı tur ve pano. Bırakma ya da kayıp, canı ve kişisel en iyiyi değiştirmez. Yardım, ek hamle ve ücretli devam yok.",
+    "layout": "board",
+    "art": "screens/S75.webp"
   }
 ]

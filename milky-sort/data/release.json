@@ -93,7 +93,7 @@
   {
     "id": "G14",
     "area": "Game Center",
-    "criterion": "Klasik Ustalık tablosunu oluştur, yüksek puan ve azalan sıra seç. Kimlik, aralık, yerelleştirme, sürüm ilişkisi, inceleme ve iki oyunculu test kanıtını doğrula.",
+    "criterion": "Klasik Ustalık tablosunu oluştur, yüksek puan ve azalan sıra seç. İlk tabloyu sürümle aynı inceleme gönderimine bağla. Kimlik, aralık, yerelleştirme, sürüm ilişkisi, inceleme ve iki oyunculu test kanıtını doğrula.",
     "status": "pending",
     "evidence": null
   },
@@ -128,7 +128,7 @@
   {
     "id": "G19",
     "area": "Kalite",
-    "criterion": "Q01–Q40 matrisinin her satırına yapı, cihaz, işletim sistemi, tarih, sonuç ve kanıt ekle. Kritik sorun kalmadığını doğrula.",
+    "criterion": "Q01–Q50 matrisinin her satırına yapı, cihaz, işletim sistemi, tarih, sonuç ve kanıt ekle. Kritik sorun kalmadığını doğrula.",
     "status": "pending",
     "evidence": null
   },

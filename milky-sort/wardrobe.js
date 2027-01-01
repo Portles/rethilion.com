@@ -32,11 +32,11 @@ function dress(next){undo={...outfit};outfit=next;paint();say('Görünüm · '+n
 document.querySelector('.studio').addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b||b.disabled)return;
  const {at,slot,wear,save,use,skill:power}=b.dataset;
- if(at!==undefined){$('wins').value=at;updateProgress()}
+ if(at!==undefined){$('wins').value=at;if(at==='0')outfit={...data.initialOutfit};updateProgress()}
  if(slot){category=slot;paint()}
  if(wear&&open(byID(wear)))dress({...outfit,[category]:outfit[category]===wear?null:wear});
- if(b.id==='clear-slot')dress({...outfit,[category]:null});
- if(b.id==='restore'&&undo){outfit=undo;undo=null;paint();say('Son değişiklik geri alındı.')}
+ if(b.id==='clear-slot'){dress({...outfit,[category]:null});document.querySelector('#categories button[aria-pressed=true]')?.focus({preventScroll:true})}
+ if(b.id==='restore'&&undo){outfit=undo;undo=null;paint();document.querySelector('#choices button[aria-pressed=true], #categories button[aria-pressed=true]')?.focus({preventScroll:true});say('Son değişiklik geri alındı.')}
  if(b.id==='shuffle'){const set={};for(const k of order){const choices=inventory.filter(t=>t.slot===k&&open(t));set[k]=choices[Math.floor(Math.random()*choices.length)]?.id||null}dress(set)}
  if(save!==undefined){if(favorites[save]&&!confirm('Bu favori görünüm değiştirilsin mi?'))return;favorites[save]={...outfit};paint();say('Favori '+(+save+1)+' bu önizleme için kaydedildi.')}
  if(use!==undefined){const look=favorites[use],blocked=Object.values(look).filter(Boolean).map(byID).filter(t=>!open(t));if(blocked.length){say('Bu favori için en az '+Math.max(...blocked.map(t=>t.wins))+' bölüm gerekiyor.');return}dress({...look})}

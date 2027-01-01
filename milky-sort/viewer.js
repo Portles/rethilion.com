@@ -9,13 +9,14 @@ function listing(){
  list.innerHTML=found.map(x=>'<a href="#'+x.id+'" '+(x===current?'aria-current="page"':'')+'><small>'+(isScreen?x.id:tier[x.tier])+'</small>'+entry(x)+'</a>').join('')||'<p>Eşleşme bulunamadı.</p>';
 }
 function screen(s){
- const a=s.actions.map(v=>'<a href="#'+v.target+'"><span>'+v.label+'</span><small>'+v.target+' →</small></a>').join('');
+ const a=s.actions.map(v=>'<a href="#'+v.target+'"><span>'+v.label+(v.exampleOnly?' · örnek':'')+'</span><small>'+v.target+' →</small></a>').join('');
  detail.innerHTML='<div class="canvas"><a href="'+s.art+'" class="device" aria-label="Tam boy tasarım"><img src="'+s.art+'" width="780" height="1688" alt="'+s.title+' · '+s.lead+' '+s.rows.join('. ')+'"></a>'+nav()+'</div><div class="spec"><div class="eyebrow">'+s.id+' · '+s.group+'</div><h2>'+s.title+'</h2><p>'+s.purpose+'</p><h3>Örnek geçişler</h3><div class="actions">'+a+'</div><h3>Durum değişikliği</h3><p>'+s.commit+'</p><h3>Hata ve iptal</h3><p>'+s.edge+'</p><p class="note">Bağımsız tasarım örneği. Görsele dokunarak büyüt. Bağlantılar senaryoları gösterir. İşlem yapılmaz.</p></div>';
 }
 function level(l){
  const previousFocus=document.activeElement,hadFocus=detail.contains(previousFocus);
  const b=l.frames[step],move=l.solution[step],col=b.length<=3?b.length:b.length<=8?Math.ceil(b.length/2):3;
- const slot=(s,i)=>'<div class="flask '+(move&&move.includes(i+1)?'lit':'')+'"><div>'+[...s].map(c=>'<span style="--fill:'+records.flavors[c].fill+'" title="'+records.flavors[c].label+'" aria-label="'+records.flavors[c].label+'">'+glyph[c]+'</span>').join('')+'</div><b>'+(i+1)+'</b></div>';
+ const description=(s,i)=>'Şişe '+(i+1)+', '+(!s?'boş':('dipten üste '+[...s].map(c=>records.flavors[c].label).join(', ')+(s.length===4&&new Set(s).size===1?', kapalı':'')))+(move&&move[0]===i+1?', kaynak':move&&move[1]===i+1?', hedef':'');
+ const slot=(s,i)=>'<div role="img" aria-label="'+description(s,i)+'" class="flask '+(move&&move.includes(i+1)?'lit':'')+'"><div>'+[...s].map(c=>'<span style="--fill:'+records.flavors[c].fill+'" title="'+records.flavors[c].label+'" aria-label="'+records.flavors[c].label+'">'+glyph[c]+'</span>').join('')+'</div><b>'+(i+1)+'</b></div>';
  const legend=[...new Set(l.board.join(''))].sort().map(c=>'<span><i style="background:'+records.flavors[c].fill+'">'+glyph[c]+'</i>'+records.flavors[c].label+'</span>').join('');
  detail.innerHTML='<div class="canvas solution"><div class="puzzle"><div class="eyebrow">Bölüm '+l.id+' · '+tier[l.tier]+'</div><div class="bottles" style="--col:'+col+'">'+b.map(slot).join('')+'</div><strong>'+(move?move[0]+' → '+move[1]+' &nbsp;·&nbsp; '+(l.limit-step)+' hamle kaldı':'✓ Sipariş hazır')+'</strong></div><div class="steps"><button id="previous" aria-label="Önceki adım" '+(!step?'disabled':'')+'>←</button><b>Adım '+step+' / '+l.par+'</b><button aria-label="Sonraki adım" id="next" '+(!move?'disabled':'')+'>→</button></div>'+nav()+'</div><div class="spec"><div class="eyebrow">Alan '+l.area+' · '+tier[l.tier]+'</div><h2>Bölüm '+l.id+'</h2><p>'+l.limit+' hamle hakkı · '+l.par+' döküşte çözüm</p><p>'+(l.order?'Önce '+records.flavors[l.order].label.toLocaleLowerCase('tr')+' şişesini kapat. Ek ödül 25 altın.':'Her şişede dört ölçü tek aroma veya boş bir şişe kalmalı.')+'</p><div class="legend">'+legend+'</div><h3>Çözüm adımları</h3><div class="sequence">'+l.solution.map(([a,b],i)=>'<button data-step="'+(i+1)+'" aria-pressed="'+(i+1===step)+'">'+a+' → '+b+'</button>').join('')+'</div><button class="reset" data-step="0">Başa dön ↺</button><p class="note">Önceden doğrulanmış döküşleri sırayla incele. Sarı kenarlık sıradaki iki şişeyi gösterir. Bu görünüm bir çözüm rehberidir.</p></div>';
  read('previous').onclick=()=>{step--;level(l)};read('next').onclick=()=>{step++;level(l)};
@@ -32,4 +33,9 @@ function select(){
  if(isScreen)screen(current);else level(current);
  document.title=entry(current)+' · Milky Sort';
 }
-query.oninput=listing;filter.onchange=listing;window.addEventListener('hashchange',()=>{if(location.hash==='#main')return;select();if(window.innerWidth<900&&document.activeElement!==query&&document.activeElement!==filter)detail.scrollIntoView({block:'start'})});select();
+let keyboardNavigation=false;
+document.addEventListener('click',event=>{
+ const link=event.target.closest('.list a, .pager a, .actions a');
+ keyboardNavigation=!!link&&event.detail===0&&link.hash!==location.hash;
+});
+query.oninput=listing;filter.onchange=listing;window.addEventListener('hashchange',()=>{if(location.hash==='#main')return;select();if(keyboardNavigation){const heading=detail.querySelector('h2');heading.tabIndex=-1;heading.focus({preventScroll:true});if(window.innerWidth>=900)detail.scrollIntoView({block:'nearest'})}keyboardNavigation=false;if(window.innerWidth<900&&document.activeElement!==query&&document.activeElement!==filter)detail.scrollIntoView({block:'start'})});select();
