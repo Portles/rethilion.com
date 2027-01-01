@@ -13,18 +13,23 @@ function screen(s){
  detail.innerHTML='<div class="canvas"><a href="'+s.art+'" class="device" aria-label="Tam boy tasarım"><img src="'+s.art+'" width="780" height="1688" alt="'+s.title+' · '+s.lead+' '+s.rows.join('. ')+'"></a>'+nav()+'</div><div class="spec"><div class="eyebrow">'+s.id+' · '+s.group+'</div><h2>'+s.title+'</h2><p>'+s.purpose+'</p><h3>Örnek geçişler</h3><div class="actions">'+a+'</div><h3>Durum değişikliği</h3><p>'+s.commit+'</p><h3>Hata ve iptal</h3><p>'+s.edge+'</p><p class="note">Bağımsız tasarım örneği. Görsele dokunarak büyüt. Bağlantılar senaryoları gösterir. İşlem yapılmaz.</p></div>';
 }
 function level(l){
+ const previousFocus=document.activeElement,hadFocus=detail.contains(previousFocus);
  const b=l.frames[step],move=l.solution[step],col=b.length<=3?b.length:b.length<=8?Math.ceil(b.length/2):3;
  const slot=(s,i)=>'<div class="flask '+(move&&move.includes(i+1)?'lit':'')+'"><div>'+[...s].map(c=>'<span style="--fill:'+records.flavors[c].fill+'" title="'+records.flavors[c].label+'" aria-label="'+records.flavors[c].label+'">'+glyph[c]+'</span>').join('')+'</div><b>'+(i+1)+'</b></div>';
  const legend=[...new Set(l.board.join(''))].sort().map(c=>'<span><i style="background:'+records.flavors[c].fill+'">'+glyph[c]+'</i>'+records.flavors[c].label+'</span>').join('');
  detail.innerHTML='<div class="canvas solution"><div class="puzzle"><div class="eyebrow">Bölüm '+l.id+' · '+tier[l.tier]+'</div><div class="bottles" style="--col:'+col+'">'+b.map(slot).join('')+'</div><strong>'+(move?move[0]+' → '+move[1]+' &nbsp;·&nbsp; '+(l.limit-step)+' hamle kaldı':'✓ Sipariş hazır')+'</strong></div><div class="steps"><button id="previous" aria-label="Önceki adım" '+(!step?'disabled':'')+'>←</button><b>Adım '+step+' / '+l.par+'</b><button aria-label="Sonraki adım" id="next" '+(!move?'disabled':'')+'>→</button></div>'+nav()+'</div><div class="spec"><div class="eyebrow">Alan '+l.area+' · '+tier[l.tier]+'</div><h2>Bölüm '+l.id+'</h2><p>'+l.limit+' hamle hakkı · '+l.par+' döküşte çözüm</p><p>'+(l.order?'Önce '+records.flavors[l.order].label.toLocaleLowerCase('tr')+' şişesini kapat. Ek ödül 25 altın.':'Her şişede dört ölçü tek aroma veya boş bir şişe kalmalı.')+'</p><div class="legend">'+legend+'</div><h3>Çözüm adımları</h3><div class="sequence">'+l.solution.map(([a,b],i)=>'<button data-step="'+(i+1)+'" aria-pressed="'+(i+1===step)+'">'+a+' → '+b+'</button>').join('')+'</div><button class="reset" data-step="0">Başa dön ↺</button><p class="note">Önceden doğrulanmış döküşleri sırayla incele. Sarı kenarlık sıradaki iki şişeyi gösterir. Bu görünüm bir çözüm rehberidir.</p></div>';
  read('previous').onclick=()=>{step--;level(l)};read('next').onclick=()=>{step++;level(l)};
  detail.querySelectorAll('[data-step]').forEach(btn=>btn.onclick=()=>{step=Number(btn.dataset.step);level(l)});
+ if(hadFocus&&previousFocus.tagName==='BUTTON'){
+  const target=previousFocus.id?read(previousFocus.id):detail.querySelector('[data-step="'+previousFocus.dataset.step+'"]');
+  (target?.disabled?read(step===0?'next':'previous'):target)?.focus({preventScroll:true});
+ }
 }
 function select(){
  current=items.find(x=>String(x.id)===location.hash.slice(1))||(isScreen?items.find(x=>x.id==='S05'):items[0]);step=0;
- listing();if(!list.querySelector('[aria-current]')){query.value='';filter.value='';listing()}
+ listing();if(!list.querySelector('[aria-current]')&&document.activeElement!==query&&document.activeElement!==filter){query.value='';filter.value='';listing()}
  const a=list.querySelector('[aria-current]');if(a){list.scrollLeft=a.offsetLeft;list.scrollTop=a.offsetTop+a.offsetHeight<=list.clientHeight?0:a.offsetTop}
  if(isScreen)screen(current);else level(current);
  document.title=entry(current)+' · Milky Sort';
 }
-query.oninput=listing;filter.onchange=listing;window.addEventListener('hashchange',()=>{if(location.hash==='#main')return;select();if(window.innerWidth<900)detail.scrollIntoView({block:'start'})});select();
+query.oninput=listing;filter.onchange=listing;window.addEventListener('hashchange',()=>{if(location.hash==='#main')return;select();if(window.innerWidth<900&&document.activeElement!==query&&document.activeElement!==filter)detail.scrollIntoView({block:'start'})});select();
