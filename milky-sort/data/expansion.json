@@ -1,6 +1,6 @@
 {
-  "version": "1.1",
-  "status": "proposal",
+  "version": "1.2",
+  "status": "partially_implemented",
   "date": "2027-01-02",
   "title": "Milky Mili Sort · Genişleme planı",
   "phases": [
@@ -43,15 +43,15 @@
   "contract": [
     {
       "title": "Kapsam ve sıra",
-      "text": "Bu sayfa gelecekteki iPhone ve iPad sürümünü tarif eder. Görseller mevcut koleksiyondan temsili örneklerdir. 600 ana bölüm, 30 Chapter ve 120 lezzet korunur. Bölüm editörü ve bölüm kodu paylaşımı kapsam dışıdır. Zorluk derecesi içerik, geliştirme ve cihaz testi yükünü birlikte gösterir."
+      "text": "iPhone ve iPad kaynak projesinde Sipariş Defteri, sekiz yerel bildirim seçeneği, Süt Festivali kartları ve kilit ekranı sayacı var. Diğer genişlemeler plan aşamasında. Önizlemeler temsili. 600 ana bölüm, 30 Chapter ve 120 lezzet korunur. Bölüm editörü ve bölüm kodu paylaşımı kapsam dışı."
     },
     {
       "title": "İlk teslimat",
-      "text": "Önce kayıt geçişini, sonra Defter ile küçük tezgâhı birlikte geliştir. Tek müşteri, mevcut üç tahta, tek ödül. İlk teslimat sorunsuz kaydedilince diğer vitrinleri, albümü ve rozetleri aç. Her aşama bağımsız kapatılabilir. Yeni özelliğin kapanması mevcut kaydı silmez."
+      "text": "Ödüller → Sipariş Defteri’nde ilk müşteri Pofuduk. Üç Ustalık görevi aynı partiyi hazırlar. Her ürünün ilk teslimatı 150 altın kazandırır. Çilekli önlük ve vitrin süsü ileride teslim kaydından açılacak. Bu ekranda görülen örnek bildirim yalnız tarayıcıdaki demoya aittir."
     },
     {
       "title": "Ekranlar ve kumanda",
-      "text": "iOS/App/Session.swift içinde Page rotaları kullan. Ana sayfa tek bir Mandıra girişi, Mili ekranı Ev, Bakım ve Stüdyo, Oyna menüsü ek modları sunar. Dar veya kısa pencerede tek sütun ve dikey kaydırma, iPad genişliğinde liste ve detay yan yana. Ayırıcı ölçüt cihaz adı değil, iki panelin okunabilir biçimde sığmasıdır. Geri odağı çağıran düğmeye verir. Yön tuşları seçim, onay eylemi ilerleme, geri eylemi çıkış içindir. Dokunmatik karşılıklar her zaman görünür."
+      "text": "iOS/App/Session.swift içinde Page rotaları kullan. İleride ana sayfa tek bir Mandıra girişi, Mili ekranı Ev, Bakım ve Stüdyo, Oyna menüsü ek modları sunar. Dar veya kısa pencerede tek sütun ve dikey kaydırma, iPad genişliğinde liste ve detay yan yana. Ayırıcı ölçüt cihaz adı değil, iki panelin okunabilir biçimde sığmasıdır. Geri odağı çağıran düğmeye verir. Yön tuşları seçim, onay eylemi ilerleme, geri eylemi çıkış içindir. Dokunmatik karşılıklar her zaman görünür."
     },
     {
       "title": "Kayıt ve eşzamanlılık",
@@ -59,7 +59,7 @@
     },
     {
       "title": "Ekonomi ve sıfırlama",
-      "text": "Yeni sipariş yalnız aktif kimlik için birikir. Teslim edilmiş kimlik, cüzdan ve kalıcı kozmetik aynı atomik kayıtta tutulur. İlerleme sıfırlanınca aktif görev, yan turlar ve geçici seçimler kapanır. Cüzdan, makbuzlar, kazanılmış haklar ve teslim defteri korunur. Kazanılan görünümler uygun ekran açılınca geri gelir. Yeni para birimi, zorunlu ödeme ve süreli kayıp yok."
+      "text": "Yeni sipariş yalnız aktif kimlik için birikir. Teslim edilmiş ürün kimliği ve cüzdan aynı atomik kayıtta tutulur. İlerleme sıfırlanınca aktif görev, yan turlar ve geçici seçimler kapanır. Cüzdan, makbuzlar, kazanılmış haklar ve teslim defteri korunur. Kazanılan görünümler uygun ekran açılınca geri gelir. Yeni para birimi, zorunlu ödeme ve süreli kayıp yok."
     },
     {
       "title": "Özel tahtalar",
@@ -139,17 +139,17 @@
       "icon": "tastes/R1.2",
       "effort": "Orta",
       "pitch": "Pofuduk’un pikniği için üç çilekli yoğurt üret. Hazır olunca Mili sana haber versin.",
-      "entry": "10. bölüm bitince Çilekli yoğurt (R1.2) açılır. Ana sayfada Mandıra → Defter yolunu göster. İlk siparişi kendiliğinden başlatma. Açık tur varsa Sürdür veya Geri dön sun. Tur sona erene kadar yeni sipariş denemesini beklet.",
+      "entry": "10. bölümü bitir, Ana sayfa → Ödüller → Sipariş Defteri’ni aç. Çilekli yoğurt ilk sırada görünür. Açık bir turun varsa yeni siparişi almadan önce turu tamamla. Hazır siparişi teslim etmek açık turu bozmaz.",
       "flow": [
         "Ürünü ve üretim süresini gör",
         "Siparişi al",
         "Üç hazırlık görevini tamamla",
         "Üretim başlasın · 5 dakika",
-        "İstersen “Hazır olunca bildir”i aç",
-        "Hazır siparişi teslim et ve önlüğü dene"
+        "İstersen bildirimi ve kilit ekranı sayacını aç",
+        "Teslim et ve 150 altını al"
       ],
-      "rule": "Aynı anda bir sipariş al. Pofuduk için Ustalık’ta 1, 2 ve 5. bölümlerin her birini önce çilek kabını kapatarak kazan. Son görev kaydedilince üç kavanoz birlikte üretime girer. Beş dakika boyunca diğer bölümleri oynayabilir veya oyunu kapatabilirsin. Süre dolunca sipariş hazır kalır. Ne zaman teslim edersen et, 150 altın, çilekli önlük ve vitrin süsünü bir kez kazanırsın. Yeni siparişler yalnızca keşfedilmiş ürünler ve çözümü kanıtlanmış görevler içerir.",
-      "ownership": "iOS/Core/Game.swift · Yalnız r.mastery, aktif sipariş, listedeki bölüm, board.solved ve eşleşen board.firstSeal birlikte geçerliyse .pour farklı bölüm kimliğini ekler. 3/3 geçişinde SaveStore.commit ile aynı yazımda benzersiz batchID, orderID, epoch, startedAt, durationSeconds ve readyAt kaydedilir. Hazırlanıyor, üretimde, hazır ve teslim edildi durumlarını ayır. .handIn(orderID, batchID) kayıtlı süreyi ve teslim hakkını yeniden doğrular. Teslim işareti, altın ve kozmetikler tek yazımla işlenir. Mevcut bölüm bonusu ve Ustalık puanı korunur.",
+      "rule": "Aynı anda tek sipariş hazırlanır. Pofuduk için Ustalık’ta 1, 2 ve 5. bölümlerin her birinde önce çileği mühürle ve bölümü kazan. Son görev kaydedilince üç kavanoz birlikte üretime girer. Beş dakika boyunca başka bölümler oynayabilir veya oyunu kapatabilirsin. Hazır siparişin süresi geçmez. 120 tarifin her birinin ilk teslimatı 150 altın kazandırır.",
+      "ownership": "iOS/Core/Orders.swift ve Game.swift · Sipariş alınırken ürün ve parti kimliği kaydedilir. Yalnız Ustalık’ta doğru ilk mühürle kazanılan üç farklı görev sayılır. Üçüncü görevle startedAt ve readyAt aynı kayda yazılır. SaveStore.commit başarılı olduktan sonra Session bildirimi planlar. .handIn(batch) kimliği ve süreyi doğrular. deliveredProducts ile altın tek yazımda güncellenir. Olağan bölüm bonusu ve Ustalık puanı korunur.",
       "recovery": "Tekrar galibiyet sayacı yenilemez. Karttan çıkmak üretimi sürdürür. Yazma hatasında son kayıt korunur, yeni bildirim kurulmaz. Bildirim izni reddedilirse veya zamanlama başarısızsa sipariş etkilenmez. Hazır kartı kalır. Teslim yazılamazsa ödül eklenmeden yeniden denenebilir.",
       "acceptance": "1 → 1 → 2 → 5 yalnızca bir parti başlatmalı. 299. saniyede teslim engellenmeli. 300. saniyede uygulama açık, kapalı veya çevrimdışı olsa da sipariş hazır olmalı. İzin açıksa tek bir uyarı planlanmalı. İzin kapalıyken uyarısız teslim edilebilmeli. Çift dokunuşta, kaydı yeniden açınca veya ilerlemeyi sıfırlayıp tekrar oynayınca toplam ek ödeme 150 altın kalmalı.",
       "preview": [
@@ -194,7 +194,7 @@
         {
           "image": "studio/art-cook",
           "title": "Teşekkürler!",
-          "caption": "+150 altın · Çilekli önlük ve vitrin süsü",
+          "caption": "+150 altın · Teslimat deftere işlendi",
           "action": "Baştan göster",
           "state": "delivered"
         }
@@ -213,12 +213,13 @@
         ],
         "firstSeal": "C",
         "coins": 150,
-        "grants": [
+        "grants": [],
+        "once": true,
+        "durationSeconds": 300,
+        "plannedGrants": [
           "apron.berry",
           "window.berry"
-        ],
-        "once": true,
-        "durationSeconds": 300
+        ]
       },
       "production": {
         "states": [
@@ -389,41 +390,68 @@
           "repeats": false,
           "defaultEnabled": false,
           "localOnly": true,
-          "identifier": "milky.order.<epoch>.<batchID>",
+          "identifier": "milky.<epoch>.order.<batchID>",
           "route": "siparis",
           "appleRefs": [
             9,
-            10
+            10,
+            1
           ],
           "tr": {
-            "title": "Sipariş hazır!",
-            "body": "Pofuduk’un 3 çilekli yoğurdu hazır. Teslim etmek için defteri aç."
+            "title": "Möö! Sipariş hazır!",
+            "body": "Pofuduk için 3 adet Çilekli yoğurt hazır. Defteri aç."
           },
           "en": {
-            "title": "Order ready!",
-            "body": "All 3 strawberry yogurts for Pofuduk are ready. Open the order book to deliver them."
+            "title": "Moo! Order ready!",
+            "body": "Ready for Pofuduk · 3 × Strawberry yogurt. Open the order book."
           },
           "templates": {
-            "tr": "{customer} için {quantity} adet {product} hazır. Teslim etmek için defteri aç.",
-            "en": "Ready for {customer} · {quantity} × {product}. Open the order book to deliver."
-          }
+            "tr": "{customer} için {quantity} adet {product} hazır. Defteri aç.",
+            "en": "Ready for {customer} · {quantity} × {product}. Open the order book."
+          },
+          "actions": [
+            "open",
+            "later"
+          ],
+          "snoozeSeconds": 900,
+          "maxSnoozes": 1
         },
         "notes": [
           {
             "title": "Üretim süresi",
-            "text": "Bu süreler oyun dengesi için başlangıç önerileridir. Her ürün Atlas salonunun süresini kullanır. Süre tüm sipariş içindir, adetle çarpılmaz. Ürün, miktar, süre ve ödül kabulden önce gösterilir. Başlamış partinin süresi sonraki denge güncellemelerinde değişmez. Beklerken ana oyun ve tüm diğer etkinlikler açıktır. Teslimde son tarih yoktur."
+            "text": "Her ürün Atlas salonunun süresini kullanır. İki ile otuz dakika arasındaki süre, üç ürünün tamamı için geçerli. Süreyi, miktarı ve ödülü siparişi almadan görebilirsin. Hazır siparişi istediğin zaman teslim edebilirsin. Web demosunda bekleme 10 saniyeye kısaltıldı."
           },
           {
             "title": "Hazır olunca bildir",
-            "text": "İlk üretimde seçenek sun. Açıkça seçilince sistem iznini iste. Sonraki siparişlerde tercihi hatırla. Ayarlar → Bildirimler → Sipariş hazır olduğunda ile değiştir. İzni reddedene yeniden sorma, isterse sistem ayarlarını açabilsin. Bildirim kapalıyken Defter’de Hazır işareti yeterlidir. Oyuncu süre dolmadan bildirimi açarsa yalnız kalan süre için kur. Çoktan hazır olan sipariş için geriye dönük uyarı gönderme. Her müşteri için ad, miktar ve ürün metnini yerelleştir. Sistem dilindeki değişiklikleri bekleyen isteğe yansıt."
+            "text": "Sipariş ekranında veya Ayarlar → Mili’nin hatırlatıcıları altında “Sipariş hazır olunca” seçeneğini aç. İzin ilk seçimde istenir. Reddedersen üretim sürer. Bildirimden “Siparişi aç” ile deftere dön veya bir kez “15 dakika sonra hatırlat”ı seç. Ürün resmi ve Mili’nin gelişim evresine göre değişen başlık kullanılır."
+          },
+          {
+            "title": "Sekiz ayrı hatırlatıcı",
+            "text": "Başlangıçta hepsi kapalıdır. Sipariş, ilk can, beş can, günün kartı, festivalin son günü, Mili’den mesaj, mandıra geliştirmesi ve yeni kıyafet takımı ayrı ayrı seçilir. Mili üç gün ara verince bahçeye davet eder. Geliştirme ve dolap bildirimleri yalnız uygun bir yenilik varsa planlanır."
+          },
+          {
+            "title": "Sessiz saatler ve sıklık",
+            "text": "22.00–09.00 aralığını ve sesi değiştirebilirsin. Sessiz saatte hazır olan siparişin bildirimi aralığın sonuna taşınır, ilk can uyarısı atlanır. Siparişler dışında günde en fazla iki hatırlatıcı planlanır. Aynı dakikadaki can ve sipariş tek mesajda birleşir."
+          },
+          {
+            "title": "Günün kartı",
+            "text": "Ödüller → Süt Festivali’nde her gün ücretsiz bir resimli lezzet kartı alabilirsin. Yedi kartlık albüm pazartesi yenilenir. Pazar günü festival uyarısına öncelik verilir. Kartlar altın ve sıralama puanı vermez."
+          },
+          {
+            "title": "Akıllı zamanlama",
+            "text": "İstersen kart, festival ve bahçe davetini sık oynadığın saate taşı. Saatlerin sayımı cihazda tutulur. Bu ayarı kapatınca sayaç silinir. Varsayılan saat 18.00."
+          },
+          {
+            "title": "Kilit ekranında izle",
+            "text": "Üretim sırasında Defter’den tek bir Canlı Etkinlik başlatabilirsin. Süre kilit ekranında ve desteklenen iPhone’larda Dynamic Island’da görünür. Aynı anda üretim ve can dolumu varsa üretim önceliklidir. Takibi bitirmek siparişi durdurmaz."
           },
           {
             "title": "Çevrimdışı sayaç",
-            "text": "iOS/Core/SaveStore.swift · readyAt = startedAt + durationSeconds. Zamanı mevcut kayıt saatinden al. Tamamlanmayı her .tick, ön plana dönüş, kayıt yükleme ve teslim sırasında now ≥ readyAt üzerinden değerlendir. Saat dilimi değişince bitişi kaydırma, saat geri alınırsa kayıtlı zamanın altına inme. Sunucusuz düzende cihaz saatini ileri almayı tümüyle engelleme garantisi yoktur. Arka planda sürekli sayaç çalıştırma. Bildirimin ulaşması teslim koşulu değildir. Session.refresh ve needsLifeTick yalnız can yenilenmesine bağlıdır. Üretim bitişi için bağımsız kontrol ekle. Canlar 5/5 iken, uygulama yeniden açıldığında veya busy bittiğinde de kontrol et. Arayüzde kalan süreyi göster, her saniye diske yazma."
+            "text": "iOS/Core/SaveStore.swift kayıtlı saati korur. Üretim bitişi can dolumundan bağımsızdır. Uygulama arka planda sürekli çalışmaz. Ön plana dönüşte ve teslimde süre kontrol edilir. Saat geriye alınsa da kayıtlı ilerleme kaybolmaz. Cihaz saatinin ileri alınmasını sunucusuz oyunda tamamen önlemek mümkün değildir."
           },
           {
             "title": "Yerel bildirim",
-            "text": "Yeni iOS/Services/OrderNotifications.swift · Başarılı kayıttan sonra UNUserNotificationCenter ile izin ve tercihi kontrol et. Kalan süre pozitifse UNTimeIntervalNotificationTrigger ile tekrarsız tek istek kur. Kimlik epoch ve batchID içerir. Tek bir görev yöneticisinde bekleyen istekleri güncel kayıtla eşleştir. İzin veya zamanlama dönüşü gecikirse kimliği, ayarı ve bitişi yeniden doğrula. Eski istek oluştuysa yalnız onu kaldır. İnternet ve bildirim sunucusu gerekmez. Odak ve bildirim özeti uyarının görünme zamanını etkileyebilir. Açılışta, kayıt kurtarmada ve ön plana dönüşte bildirimleri yeniden kontrol et. Kayıt ile zamanlama arasında kapanma olduysa, izinli ve süresi dolmamış tek eksik isteği tamamla."
+            "text": "iOS/Core/ReminderPlan.swift ve Services/LocalReminders.swift · İzin ve tercih açıksa UNUserNotificationCenter kalan süreye tek seferlik yerel istek kurar. Açılış, ayar değişikliği ve ön plana dönüşte bekleyen istekler kayıtla karşılaştırılır. Bildirim sunucusu gerekmez. Odak ve Bildirim Özeti gösterimi geciktirebilir."
           },
           {
             "title": "Oyuna dönüş",
@@ -431,14 +459,39 @@
           },
           {
             "title": "İptal ve kurtarma",
-            "text": "Başlayan üretim iptal edilmez. Defteri kapatmak, bildirimden vazgeçmek ve oyun değiştirmek süreyi kesmez. Önizlemedeki geri alma ve sona sarma yalnız web demosunda kullanılabilir. Bildirim kapatıldığında, teslim, sıfırlama veya iCloud geri yüklemesi sonrası ilgili partinin bekleyen ve gösterilmiş uyarılarını temizle. Bugünkü iOS kaydında Sipariş Defteri yoktur. Eski kayıt boş görevle başlar. Yalnız bilinen ve doğrulanmış bir geçiş şemasında süresiz 3/3 kayıt bulunursa hazır kabul et. Güncel şemada süre eksikse erken ödül verme ve doğrulanmış yedekten kurtarmayı sun."
+            "text": "Defteri kapatmak ve bildirimi kapatmak üretimi durdurmaz. Teslim, sıfırlama veya tercih değişince geçersiz bekleyen ve gösterilmiş uyarılar temizlenir. Eski kayıt boş siparişle açılır. Geçersiz süreyle teslim engellenir. Sıfırlama aktif siparişi siler ve teslim geçmişini korur."
           },
           {
             "title": "Cihaz testi",
             "text": "iPhone ve iPad’de uygulama kapalı, arka planda ve ön planda iken aynı siparişi dene. İzin reddi, izin beklerken bitiş, bildirim kapatma ve açma, uçak modu, Odak, saat dilimi, cihazı yeniden başlatma, dolu disk ve eski bildirime dokunma durumlarını kontrol et. Teslim veya sıfırlama sonrasında yeni uyarı kalmamalı. TR ve EN metinleri, VoiceOver ve kumanda odağı doğrulanmalı."
           }
         ],
-        "cancelAfterStart": false
+        "cancelAfterStart": false,
+        "reminders": {
+          "entry": "Ayarlar → Mili’nin hatırlatıcıları",
+          "topics": [
+            "order",
+            "firstLife",
+            "fullLives",
+            "daily",
+            "festival",
+            "mili",
+            "dairy",
+            "outfit"
+          ],
+          "enabledByDefault": [],
+          "quietHours": [
+            22,
+            9
+          ],
+          "generalDailyLimit": 2,
+          "smartTimingDefault": false,
+          "liveActivityDefault": false,
+          "languages": [
+            "tr",
+            "en"
+          ]
+        }
       }
     },
     {
@@ -1626,15 +1679,15 @@
       "icon": "heart",
       "effort": "Orta",
       "pitch": "Son canı harcadığında bir sonraki canın ne zaman geleceğini kilit ekranından takip et.",
-      "entry": "Can 0 ve nextLife varsa sonuç ekranında Canımı takip et. Live Activities isteğe bağlıdır.",
+      "entry": "Canın sıfıra düştüğünde ve üretim takibi öncelikli olmadığında Dükkân → Kilit ekranında izle. İlk can ve beş can bildirimlerini Ayarlar’dan ayrı ayrı seçebilirsin.",
       "flow": [
         "Kalan süreye bak",
         "Takibi başlat",
         "Kilit ekranında izle",
         "Oyuna dön"
       ],
-      "rule": "Yalnız bir sonraki canı göster. Var olan 30 dakikalık hedefi kullan. Tek etkinlik. Bitiş anında sayaç sıfırda kalır, yeni canı oyun açıldığında kayıt hesaplar. Anlık arka plan kapanışı vaat edilmez.",
-      "ownership": "Yeni ActivityKit görünümü · Yetki ve destek denetimi yap. Hedef zamana dayalı sayaç, staleDate ve uygulamaya dönüşte .tick kullan. Dolum, sıfırlama ve değişen hedefte etkinliği bitir veya düzelt. Sunucu gerektirmez.",
+      "rule": "Yalnız bir sonraki canı göster. Var olan 30 dakikalık hedefi kullan. Tek etkinlik. Süre dolunca Hazır veya onay işareti görünür. Oyuna dönüşte can sayısı doğrulanır. Arka planda etkinliğin anında kapanması gerekmez.",
+      "ownership": "iOS/Services/LiveCountdown.swift ve LiveActivity/MilkyLive.swift · ActivityKit kayıtlı hedef saati kullanır. Takip tek etkinlikle sınırlıdır. Süre geçince staleDate kullanılır. Oyuna döndüğünde süre, can ve aktif takip doğrulanır. Sunucu gerekmez.",
       "recovery": "Destek, izin veya başlatma yoksa oyun içi süre kalır. Sistemden kapatılırsa kendiliğinden açma. Saat değişikliğinde yerel doğrulanmış süreyi kullan.",
       "acceptance": "0 canla başlat, uçak moduna geç, erken dolum yap. İkinci etkinlik oluşmamalı. Son süre geçince oyuna dön ve canın yalnız bir kez eklendiğini kontrol et.",
       "preview": [
