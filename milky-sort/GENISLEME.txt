@@ -1,0 +1,454 @@
+Milky Mili Sort · Genişleme planı
+Öneri · 2 Ocak 2027 · iPhone ve iPad
+https://www.rethilion.com/milky-sort/expansion.html
+26 özellik · 5 aşama · 100 önizleme adımı
+
+Kullanım · Önce ortak kuralları oku, sonra her özelliğin açılış koşulunu, ekran akışını, kaydını ve kabul testini uygula. Tahmini yük süre taahhüdü içermez.
+İlgili ana belgeler · PLAN.md, data/levels.json, data/tastes.json ve data/accessibility.json.
+Her özel tahta dizisi alttan üste okunur. C çilek, V vanilya, N nane, ? gizli katman ve – boş kaptır.
+
+KAPSAM VE SIRA
+Bu sayfa gelecekteki iPhone ve iPad sürümünü tarif eder. Görseller mevcut koleksiyondan temsili örneklerdir. 600 ana bölüm, 30 Chapter ve 120 lezzet korunur. Bölüm editörü ve bölüm kodu paylaşımı kapsam dışıdır. Zorluk derecesi içerik, geliştirme ve cihaz testi yükünü birlikte gösterir.
+
+İLK TESLIMAT
+Önce kayıt geçişini, sonra Defter ile küçük tezgâhı birlikte geliştir. Tek müşteri, mevcut üç tahta, tek ödül. İlk teslimat sorunsuz kaydedilince diğer vitrinleri, albümü ve rozetleri aç. Her aşama bağımsız kapatılabilir. Yeni özelliğin kapanması mevcut kaydı silmez.
+
+EKRANLAR VE KUMANDA
+iOS/App/Session.swift içinde Page rotaları kullan. Ana sayfa tek bir Mandıra girişi, Mili ekranı Ev, Bakım ve Stüdyo, Oyna menüsü ek modları sunar. Dar veya kısa pencerede tek sütun ve dikey kaydırma, iPad genişliğinde liste ve detay yan yana. Ayırıcı ölçüt cihaz adı değil, iki panelin okunabilir biçimde sığmasıdır. Geri odağı çağıran düğmeye verir. Yön tuşları seçim, onay eylemi ilerleme, geri eylemi çıkış içindir. Dokunmatik karşılıklar her zaman görünür.
+
+KAYIT VE EŞZAMANLILIK
+Session (@MainActor) → SaveStore.commit(expected:revision) → Game.apply → validate → persist. Oyuncu taslağını onaya kadar ayrı tut. Eski v1 kaydını isteğe bağlı genişleme alanı ve güvenli boş değerlerle oku. Kimlik, adet, sınır ve kilit bağımlılıklarını yazmadan önce doğrula. Kayıt tamamlanınca arayüz tek Snapshot alır. İptal öncesinde yazma başlamadıysa işlem düşer. Yazma bitmişse sonucu tekrar oku. Geç kalan görevler farklı epoch veya revision için ekranı yenileyemez.
+
+EKONOMI VE SIFIRLAMA
+Yeni sipariş yalnız aktif kimlik için birikir. Teslim edilmiş kimlik, cüzdan ve kalıcı kozmetik aynı atomik kayıtta tutulur. İlerleme sıfırlanınca aktif görev, yan turlar ve geçici seçimler kapanır. Cüzdan, makbuzlar, kazanılmış haklar ve teslim defteri korunur. Kazanılan görünümler uygun ekran açılınca geri gelir. Yeni para birimi, zorunlu ödeme ve süreli kayıp yok.
+
+ÖZEL TAHTALAR
+Ana kampanyanın Board.solved, Solver ve süt kapağı önerilerini değiştirme. Yan tur için ayrı hamle doğrulayıcı ve hedef kontrolü kullan. Her geçerli hamlede tüm kaplar, sayaç, maske ve kilitleri birlikte sakla. Geri alma tek adım önceki durumu getirir. Yeniden başlat ilk dizilimi yükler. İlerleme durursa ücretsiz geri al veya yeniden başlat sun. İpucu yalnız o kuralla sona kadar doğrulanmış rotadan gelsin. Arama sınırı veya iptal durumunda tahmin gösterme. Çözüm, yanlış giriş ve geri alma kanıtı bulunmayan içeriği açma.
+
+ÇEVRIMDIŞI VE GIZLILIK
+Açılışta ağ bekleme. Paketli dünya, normal oyun, tüm yerel kayıtlar, albüm ve yeni modlar bağlantısız çalışır. StoreKit, Game Center ve iCloud ayrı sınırlar. Ağ veya oturum yoksa kısa açıklama ve çağıran ekrana dönüş sun. Bekleyen satın almaya makbuz doğrulanmadan kredi verme. Kamera, paylaşım ve dışa aktarmayı yalnız oyuncunun eylemiyle başlat. Yeni yetkiler için gizlilik metni ve mağaza beyanlarını yayın öncesinde tekrar değerlendir.
+
+ERIŞILEBILIRLIK VE DILLER
+TR ve EN metinleri birlikte teslim et. VoiceOver ve Sesle Denetim için benzersiz ad, durum, sıra ve eylem. En az 44 × 44 pt hedef, büyük metinde yeniden akış, koyu arayüz ve yeterli kontrast. Her renk için simge ve ad. Hareketi Azalt seçeneğinde sabit kare. Sesli içerikte altyazı, görsel olaylarda sesli betimleme. Dokunma, kumanda ve yardımcı teknoloji ile aynı işi bitirmeyi dokuz hedefin her biri için yeniden doğrula.
+
+YAYIN KAPISI
+iOS ve iPadOS 17 tabanı ile güncel sürümde küçük iPhone, yatay ekran, iPad iki yön, dar Stage Manager, yeniden boyutlandırma ve arka plan dönüşünü dene. Her özellikte başarı, iptal, bozuk veya eski kayıt, düşük alan, çevrimdışı kullanım ve çift giriş kontrolü yap. 600 kampanya çözümünü tekrar oynat. Gerçek cihazda 3B sahne, ısı, takılma, CPU, GPU ve bellek izini mevcut sürümle karşılaştır. İki fiziksel kumanda, kamera ve Apple servisleri için ayrı kanıt gerekir. Bu önizleme cihaz testinin yerini tutmaz.
+
+=======================================================
+AŞAMA 1 · Mandıra
+Önce Pofuduk’a üç yoğurt teslim et. Sonra vitrini yenile, ilk anını albüme koy ve rozetini al.
+Çıkış koşulu · Bir teslim, bir kalıcı ödül. Eski kayıt ve çevrimdışı tekrar testleri geçmeden yeni müşteri eklenmez.
+
+01 · Sipariş Defteri   /   siparis
+Tahmini yük · Orta     Ön koşul · Temel oyun
+Pofuduk pikniğe gidiyor. Sepetine üç çilekli yoğurt koyabilir misin?
+Giriş · 10. bölüm bitince Çilekli yoğurt (R1.2) açılır. Ana sayfada Mandıra → Defter yolunu göster. İlk siparişi kendiliğinden başlatma. Açık tur varsa Sürdür veya Geri dön sun. Tur sona erene kadar yeni sipariş denemesini beklet.
+Akış · Pofuduk’un kartı → Kabul et → Uygun bölümü seç → Çileği ilk tamamla ve kazan → Teslim et → Önlüğü dene
+Kural · Aynı anda bir müşteri. Örnekte 1, 2 ve 5. bölümlerin her birini siparişi aldıktan sonra Ustalık’ta bir kez, önce çilek kabını kapatarak kazan. Üç ayrı galibiyet üç kavanoz eder. Süre sınırı yok. Teslimde 150 altın, çilekli özel önlük görünümü ve vitrin süsü bir kez açılır. Sonraki müşteriler yalnızca açık Atlas ürünlerinden ve çözümü kanıtlanmış üç farklı tahtadan seçilir.
+Kayıt · iOS/Core/Game.swift · .pour içinde yalnız r.mastery, aktif sipariş, listedeki bölüm, board.solved ve doğru board.firstSeal koşulları birlikte sağlanınca order.progress kümesine bölüm kimliğini yaz. .handIn(orderID) teslim işaretini, altını ve kozmetikleri birlikte kaydeder. Mevcut beşinci bölüm bonusu ve Ustalık puanı değişmez.
+İptal ve hata · Başka aromayla kazanırsan normal sonuç geçerlidir. Aynı bölüm ikinci kavanoz vermez. Kartı kapatmak adımları saklar. Yazma hatasında Teslim et yeniden görünür. Aynı kimlik ikinci kez ödenmez.
+Kabul testi · 1 → 1 → 2 → 5 sonucunda sayaç 3/3 olmalı. Çift teslim, zorla kapatma ve ilerleme sıfırlamasından sonra toplam ek ödeme yine 150 olmalı.
+Önizleme adımları
+ 1. Pofuduk’un pikniği · 3 çilekli yoğurt · 150 altın → Siparişi al
+ 2. Sepet hazır · 0 / 3 · Önce çileği tamamla → 1. bölümü kazan
+ 3. İlk kavanoz · 1 / 3 · Çilek ilk sırada → 2. bölümü kazan
+ 4. Bir tane kaldı · 2 / 3 · Son durak 5. bölüm → 5. bölümü kazan
+ 5. Piknik vakti! · 3 / 3 · Sepet doldu → Teslim et
+ 6. Teşekkürler! · +150 altın · Çilekli önlük ve vitrin süsü → Baştan göster
+
+02 · Mili’nin Mandırası   /   mandira
+Tahmini yük · Orta     Ön koşul · Temel oyun
+Küçük bir süt tezgâhından koca bir kasabaya. Atlas’ta keşfettiğin tatlar vitrinde yerini alıyor.
+Giriş · 10. bölümde ikinci ürün açılınca Harita → Mandıra. Eski oyuncu ilk girişinde mevcut keşiflerine karşılık gelen aşamadan başlar.
+Akış · Vitrine bak → Açık ürünü rafa yerleştir → Tente ve dekor seç → Önizle → Kaydet
+Kural · Aşamalar benzersiz Atlas keşiflerine bağlı. Her yükseltmede bir dekor ve yeni cephe açılır. Üç vitrin yuvasına en fazla üç farklı ürün koy. Boş yuva kalabilir. İlk teslimin çilek süsü bütün cephelere uyar. İnşa yıldızları ve altın harcanmaz.
+Kayıt · iOS/Views/Valley.swift ve Atlas.swift · Kademe, wins ile açılan ürün sayısından türetilir. ShopLayout yalnızca cephe, tente, dekor ve üç ürün kimliğini saklar. Atlas’ın açılma kuralı tek kaynaktır.
+İptal ve hata · Kilitli ürün nedenini ve kaç bölüm kaldığını göster. Geri, önizlemeyi atar. Silinmiş ürün yalnız kendi yuvasını boşaltır. İlerleme sıfırlanınca raf kapanır, kazanılmış teslim süsü korunur.
+Kabul testi · 9 → 10 ve 599 → 600 geçişlerinde doğru cepheyi aç. 120 keşifli eski kayıt sekizinci kademeyi görmeli. Aynı süsü iki kez takmak yıldız eksiltmemeli.
+Önizleme adımları
+ 1. Küçük süt tezgâhı · 2 keşif · Çizgili tente → Sonraki aşama
+ 2. Ahşap mandıra · 4 keşif · Ahşap raf → Sonraki aşama
+ 3. Yoğurt dükkânı · 8 keşif · Seramik kâseler → Sonraki aşama
+ 4. Peynir atölyesi · 12 keşif · Peynir tekeri → Sonraki aşama
+ 5. Dondurmacı · 20 keşif · Külah standı → Sonraki aşama
+ 6. Tatlı pastanesi · 32 keşif · Pasta vitrini → Sonraki aşama
+ 7. Büyük çiftlik marketi · 60 keşif · Meyve kasaları → Sonraki aşama
+ 8. Mili’nin süt kasabası · 120 keşif · Festival meydanı → İlk tezgâha dön
+
+03 · Anı albümü   /   album
+Tahmini yük · Orta     Ön koşul · Sipariş Defteri
+İlk kurdele, ilk teslimat, ilk festival. Mili’nin nasıl büyüdüğünü kartpostallardan izle.
+Giriş · Mili → Anı albümü. Alan albümünden ayrı bir koleksiyondur. İlk zaferden sonra görünür. İlk açılışta kayıtla kanıtlanabilen eski dönüm noktaları tarih uydurmadan eklenir.
+Akış · Anı şeridi → Kartı büyüt → Başlığı oku → Favoriye al → Albüme dön
+Kural · İlk zafer, her büyüme evresi, ilk sipariş ve her Chapter finali için bir kart. Özel etkinlikler kalıcı seriler açar. Kartlar ödül vermez. Favoriler en başta, kalanlar kazanım sırasındadır.
+Kayıt · iOS/App/Session.swift → SaveStore · MemoryCard(eventID, lookID, chapter, optionalDate). Kimlik başına bir kayıt. Küçük görseli gerektiğinde üret. Fotoğraf stüdyosunun kişisel çekimleri ayrı tutulur.
+İptal ve hata · Görsel yoksa Mili silüeti ve metin açılır. Paylaşımı kapatmak kartı silmez. Sıfırlamada otomatik hikâye kartlarını temizle, kişisel çekimler için ayrıca onay iste.
+Kabul testi · İlk teslimi iki kez bildir. Tek kart görünmeli. Eski kayıtta bilinmeyen tarih boş kalmalı. Silinmiş kıyafetle kart metni erişilebilir olmalı.
+Önizleme adımları
+ 1. İlk zaferim · Çilek Mandırası · Bölüm 1 → Sonraki anı
+ 2. Pofuduk’un pikniği · İlk teslimat · 3 kavanoz → Festivale git
+ 3. Süt Bayramı · Chapter 6 · Festival kartı → İlk anıya dön
+
+04 · Başarımlar   /   basarim
+Tahmini yük · Orta     Ön koşul · Sipariş Defteri
+İlk teslimden 120. tada kadar kazandığın rozetleri çevrimdışı bir rafta topla.
+Giriş · Ana sayfa → Kupalar. İlk zaferde yerel raf açılır. Game Center bağlantısını oyuncu ayrıca seçer.
+Akış · Rozet rafı → Hedefi oku → Yerel rozeti kazan → İstersen Game Center’a aktar
+Kural · İlk teslim, 5 farklı oda, 30 alan ve 120 ürün ayrı hedeflerdir. İlerleme benzersiz olaylardan hesaplanır ve yüzde 100 ile sınırlıdır. Rozetler puan tablosuna ya da cüzdana ek değer yazmaz.
+Kayıt · iOS/Services/Online.swift · Yerel rozet kalıcıdır. Bekleyen aktarımı onaylı oyuncu kimliği, başarım kodu ve en yüksek yüzdeye göre tut. Yeni hesapta yeni onay olmadan ilerleme gönderme.
+İptal ve hata · Ağ yoksa raf açık kalır. Oturum iptalinde geri dön. Hesap değişirse eski kuyruğu durdur. Başarısız aktarımı aynı kimlikte yeniden dene. Yerel sıfırlama sistem başarımlarını silmez.
+Kabul testi · Uçak modunda kazan, iki kez bağlan ve hesap değiştir. İlk hesapta tek başarım, ikincide izinsiz bildirim olmamalı.
+Önizleme adımları
+ 1. İlk teslim · 0 / 1 · Pofuduk bekliyor → Teslimatı göster
+ 2. Rozet senin! · Cihazda kayıtlı · Çevrimdışı → Bağlantıyı canlandır
+ 3. Game Center · İlk teslim · %100 → Baştan göster
+Apple · Game Center başarımları · https://developer.apple.com/documentation/gamekit/rewarding-players-with-achievements
+
+=======================================================
+AŞAMA 2 · Mili’nin dünyası
+Mili’ye bak, ona bir arkadaş seç ve birlikte yaşayacakları evi düzenle.
+Çıkış koşulu · Kıyafet, arkadaş ve oda birlikte görünür. Dar pencerede bütün seçimler erişilebilir kalır.
+
+05 · Mili ile etkileşim   /   bakim
+Tahmini yük · Orta     Ön koşul · Temel oyun
+Başını okşa, tüylerini tara, yem ver ya da top oyna. Mili seçtiğin harekete karşılık versin.
+Giriş · İlk zafer → Mili → Birlikte oyna. Dört hareket de ücretsiz. Her biri tek dokunuşla veya kumandayla seçilebilir.
+Akış · Hareket seç → Mili’nin tepkisini izle → Bir kalp al → Yeni pozu aç
+Kural · Her farklı hareket ilk seferinde bir kalp verir. Dört kalpte neşeli poz açılır. Tekrarlar animasyonu oynatır. Açlık, ceza, gerçek zamanlı bekleme ve bakımsızlık kaybı yok.
+Kayıt · iOS/Views/Turntable.swift · Bakım düğmesi aktifken okşama bölgesi döndürmeden ayrılır. Bakım eylemi kimliklerinden oluşan küme kalıcıdır. Yatay sürükleme normal görünümde modeli döndürür.
+İptal ve hata · Ekranı kapatınca ses ve animasyonu durdur. Yarım kalan hareketi tekrar seçilebilir tut. Hareketi Azalt seçiliyse tek kare, yazılı tepki ve isteğe bağlı sesli betimleme kullan.
+Kabul testi · Dört farklı eylem dört kalp verir. Çift dokunma, arka plana geçiş ve hızlı geri dönüş ikinci kalp vermemeli.
+Önizleme adımları
+ 1. Merhaba! · Mili seni bekliyor → Başını okşa
+ 2. Çok tatlı! · 1 / 4 kalp → Tüylerini tara
+ 3. Pırıl pırıl · 2 / 4 kalp → Yem ver
+ 4. Afiyet olsun · 3 / 4 kalp → Top oyna
+ 5. Neşeli poz açıldı · 4 / 4 kalp → Yeniden oyna
+
+06 · Hayvan arkadaşlar   /   dostlar
+Tahmini yük · Yüksek     Ön koşul · Mili ile etkileşim
+Minik civcivden oyuncu köpeğe kadar bir yol arkadaşı Mili’ye eşlik etsin.
+Giriş · Mili → Arkadaşlar. 20, 40, 60 ve 80. bölümde sırasıyla civciv, tavşan, kedi ve köpek açılır.
+Akış · Arkadaş seç → Yan yana önizle → Takip et → Eve dön → İstersen dinlendir
+Kural · Aynı anda tek dost. Önceki dost koleksiyonda kalır. Pofuduk teslimat sırasında müşteri rolündeyse ikinci kez çizilmez. Dost, bulmaca tahtasında yer kaplamaz ve avantaj sağlamaz.
+Kayıt · iOS/Views/Turntable.swift · CompanionID isteğe bağlıdır. Mili’nin boyuna göre zemin ve duruş noktasını ayarla. Sahne kapanınca animasyonu ve ikinci modeli serbest bırak.
+İptal ve hata · Kilitli dosta dokununca açılma hedefi göster. Vazgeç son seçimi korur. Düşük bellek veya eksik modelde iki boyutlu portreye geç. Hiçbiri seçeneği her zaman açık.
+Kabul testi · Altı büyüme evresinde boynuz, kuyruk ve dost çakışmasını denetle. Dört modeli sırayla değiştir. Eski dost sahnede kalmamalı.
+Önizleme adımları
+ 1. Çıtır · Bölüm 20 · Civciv → Tavşanı gör
+ 2. Pofuduk · Bölüm 40 · Tavşan → Kediyi gör
+ 3. Tarçın · Bölüm 60 · Kedi → Köpeği gör
+ 4. Boncuk · Bölüm 80 · Köpek → Civcive dön
+
+07 · Mili’nin evi   /   ev
+Tahmini yük · Yüksek     Ön koşul · Hayvan arkadaşlar
+Mili için rahat bir köşe kur. Duvarları boya, ışıkları yak ve bahçeye bir salıncak koy.
+Giriş · Chapter 1 sonunda Mili → Evim. İlk oda ve her kategorinin temel seçeneği hazır gelir.
+Akış · Oda veya bahçe → Yuva seç → Eşyayı dene → Önce ve sonra → Kaydet
+Kural · Duvar, zemin, ışık, iki mobilya ve bahçe için altı sabit yuva. Her beş yeni Atlas ürününde bir dekor seti. Serbest yerleştirme yerine uygun yuvalar, yürüyüş yolunu ve Mili’nin yüzünü açık tutar.
+Kayıt · iOS/Views/Valley.swift ve Turntable.swift · HomeLayout, yuva başına bir kimlik saklar. Taslak ekranın sahipliğindedir. Kaydet bütün uyumlulukları tek seferde doğrular. Mandıra vitrini ayrıdır.
+İptal ve hata · Değişen taslaktan çıkarken Kaydet, Vazgeç, Düzenlemeye dön sun. Uyumsuz nesneyi eski yuvasında tut. Eksik dekor için yalnız o yuvayı temele döndür.
+Kabul testi · Yazma hatası benzet, önceki oda korunmalı. Döndürme ve dar pencere taslağı kaybetmemeli. Büyük aksesuarla bahçe yolu açık kalmalı.
+Önizleme adımları
+ 1. Çiftlik evi · İlk oda · Krem duvar → Dekoru dene
+ 2. Nane bahçesi · Açık zemin · Yeşil çatı → Işıkları yak
+ 3. Akşam köşesi · Sıcak ışık · Bahçe → İlk hâline dön
+
+08 · Kıyafet tasarım atölyesi   /   atolye
+Tahmini yük · Yüksek     Ön koşul · Sipariş Defteri
+Mili’nin sevdiğin kıyafetini seç. Rengini, desenini ve takısını değiştirerek bir takım oluştur.
+Giriş · 6. bölümde Çiftçi salopeti (dress1) açıldığında Dolap → Atölye. Desteklenen parçalar iplik işareti taşır.
+Akış · Parça seç → Kumaş rengi → Desen → Takı ve kaplama → Döndür → Takıma kaydet
+Kural · İlk pakette üç kumaş tonu, çizgili, puantiyeli ve düz desenler var. Var olan sekiz aksesuar yuvası, uyum engelleri ve üç favori sınırı korunur. Ödül önlüğü ayrı bir görünüm olarak eklenir.
+Kayıt · iOS/Views/Closet.swift → Core/Game.swift · Parça bazında paletteID ve patternID isteğe bağlıdır. Eski takıma varsayılan malzeme ver. Kaydetmeden önce giyim, evre ve parça çakışması denetlenir.
+İptal ve hata · Kapalı veya çakışan takının nedenini belirt. Eski favorinin üzerine yazmak için onay al. Vazgeçte kayıtlı takımı geri göster. Eksik desende düz kumaş kullan.
+Kabul testi · Altı evre ve 20 türde dönüş, renk ve boynuz uyumunu sınayıp favoriyi yeniden aç. Takı, kumaş ve kaplama aynı kalmalı.
+Önizleme adımları
+ 1. Şef önlüğü · Kumaş · Vanilya → Renk paletini gör
+ 2. Çilek kırmızısı · Desen · Çizgili → Takıları gör
+ 3. Altın dokunuş · Taç ve gözlük · Takım önizlemesi → İlk takıma dön
+
+09 · Dinamik dünya   /   dunya
+Tahmini yük · Orta     Ön koşul · Temel oyun
+Bahçende sabah güneşi doğsun, akşam lambalar yansın. Yağmur ve karı istediğinde aç.
+Giriş · Ana sayfa → Ayarlar → Dünya. İlk açılışta sabit gündüz. Otomatik görünüm isteğe bağlıdır.
+Akış · Gündüz veya gece → Mevsim seç → Açık, yağmur ya da kar → Uygula
+Kural · Otomatikte cihaz saatinde 07.00–18.59 gündüz, diğer saatler gece. Mevsim için başlangıç ayı ve yarımküre seçimi sun. Hava, mevsime uygun yerel görsel döngüdür. Konum ve hava servisi kullanılmaz.
+Kayıt · iOS/Views/Home.swift ve Valley.swift · WorldStyle yalnız tercihi saklar. Uygulama açılışında, ön plana geldiğinde ve görünürken bir sonraki eşikte güncelle. Bulmaca kontrastı sabit kalır.
+İptal ve hata · Tema değişimi can veya ödül işlemi üretmez. Cihaz saati değişiminde SaveStore’un mevcut zaman kuralı geçerlidir. Hareketi Azalt, ısınma veya arka planda parçacıklar kapanır. İptal önceki görünümü döndürür.
+Kabul testi · Saat 18.59 → 19.00 geçişini ağ kapalıyken dene. Yaz ve kış seçimini değiştir. Harita metni ve simgeler iki temada da okunmalı.
+Önizleme adımları
+ 1. Güneşli sabah · İlkbahar · 08.30 → Yağmuru gör
+ 2. Yağmur başladı · Sonbahar · 16.00 → Geceye geç
+ 3. Yıldızlı gece · Yaz · 21.00 → Karı gör
+ 4. Kar bahçesi · Kış · 10.00 → Sabaha dön
+
+10 · Fotoğraf stüdyosu   /   studyo
+Tahmini yük · Orta     Ön koşul · Mili ile etkileşim, Anı albümü
+En güzel takımını giy, bir poz seç ve Mili’nin kartpostalını hazırla.
+Giriş · Mili → Stüdyo. İlk poz varsayılan. Bakım, seyahat ve etkinlikler yeni pozlar ve çerçeveler açar.
+Akış · Poz seç → Açıyı ayarla → Fon ve çerçeve → Çek → Albüme kaydet veya paylaş
+Kural · Kare ve dikey çıktı. Oyun içi sahneden tek kare üret. Arayüz, puan ve hesap bilgisi dışarı çıkmaz. Kamera gerekmez. Fotoğraflar’a aktarma yalnız oyuncunun ayrı eylemiyle yapılır.
+Kayıt · iOS/Views/Turntable.swift · Tek render isteği, sabit piksel sınırı, geçici dosya ve küçük önizleme. Kalıcı albümde görsel kimliği ve betimleme var. Sistem paylaşım ekranını ana iş parçacığında aç.
+İptal ve hata · İptalde geçici dosyayı sil, taslağa dön. Alan doluysa albümü değiştirme. Dışa aktarma izni yoksa yerel albümü kullan. Yüz veya konum verisi ekleme.
+Kabul testi · Kare çekimi çevrimdışı aç. Paylaşımı kapatınca ikinci kayıt oluşmamalı. İki kez çek düğmesine dokununca yalnız bir render çalışmalı.
+Önizleme adımları
+ 1. Papatya pozu · Kare · Bahçe → Pozu değiştir
+ 2. Kıyı hatırası · Deniz feneri · Dikey → Çerçeve ekle
+ 3. Kartpostalın hazır · Altın çerçeve · Albüm → Tekrar çek
+
+=======================================================
+AŞAMA 3 · Yeni deneyimler
+Atlas’la yolculuğa çık, süt temasını değiştir veya aynı cihazda birlikte oyna.
+Çıkış koşulu · Kampanya kaydı değişmeden her moddan çıkılabilir. İki fiziksel kumandayla kopma ve geri dönüş sınanır.
+
+11 · Mili’nin seyahatleri   /   seyahat
+Tahmini yük · Orta     Ön koşul · Anı albümü, Kıyafet tasarım atölyesi
+Atlas’taki bir lezzetin peşinden yola çık. Her durakta kartpostal, damga ve yöresel bir takım topla.
+Giriş · İlk Chapter finali → Atlas → Pasaport. İlk üç gezi Türkiye, İtalya ve Fransa temalı. İlgili yoğurt, İtalyan veya Fransız peyniri salonunu tamamla.
+Akış · Pasaportu aç → Durak seç → Dört lezzeti incele → Damga vur → Takımı dene
+Kural · Chapter 1, 11 ve 12 salonları sırasıyla 20, 220 ve 240. bölümlerde tamamlanır. Durak başına tek damga. Yerel motifli kart ve renk seti kalıcı kalır. Ülke seçimi cihaz bölgesini ve ambalajı değiştirmez.
+Kayıt · iOS/Views/Atlas.swift · TravelStop(roomID, lookID, cardID). Damga ve görünüm aynı kayıtla verilir. Harita, metinler ve resimler pakettedir. Yayın öncesi motifleri ve ürün metinlerini yerel editör doğrular.
+İptal ve hata · Kapalı durak eksik ürünleri gösterir. Geri dönüş salon odağını korur. Damgada yazma hatası olursa eski pasaport ve tekrar dene seçeneği kalır.
+Kabul testi · 20, 219, 220 ve 240 kazanımda damgalanabilir durak sayısı 1, 1, 2, 3 olmalı. Tekrar ziyaret dolapta kopya oluşturmamalı.
+Önizleme adımları
+ 1. Türkiye · Yoğurt · Chapter 1 → İtalya’ya geç
+ 2. İtalya · Peynirler · Chapter 11 → Fransa’ya geç
+ 3. Fransa · Peynirler · Chapter 12 → Başa dön
+
+12 · Alternatif sütler   /   sut
+Tahmini yük · Düşük     Ön koşul · Temel oyun
+Laktozsuz sütü veya yulaf, badem, soya ve Hindistan cevizi temalarını seç. Bulmacanın kuralları aynı kalsın.
+Giriş · İlk kurulum → Görünüm veya Ayarlar → Süt teması. Varsayılan klasik süt. Tüm içecek temaları başlangıçtan itibaren açık.
+Akış · Tema seç → Ambalaj önizlemesi → Desen ve adları kontrol et → Uygula
+Kural · Laktozsuz süt ayrı bir seçenek. Bitkisel temalar içecek adıyla gösterilir. Yalnız görsel ton, köpük çizgisi ve arayüz metni değişir. Sağlık veya beslenme iddiası kullanılmaz. Kapların üzerinde etiket yok. Atlas ürünlerinin adları değişmez.
+Kayıt · iOS/Views/Settings.swift ve BoardView.swift · DrinkStyle, Preferences.packaging değerinden bağımsızdır. Bölgesel ilk ambalaj ve ilk zafer sonrası seçme kuralı korunur. Aroma kodu, simge ve çözüm yolu sabit kalır.
+İptal ve hata · Geçersiz tema yalnız klasik görünüme döner. Önizlemeden çıkmak seçimi değiştirmez. Eski kayıtlar klasik açılır. Açık tahta başka temada aynı hamlede yüklenir.
+Kabul testi · Altı tema × üç ambalaj × iki kontrastta metin, sembol ve saydamlığı kontrol et. Temayı değiştirip aynı çözümü tekrar oynat.
+Önizleme adımları
+ 1. Klasik süt · Krem · Etiketsiz kap → Sonraki tema
+ 2. Laktozsuz süt · İnci · Etiketsiz kap → Sonraki tema
+ 3. Yulaf içeceği · Bal · Etiketsiz kap → Sonraki tema
+ 4. Badem içeceği · Kum · Etiketsiz kap → Sonraki tema
+ 5. Soya içeceği · Adaçayı · Etiketsiz kap → Sonraki tema
+ 6. Hindistan cevizi · Buz · Etiketsiz kap → Sonraki tema
+
+13 · Zen modu   /   zen
+Tahmini yük · Orta     Ön koşul · Temel oyun
+Can, sayaç ve hamle sınırı olmadan dilediğin kadar süt sırala.
+Giriş · İlk zafer → Oyna → Zen. Açılmış tahtalardan birini seç. Kampanya turu açıksa önce kaldığı yerde saklanır.
+Akış · Tahta seç → Sınırsız oyna → Geri al veya yeniden başla → Sürdür ya da çık
+Kural · Can, seri, altın, rozet, teslimat ve liderlik puanı değişmez. Araç tüketimi yok. Çıkmazda ücretsiz yeniden başlat. Kazanıldığında aynı tahta veya bir sonraki açık tahta sunulur.
+Kayıt · iOS/Core/Puzzle.swift · Board.pour kuralları ortak. ZenSnapshot ayrı ve sürümlüdür. Sınırsız hamle için mevcut Run geçmişine ekleme. Güncel kaplar ve son 32 geri alma adımını sakla. Yeni tahta eski Zen turunun üzerine onayla yazılır.
+İptal ve hata · Kayıt bozuksa yalnız Zen turunu yenile. Kapatma iptali seçili tahtayı korur. Arka planda son geçerli hamleyi sakla. Zorunlu ipucu araması çalıştırma.
+Kabul testi · 100 geçerli aktarım yapıp yeniden aç. Son 32 hamleyi geri al. Kampanya, cüzdan, sipariş ve ilk kapanan aroma değişmemeli.
+Önizleme adımları
+ 1. Zen bahçesi · Can ve hamle sınırı yok → Başla
+ 2. Kendi hızında · 108 hamle · Ödülsüz oyun → Ara ver
+ 3. Dilediğinde dön · Zen turu cihazda saklandı → Başa dön
+
+14 · İki kişilik mod   /   ikili
+Tahmini yük · Yüksek     Ön koşul · Zen modu
+Aynı cihazda aynı tahtayı çözün. Az hamlede bitiren kupayı alsın.
+Giriş · 2. bölüm bitince Oyna → İki kişi. Tek ekranda sırayla dokunma veya tek kumanda. Geniş pencerede iki ayrı kumandayla yan yana eşzamanlı oyun.
+Akış · Modu seç → Oyuncuları eşle → Aynı tahtayı başlat → İki sonuç gelince karşılaştır → Rövanş
+Kural · İki bağımsız tahta aynı dizilimle başlar. İpucu ve ek kap yok. Bitiren, bırakanı geçer. Eşit hamlede beraberlik, iki taraf da bırakırsa sonuç yok. Süre baskısı ve ekonomik ödül yok. Sırayla oynarken arada gizleme perdesi kullan.
+Kayıt · iOS/Services/GameInput.swift ve Core/ControllerMap.swift · Oyun içinde P1 ve P2 farklı aygıtlara atanır. Her girdi yalnız kendi tahtasına gider. İki yuva kapalıyken mevcut tek kumanda davranışı korunur. Oturumu iki tahta ve sıra bilgisiyle yerel sakla.
+İptal ve hata · Kumanda koparsa veya pencere daralırsa ikisini de durdur. Yeniden eşleştir, tuşlar bırakılınca devam et ya da sırayla moda geç. Çıkışı iptal iki tahtayı korur. Oyuncu adları kaydedilmez.
+Kabul testi · İki kumandada aynı anda farklı kap seç. Kopma ve geri bağlanmada hayalet hamle oluşmamalı. 12–12 beraberlik ve 12–15 sonucu iki düzende aynı olmalı.
+Önizleme adımları
+ 1. Yan yana · İki kumanda · Aynı tahta → Oyuncuları bağla
+ 2. Hazır! · 1. oyuncu ve 2. oyuncu → Sonucu göster
+ 3. 1. oyuncu kazandı · 12 hamle · 15 hamle → Rövanş
+Apple · Game Controller · https://developer.apple.com/documentation/gamecontroller/supporting-game-controllers
+
+=======================================================
+AŞAMA 4 · Özel kurallar
+Her seferinde tek bir kuralı değiştir. Altı kısa deneme, altı farklı çözüm biçimi.
+Çıkış koşulu · Her kural için hamle dizisi tekrar oynatılır. Geri alma, kayıt ve yeniden yükleme aynı sonuçla biter.
+
+15 · Donmuş süt   /   buz
+Tahmini yük · Orta     Ön koşul · Zen modu
+Önce çileği tamamla. Buz çözülünce vanilyayı dökebilirsin.
+Giriş · Chapter 1 bitince (20. bölüm) Harita → Özel tatlar → Donmuş süt. Tek kural, ücretsiz deneme, sınırsız tekrar.
+Akış · Karlı kabı incele → Diğer aromayı tamamla → Buz çözülür → Kalan kapları tamamla
+Kural · Kar taneli kap başlangıçta kaynak ve hedef olamaz. Başka bir kap ilk defa tek aromayla dolunca buz bir kez çözülür. Çözülen kap normal kurala döner.
+Kayıt · iOS/Core/Puzzle.swift · Ayrı VariantState içinde frozenIndex ve thawed saklanır. İlerleme geçerli döküşün sonundaki yeni kapanmaya bağlıdır.
+İptal ve hata · Donmuş kaba dokununca çözülme koşulunu metinle göster. Geçersiz seçim veya çıkış buz sayacını değiştirmez. Açan hamleyi geri almak kabı dondurur.
+Kabul testi · 3 → 2 ile çileği kapat. 1 çözülmeli. Geri al, yeniden yap, 3 → 1 ile bitir.
+Önizleme adımları
+ 1. 1. kap dondu · Önce çileği tamamla · VV / CC / VVCC → 3 → 2 dök
+ 2. Buz çözüldü · 1. kap artık açık · VV / CCCC / VV → 3 → 1 dök
+ 3. İki aroma hazır · Vanilya ve çilek · VVVV / CCCC / – → Yeniden dene
+
+16 · Gizemli şişe   /   gizem
+Tahmini yük · Yüksek     Ön koşul · Zen modu
+Üstteki vanilyayı aktarınca altındaki gizli aromayı keşfet.
+Giriş · Chapter 2 bitince (40. bölüm) Harita → Özel tatlar → Gizemli şişe. Tek kural, ücretsiz deneme, sınırsız tekrar.
+Akış · Soru işaretine bak → Görünen grubu dök → Yeni aromayı öğren → Sırala
+Kural · En üst katman her zaman görünür. Gizli bir katmanın sınırında otomatik döküş durur. Sınır açılınca alttaki bitişik gizli grup görünür. Bilinmeyen katman varken kap kapanmaz.
+Kayıt · iOS/Core/Puzzle.swift · Ayrı VariantState içinde gerçek diziyle görünürlük maskesi birlikte saklanır. VoiceOver ve ipucu metni gizli tadı önceden açıklamaz.
+İptal ve hata · Geçersiz hamlede maske değişmez. Geri almada önceki maske döner. Aynı tur tekrar açıldığında aroma yeniden belirlenmez.
+Kabul testi · 1 → 3 öncesi iki gizli katman var. Hamle sonrası çilek görünür. Geri al ve yükle. İki katman yine gizli olmalı.
+Önizleme adımları
+ 1. Altında ne var? · İki katman gizli · ??VV / VVCC / – → 1 → 3 dök
+ 2. Çilek çıktı! · İki katman açıldı · CC / VVCC / VV → 2 → 1 dök
+ 3. Çilek tamam · Vanilyayı birleştir · CCCC / VV / VV → 2 → 3 dök
+ 4. Sır çözüldü · İki kap tamam · CCCC / – / VVVV → Yeniden dene
+
+17 · Kat kat tatlı   /   tatli
+Tahmini yük · Yüksek     Ön koşul · Zen modu
+Bu kez tatları ayırmak yerine tarifteki sırayla üst üste diz.
+Giriş · Chapter 3 bitince (60. bölüm) Harita → Özel tatlar → Kat kat tatlı. Tek kural, ücretsiz deneme, sınırsız tekrar.
+Akış · Tarifi oku → Kaynak seç → Kâseye bir kat dök → Tarifle eşleştir
+Kural · Yalnız işaretli servis kâsesi farklı aromaları kabul eder. Her hamlede tam bir kat ve yalnız sıradaki aroma eklenir. Kâseden dökülmez. Alttan üste çilek, vanilya, çilek, vanilya ve boş kaynaklarla kazan.
+Kayıt · iOS/Core/Puzzle.swift · Ayrı VariantState içinde recipe ve cursor bulunur. Normal tek renk kapanması kâsede uygulanmaz. İlk pakette bu tarif, ters sırası ve ikişer katlı tarif yer alır.
+İptal ve hata · Yanlış katta sıra numarası ve gerekli sembol görünür. Önceki kat değişmez. Geri alma son katı kaynağa iade eder. Ara verildiğinde tarif sırası korunur.
+Kabul testi · İlk vanilyayı reddet. Çilek ekle, geri al, tekrar ekle. Yalnız dördüncü doğru kat başarı vermeli.
+Önizleme adımları
+ 1. Tarif · ♥ ★ ♥ ★ · Birinci kat çilek · CC / VV / – → Çilek koy
+ 2. 1 / 4 kat · Sırada vanilya · C / VV / C → Vanilya koy
+ 3. 2 / 4 kat · Sırada çilek · C / V / CV → Çilek koy
+ 4. 3 / 4 kat · Son kat vanilya · – / V / CVC → Vanilya koy
+ 5. Tatlı hazır! · Dört kat doğru sırada · – / – / CVCV → Yeniden dene
+
+18 · Kilitli buzdolabı   /   dolap
+Tahmini yük · Orta     Ön koşul · Zen modu
+Anahtar işaretli şişeyi tamamla ve buzdolabındaki sütü çıkar.
+Giriş · Chapter 4 bitince (80. bölüm) Harita → Özel tatlar → Kilitli buzdolabı. Tek kural, ücretsiz deneme, sınırsız tekrar.
+Akış · Anahtar kabını bul → İstenen aromayı tamamla → Kapıyı aç → Son kabı doldur
+Kural · Anahtar işaretli 2. kap çilekle tamamlanınca dolap açılır. İçindeki 1. kap o ana dek ne kaynak ne hedeftir. Diğer kapların dolması anahtarı tetiklemez. Anahtar kabına yalnız hedef aroması girebilir.
+Kayıt · iOS/Core/Puzzle.swift · Ayrı VariantState içinde keyIndex, requiredFlavor, lockedIndices ve açık bilgisi beraber saklanır. Anahtar satılmaz veya envantere girmez.
+İptal ve hata · Yanlış kapta dolap kapalı kalır. Geri al anahtarı eski hâline getirir. Kapı animasyonunu atlamak mantık durumunu değiştirmez.
+Kabul testi · 4 → 2, 3 → 2 ile anahtarı aç. Geri alıp yeniden aç. 3 → 1 ile bitir. Kilitli kaba doğrudan giriş engellenmeli.
+Önizleme adımları
+ 1. Anahtar 2. kapta · İki çilek katı eksik · VV / CC / VVC / C → 4 → 2 dök
+ 2. Bir kat kaldı · Dolap hâlâ kilitli · VV / CCC / VVC / – → 3 → 2 dök
+ 3. Kapı açıldı · 1. kaptaki sütü tamamla · VV / CCCC / VV / – → 3 → 1 dök
+ 4. Dolap açıldı · İki kap da tamam · VVVV / CCCC / – / – → Yeniden dene
+
+19 · Köpüklü süt   /   kopuk
+Tahmini yük · Orta     Ön koşul · Zen modu
+İki doğru aktarım yap. Köpük çekilince son aromayı görebilirsin.
+Giriş · Chapter 5 bitince (100. bölüm) Harita → Özel tatlar → Köpüklü süt. Tek kural, ücretsiz deneme, sınırsız tekrar.
+Akış · Sayacı oku → İki geçerli döküş yap → Köpük çekilir → Son grubu tamamla
+Kural · Köpüklü 4. kap iki geçerli döküş boyunca kapalıdır. Sayaç gerçek saatle ilerlemez. Sıfırda içerik ve etkileşim birlikte açılır. Hatalar, iptal ve beklemek etkilemez.
+Kayıt · iOS/Core/Puzzle.swift · Ayrı VariantState içinde foamRemaining ve etkilenen kap dizini bulunur. Arama anahtarına sayaç da girer. Kapalıyken aroma adı, simgesi ve erişilebilir değeri gizlidir.
+İptal ve hata · Sayacı sıfıra getiren adımı geri alırsan köpük geri gelir. Uygulama kapanırsa geri sayım son geçerli değerden sürer.
+Kabul testi · Hatalı seçimde 2 kalmalı. 1 → 3 ve 2 → 1 sonrasında 0 olmalı. Geri al, 1 gör. Tekrarla ve kalan iki hamleyi yap.
+Önizleme adımları
+ 1. Köpük · 2 hamle · 4. kap örtülü · CCVV / VVCC / – / ?? / NN → 1 → 3 dök
+ 2. Köpük · 1 hamle · Bir geçerli aktarım daha · CC / VVCC / VV / ?? / NN → 2 → 1 dök
+ 3. Nane göründü · 4. kap kullanılabilir · CCCC / VV / VV / NN / NN → 2 → 3 dök
+ 4. İki kap hazır · Naneyi birleştir · CCCC / – / VVVV / NN / NN → 4 → 5 dök
+ 5. Köpük kalmadı · Üç aroma tamam · CCCC / – / VVVV / – / NNNN → Yeniden dene
+
+20 · İkiz şişeler   /   ikiz
+Tahmini yük · Yüksek     Ön koşul · Zen modu
+Tek hamlede iki şişeye eşit miktarda süt paylaştır.
+Giriş · Chapter 6 bitince (120. bölüm) Harita → Özel tatlar → İkiz şişeler. Tek kural, ücretsiz deneme, sınırsız tekrar.
+Akış · Bağlı çifti seç → Ortak kaynağı bul → Bölmeyi onayla → İki eşi birlikte kapat
+Kural · İkizler ikişer kat alır ve yalnız birlikte hedef olur. Kaynaktaki üst grup çift sayıda olmalı. Tamamı iki kaba eşit sığmalı ve iki üst aromayla uyumlu olmalı. İkizler kaynak olamaz. İki dolu eş ve bitmiş normal kaplar kazandırır.
+Kayıt · iOS/Core/Puzzle.swift · Ayrı VariantState içinde twinPair ve iki kapasite tutulur. İki hedef de önceden doğrulanır. Tek hamleyle üç kap birlikte değişir.
+İptal ve hata · Tek kat, uyumsuz üst veya yetersiz kapasite varsa hiçbir kap değişmez. Çift seçimini iptal etmek serbesttir. Geri alma iki hedefi aynı anda geri çevirir.
+Kabul testi · 1 → (2,3) çileği birer kat eklemeli. Geri alarak üç kabı karşılaştır. Tekrarla ve 1 → 4 ile vanilyayı kapat.
+Önizleme adımları
+ 1. İki eş, tek hamle · 2 ve 3 birer kat bekliyor · VVCC / C / C / VV → Eşit paylaştır
+ 2. İkisi de tamam · Birer kat çilek eklendi · VV / CC / CC / VV → 1 → 4 dök
+ 3. Tam eşit! · Çilek ikizleri ve vanilya · – / CC / CC / VVVV → Yeniden dene
+
+=======================================================
+AŞAMA 5 · Apple özellikleri
+Mili’yi ana ekrana, mesajlara ve masanın üstüne taşı. Her bağlantı isteğe bağlı.
+Çıkış koşulu · Gerçek cihaz, hesap değişimi, izin reddi, ağ kesintisi ve yetki kontrolleri geçmeden ilgili seçenek açılmaz.
+
+21 · Mili widget’ı   /   widget
+Tahmini yük · Orta     Ön koşul · Sipariş Defteri, Fotoğraf stüdyosu
+Mili’yi son kıyafeti ve sıradaki siparişiyle ana ekranda gör.
+Giriş · Ana ekran → Araç takımları → Milky Mili Sort. Küçükte Mili, orta boyda sipariş de görünür.
+Akış · Boyut seç → Son görünümü oku → Mili’ye veya deftere dokun → Uygulamaya dön
+Kural · Uygulama son kaydedilen 3B görünümün küçük bir karesini üretir. Widget’ta sürekli çalışan sahne yok. Giriş bağlantısı açılmadan önce ilgili içerik yeniden doğrulanır.
+Kayıt · Yeni WidgetKit uzantısı · App Group içinde sürümlü resim ve çok kısa özet. Kıyafet veya sipariş değişince yenileme iste. Yenileme anını sistem belirler. Cüzdan, hesap ve makbuzlar paylaşılmaz.
+İptal ve hata · Özet eksikse varsayılan Mili görünür. Kilitli hedef ana sayfaya gider. Mevcut bir tur varsa önce o korunur. Widget silmek oyun kaydına dokunmaz.
+Kabul testi · Uçak modunda takımı değiştir. Sonraki zaman çizelgesinde yeni görünümü doğrula. Başlangıç ve sıfırlama sonrası eski siparişe gidilememeli.
+Önizleme adımları
+ 1. Küçük boy · Mili · Son takım → Orta boyu gör
+ 2. Pofuduk bekliyor · 2 / 3 · Son kavanoz → Defteri göster
+ 3. Sipariş Defteri · Kaldığın yerden devam → Küçük boya dön
+Apple · WidgetKit · https://developer.apple.com/documentation/widgetkit
+
+22 · Can dolum sayacı   /   can
+Tahmini yük · Orta     Ön koşul · Temel oyun
+Son canı harcadığında bir sonraki canın ne zaman geleceğini kilit ekranından takip et.
+Giriş · Can 0 ve nextLife varsa sonuç ekranında Canımı takip et. Live Activities isteğe bağlıdır.
+Akış · Kalan süreye bak → Takibi başlat → Kilit ekranında izle → Oyuna dön
+Kural · Yalnız bir sonraki canı göster. Var olan 30 dakikalık hedefi kullan. Tek etkinlik. Bitiş anında sayaç sıfırda kalır, yeni canı oyun açıldığında kayıt hesaplar. Anlık arka plan kapanışı vaat edilmez.
+Kayıt · Yeni ActivityKit görünümü · Yetki ve destek denetimi yap. Hedef zamana dayalı sayaç, staleDate ve uygulamaya dönüşte .tick kullan. Dolum, sıfırlama ve değişen hedefte etkinliği bitir veya düzelt. Sunucu gerektirmez.
+İptal ve hata · Destek, izin veya başlatma yoksa oyun içi süre kalır. Sistemden kapatılırsa kendiliğinden açma. Saat değişikliğinde yerel doğrulanmış süreyi kullan.
+Kabul testi · 0 canla başlat, uçak moduna geç, erken dolum yap. İkinci etkinlik oluşmamalı. Son süre geçince oyuna dön ve canın yalnız bir kez eklendiğini kontrol et.
+Önizleme adımları
+ 1. Canlar tükendi · Sonraki can · 29 dk 59 sn → Takibi başlat
+ 2. Kilit ekranı · Sıradaki can · 04 dk 12 sn → Süreyi ilerlet
+ 3. 1 / 5 can · Oyun tekrar açık → Baştan göster
+Apple · ActivityKit · https://developer.apple.com/documentation/activitykit/displaying-live-data-with-live-activities
+
+23 · iCloud yedeği   /   icloud
+Tahmini yük · Yüksek     Ön koşul · Sipariş Defteri, Anı albümü
+Oyuncu isterse ilerlemesini kendi iCloud alanına yedeklesin ve başka bir cihazda geri alsın.
+Giriş · Ayarlar → İlerlemem → iCloud yedeği. Varsayılan kapalı. Kapsamı göster, hesap ve bağlantıyı denetle. Etkin tur veya devam eden satın alma işlemi sırasında geri yüklemeyi kapat.
+Akış · Yedeği incele → Şimdi yedekle → Sürümleri karşılaştır → Onayla → Doğrula
+Kural · İlk sürümde elle başlatılan tek yönlü kopya. Bölümler, yapılar, görünüm, koleksiyonlar, teslim edilmiş haklar ve ödeme eşikleri taşınır. Altın, can, stok, satın alma makbuzları, sıralama puanları, fotoğraflar ve hesap kimlikleri taşınmaz. Geri yüklemede kaybedilecek yerel veriyi önceden göster.
+Kayıt · iOS/Core/SaveStore.swift ve yeni CloudKit hizmeti · Özel veritabanında tek sürümlü kayıt. Değişiklik etiketini kontrol et. Yerel cüzdanı koru, paidThrough ve paidChests için büyük değeri, claimed ve teslim kimlikleri için birleşimi kullan. Eşikleri doğrula, eski sonuçları yeniden oynatma. Aktif siparişi temizle. Düşük bölüme dönüşte wins üstü yerel rekorları ve geçersiz favorileri çıkar, seriyi sıfırla, uyumsuz yetenek ve takımı varsayılana al. Sıfır zaferde ambalajı otomatiğe döndür. Bu kayıpları onaydan önce listele. Yerel epoch ve revision değerlerini artır, validate kontrolünden sonra tek atomik kayıt yap.
+İptal ve hata · Ağ veya hesap yoksa yerel kayıtla devam et. Çakışmada iki tarihi ve aşamayı göster, otomatik üzerine yazma. Ertelenmiş satın alma makbuzu gelirse doğrula ve .deliver ile bir kez işle. Hesap veya revision değişirse geri yüklemeyi durdur ve yeniden onay iste. İptal ya da bozuk yedekte son geçerli kayıt korunur. Yedek silme için ayrıca onay al.
+Kabul testi · 60 → 40 ve 40 → 60 geçişlerini test et. Aynı yedeği iki kez yükle, önceki teslime dön ve tekrar bağlan. Cüzdan ile makbuzlar değişmemeli. Bağımsız iki çevrimdışı cihaz arasında ortak bakiye veya tek ödeme garantisi verilmez.
+Önizleme adımları
+ 1. Yalnız bu cihaz · Yedekleme kapalı → Örnek yedeği gör
+ 2. Cihaz · 40 bölüm · iCloud · 60 bölüm → Farkı incele
+ 3. 60 bölüme dön · Cüzdan cihazda kalır → Örneği kapat
+Apple · CloudKit · https://developer.apple.com/documentation/cloudkit/ckcontainer/privateclouddatabase
+
+24 · Masamda Mili   /   ar
+Tahmini yük · Yüksek     Ön koşul · Fotoğraf stüdyosu
+Mili’yi masanın üstüne yerleştir. Kıyafetinin her detayına yakından bak.
+Giriş · Stüdyo → Masamda Mili. Önce destek denetimi, oyuncu seçtikten sonra kamera izni. Alternatif olarak normal 3B stüdyo açık kalır.
+Akış · Yüzey ara → Masaya yerleştir → Döndür ve ölçekle → Poz seç → Çık
+Kural · Tek yatay yüzey, tek Mili, sınırlandırılmış boyut. Sürüklemeye ek olarak döndür, büyüt ve ortala düğmeleri var. Kamera karesi kaydedilmez, gönderilmez ve albüme otomatik eklenmez.
+Kayıt · Yeni ARKit oturumu · Mevcut SceneKit karakterini kullan. Kamera açıklaması TR ve EN. Çıkışta ve arka planda izlemeyi durdur, sahneyi boşalt. Uygulamaya dönüşte kullanıcı yeniden başlatır.
+İptal ve hata · İzin yoksa, yüzey bulunamazsa veya aygıt ısınırsa normal stüdyoya dön. Kesintide yerleştirmeyi yenile. Modelin görünümü korunur.
+Kabul testi · Gerçek cihazda kamera reddini, düşük ışığı, kesintiyi ve tekrar açmayı dene. Çıkışta kamera kapanmalı. Donanımsız durumda 3B görünüm erişilebilir olmalı.
+Önizleme adımları
+ 1. Masa aranıyor · Temsili görünüm · Kamera kapalı → Yerleştir
+ 2. Mili masanda · Döndür ve yakınlaştır → Pozu göster
+ 3. Taçlı poz · Kamera görüntüsü saklanmaz → Başa dön
+Apple · ARKit · https://developer.apple.com/documentation/arkit/verifying-device-support-and-user-permission
+
+25 · iMessage çıkartmaları   /   cikartma
+Tahmini yük · Orta     Ön koşul · Fotoğraf stüdyosu, Mili widget’ı
+Kendi giydirdiğin Mili ile selam ver, kutla ya da teşekkür et.
+Giriş · Stüdyo → Çıkartmalar. Oyuncu seçtiği üç ifadeyi Mesajlar için ayrıca hazırlar.
+Akış · İfade seç → Şeffaf önizle → Pakete ekle → Mesajlar’da seç → Gönderimi kullanıcıya bırak
+Kural · Üç sabit ifade, her biri güncel takımla yeniden üretilebilir. Kamera, rehber veya mesaj içeriği gerekmez. Çevrimdışı üretim ve önizleme serbest. Mesaj iletimi sistemin kendi akışındadır.
+Kayıt · Yeni Messages uzantısı · App Group klasörüne yalnız seçilen saydam görseli ve kısa yerelleştirilmiş açıklamayı yaz. MSSticker doğrulaması tamamlanınca eski dosyayı değiştir. Kişisel albüme erişim verme.
+İptal ve hata · Üretim veya biçim denetimi başarısızsa eski paket kalır. Vazgeç geçici dosyayı siler. Uzantı yoksa stüdyoda önizle. Paketten silme cihazdaki kopyayı kaldırır.
+Kabul testi · Üç ifadeyi üret, takımı değiştir ve yalnız biri için güncelle. Diğer ikisi korunmalı. Vazgeçişte hiçbir mesaj gönderilmemeli.
+Önizleme adımları
+ 1. Merhaba! · 1 / 3 · Selam → Sonraki ifade
+ 2. Başardın! · 2 / 3 · Kutlama → Sonraki ifade
+ 3. Teşekkürler · 3 / 3 · Kalp → İlk ifadeye dön
+Apple · MSSticker · https://developer.apple.com/documentation/messages/mssticker
+
+26 · Uygulama simgeleri   /   simge
+Tahmini yük · Düşük     Ön koşul · Temel oyun
+Bir Chapter bitirince ana ekran için yeni bir Mili simgesi kazan.
+Giriş · Ayarlar → Uygulama simgesi. Temel simge hep açık. 20, 100 ve 600. bölümlerde çilek, dondurma ve taç açılır.
+Akış · Simgeyi seç → Ana ekranda önizle → Uygula → Sistem sonucunu göster
+Kural · Açılma kendiliğinden simgeyi değiştirmez. İlk simgeye dön ücretsizdir. Seçenekler uygulama paketiyle gelir. İlerleme sıfırlansa bile kazanılmış simge haklarını koru.
+Kayıt · iOS/Views/Settings.swift ve App/Assets.xcassets · supportsAlternateIcons kontrolü yap. Kullanıcı eylemiyle setAlternateIconName çağır. Geçerli seçim için sistemin alternateIconName değerini oku.
+İptal ve hata · Sistem desteklemiyorsa yalnız galeri sun. İptal veya hatada etkin simgeyi değiştirilmiş gösterme. Bekleyen işlem bitmeden ikinci uygulamayı başlatma.
+Kabul testi · Kilitli simgeye dokun, açık simgeyi etkinleştir, yeniden başlat ve varsayılana dön. Başarısız çağrıda işaret eski simgede kalmalı.
+Önizleme adımları
+ 1. Klasik Mili · Başlangıç · Her zaman açık → Çileği gör
+ 2. Çilek · Bölüm 20 → Dondurmayı gör
+ 3. Dondurma · Bölüm 100 → Tacı gör
+ 4. Kraliçe Mili · Bölüm 600 → Klasiğe dön
+Apple · Alternatif simgeler · https://developer.apple.com/documentation/uikit/uiapplication/setalternateiconname(_:completionhandler:)

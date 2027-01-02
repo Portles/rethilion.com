@@ -1,5 +1,9 @@
 # Milky Sort · Üretim planı
 
+**Yeni · Milky Mili Sort için iPhone ve iPad genişleme planı**
+
+[26 özelliğin önizlemelerini aç →](expansion.html) · [Tam metin](GENISLEME.txt) · [JSON](data/expansion.json) · [Ayrı paketi indir](Milky-Mili-Plan.zip)
+
 iPhone için çevrimdışı bir süt sıralama bulmacası. Mili her yeni bölümle büyür. Mandırayı kur, görünümünü tasarla ve kişisel rekorlarını geliştir.
 
 **Sürüm 1.0-plan.8 · 1 Ocak 2027 · Tasarım aşaması.** Bu dosya geliştirmenin başlangıç noktasıdır. Ekranların, içerik verisinin, metinlerin ve kabul senaryolarının tamamı aynı pakettedir. Uygulama, çevrimiçi servis, ücretli ürün ve mağaza kaydı oluşturulmadı.

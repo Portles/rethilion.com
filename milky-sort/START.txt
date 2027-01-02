@@ -1,5 +1,9 @@
 MILKY SORT | Üretim devri | 1.0-plan.8
 
+Milky Mili Sort için genişleme önerileri (2 Ocak 2027)
+Önizleme expansion.html · Kurallar GENISLEME.txt · Veri data/expansion.json
+26 özellik ve 5 aşama için ayrı paket Milky-Mili-Plan.zip. Ana oyunun önceki tasarım belgeleri aşağıdadır.
+
 Uygulama çalışmasına ancak kullanıcı geliştirmeye başlamayı istediğinde geç.
 Bu klasörün çevrimdışı girişi index.html. Ana kayıt PLAN.md veya plan.html.
 Önce ana planın 01, 03 ve 06–10 bölümlerini, sonra data/contract.json dosyasını oku.

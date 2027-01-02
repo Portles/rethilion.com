@@ -33,8 +33,8 @@
   "releaseCriteria": 24,
   "sha256": {
     "Milky-Models.zip": "eca0b5f53af44faa4742eda9b34138d1b780a25d94ee07bd56b25901d9c6f792",
-    "PLAN.md": "73f02b358fb3b951e3e5dd12b00be0fb6bb95d84dd94bd87ac64c92dfa0b6126",
-    "START.txt": "2ea557c5646bff801a32d968cca5fe6270c1434b24ac1f6bdb322e7568e0ac28",
+    "PLAN.md": "1fe0c04252265dceeb6f0d3c20ca4e1e24584b7cfe81d8614245e720e584123d",
+    "START.txt": "cdf87812a877acf8b88ba4d21b388de17e9f31e13f8a66d0a02aa06a7bfb2bfd",
     "THIRD-PARTY.txt": "f0ee2756e2e96bfd82966fd07266650b932194cc3c96ebf9ad34b35d5e5ad68b",
     "access.js": "cfdef8bf45a21ada3fc91746dd1f99b6aa3c5fcf7e9e6da5b6e77ede7eb1d884",
     "accessibility.html": "c946e2436e748238efa800b22d932461bd00f71557bbfa1ea51dbc82f96a2742",
@@ -658,7 +658,7 @@
     "data/tastes.json": "56338efe0bd1780ac586ac923cbe3ca82a918fe8f10f2afce27bf2b20ea852a1",
     "data/tokens.json": "629dd6ede71f4a693830e330e5db7f900521a8bef6a637fb2b7509c8a5d14cd1",
     "guide.html": "884f9e816e43a90709f8b7462387ab48df33b4163646bf00ec6740895b1404a9",
-    "index.html": "edd3122fd15454b175124dc09d937b825e90f555594b309e66b0b020bf723239",
+    "index.html": "30f056733026f740a2eabd70bc1cc44564364ef3aba4e4eca5a27016ad44a0c3",
     "levels.html": "8b09a33a9ca6c8679ff440316699a8f8620655f0aa7bd186d1d8bf7997452b56",
     "library.css": "cc0fba20cda5d2b3c019595098e7ba6c414e3cea2c07e9f4b4111592db45cf19",
     "library.html": "e1bab48aeaac33c205c515326151abd8211092d9188b4dce09449ee9005761d0",
@@ -666,7 +666,7 @@
     "mili.css": "7d1b22d15adbc6df398013a157d6cfecf02885cf5b7d772ac0cb347d7a1eb772",
     "mili.html": "f63f9cec374b0b21396d59982d7d8a7a52ea58154cb04468e12c1f38e530ffd3",
     "packaging.js": "839b63176b021692b92d8e55960538ee415e7dc08f1fe08f2be34189150bcd96",
-    "plan.html": "fc0069c1fe7d77e58598d5c34fe2ef90bdca5bf5f2388c36d4a9b04b9d5f0771",
+    "plan.html": "70e42c70a0d20e68835e2756fc24dbeff89a78664b7b8693a4aeaba8976de540",
     "play.css": "9feb3742db75ba733e53a32f95d63194dda0ea82c70f36f8865b8ad6f2ec32d3",
     "play.html": "ff8dedcbc3bff24841fc84acfb9b45b6cdc084905f3849592e0365238d96d4a7",
     "play.js": "4cb780f9ef41a1f84edb47d23ae228471cef8d06937a6b1ff916827ef227101f",
@@ -838,6 +838,19 @@
     "terms.html": "3bd80d2c30c0b360caa3e5bbf825c12e9724c4297cf1d50e56349ed38e2e22d7",
     "vessels.js": "0cca2cab976d7fd5c4aa97faa564c4c068a8d0b794346ddbf16053a867b12a94",
     "viewer.js": "774598efebc588e38f4db6bd95570594744afdf379c7d09e879723393602e0ea",
-    "wardrobe.js": "eadd351b603c1962c8b422361c2be05792fdca1c49fdb5756a4838e0bc51e69c"
+    "wardrobe.js": "eadd351b603c1962c8b422361c2be05792fdca1c49fdb5756a4838e0bc51e69c",
+    "expansion.css": "1e458464ac721a4ee927d2d5b726aef5f4343e2137efb2b39616340bc1dde731",
+    "expansion.js": "03e6f8309bb6e253d06a57306f34bba2ea87103df90ae279a614b3ae533825eb",
+    "expansion.html": "bb043f66ab3d6b9740eda7842d81cad13dcd29d7c771aca7019e9cfb55c0dd1b",
+    "GENISLEME.txt": "94a89434f90d6600dcc96371a0606bfa452a6c0ab02299de41d484b2f493e1d3",
+    "data/expansion.json": "a1f94b1167823766ffcab777f18f28f874a74c7c48be27677991abbd850aeed7",
+    "Milky-Mili-Plan.zip": "95771f067cf0029917688e15441c1c8e3427d8a42149f760388fc3c4febadc88"
+  },
+  "expansion": {
+    "entry": "expansion.html",
+    "guide": "GENISLEME.txt",
+    "data": "data/expansion.json",
+    "offline": "Milky-Mili-Plan.zip",
+    "features": 26
   }
 }
