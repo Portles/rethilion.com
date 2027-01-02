@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "status": "proposal",
   "date": "2027-01-02",
   "title": "Milky Mili Sort · Genişleme planı",
@@ -7,8 +7,8 @@
     {
       "id": 1,
       "title": "Mandıra",
-      "goal": "Önce Pofuduk’a üç yoğurt teslim et. Sonra vitrini yenile, ilk anını albüme koy ve rozetini al.",
-      "gate": "Bir teslim, bir kalıcı ödül. Eski kayıt ve çevrimdışı tekrar testleri geçmeden yeni müşteri eklenmez.",
+      "goal": "Üç görevi tamamla, yoğurtları üret ve hazır olunca Pofuduk’a teslim et. İlk anını ve rozetini topla.",
+      "gate": "Uygulama kapalıyken üretim tamamlanır. Bildirim kapalıyken de teslimat yapılabilir. Teslim ödülü bir kez verilir.",
       "icon": "chapters/1"
     },
     {
@@ -110,6 +110,18 @@
     {
       "title": "Game Controller",
       "url": "https://developer.apple.com/documentation/gamecontroller/supporting-game-controllers"
+    },
+    {
+      "title": "Yerel bildirim zamanlama",
+      "url": "https://developer.apple.com/documentation/usernotifications/scheduling-a-notification-locally-from-your-app"
+    },
+    {
+      "title": "Bildirim izni",
+      "url": "https://developer.apple.com/documentation/usernotifications/asking-permission-to-use-notifications"
+    },
+    {
+      "title": "Bildirimden oyuna dönüş",
+      "url": "https://developer.apple.com/documentation/usernotifications/handling-notifications-and-notification-related-actions"
     }
   ],
   "legend": {
@@ -126,60 +138,69 @@
       "title": "Sipariş Defteri",
       "icon": "tastes/R1.2",
       "effort": "Orta",
-      "pitch": "Pofuduk pikniğe gidiyor. Sepetine üç çilekli yoğurt koyabilir misin?",
+      "pitch": "Pofuduk’un pikniği için üç çilekli yoğurt üret. Hazır olunca Mili sana haber versin.",
       "entry": "10. bölüm bitince Çilekli yoğurt (R1.2) açılır. Ana sayfada Mandıra → Defter yolunu göster. İlk siparişi kendiliğinden başlatma. Açık tur varsa Sürdür veya Geri dön sun. Tur sona erene kadar yeni sipariş denemesini beklet.",
       "flow": [
-        "Pofuduk’un kartı",
-        "Kabul et",
-        "Uygun bölümü seç",
-        "Çileği ilk tamamla ve kazan",
-        "Teslim et",
-        "Önlüğü dene"
+        "Ürünü ve üretim süresini gör",
+        "Siparişi al",
+        "Üç hazırlık görevini tamamla",
+        "Üretim başlasın · 5 dakika",
+        "İstersen “Hazır olunca bildir”i aç",
+        "Hazır siparişi teslim et ve önlüğü dene"
       ],
-      "rule": "Aynı anda bir müşteri. Örnekte 1, 2 ve 5. bölümlerin her birini siparişi aldıktan sonra Ustalık’ta bir kez, önce çilek kabını kapatarak kazan. Üç ayrı galibiyet üç kavanoz eder. Süre sınırı yok. Teslimde 150 altın, çilekli özel önlük görünümü ve vitrin süsü bir kez açılır. Sonraki müşteriler yalnızca açık Atlas ürünlerinden ve çözümü kanıtlanmış üç farklı tahtadan seçilir.",
-      "ownership": "iOS/Core/Game.swift · .pour içinde yalnız r.mastery, aktif sipariş, listedeki bölüm, board.solved ve doğru board.firstSeal koşulları birlikte sağlanınca order.progress kümesine bölüm kimliğini yaz. .handIn(orderID) teslim işaretini, altını ve kozmetikleri birlikte kaydeder. Mevcut beşinci bölüm bonusu ve Ustalık puanı değişmez.",
-      "recovery": "Başka aromayla kazanırsan normal sonuç geçerlidir. Aynı bölüm ikinci kavanoz vermez. Kartı kapatmak adımları saklar. Yazma hatasında Teslim et yeniden görünür. Aynı kimlik ikinci kez ödenmez.",
-      "acceptance": "1 → 1 → 2 → 5 sonucunda sayaç 3/3 olmalı. Çift teslim, zorla kapatma ve ilerleme sıfırlamasından sonra toplam ek ödeme yine 150 olmalı.",
+      "rule": "Aynı anda bir sipariş al. Pofuduk için Ustalık’ta 1, 2 ve 5. bölümlerin her birini önce çilek kabını kapatarak kazan. Son görev kaydedilince üç kavanoz birlikte üretime girer. Beş dakika boyunca diğer bölümleri oynayabilir veya oyunu kapatabilirsin. Süre dolunca sipariş hazır kalır. Ne zaman teslim edersen et, 150 altın, çilekli önlük ve vitrin süsünü bir kez kazanırsın. Yeni siparişler yalnızca keşfedilmiş ürünler ve çözümü kanıtlanmış görevler içerir.",
+      "ownership": "iOS/Core/Game.swift · Yalnız r.mastery, aktif sipariş, listedeki bölüm, board.solved ve eşleşen board.firstSeal birlikte geçerliyse .pour farklı bölüm kimliğini ekler. 3/3 geçişinde SaveStore.commit ile aynı yazımda benzersiz batchID, orderID, epoch, startedAt, durationSeconds ve readyAt kaydedilir. Hazırlanıyor, üretimde, hazır ve teslim edildi durumlarını ayır. .handIn(orderID, batchID) kayıtlı süreyi ve teslim hakkını yeniden doğrular. Teslim işareti, altın ve kozmetikler tek yazımla işlenir. Mevcut bölüm bonusu ve Ustalık puanı korunur.",
+      "recovery": "Tekrar galibiyet sayacı yenilemez. Karttan çıkmak üretimi sürdürür. Yazma hatasında son kayıt korunur, yeni bildirim kurulmaz. Bildirim izni reddedilirse veya zamanlama başarısızsa sipariş etkilenmez. Hazır kartı kalır. Teslim yazılamazsa ödül eklenmeden yeniden denenebilir.",
+      "acceptance": "1 → 1 → 2 → 5 yalnızca bir parti başlatmalı. 299. saniyede teslim engellenmeli. 300. saniyede uygulama açık, kapalı veya çevrimdışı olsa da sipariş hazır olmalı. İzin açıksa tek bir uyarı planlanmalı. İzin kapalıyken uyarısız teslim edilebilmeli. Çift dokunuşta, kaydı yeniden açınca veya ilerlemeyi sıfırlayıp tekrar oynayınca toplam ek ödeme 150 altın kalmalı.",
       "preview": [
         {
           "image": "tastes/R1.2",
           "title": "Pofuduk’un pikniği",
-          "caption": "3 çilekli yoğurt · 150 altın",
+          "caption": "3 çilekli yoğurt · 5 dk · 150 altın",
           "action": "Siparişi al"
         },
         {
           "image": "tastes/R1.2",
-          "title": "Sepet hazır",
+          "title": "Hazırlık başlıyor",
           "caption": "0 / 3 · Önce çileği tamamla",
           "action": "1. bölümü kazan"
         },
         {
           "image": "tastes/R1.2",
-          "title": "İlk kavanoz",
+          "title": "İlk görev tamam",
           "caption": "1 / 3 · Çilek ilk sırada",
           "action": "2. bölümü kazan"
         },
         {
           "image": "tastes/R1.2",
-          "title": "Bir tane kaldı",
-          "caption": "2 / 3 · Son durak 5. bölüm",
+          "title": "Son görev",
+          "caption": "2 / 3 · Sonraki adım üretim",
           "action": "5. bölümü kazan"
         },
         {
           "image": "tastes/R1.2",
-          "title": "Piknik vakti!",
-          "caption": "3 / 3 · Sepet doldu",
-          "action": "Teslim et"
+          "title": "Yoğurtlar hazırlanıyor",
+          "caption": "3 / 3 görev · Oyunda 5 dakika",
+          "action": "Örneği sona sar",
+          "state": "producing"
+        },
+        {
+          "image": "tastes/R1.2",
+          "title": "Sipariş hazır!",
+          "caption": "3 çilekli yoğurt · Dilediğinde teslim et",
+          "action": "Teslim et",
+          "state": "ready"
         },
         {
           "image": "studio/art-cook",
           "title": "Teşekkürler!",
           "caption": "+150 altın · Çilekli önlük ve vitrin süsü",
-          "action": "Baştan göster"
+          "action": "Baştan göster",
+          "state": "delivered"
         }
       ],
       "dependsOn": [],
-      "appleRef": null,
+      "appleRef": 8,
       "sampleOrder": {
         "id": "picnic.01",
         "product": "R1.2",
@@ -196,7 +217,228 @@
           "apron.berry",
           "window.berry"
         ],
-        "once": true
+        "once": true,
+        "durationSeconds": 300
+      },
+      "production": {
+        "states": [
+          "preparing",
+          "producing",
+          "ready",
+          "delivered"
+        ],
+        "trigger": "lastDistinctTaskCommitted",
+        "maxActive": 1,
+        "unit": "wholeOrder",
+        "expires": false,
+        "automaticDelivery": false,
+        "previewSeconds": 10,
+        "durations": [
+          {
+            "roomID": 1,
+            "family": "Yoğurt",
+            "seconds": 300
+          },
+          {
+            "roomID": 2,
+            "family": "Ayran",
+            "seconds": 120
+          },
+          {
+            "roomID": 3,
+            "family": "Peynir",
+            "seconds": 1800
+          },
+          {
+            "roomID": 4,
+            "family": "Tereyağı",
+            "seconds": 900
+          },
+          {
+            "roomID": 5,
+            "family": "Dondurma",
+            "seconds": 900
+          },
+          {
+            "roomID": 6,
+            "family": "Kaymak",
+            "seconds": 900
+          },
+          {
+            "roomID": 7,
+            "family": "Sütlü tatlılar",
+            "seconds": 600
+          },
+          {
+            "roomID": 8,
+            "family": "Krema",
+            "seconds": 300
+          },
+          {
+            "roomID": 9,
+            "family": "Kefir",
+            "seconds": 300
+          },
+          {
+            "roomID": 10,
+            "family": "Çikolata",
+            "seconds": 600
+          },
+          {
+            "roomID": 11,
+            "family": "İtalyan peynirleri",
+            "seconds": 1800
+          },
+          {
+            "roomID": 12,
+            "family": "Fransız peynirleri",
+            "seconds": 1800
+          },
+          {
+            "roomID": 13,
+            "family": "Milkshake",
+            "seconds": 120
+          },
+          {
+            "roomID": 14,
+            "family": "Cheesecake",
+            "seconds": 1800
+          },
+          {
+            "roomID": 15,
+            "family": "Kahveli sütler",
+            "seconds": 120
+          },
+          {
+            "roomID": 16,
+            "family": "Ganaj",
+            "seconds": 600
+          },
+          {
+            "roomID": 17,
+            "family": "Panna cotta",
+            "seconds": 900
+          },
+          {
+            "roomID": 18,
+            "family": "Süt karameli",
+            "seconds": 900
+          },
+          {
+            "roomID": 19,
+            "family": "Sıcak çikolata",
+            "seconds": 120
+          },
+          {
+            "roomID": 20,
+            "family": "Sütlü buzlar",
+            "seconds": 600
+          },
+          {
+            "roomID": 21,
+            "family": "Fırın sütlaç",
+            "seconds": 900
+          },
+          {
+            "roomID": 22,
+            "family": "Keşkül",
+            "seconds": 600
+          },
+          {
+            "roomID": 23,
+            "family": "Mus",
+            "seconds": 600
+          },
+          {
+            "roomID": 24,
+            "family": "Sütlü krep",
+            "seconds": 300
+          },
+          {
+            "roomID": 25,
+            "family": "Sütlü tart",
+            "seconds": 900
+          },
+          {
+            "roomID": 26,
+            "family": "Donmuş yoğurt",
+            "seconds": 600
+          },
+          {
+            "roomID": 27,
+            "family": "Tereyağlı kurabiye",
+            "seconds": 600
+          },
+          {
+            "roomID": 28,
+            "family": "Puding",
+            "seconds": 300
+          },
+          {
+            "roomID": 29,
+            "family": "Sütlü waffle",
+            "seconds": 300
+          },
+          {
+            "roomID": 30,
+            "family": "Kremalı pastalar",
+            "seconds": 1800
+          }
+        ],
+        "notification": {
+          "repeats": false,
+          "defaultEnabled": false,
+          "localOnly": true,
+          "identifier": "milky.order.<epoch>.<batchID>",
+          "route": "siparis",
+          "appleRefs": [
+            9,
+            10
+          ],
+          "tr": {
+            "title": "Sipariş hazır!",
+            "body": "Pofuduk’un 3 çilekli yoğurdu hazır. Teslim etmek için defteri aç."
+          },
+          "en": {
+            "title": "Order ready!",
+            "body": "All 3 strawberry yogurts for Pofuduk are ready. Open the order book to deliver them."
+          },
+          "templates": {
+            "tr": "{customer} için {quantity} adet {product} hazır. Teslim etmek için defteri aç.",
+            "en": "Ready for {customer} · {quantity} × {product}. Open the order book to deliver."
+          }
+        },
+        "notes": [
+          {
+            "title": "Üretim süresi",
+            "text": "Bu süreler oyun dengesi için başlangıç önerileridir. Her ürün Atlas salonunun süresini kullanır. Süre tüm sipariş içindir, adetle çarpılmaz. Ürün, miktar, süre ve ödül kabulden önce gösterilir. Başlamış partinin süresi sonraki denge güncellemelerinde değişmez. Beklerken ana oyun ve tüm diğer etkinlikler açıktır. Teslimde son tarih yoktur."
+          },
+          {
+            "title": "Hazır olunca bildir",
+            "text": "İlk üretimde seçenek sun. Açıkça seçilince sistem iznini iste. Sonraki siparişlerde tercihi hatırla. Ayarlar → Bildirimler → Sipariş hazır olduğunda ile değiştir. İzni reddedene yeniden sorma, isterse sistem ayarlarını açabilsin. Bildirim kapalıyken Defter’de Hazır işareti yeterlidir. Oyuncu süre dolmadan bildirimi açarsa yalnız kalan süre için kur. Çoktan hazır olan sipariş için geriye dönük uyarı gönderme. Her müşteri için ad, miktar ve ürün metnini yerelleştir. Sistem dilindeki değişiklikleri bekleyen isteğe yansıt."
+          },
+          {
+            "title": "Çevrimdışı sayaç",
+            "text": "iOS/Core/SaveStore.swift · readyAt = startedAt + durationSeconds. Zamanı mevcut kayıt saatinden al. Tamamlanmayı her .tick, ön plana dönüş, kayıt yükleme ve teslim sırasında now ≥ readyAt üzerinden değerlendir. Saat dilimi değişince bitişi kaydırma, saat geri alınırsa kayıtlı zamanın altına inme. Sunucusuz düzende cihaz saatini ileri almayı tümüyle engelleme garantisi yoktur. Arka planda sürekli sayaç çalıştırma. Bildirimin ulaşması teslim koşulu değildir. Session.refresh ve needsLifeTick yalnız can yenilenmesine bağlıdır. Üretim bitişi için bağımsız kontrol ekle. Canlar 5/5 iken, uygulama yeniden açıldığında veya busy bittiğinde de kontrol et. Arayüzde kalan süreyi göster, her saniye diske yazma."
+          },
+          {
+            "title": "Yerel bildirim",
+            "text": "Yeni iOS/Services/OrderNotifications.swift · Başarılı kayıttan sonra UNUserNotificationCenter ile izin ve tercihi kontrol et. Kalan süre pozitifse UNTimeIntervalNotificationTrigger ile tekrarsız tek istek kur. Kimlik epoch ve batchID içerir. Tek bir görev yöneticisinde bekleyen istekleri güncel kayıtla eşleştir. İzin veya zamanlama dönüşü gecikirse kimliği, ayarı ve bitişi yeniden doğrula. Eski istek oluştuysa yalnız onu kaldır. İnternet ve bildirim sunucusu gerekmez. Odak ve bildirim özeti uyarının görünme zamanını etkileyebilir. Açılışta, kayıt kurtarmada ve ön plana dönüşte bildirimleri yeniden kontrol et. Kayıt ile zamanlama arasında kapanma olduysa, izinli ve süresi dolmamış tek eksik isteği tamamla."
+          },
+          {
+            "title": "Oyuna dönüş",
+            "text": "iOS/App/MilkyMiliSortApp.swift → Session (@MainActor) · Ön planda bildirim tercihi açıksa tek bir erişilebilir oyun içi mesaj göster. willPresent ve sayaç aynı anda tetiklense de epoch ve batchID başına en fazla bir kez uyar. Tercih kapalıysa yalnız Hazır durumunu göster. Geri sayımı her saniye seslendirme. Kilit ekranındaki bildirime dokunulduğunda kayıt yüklenene kadar hedefi beklet. Sipariş hâlâ geçerliyse Defter’i aç. Açık turu veya satın almayı kesme, güvenli dönüşte kartı sun. Eski bildirimi yok say. Dokunmak otomatik ödül vermez."
+          },
+          {
+            "title": "İptal ve kurtarma",
+            "text": "Başlayan üretim iptal edilmez. Defteri kapatmak, bildirimden vazgeçmek ve oyun değiştirmek süreyi kesmez. Önizlemedeki geri alma ve sona sarma yalnız web demosunda kullanılabilir. Bildirim kapatıldığında, teslim, sıfırlama veya iCloud geri yüklemesi sonrası ilgili partinin bekleyen ve gösterilmiş uyarılarını temizle. Bugünkü iOS kaydında Sipariş Defteri yoktur. Eski kayıt boş görevle başlar. Yalnız bilinen ve doğrulanmış bir geçiş şemasında süresiz 3/3 kayıt bulunursa hazır kabul et. Güncel şemada süre eksikse erken ödül verme ve doğrulanmış yedekten kurtarmayı sun."
+          },
+          {
+            "title": "Cihaz testi",
+            "text": "iPhone ve iPad’de uygulama kapalı, arka planda ve ön planda iken aynı siparişi dene. İzin reddi, izin beklerken bitiş, bildirim kapatma ve açma, uçak modu, Odak, saat dilimi, cihazı yeniden başlatma, dolu disk ve eski bildirime dokunma durumlarını kontrol et. Teslim veya sıfırlama sonrasında yeni uyarı kalmamalı. TR ve EN metinleri, VoiceOver ve kumanda odağı doğrulanmalı."
+          }
+        ],
+        "cancelAfterStart": false
       }
     },
     {
@@ -1346,10 +1588,10 @@
         "Mili’ye veya deftere dokun",
         "Uygulamaya dön"
       ],
-      "rule": "Uygulama son kaydedilen 3B görünümün küçük bir karesini üretir. Widget’ta sürekli çalışan sahne yok. Giriş bağlantısı açılmadan önce ilgili içerik yeniden doğrulanır.",
-      "ownership": "Yeni WidgetKit uzantısı · App Group içinde sürümlü resim ve çok kısa özet. Kıyafet veya sipariş değişince yenileme iste. Yenileme anını sistem belirler. Cüzdan, hesap ve makbuzlar paylaşılmaz.",
+      "rule": "Uygulama son kaydedilen 3B görünümün küçük bir karesini üretir. Widget’ta sürekli çalışan sahne yok. Giriş bağlantısı açılmadan önce ilgili içerik yeniden doğrulanır. Üretimde bitiş saatini, tamamlandığında Hazır durumunu göster. Defter açılınca teslim uygunluğunu tekrar oku.",
+      "ownership": "Yeni WidgetKit uzantısı · App Group içinde sürümlü resim ve çok kısa özet. Kıyafet veya sipariş değişince yenileme iste. Yenileme anını sistem belirler. Cüzdan, hesap ve makbuzlar paylaşılmaz. readyAt için zaman çizelgesine hazır durumunu ekle. Siparişi değiştiren sıfırlama veya teslimde eski girdileri yenile.",
       "recovery": "Özet eksikse varsayılan Mili görünür. Kilitli hedef ana sayfaya gider. Mevcut bir tur varsa önce o korunur. Widget silmek oyun kaydına dokunmaz.",
-      "acceptance": "Uçak modunda takımı değiştir. Sonraki zaman çizelgesinde yeni görünümü doğrula. Başlangıç ve sıfırlama sonrası eski siparişe gidilememeli.",
+      "acceptance": "Uçak modunda takımı değiştir. Sonraki zaman çizelgesinde yeni görünümü doğrula. Başlangıç ve sıfırlama sonrası eski siparişe gidilememeli. Süre dolunca ve bildirim kapatılınca doğru kartın kaldığını, teslim edilen partinin tekrar açılmadığını denetle.",
       "preview": [
         {
           "image": "studio/art-home",
@@ -1359,8 +1601,8 @@
         },
         {
           "image": "tastes/R1.2",
-          "title": "Pofuduk bekliyor",
-          "caption": "2 / 3 · Son kavanoz",
+          "title": "Yoğurtlar hazırlanıyor",
+          "caption": "Pofuduk · Bitiş 15.30",
           "action": "Defteri göster"
         },
         {

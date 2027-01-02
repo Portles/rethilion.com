@@ -50,6 +50,133 @@
     $('road').append(card);
   }
   for (const rule of catalog.contract) $('common').append(section(rule.title,rule.text));
+  // This is a time-compressed, page-only demonstration. No browser permissions.
+  const order = find('siparis');
+  const plan = order.production;
+  const waiting = order.preview.findIndex(s => s.state === 'producing');
+  const ready = order.preview.findIndex(s => s.state === 'ready');
+  const previewKey = 'milky.picnic.demo.v1';
+  const lengthMs = plan.previewSeconds * 1000;
+  let timerID, deadline = 0, isReady = false;
+  function remember() {
+    try {
+      if (deadline) sessionStorage.setItem(previewKey, JSON.stringify({
+        deadline, enabled:$('alertChoice').checked, shown:isReady
+      }));
+      else sessionStorage.removeItem(previewKey);
+    } catch { /* The demo can continue in memory when storage is disabled. */ }
+  }
+  function hideBanner() {
+    $('notice').hidden=true;
+    $('announcement').textContent='';
+  }
+  function clearBatch() {
+    clearTimeout(timerID);
+    deadline=0;
+    isReady=false;
+    hideBanner();
+    remember();
+  }
+  function updateTimer() {
+    clearTimeout(timerID);
+    if (!deadline || isReady) return;
+    const remaining=Math.max(0,Math.min(lengthMs,deadline-Date.now()));
+    if (remaining>0) {
+      $('timeLeft').textContent='00:'+num(Math.ceil(remaining/1000));
+      $('batchProgress').value=lengthMs-remaining;
+      timerID=setTimeout(updateTimer, Math.min(remaining, remaining%1000 || 1000));
+      return;
+    }
+    isReady=true;
+    remember();
+    if(current===order) {
+      const hadFocus=document.activeElement===$('alertChoice');
+      step=ready;
+      preview();
+      if(hadFocus) $('action').focus({preventScroll:true});
+    }
+    if ($('alertChoice').checked) {
+      const msg=plan.notification.tr;
+      $('noticeTitle').textContent=msg.title;
+      $('noticeText').textContent=msg.body;
+      $('notice').hidden=false;
+      if(current!==order) $('announcement').textContent=msg.title+' '+msg.body;
+    }
+  }
+  function setOrderStep(to) {
+    // Back and fast-forward are preview controls only.
+    if(to===waiting) {
+      hideBanner();
+      deadline=Date.now()+lengthMs;
+      isReady=false;
+      remember();
+    } else if(to===ready && step===waiting) {
+      deadline=Date.now();
+      updateTimer();
+      return;
+    } else {
+      clearBatch();
+    }
+    step=to;
+    preview();
+    if(to===waiting) updateTimer();
+  }
+  $('batchProgress').max=lengthMs;
+  $('alertChoice').onchange=remember;
+  $('quickStart').textContent='Üretimi dene · '+plan.previewSeconds+' sn';
+  $('quickStart').onclick=()=>{
+    setOrderStep(waiting);
+    $('alertChoice').focus({preventScroll:true});
+  };
+  $('dismissNotice').onclick=()=>{
+    hideBanner();
+    $('action').focus({preventScroll:true});
+  };
+  $('openNotice').onclick=()=>{
+    hideBanner();
+    goto(order);
+    $('action').focus();
+  };
+  document.addEventListener('visibilitychange',()=>{ if(!document.hidden) updateTimer(); });
+  window.addEventListener('pageshow',updateTimer);
+  try {
+    const saved=JSON.parse(sessionStorage.getItem(previewKey));
+    if(saved && Number.isSafeInteger(saved.deadline) && saved.deadline>0 &&
+       saved.deadline<=Date.now()+lengthMs && typeof saved.enabled==='boolean' && typeof saved.shown==='boolean') {
+      deadline=saved.deadline;
+      $('alertChoice').checked=saved.enabled;
+      isReady=saved.shown && deadline<=Date.now();
+    }
+  } catch { /* Ignore invalid or unavailable demo data. */ }
+  function productionDetails() {
+    const [intro,...other]=plan.notes;
+    const list=section(intro.title+' · 30 ürün grubu',intro.text);
+    const rows=el('dl','');
+    rows.className='durations';
+    for(const m of [...new Set(plan.durations.map(d=>d.seconds))].sort((a,b)=>a-b)){
+      rows.append(el('dt',(m/60)+' dk'),el('dd',plan.durations.filter(d=>d.seconds===m).map(d=>d.family).join(', ')));
+    }
+    list.append(rows);
+    const notes=other.map(n=>section(n.title,n.text));
+    for (const loc of ['tr','en']) {
+      const msg=plan.notification[loc];
+      const line=el('p',loc.toUpperCase()+' · '+msg.title+' '+msg.body);
+      line.lang=loc;
+      notes[0].append(line);
+      const example=el('p',loc.toUpperCase()+' · '+plan.notification.templates[loc]);
+      example.lang=loc;
+      notes[0].append(example);
+    }
+    for(const refKey of plan.notification.appleRefs) {
+      const ref=catalog.apple[refKey];
+      const a=el('a','Apple · '+ref.title+' ↗');
+      a.href=ref.url;
+      const p=el('p','');
+      p.append(a);
+      notes[0].append(p);
+    }
+    $('timing').append(list,...notes);
+  }
   function drawBoard(cups) {
     const board = el('div','');
     board.className = 'board';
@@ -83,6 +210,9 @@
   function preview() {
     const {preview:states,id} = current;
     const s = states[step];
+    $('quickStart').hidden=current!==order || step!==0;
+    $('timerPanel').hidden=current!==order || step!==waiting;
+    $('previewHint').hidden=current!==order || ![0,waiting].includes(step);
     $('counter').textContent = (step+1) + ' / ' + states.length;
     const scene = el('div','');
     scene.className = 'visual';
@@ -90,7 +220,7 @@
       scene.append(drawBoard(s.vessels));
     } else if (id === 'dostlar') {
       scene.innerHTML=img('mili/calf')+'<span class="friend" aria-hidden="true">'+s.image+'</span>';
-    } else if (id === 'siparis' && step < 5) {
+    } else if (current===order && step<=ready) {
       scene.innerHTML='<div class="dessert">'+img(s.image)+'</div><div class="ear" aria-hidden="true">🐰</div>';
       const bar=el('div','');
       bar.className='rate';
@@ -109,11 +239,13 @@
     $('demo').dataset.step=step;
     $('screenshot').replaceChildren(scene,el('strong',s.title),el('div',s.caption));
     $('action').textContent=s.action;
-    $('back').disabled=step===0;
+    $('back').disabled=step===0 || s.state==='delivered';
   }
   function show(f,focus) {
-    step = 0;
+    step=f===order && deadline ? (isReady ? ready : waiting) : 0;
     current = f;
+    $('timing').replaceChildren();
+    if(f===order) productionDetails();
     if (phase !== f.phase) {
       phase = f.phase;
       const members = group(phase);
@@ -197,14 +329,19 @@
     event.preventDefault();
     goto(find(a.dataset.key));
   });
-  $('action').onclick=()=>{step=(step+1)%current.preview.length;preview();};
-  $('back').onclick=()=>{step=Math.max(step-1,0);preview();if(!step) $('action').focus({preventScroll:true});};
+  function moveDemo(to) {
+    if(current===order) setOrderStep(to);
+    else {step=to;preview();}
+  }
+  $('action').onclick=()=>moveDemo((step+1)%current.preview.length);
+  $('back').onclick=()=>{moveDemo(Math.max(step-1,0));if(!step) $('action').focus({preventScroll:true});};
   $('pick').onchange=()=>goto(find($('pick').value));
   $('prev').onclick=()=>goto(prevOf(current));
   $('next').onclick=()=>goto(nextOf(current));
   window.addEventListener('hashchange',()=>{const f=find(location.hash.slice(1));if(f)show(f,true);else if(!location.hash)show(features[0],false);});
   const target=find(location.hash.slice(1));
   show(target || features[0],false);
+  updateTimer();
   if (target) {
     const dest=matchMedia('(max-width: 760px)').matches ? $('feature') : $('kesfet');
     dest.scrollIntoView({block:'start'});

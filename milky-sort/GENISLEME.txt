@@ -1,7 +1,7 @@
 Milky Mili Sort · Genişleme planı
 Öneri · 2 Ocak 2027 · iPhone ve iPad
 https://www.rethilion.com/milky-sort/expansion.html
-26 özellik · 5 aşama · 100 önizleme adımı
+26 özellik · 5 aşama · 101 önizleme adımı
 
 Kullanım · Önce ortak kuralları oku, sonra her özelliğin açılış koşulunu, ekran akışını, kaydını ve kabul testini uygula. Tahmini yük süre taahhüdü içermez.
 İlgili ana belgeler · PLAN.md, data/levels.json, data/tastes.json ve data/accessibility.json.
@@ -36,25 +36,73 @@ iOS ve iPadOS 17 tabanı ile güncel sürümde küçük iPhone, yatay ekran, iPa
 
 =======================================================
 AŞAMA 1 · Mandıra
-Önce Pofuduk’a üç yoğurt teslim et. Sonra vitrini yenile, ilk anını albüme koy ve rozetini al.
-Çıkış koşulu · Bir teslim, bir kalıcı ödül. Eski kayıt ve çevrimdışı tekrar testleri geçmeden yeni müşteri eklenmez.
+Üç görevi tamamla, yoğurtları üret ve hazır olunca Pofuduk’a teslim et. İlk anını ve rozetini topla.
+Çıkış koşulu · Uygulama kapalıyken üretim tamamlanır. Bildirim kapalıyken de teslimat yapılabilir. Teslim ödülü bir kez verilir.
 
 01 · Sipariş Defteri   /   siparis
 Tahmini yük · Orta     Ön koşul · Temel oyun
-Pofuduk pikniğe gidiyor. Sepetine üç çilekli yoğurt koyabilir misin?
+Pofuduk’un pikniği için üç çilekli yoğurt üret. Hazır olunca Mili sana haber versin.
 Giriş · 10. bölüm bitince Çilekli yoğurt (R1.2) açılır. Ana sayfada Mandıra → Defter yolunu göster. İlk siparişi kendiliğinden başlatma. Açık tur varsa Sürdür veya Geri dön sun. Tur sona erene kadar yeni sipariş denemesini beklet.
-Akış · Pofuduk’un kartı → Kabul et → Uygun bölümü seç → Çileği ilk tamamla ve kazan → Teslim et → Önlüğü dene
-Kural · Aynı anda bir müşteri. Örnekte 1, 2 ve 5. bölümlerin her birini siparişi aldıktan sonra Ustalık’ta bir kez, önce çilek kabını kapatarak kazan. Üç ayrı galibiyet üç kavanoz eder. Süre sınırı yok. Teslimde 150 altın, çilekli özel önlük görünümü ve vitrin süsü bir kez açılır. Sonraki müşteriler yalnızca açık Atlas ürünlerinden ve çözümü kanıtlanmış üç farklı tahtadan seçilir.
-Kayıt · iOS/Core/Game.swift · .pour içinde yalnız r.mastery, aktif sipariş, listedeki bölüm, board.solved ve doğru board.firstSeal koşulları birlikte sağlanınca order.progress kümesine bölüm kimliğini yaz. .handIn(orderID) teslim işaretini, altını ve kozmetikleri birlikte kaydeder. Mevcut beşinci bölüm bonusu ve Ustalık puanı değişmez.
-İptal ve hata · Başka aromayla kazanırsan normal sonuç geçerlidir. Aynı bölüm ikinci kavanoz vermez. Kartı kapatmak adımları saklar. Yazma hatasında Teslim et yeniden görünür. Aynı kimlik ikinci kez ödenmez.
-Kabul testi · 1 → 1 → 2 → 5 sonucunda sayaç 3/3 olmalı. Çift teslim, zorla kapatma ve ilerleme sıfırlamasından sonra toplam ek ödeme yine 150 olmalı.
+Akış · Ürünü ve üretim süresini gör → Siparişi al → Üç hazırlık görevini tamamla → Üretim başlasın · 5 dakika → İstersen “Hazır olunca bildir”i aç → Hazır siparişi teslim et ve önlüğü dene
+Kural · Aynı anda bir sipariş al. Pofuduk için Ustalık’ta 1, 2 ve 5. bölümlerin her birini önce çilek kabını kapatarak kazan. Son görev kaydedilince üç kavanoz birlikte üretime girer. Beş dakika boyunca diğer bölümleri oynayabilir veya oyunu kapatabilirsin. Süre dolunca sipariş hazır kalır. Ne zaman teslim edersen et, 150 altın, çilekli önlük ve vitrin süsünü bir kez kazanırsın. Yeni siparişler yalnızca keşfedilmiş ürünler ve çözümü kanıtlanmış görevler içerir.
+Kayıt · iOS/Core/Game.swift · Yalnız r.mastery, aktif sipariş, listedeki bölüm, board.solved ve eşleşen board.firstSeal birlikte geçerliyse .pour farklı bölüm kimliğini ekler. 3/3 geçişinde SaveStore.commit ile aynı yazımda benzersiz batchID, orderID, epoch, startedAt, durationSeconds ve readyAt kaydedilir. Hazırlanıyor, üretimde, hazır ve teslim edildi durumlarını ayır. .handIn(orderID, batchID) kayıtlı süreyi ve teslim hakkını yeniden doğrular. Teslim işareti, altın ve kozmetikler tek yazımla işlenir. Mevcut bölüm bonusu ve Ustalık puanı korunur.
+İptal ve hata · Tekrar galibiyet sayacı yenilemez. Karttan çıkmak üretimi sürdürür. Yazma hatasında son kayıt korunur, yeni bildirim kurulmaz. Bildirim izni reddedilirse veya zamanlama başarısızsa sipariş etkilenmez. Hazır kartı kalır. Teslim yazılamazsa ödül eklenmeden yeniden denenebilir.
+Kabul testi · 1 → 1 → 2 → 5 yalnızca bir parti başlatmalı. 299. saniyede teslim engellenmeli. 300. saniyede uygulama açık, kapalı veya çevrimdışı olsa da sipariş hazır olmalı. İzin açıksa tek bir uyarı planlanmalı. İzin kapalıyken uyarısız teslim edilebilmeli. Çift dokunuşta, kaydı yeniden açınca veya ilerlemeyi sıfırlayıp tekrar oynayınca toplam ek ödeme 150 altın kalmalı.
 Önizleme adımları
- 1. Pofuduk’un pikniği · 3 çilekli yoğurt · 150 altın → Siparişi al
- 2. Sepet hazır · 0 / 3 · Önce çileği tamamla → 1. bölümü kazan
- 3. İlk kavanoz · 1 / 3 · Çilek ilk sırada → 2. bölümü kazan
- 4. Bir tane kaldı · 2 / 3 · Son durak 5. bölüm → 5. bölümü kazan
- 5. Piknik vakti! · 3 / 3 · Sepet doldu → Teslim et
- 6. Teşekkürler! · +150 altın · Çilekli önlük ve vitrin süsü → Baştan göster
+ 1. Pofuduk’un pikniği · 3 çilekli yoğurt · 5 dk · 150 altın → Siparişi al
+ 2. Hazırlık başlıyor · 0 / 3 · Önce çileği tamamla → 1. bölümü kazan
+ 3. İlk görev tamam · 1 / 3 · Çilek ilk sırada → 2. bölümü kazan
+ 4. Son görev · 2 / 3 · Sonraki adım üretim → 5. bölümü kazan
+ 5. Yoğurtlar hazırlanıyor · 3 / 3 görev · Oyunda 5 dakika → Örneği sona sar
+ 6. Sipariş hazır! · 3 çilekli yoğurt · Dilediğinde teslim et → Teslim et
+ 7. Teşekkürler! · +150 altın · Çilekli önlük ve vitrin süsü → Baştan göster
+
+SÜRELİ ÜRETİM VE YEREL BİLDİRİMLER
+Web önizlemesi · 10 saniyelik örnek, sayfa içi uyarı. Sistem izni istenmez.
+Üretim süresi · Bu süreler oyun dengesi için başlangıç önerileridir. Her ürün Atlas salonunun süresini kullanır. Süre tüm sipariş içindir, adetle çarpılmaz. Ürün, miktar, süre ve ödül kabulden önce gösterilir. Başlamış partinin süresi sonraki denge güncellemelerinde değişmez. Beklerken ana oyun ve tüm diğer etkinlikler açıktır. Teslimde son tarih yoktur.
+Hazır olunca bildir · İlk üretimde seçenek sun. Açıkça seçilince sistem iznini iste. Sonraki siparişlerde tercihi hatırla. Ayarlar → Bildirimler → Sipariş hazır olduğunda ile değiştir. İzni reddedene yeniden sorma, isterse sistem ayarlarını açabilsin. Bildirim kapalıyken Defter’de Hazır işareti yeterlidir. Oyuncu süre dolmadan bildirimi açarsa yalnız kalan süre için kur. Çoktan hazır olan sipariş için geriye dönük uyarı gönderme. Her müşteri için ad, miktar ve ürün metnini yerelleştir. Sistem dilindeki değişiklikleri bekleyen isteğe yansıt.
+Çevrimdışı sayaç · iOS/Core/SaveStore.swift · readyAt = startedAt + durationSeconds. Zamanı mevcut kayıt saatinden al. Tamamlanmayı her .tick, ön plana dönüş, kayıt yükleme ve teslim sırasında now ≥ readyAt üzerinden değerlendir. Saat dilimi değişince bitişi kaydırma, saat geri alınırsa kayıtlı zamanın altına inme. Sunucusuz düzende cihaz saatini ileri almayı tümüyle engelleme garantisi yoktur. Arka planda sürekli sayaç çalıştırma. Bildirimin ulaşması teslim koşulu değildir. Session.refresh ve needsLifeTick yalnız can yenilenmesine bağlıdır. Üretim bitişi için bağımsız kontrol ekle. Canlar 5/5 iken, uygulama yeniden açıldığında veya busy bittiğinde de kontrol et. Arayüzde kalan süreyi göster, her saniye diske yazma.
+Yerel bildirim · Yeni iOS/Services/OrderNotifications.swift · Başarılı kayıttan sonra UNUserNotificationCenter ile izin ve tercihi kontrol et. Kalan süre pozitifse UNTimeIntervalNotificationTrigger ile tekrarsız tek istek kur. Kimlik epoch ve batchID içerir. Tek bir görev yöneticisinde bekleyen istekleri güncel kayıtla eşleştir. İzin veya zamanlama dönüşü gecikirse kimliği, ayarı ve bitişi yeniden doğrula. Eski istek oluştuysa yalnız onu kaldır. İnternet ve bildirim sunucusu gerekmez. Odak ve bildirim özeti uyarının görünme zamanını etkileyebilir. Açılışta, kayıt kurtarmada ve ön plana dönüşte bildirimleri yeniden kontrol et. Kayıt ile zamanlama arasında kapanma olduysa, izinli ve süresi dolmamış tek eksik isteği tamamla.
+Oyuna dönüş · iOS/App/MilkyMiliSortApp.swift → Session (@MainActor) · Ön planda bildirim tercihi açıksa tek bir erişilebilir oyun içi mesaj göster. willPresent ve sayaç aynı anda tetiklense de epoch ve batchID başına en fazla bir kez uyar. Tercih kapalıysa yalnız Hazır durumunu göster. Geri sayımı her saniye seslendirme. Kilit ekranındaki bildirime dokunulduğunda kayıt yüklenene kadar hedefi beklet. Sipariş hâlâ geçerliyse Defter’i aç. Açık turu veya satın almayı kesme, güvenli dönüşte kartı sun. Eski bildirimi yok say. Dokunmak otomatik ödül vermez.
+İptal ve kurtarma · Başlayan üretim iptal edilmez. Defteri kapatmak, bildirimden vazgeçmek ve oyun değiştirmek süreyi kesmez. Önizlemedeki geri alma ve sona sarma yalnız web demosunda kullanılabilir. Bildirim kapatıldığında, teslim, sıfırlama veya iCloud geri yüklemesi sonrası ilgili partinin bekleyen ve gösterilmiş uyarılarını temizle. Bugünkü iOS kaydında Sipariş Defteri yoktur. Eski kayıt boş görevle başlar. Yalnız bilinen ve doğrulanmış bir geçiş şemasında süresiz 3/3 kayıt bulunursa hazır kabul et. Güncel şemada süre eksikse erken ödül verme ve doğrulanmış yedekten kurtarmayı sun.
+Cihaz testi · iPhone ve iPad’de uygulama kapalı, arka planda ve ön planda iken aynı siparişi dene. İzin reddi, izin beklerken bitiş, bildirim kapatma ve açma, uçak modu, Odak, saat dilimi, cihazı yeniden başlatma, dolu disk ve eski bildirime dokunma durumlarını kontrol et. Teslim veya sıfırlama sonrasında yeni uyarı kalmamalı. TR ve EN metinleri, VoiceOver ve kumanda odağı doğrulanmalı.
+  Chapter 1 · Yoğurt · 5 dk
+  Chapter 2 · Ayran · 2 dk
+  Chapter 3 · Peynir · 30 dk
+  Chapter 4 · Tereyağı · 15 dk
+  Chapter 5 · Dondurma · 15 dk
+  Chapter 6 · Kaymak · 15 dk
+  Chapter 7 · Sütlü tatlılar · 10 dk
+  Chapter 8 · Krema · 5 dk
+  Chapter 9 · Kefir · 5 dk
+  Chapter 10 · Çikolata · 10 dk
+  Chapter 11 · İtalyan peynirleri · 30 dk
+  Chapter 12 · Fransız peynirleri · 30 dk
+  Chapter 13 · Milkshake · 2 dk
+  Chapter 14 · Cheesecake · 30 dk
+  Chapter 15 · Kahveli sütler · 2 dk
+  Chapter 16 · Ganaj · 10 dk
+  Chapter 17 · Panna cotta · 15 dk
+  Chapter 18 · Süt karameli · 15 dk
+  Chapter 19 · Sıcak çikolata · 2 dk
+  Chapter 20 · Sütlü buzlar · 10 dk
+  Chapter 21 · Fırın sütlaç · 15 dk
+  Chapter 22 · Keşkül · 10 dk
+  Chapter 23 · Mus · 10 dk
+  Chapter 24 · Sütlü krep · 5 dk
+  Chapter 25 · Sütlü tart · 15 dk
+  Chapter 26 · Donmuş yoğurt · 10 dk
+  Chapter 27 · Tereyağlı kurabiye · 10 dk
+  Chapter 28 · Puding · 5 dk
+  Chapter 29 · Sütlü waffle · 5 dk
+  Chapter 30 · Kremalı pastalar · 30 dk
+TR · Sipariş hazır! Pofuduk’un 3 çilekli yoğurdu hazır. Teslim etmek için defteri aç.
+TR · {customer} için {quantity} adet {product} hazır. Teslim etmek için defteri aç.
+EN · Order ready! All 3 strawberry yogurts for Pofuduk are ready. Open the order book to deliver them.
+EN · Ready for {customer} · {quantity} × {product}. Open the order book to deliver.
+Apple · Yerel bildirim zamanlama · https://developer.apple.com/documentation/usernotifications/scheduling-a-notification-locally-from-your-app
+Apple · Bildirim izni · https://developer.apple.com/documentation/usernotifications/asking-permission-to-use-notifications
+Apple · Bildirimden oyuna dönüş · https://developer.apple.com/documentation/usernotifications/handling-notifications-and-notification-related-actions
 
 02 · Mili’nin Mandırası   /   mandira
 Tahmini yük · Orta     Ön koşul · Temel oyun
@@ -367,13 +415,13 @@ Tahmini yük · Orta     Ön koşul · Sipariş Defteri, Fotoğraf stüdyosu
 Mili’yi son kıyafeti ve sıradaki siparişiyle ana ekranda gör.
 Giriş · Ana ekran → Araç takımları → Milky Mili Sort. Küçükte Mili, orta boyda sipariş de görünür.
 Akış · Boyut seç → Son görünümü oku → Mili’ye veya deftere dokun → Uygulamaya dön
-Kural · Uygulama son kaydedilen 3B görünümün küçük bir karesini üretir. Widget’ta sürekli çalışan sahne yok. Giriş bağlantısı açılmadan önce ilgili içerik yeniden doğrulanır.
-Kayıt · Yeni WidgetKit uzantısı · App Group içinde sürümlü resim ve çok kısa özet. Kıyafet veya sipariş değişince yenileme iste. Yenileme anını sistem belirler. Cüzdan, hesap ve makbuzlar paylaşılmaz.
+Kural · Uygulama son kaydedilen 3B görünümün küçük bir karesini üretir. Widget’ta sürekli çalışan sahne yok. Giriş bağlantısı açılmadan önce ilgili içerik yeniden doğrulanır. Üretimde bitiş saatini, tamamlandığında Hazır durumunu göster. Defter açılınca teslim uygunluğunu tekrar oku.
+Kayıt · Yeni WidgetKit uzantısı · App Group içinde sürümlü resim ve çok kısa özet. Kıyafet veya sipariş değişince yenileme iste. Yenileme anını sistem belirler. Cüzdan, hesap ve makbuzlar paylaşılmaz. readyAt için zaman çizelgesine hazır durumunu ekle. Siparişi değiştiren sıfırlama veya teslimde eski girdileri yenile.
 İptal ve hata · Özet eksikse varsayılan Mili görünür. Kilitli hedef ana sayfaya gider. Mevcut bir tur varsa önce o korunur. Widget silmek oyun kaydına dokunmaz.
-Kabul testi · Uçak modunda takımı değiştir. Sonraki zaman çizelgesinde yeni görünümü doğrula. Başlangıç ve sıfırlama sonrası eski siparişe gidilememeli.
+Kabul testi · Uçak modunda takımı değiştir. Sonraki zaman çizelgesinde yeni görünümü doğrula. Başlangıç ve sıfırlama sonrası eski siparişe gidilememeli. Süre dolunca ve bildirim kapatılınca doğru kartın kaldığını, teslim edilen partinin tekrar açılmadığını denetle.
 Önizleme adımları
  1. Küçük boy · Mili · Son takım → Orta boyu gör
- 2. Pofuduk bekliyor · 2 / 3 · Son kavanoz → Defteri göster
+ 2. Yoğurtlar hazırlanıyor · Pofuduk · Bitiş 15.30 → Defteri göster
  3. Sipariş Defteri · Kaldığın yerden devam → Küçük boya dön
 Apple · WidgetKit · https://developer.apple.com/documentation/widgetkit
 
